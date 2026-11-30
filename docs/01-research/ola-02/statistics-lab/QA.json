@@ -1,0 +1,258 @@
+{
+  "total": 42,
+  "passed": 42,
+  "tests": [
+    {
+      "name": "quantile type 7",
+      "actual": 46,
+      "expected": 46,
+      "pass": true
+    },
+    {
+      "name": "mean",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "sample sd",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "pearson perfect",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "spearman ties ranks",
+      "actual": 2.5,
+      "expected": 2.5,
+      "pass": true
+    },
+    {
+      "name": "normal cdf zero",
+      "actual": 0.5000000005248086,
+      "expected": 0.5,
+      "pass": true
+    },
+    {
+      "name": "funded count",
+      "actual": 85,
+      "expected": 85,
+      "pass": true
+    },
+    {
+      "name": "R04-C mean",
+      "actual": 162.94117647058823,
+      "expected": 162.94117647058823,
+      "pass": true
+    },
+    {
+      "name": "R04-C P90",
+      "actual": 270,
+      "expected": 270,
+      "pass": true
+    },
+    {
+      "name": "R04-C SLA",
+      "actual": 0.8235294117647058,
+      "expected": 0.8235294117647058,
+      "pass": true
+    },
+    {
+      "name": "R04-C raw",
+      "actual": 1135,
+      "expected": 1135,
+      "pass": true
+    },
+    {
+      "name": "R04-C DFG",
+      "actual": 1030,
+      "expected": 1030,
+      "pass": true
+    },
+    {
+      "name": "cohort MOB4 maturity",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "name": "cohort MOB2 defaults",
+      "actual": 13,
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "name": "KM 30",
+      "actual": 0.34375,
+      "expected": 0.34375,
+      "pass": true
+    },
+    {
+      "name": "Simpson reversal",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "DiD",
+      "actual": 0.04999999999999993,
+      "expected": 0.05,
+      "pass": true
+    },
+    {
+      "name": "OLS residual sum",
+      "actual": 6.835421118012164e-12,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "OLS orthogonality",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "OLS holdout improvement",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "anomaly balance globalIQR",
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    {
+      "name": "anomaly positive balance globalIQR",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "name": "anomaly balance segmentIQR",
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    {
+      "name": "anomaly positive balance segmentIQR",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "name": "anomaly balance segmentMAD",
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    {
+      "name": "anomaly positive balance segmentMAD",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "name": "phase I count",
+      "actual": 20,
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "name": "phase II only flags",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "p-chart week 24",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "C2 conversion delta",
+      "actual": 0.07999999999999996,
+      "expected": 0.08,
+      "pass": true
+    },
+    {
+      "name": "C2 net",
+      "actual": 852239.9999999995,
+      "expected": 852240,
+      "pass": true
+    },
+    {
+      "name": "A/B equal assignment",
+      "actual": 600,
+      "expected": 600,
+      "pass": true
+    },
+    {
+      "name": "A/B ITT total",
+      "actual": 1200,
+      "expected": 1200,
+      "pass": true
+    },
+    {
+      "name": "no SRM constructed",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "A/B CI contains estimate",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "forecast no leakage first seasonal",
+      "actual": 170.3019160703688,
+      "expected": 170.3019160703688,
+      "pass": true
+    },
+    {
+      "name": "forecast holdout rows",
+      "actual": 18,
+      "expected": 18,
+      "pass": true
+    },
+    {
+      "name": "forecast training rows",
+      "actual": 36,
+      "expected": 36,
+      "pass": true
+    },
+    {
+      "name": "queue paired S2−S1",
+      "actual": 0.20563308490525767,
+      "expected": 0.20563308490525783,
+      "pass": true
+    },
+    {
+      "name": "TDABC",
+      "actual": 4800000,
+      "expected": 4800000,
+      "pass": true
+    },
+    {
+      "name": "EL",
+      "actual": 40000,
+      "expected": 40000,
+      "pass": true
+    },
+    {
+      "name": "MC1",
+      "actual": 69600,
+      "expected": 69600,
+      "pass": true
+    }
+  ]
+}

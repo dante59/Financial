@@ -84,3 +84,16 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-058 | QA de fórmulas | 184 ejemplos + 24 bordes + 20 conciliaciones aritméticas, sin fallo; no validación de ETL/SQL ni datos reales |
 | AUD-059 | Artefactos de investigación | Markdown, JSON y CSV generados de registro único; funciones ejecutadas JS aislado; CLI Node no probado separadamente |
 | AUD-060 | Gate | E05 entregado para revisión, R05-B pendiente de autorización; conservar reservas OLA1/BPI/PM4Py |
+
+## R05-B — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-061 | Percentiles y población | tipo7, R04-C 85 financiadas, IQR/MAD degenerados; no eliminar tickets válidos |
+| AUD-062 | Madurez y censura | cohortes N/D, KM ilustrativo, riesgos competitivos pendientes |
+| AUD-063 | Confusión y regresión | Simpson, HC3 bajo independencia, holdout artificial; no causalidad |
+| AUD-064 | Anomalías y SPC | referencia congelada, clases, p/EWMA/CUSUM; alerta no fraude, límites no SLA, sin ARL calibrada |
+| AUD-065 | C2 no ensayo | p/IC pedagógicos, n=524; ensayo D6 separado, SRM balance diseñado, guardrails raros sin equivalencia |
+| AUD-066 | Sensibilidad financiera | B(d) rango fijo de costos, no VAN/causalidad; riesgo/fondeo/TDABC no doble conteo |
+| AUD-067 | Forecast leakage | 36/18/18 rolling one-step, selección validación; banda empírica no calibrada |
+| AUD-068 | QA y fuentes | 42 aserciones, JS ejecutado, CLI no separado; fuentes por páginas/fichas, dos timeout; sin datos reales |
+| AUD-069 | Gate | 014 entregado para revisión, R05-C no autorizado; pendientes OLA1/BPI/PM4Py preservados |
