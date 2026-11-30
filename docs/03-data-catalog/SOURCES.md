@@ -116,3 +116,20 @@ Metadata audit, no downloads. DATA-125/126 assign IDs to earlier BPI candidates.
 | DATA-134 | National Library of Medicine. (s. f.). *BPI Challenge 2017*. Dataset Catalog. | https://datasetcatalog.nlm.nih.gov/dataset?q=0000608636 | D4 catálogo | Derechos remiten a términos 4TU; no licencia efectiva verificada. |
 | DATA-135 | IEEE Task Force on Process Mining. (s. f.). *Real-world XES event logs*. | https://www.tf-pm.org/resources/xes-standard/about-xes/event-logs | D4 institucional | Contexto y procedencia de registros BPI. |
 | DATA-136 | Robust bottleneck prioritization from event logs under temporal shift: A Wasserstein–CVaR diagnostic framework. (2026). *Mathematics, 14*(21), 3947. | https://www.mdpi.com/2227-7390/14/21/3947 | D4 artículo | Tabla 1: tamaños publicados y población filtrada; autoría no transcrita, completar metadatos antes de bibliografía externa. |
+
+## R04-D — fuentes metodológicas consultadas 2026-11-30
+Sin datasets descargados. DATA-137–148 D4; referencias previas preservadas.
+| ID | Referencia | URL | Evidencia | Alcance |
+|---|---|---|---|---|
+| DATA-137 | Little, J. D. C. (1961). A proof for the queuing formula: L = λW. *Operations Research, 9*(3), 383–387. | https://doi.org/10.1287/opre.9.3.383 | D4 | Teorema y condiciones; resumen editorial. |
+| DATA-138 | Little, J. D. C. (2011). OR forum—Little's law as viewed on its 50th anniversary. *Operations Research, 59*(3), 536–549. | https://doi.org/10.1287/opre.1110.0940 | D4 | Perspectiva teórica y práctica; ficha editorial. |
+| DATA-139 | Stidham, S., Jr. (1974). Technical note—A last word on L = λW. *Operations Research, 22*(2), 417–421. | https://doi.org/10.1287/opre.22.2.417 | D4 | Condiciones de límites finitos; resumen. |
+| DATA-140 | Kendall, D. G. (1953). Stochastic processes occurring in the theory of queues and their analysis by the method of the imbedded Markov chain. *The Annals of Mathematical Statistics, 24*(3), 338–354. | https://doi.org/10.1214/aoms/1177728975 | D4 | Modelos de colas y clasificación; ficha y resumen. |
+| DATA-141 | Kingman, J. F. C. (1961). The single server queue in heavy traffic. *Mathematical Proceedings of the Cambridge Philosophical Society, 57*(4), 902–904. | https://doi.org/10.1017/S0305004100036094 | D4 | Referencia clásica, acceso a ficha; no texto íntegro. |
+| DATA-142 | Kingman, J. F. C. (1962). On queues in heavy traffic. *Journal of the Royal Statistical Society: Series B, 24*(2), 383–392. | https://doi.org/10.1111/j.2517-6161.1962.tb00465.x | D4 | Resumen: tráfico intenso, supuestos. |
+| DATA-143 | Gans, N., Koole, G., & Mandelbaum, A. (2003). Telephone call centers: Tutorial, review, and research prospects. *Manufacturing & Service Operations Management, 5*(2), 79–141. | https://doi.org/10.1287/msom.5.2.79.16071 | D4 | Servicios, capacidad, Erlang, demanda variable; no benchmark financiero. |
+| DATA-144 | Universitat Politècnica de València. (2026). *Queueing theory*. | https://allabur.webs.upv.es/en/sheet-queueing.html | D4 | Material docente consultado: fórmulas M/M/c y M/G/1. |
+| DATA-145 | Sargent, R. G. (2013). Verification and validation of simulation models. *Journal of Simulation, 7*(1), 12–24. | https://doi.org/10.1057/jos.2012.20 | D4 | Verificación, validez conceptual, de datos y operacional; resumen. |
+| DATA-146 | Law, A. M. (2015). Statistical analysis of simulation output data: The practical state of the art. En *Proceedings of the 2015 Winter Simulation Conference* (pp. 1810–1819). IEEE. | https://doi.org/10.1109/WSC.2015.7408297 | D4 | Replicaciones, calentamiento, análisis; referencia y resumen; https://www.informs-sim.org/wsc15papers/188.pdf |
+| DATA-147 | SimPy Team. (s. f.). *Overview*. SimPy documentation. | https://simpy.readthedocs.io/en/latest/ | D4 técnica | Framework Python por eventos; no se usa en este laboratorio. |
+| DATA-148 | SimPy Team. (s. f.). *Shared resources*. SimPy documentation. | https://simpy.readthedocs.io/en/stable/simpy_intro/shared_resources.html | D4 técnica | Resource FIFO y capacidad limitada; referencia conceptual. |

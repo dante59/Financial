@@ -58,3 +58,16 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-040 | OCEL relationships can duplicate money | unique payment10M, allocations6M+4M; no schema validation/import |
 | AUD-041 | Cost/EL/exposure not interchangeable | 18k capacity value conditional, 100M flagged nominal not loss; no double count |
 | AUD-042 | Acceptance and next gate | documentary/lab delivered with reserves; R04-D not authorized; no software or infrastructure |
+
+## R04-D — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-043 | Capacidad media no garantiza SLA | separar ofrecida/realizada, ρ<1 no garantía; no extrapolar fórmulas estacionarias a picos/sobrecarga |
+| AUD-044 | Little finito y cohortes | área recortada por réplica, saldo y cierres al corte; duración drenada no es W recortado |
+| AUD-045 | Simulación D6 | 900 réplicas finitas +100 validación, 3 referencias dentro de IC95; identidad por réplica; no calibración real |
+| AUD-046 | SLA y reloj distintos a 011 | 60 min prácticos, maduros exigibles; 180 min corridos de 011 no comparable |
+| AUD-047 | Cierres a H no ventas adicionales | no abandono; todos drenan, no monetizar delta como ingreso permanente |
+| AUD-048 | Capacidad y OPEX/ROI | A1-like N672 sensibilidad independiente, s1500 hipotético vs s0, ahorro externo debe verificarse; no duplicar capacidad/contratación evitada |
+| AUD-049 | Riesgo/fondeo | conservar guardrails y modelos, ΔEL560k escenario, no confundir margen con caja |
+| AUD-050 | Límites de DES y acceso | no red BPMN completa, inicio vacío, sin datos reales; JS ejecutado, no SimPy; reservas BPI/PM4Py previas intactas |
+| AUD-051 | Gate y avance | R04-D entregado para revisión, R05-A no autorizado; E04 4/4 entregado, no aceptado |

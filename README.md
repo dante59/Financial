@@ -2,7 +2,7 @@
 
 Laboratorio independiente de investigación, ingeniería financiera, datos, operaciones e inteligencia artificial para factoring, confirming y financiamiento B2B. No está afiliado a ninguna de las instituciones investigadas.
 
-**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A, R04-B y R04-C entregadas para revisión, 3/10 (R04-C con reservas de acceso BPI y ejecución PM4Py); OLA 3–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
+**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D entregadas para revisión, 4/10 (R04-C con reservas de acceso BPI/PM4Py; R04-D DES sintético ejecutado); OLA 3–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
 
 ## Inicio de continuidad
 1. [Estado canónico](docs/00-governance/STATE.md)
