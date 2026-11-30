@@ -1,0 +1,21 @@
+# FOI STATE PACKET — v0.1.0 — 2026-11-30
+
+- Repositorio: dante59/Financial; rama principal main; base antes del bootstrap: 96415e3325f5db33e4a5e1bd81d119151159f2f5.
+- Fuente de verdad para el estado documental a partir de esta publicación: este archivo y el historial de Git. Leer HEAD efectivo; no fijar un SHA futuro en el propio commit.
+- Contrato original: XEP-RESEARCH-MASTER-001 V1.0 (reconstrucción de alcance en este repositorio).
+- Contrato vigente propuesto: FOI-RESEARCH-MASTER-002 V2.1 (continuidad del V2.0 conversacional).
+- Objetivo: especialización profesional transferible y demo pública independiente de innovación financiera.
+- Stack exigido por responsable: Cloudflare, PostgreSQL en Supabase; GitHub como repositorio. Otras opciones son candidatas.
+- OLA 1: 8/8 investigaciones entregadas conversacionalmente, 0/8 transcripciones íntegras verificadas en GitHub. R01-A/B/C: síntesis parcial recuperada; R01-D y R02-A: reconstrucción parcial con alcance y referencias posteriores; R02-B/R03-A/R03-B: síntesis técnica detallada del contenido visible. Aceptación definitiva pendiente. No hay archivos originales independientes recuperados.
+- OLA 2: no iniciada; próxima unidad XEP-RESEARCH-009 R04-A (Business Operations y Operational Excellence).
+- OLA 3: no iniciada; R07–R10.
+- OLA 4: no iniciada; R11–R13.
+- OLA 5: ingeniería de producto futura; no autorizada.
+- OLA 6: despliegue y portafolio futuros; no autorizada.
+- Modelos: PL-MASTER-001, TDABC, XEP-FIN-INNOV-001; controles de R02-B y R03-A. Ver BASELINE.md. Se recalcularon selectivamente VAN, LTV, ECL y HHI en bootstrap; no se reauditaron todas las fuentes.
+- Fuentes: DATA-001–049 no recuperadas como inventario íntegro; DATA-050–080 reconstruidas a partir de las unidades visibles, sin nuevas comprobaciones de acceso. No se descargaron microdatos.
+- E01–E03: contenido conversacional; E11/E15 preliminares; demás E pendientes.
+- Bloqueos: archivos íntegros OLA1, bibliografía completa, datos BPI/UCI, validación empírica, costes internos desconocidos. Ver AUDIT.md.
+- Software: ninguno. Infraestructura: ninguna. Base de datos: ninguna. No hay enlace de demo.
+- Próximo gate: FOI-CONTINUITY-001 (conciliar inventario, recuperar originales si disponibles, congelar brechas); después R04-A si autorizado por el prompt de reanudación. No repetir OLA1 ni avanzar a R04-B sin autorización.
+- Responsable de aceptación: titular del proyecto. La publicación de documentación no equivale a aceptación financiera, regulatoria o técnica.

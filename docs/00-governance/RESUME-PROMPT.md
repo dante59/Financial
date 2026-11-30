@@ -1,0 +1,11 @@
+# Prompt maestro de reanudación — FOI V2.1
+
+Continúa Financial Operations Intelligence & AI desde https://github.com/dante59/Financial. Conecta GitHub y consulta la rama main y su HEAD actual; lee README.md, AGENTS.md, docs/00-governance/STATE.md, FOI-RESEARCH-MASTER-002.md, AUDIT.md, docs/01-research/ola-01/INDEX.md, docs/02-financial-models/BASELINE.md, docs/03-data-catalog/SOURCES.md y docs/04-product/PRODUCT-VISION.md. Abre las investigaciones específicas según dependencia.
+
+No reinicies OLA1. Distingue lo entregado conversacionalmente, la síntesis/reconstrucción disponible en GitHub y los originales todavía no recuperados. Ejecuta FOI-CONTINUITY-001: verifica inventario, recupera originales cuando exista acceso, registra faltantes y correcciones, confirma rama/commit. No declares recuperación íntegra si no existe. No inventes fuentes ni datos. Conserva D1–D7, identificadores, modelos, cifras y decisiones con trazabilidad. Recalcula supuestos antes de usarlos.
+
+Después de establecer baseline suficiente, ejecuta exclusivamente XEP-RESEARCH-009 — R04-A: ingeniería operacional, Business Operations y Operational Excellence aplicada a factoring, confirming y fintech B2B. Investigación profunda mediante web normal si la función especializada está limitada. Integra Lean, Six Sigma, DMAIC, BPM, SIPOC, VSM, TOC, COPQ, análisis causal, ejemplos matemáticos y vínculos a P&L, riesgo, TDABC y ROI de OLA1. Cita fuentes académicas e institucionales, entrega investigación real, no solo plan.
+
+Mantén el plan de OLA2 (R04–R06), OLA3 (R07–R10), OLA4 (R11–R13), OLA5 (ingeniería producto) y OLA6 (publicación) en el contrato. El objetivo final es una aplicación independiente, pública en Cloudflare, PostgreSQL alojado en Supabase y GitHub, para demostrar capacidad en otras financieras, no solo Xepelin. El MVP se aprueba después de R13. No avances a R04-B ni programes/despliegues/contrates servicios sin nueva autorización.
+
+Al concluir, guarda el informe completo como Markdown versionado, actualiza modelos/catálogo/auditoría/STATE en GitHub, registra commit y comprueba que los archivos existen. No publicar datos personales, CV completo, credenciales ni datos privados. Entrega enlaces y nuevo State Packet, limitaciones, aceptación pendiente y próxima unidad.

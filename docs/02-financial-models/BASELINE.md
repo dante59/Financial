@@ -1,0 +1,26 @@
+# Financial models baseline — v0.1.0
+Todos los casos son D6, no resultados reales de Xepelin ni de otra entidad. Precisión decimal y convenciones deben mantenerse; este documento no es motor de software ni Excel construido.
+## PL-MASTER-001
+1000 operaciones mensuales, nominal10.000.000 CLP, q=2%, plazo30d base360, desembolso9.800.000, deuda80%=7.840.000, tasa fondeo12% anual simple, PD horizonte1%, LGD40%, EAD nominal10M, variable externo12.000, equipo4.800.000/mes, otros fijos30.000.000. Ingreso nominal*q=200.000; fondeo=78400; EL=40000; MC1=69600. P&L esperado mensual=200M-78,4M-40M-12M-4,8M-30M=34,8M. Punto equilibrio=34,8M/69.600=500. MC1 y EL no equivalen a beneficio contable NIIF.
+## TDABC
+3 analistas; capacidad24.000min/400h; costo4,8M→200/min. 800 estándar*12 +200 complejo*30=15600min (260h); consumido3,12M, no utilizado1,68M; capacidad ociosa140h; utilización65%. MC2 agregado66,48M; 66,48-1,68-30=34,8M. No contar horas como ahorro de caja. Costo caso estándar2400, complejo6000.
+## Cartera R02-B
+EAD 200/300/100/250/150 millones, PD 1/2/5/1,5/4%, LGD30/40/50/35/45%; EL 0,6+2,4+2,5+1,3125+2,7=9,5125M. HHI=2250 (escala 0–10000). ECL escenarios0,2*300k+0,6*800k+0,2*3,3M=1,2M.
+## Stress test R02-B
+CLP M: caja50, cartera1000, deuda800, patrimonio250. Cobro contractual1050. Amortización380/250/170. Interés sobre deuda inicio800/420/170, OPEX5/mes. Base tasa12%/12, cobros300/400/350 → caja acumulada -43/97,8/271,1. Adverso tasa15%/12, cobros240/460/315 → -105/94,75/232,625. Resultado final=caja final-patrimonio inicial (deuda y cartera extinguidas). Brechas43/105; reserva mínima20 → necesidades63/125. Caja negativa es brecha teórica, no financiación efectiva. No incluye costo contingente/intrames.
+## LTV
+CAC120000, margen50000 mensual, r=.9, k=.01, horizonte12. LTV=sum_{t=1..12}50000*.9^(t-1)/1.01^t =340617,330299; perpetuo=50000/(1+.01-.9)=454545,45. Valor neto 220617,33.
+## XEP-FIN-INNOV-001
+N_eligible=800, N_A1=480 (60%), N_A2=640 (80%). A1 I=1.5M, tiempo8, s1500, v100, p=.001, L100000, fijo200000. A2 I=3M, tiempo4, s2000, v200, p=.005, L100000, fijo350000. Ramp a_t=.5,.75,1 para t1,2,3..24. FC0=-I; FC_t=N*a_t*(s-v-p*L)-fijo. k=(1.15)^(1/12)-1=.01171491691985338. VAN=FC0+sum_{t=1..24}FC_t/(1+k)^t. ROI=(sum FC_t-I)/(I+costos recurrentes y pérdidas esperadas). Horas liberadas=N*(12-tiempo)/60, ahorro laboral no incluido.
+| variable | A1 | A2 |
+|---|---:|---:|
+| FC0 |-1500000|-3000000|
+| FC1 |112000|66000|
+| FC2 |268000|274000|
+| FC3..24 |424000|482000|
+| neto acumulado |8208000|7944000|
+| VAN recalculado |6865138.675488416|6418861.368927108|
+| horas liberadas |32|85.333333|
+Comprobación en bootstrap: evaluación independiente de los flujos a 24 períodos y LTV/ECL/HHI mediante aritmética numérica. Coinciden con resultados previos a redondeo. No se comprobó cada cálculo heredado. Próxima auditoría: replicar escenarios, sensibilidad, TIR, payback y umbrales; conservar fórmulas y tests.
+## Reglas de futura implementación
+Decimal para dinero, moneda/escala y período obligatorios, tasa/convención explícitas, principal separado de devengo, reconciliar cartera/tesorería, EL gerencial vs gasto contable, capacidad vs ahorro, versiones de supuestos/fórmulas, tests de identidades. Las explicaciones IA no sustituyen un cálculo determinístico.

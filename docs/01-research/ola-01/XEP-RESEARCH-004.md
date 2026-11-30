@@ -1,0 +1,7 @@
+# XEP-RESEARCH-004 — R01-D
+Estado: reconstrucción conceptual parcial; el plan y tema están identificados, no se recuperó la entrega original. No se presenta como evidencia observada de Xepelin.
+Alcance: organización funcional, cadena de valor, capacidades, responsabilidades/interdependencias, flujos financieros e informativos, gobierno y BizOps.
+Modelo de referencia D6/D4 conceptual: Comercial y producto → onboarding/KYB → originación y cotización → Risk (evaluación/límites) → Operations (documentos, formalización y controles) → Tesorería (fondeo y disponibilidad) → desembolso autorizado → administración de cartera → cobranza/conciliación → contabilidad/BI. Compliance, seguridad y tecnología atraviesan etapas. Directorio/dirección establecen apetito y políticas; segregación de funciones y control independiente adecuado.
+BizOps: mapeo AS-IS/TO-BE, diagnóstico de OPEX/productividad, iniciativas transversales, tablero con responsables y métricas, evaluación de automatización/IA y adopción. No sustituye aprobaciones de Risk, Treasury o Compliance.
+Flujo información: solicitudes/documentos → verificaciones → decisiones autorizadas → eventos/contratos → asientos y conciliaciones → indicadores. Flujo monetario: fondeo → desembolso → recaudación → devolución de deuda y reinversión. Diferenciar cedente, deudor y fondeador.
+Referencias candidatas: https://xepelin.com/trabaja-con-nosotros ; anuncio BizOps en contrato original reconstruido. Organigrama, roles exactos, RACI y referencias originales pendientes; no afirmar procedimientos internos observados.

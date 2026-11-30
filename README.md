@@ -1,1 +1,17 @@
-# Financial
+# Financial Operations Intelligence & AI (FOI)
+
+Laboratorio independiente de investigación, ingeniería financiera, datos, operaciones e inteligencia artificial para factoring, confirming y financiamiento B2B. No está afiliado a ninguna de las instituciones investigadas.
+
+**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
+
+## Inicio de continuidad
+1. [Estado canónico](docs/00-governance/STATE.md)
+2. [Contrato de continuidad V2.1](docs/00-governance/FOI-RESEARCH-MASTER-002.md)
+3. [Prompt para nueva conversación](docs/00-governance/RESUME-PROMPT.md)
+4. [Inventario OLA 1](docs/01-research/ola-01/INDEX.md)
+5. [Modelos financieros](docs/02-financial-models/BASELINE.md)
+6. [Catálogo de fuentes](docs/03-data-catalog/SOURCES.md)
+7. [Auditoría y pendientes](docs/00-governance/AUDIT.md)
+8. [Visión de producto y arquitectura](docs/04-product/PRODUCT-VISION.md)
+
+Destino previsto: Cloudflare + Supabase PostgreSQL + GitHub. El MVP se elegirá después de validar datos y caso de negocio. La demo no ejecutará crédito, cesiones, cobros ni pagos reales. No hay infraestructura, datos privados, modelos entrenados ni credenciales en este repositorio.
