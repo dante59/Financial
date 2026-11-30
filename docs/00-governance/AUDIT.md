@@ -45,3 +45,16 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-031 | Conversión y comisión hipotéticas, no datos privados | C2 independiente; no doble contar, no prometer remuneración ni crecimiento |
 | AUD-032 | Perspectiva comercial candidata | incorporar a evaluación R13 sin seleccionar MVP o nuevo módulo; no contactar empresas |
 | AUD-033 | Datos y aceptación | no microdatos, no desarrollo/infra; R04-C pendiente de autorización |
+
+## R04-C — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-034 | BPI 2017/2019 metadata confirmed, DOI/4TU 403 | no file/size/checksum/quality claims; preserve links |
+| AUD-035 | License not verified, offer subset | no raw redistribution or commercial use assumption; R12 verify rights; no concatenation |
+| AUD-036 | PM4Py absent, installation no matching distribution | independent JS execution; candidate Python untested; verify version/license before use |
+| AUD-037 | Synthetic log data quality | 3 retransmissions removed, 2 quarantine, trace/edge reconciliation; no D3 |
+| AUD-038 | BPMN route enumeration only | 15/15 expectations; ignores guards/messages/time, no XSD/soundness or production execution |
+| AUD-039 | Exact fit differs from Petri/PM4Py fitness | 90/100 finite language fit, 10 critical flags, 15 edit moves; rework at request level not single instance |
+| AUD-040 | OCEL relationships can duplicate money | unique payment10M, allocations6M+4M; no schema validation/import |
+| AUD-041 | Cost/EL/exposure not interchangeable | 18k capacity value conditional, 100M flagged nominal not loss; no double count |
+| AUD-042 | Acceptance and next gate | documentary/lab delivered with reserves; R04-D not authorized; no software or infrastructure |

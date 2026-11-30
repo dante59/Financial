@@ -1,0 +1,1072 @@
+{
+  "evidence": "D5 on D6; independent JavaScript execution, not PM4Py",
+  "metrics": {
+    "raw": 1135,
+    "clean": 1130,
+    "duplicates": 3,
+    "quarantine": 2,
+    "cases": 100,
+    "activities": 16,
+    "variants": 7,
+    "dfgEdges": 22,
+    "transitions": 1030,
+    "fitting": 90,
+    "exactFit": 0.9,
+    "critical": 10,
+    "criticalFunded": 0.11764705882352941,
+    "totalMoves": 15,
+    "funded": 85,
+    "approved": 90,
+    "rejected": 10,
+    "expired": 5,
+    "rework": 15,
+    "avgFunded": 162.94117647058823,
+    "p50": 140,
+    "p90": 270,
+    "slaFunded": 0.8235294117647058,
+    "reworkElapsed": 1800,
+    "capacityMin": 90,
+    "capacityValue": 18000,
+    "nominalFlagged": 100000000,
+    "disbursementFlagged": 98000000,
+    "mc1Illustrative": 5916000
+  },
+  "variants": {
+    "V01": {
+      "cases": 40,
+      "trace": [
+        "received",
+        "complete",
+        "doc_verified",
+        "dd_verified",
+        "credit_approved",
+        "offer_issued",
+        "offer_accepted",
+        "assignment_verified",
+        "funds_checked",
+        "funding_authorized",
+        "funding_confirmed",
+        "reconciliation_completed"
+      ],
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    "V02": {
+      "cases": 20,
+      "trace": [
+        "received",
+        "complete",
+        "dd_verified",
+        "doc_verified",
+        "credit_approved",
+        "offer_issued",
+        "offer_accepted",
+        "assignment_verified",
+        "funds_checked",
+        "funding_authorized",
+        "funding_confirmed",
+        "reconciliation_completed"
+      ],
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    "V03": {
+      "cases": 15,
+      "trace": [
+        "received",
+        "incomplete",
+        "correction_received",
+        "complete",
+        "doc_verified",
+        "dd_verified",
+        "credit_approved",
+        "offer_issued",
+        "offer_accepted",
+        "assignment_verified",
+        "funds_checked",
+        "funding_authorized",
+        "funding_confirmed",
+        "reconciliation_completed"
+      ],
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    "V04": {
+      "cases": 10,
+      "trace": [
+        "received",
+        "complete",
+        "doc_verified",
+        "dd_verified",
+        "credit_rejected"
+      ],
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    "V05": {
+      "cases": 5,
+      "trace": [
+        "received",
+        "complete",
+        "doc_verified",
+        "dd_verified",
+        "credit_approved",
+        "offer_issued",
+        "offer_expired"
+      ],
+      "duration": 2945,
+      "outcome": "expired",
+      "minMoves": 0,
+      "critical": false
+    },
+    "V06": {
+      "cases": 5,
+      "trace": [
+        "received",
+        "complete",
+        "doc_verified",
+        "dd_verified",
+        "credit_approved",
+        "offer_issued",
+        "offer_accepted",
+        "assignment_verified",
+        "funds_checked",
+        "funding_confirmed",
+        "reconciliation_completed"
+      ],
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 1,
+      "critical": true
+    },
+    "V07": {
+      "cases": 5,
+      "trace": [
+        "received",
+        "complete",
+        "doc_verified",
+        "dd_verified",
+        "credit_approved",
+        "offer_issued",
+        "offer_accepted",
+        "assignment_verified",
+        "funds_checked",
+        "funding_confirmed",
+        "funding_authorized",
+        "reconciliation_completed"
+      ],
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 2,
+      "critical": true
+    }
+  },
+  "dfg": {
+    "received -> complete": {
+      "count": 85,
+      "minutes": 850
+    },
+    "complete -> doc_verified": {
+      "count": 80,
+      "minutes": 800
+    },
+    "doc_verified -> dd_verified": {
+      "count": 80,
+      "minutes": 400
+    },
+    "dd_verified -> credit_approved": {
+      "count": 70,
+      "minutes": 2100
+    },
+    "credit_approved -> offer_issued": {
+      "count": 90,
+      "minutes": 900
+    },
+    "offer_issued -> offer_accepted": {
+      "count": 85,
+      "minutes": 1700
+    },
+    "offer_accepted -> assignment_verified": {
+      "count": 85,
+      "minutes": 1275
+    },
+    "assignment_verified -> funds_checked": {
+      "count": 85,
+      "minutes": 850
+    },
+    "funds_checked -> funding_authorized": {
+      "count": 75,
+      "minutes": 750
+    },
+    "funding_authorized -> funding_confirmed": {
+      "count": 75,
+      "minutes": 375
+    },
+    "funding_confirmed -> reconciliation_completed": {
+      "count": 80,
+      "minutes": 1200
+    },
+    "complete -> dd_verified": {
+      "count": 20,
+      "minutes": 200
+    },
+    "dd_verified -> doc_verified": {
+      "count": 20,
+      "minutes": 100
+    },
+    "doc_verified -> credit_approved": {
+      "count": 20,
+      "minutes": 600
+    },
+    "received -> incomplete": {
+      "count": 15,
+      "minutes": 150
+    },
+    "incomplete -> correction_received": {
+      "count": 15,
+      "minutes": 1800
+    },
+    "correction_received -> complete": {
+      "count": 15,
+      "minutes": 150
+    },
+    "dd_verified -> credit_rejected": {
+      "count": 10,
+      "minutes": 300
+    },
+    "offer_issued -> offer_expired": {
+      "count": 5,
+      "minutes": 14400
+    },
+    "funds_checked -> funding_confirmed": {
+      "count": 10,
+      "minutes": 125
+    },
+    "funding_confirmed -> funding_authorized": {
+      "count": 5,
+      "minutes": 25
+    },
+    "funding_authorized -> reconciliation_completed": {
+      "count": 5,
+      "minutes": 75
+    }
+  },
+  "starts": {
+    "received": 100
+  },
+  "ends": {
+    "reconciliation_completed": 85,
+    "credit_rejected": 10,
+    "offer_expired": 5
+  },
+  "cases": [
+    {
+      "case_id": "SYN-001",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-002",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-003",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-004",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-005",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-006",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-007",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-008",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-009",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-010",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-011",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-012",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-013",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-014",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-015",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-016",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-017",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-018",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-019",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-020",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-021",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-022",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-023",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-024",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-025",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-026",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-027",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-028",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-029",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-030",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-031",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-032",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-033",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-034",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-035",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-036",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-037",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-038",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-039",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-040",
+      "variant": "V01",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-041",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-042",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-043",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-044",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-045",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-046",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-047",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-048",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-049",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-050",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-051",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-052",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-053",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-054",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-055",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-056",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-057",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-058",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-059",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-060",
+      "variant": "V02",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-061",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-062",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-063",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-064",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-065",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-066",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-067",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-068",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-069",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-070",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-071",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-072",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-073",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-074",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-075",
+      "variant": "V03",
+      "duration": 270,
+      "outcome": "funded",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-076",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-077",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-078",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-079",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-080",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-081",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-082",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-083",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-084",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-085",
+      "variant": "V04",
+      "duration": 55,
+      "outcome": "rejected",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-086",
+      "variant": "V05",
+      "duration": 2945,
+      "outcome": "expired",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-087",
+      "variant": "V05",
+      "duration": 2945,
+      "outcome": "expired",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-088",
+      "variant": "V05",
+      "duration": 2945,
+      "outcome": "expired",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-089",
+      "variant": "V05",
+      "duration": 2945,
+      "outcome": "expired",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-090",
+      "variant": "V05",
+      "duration": 2945,
+      "outcome": "expired",
+      "minMoves": 0,
+      "critical": false
+    },
+    {
+      "case_id": "SYN-091",
+      "variant": "V06",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 1,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-092",
+      "variant": "V06",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 1,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-093",
+      "variant": "V06",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 1,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-094",
+      "variant": "V06",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 1,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-095",
+      "variant": "V06",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 1,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-096",
+      "variant": "V07",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 2,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-097",
+      "variant": "V07",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 2,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-098",
+      "variant": "V07",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 2,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-099",
+      "variant": "V07",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 2,
+      "critical": true
+    },
+    {
+      "case_id": "SYN-100",
+      "variant": "V07",
+      "duration": 140,
+      "outcome": "funded",
+      "minMoves": 2,
+      "critical": true
+    }
+  ]
+}

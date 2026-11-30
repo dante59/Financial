@@ -1,0 +1,151 @@
+{
+  "objectTypes": [
+    {
+      "name": "application",
+      "attributes": []
+    },
+    {
+      "name": "invoice",
+      "attributes": [
+        {
+          "name": "nominal_clp",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "payment",
+      "attributes": [
+        {
+          "name": "amount_clp",
+          "type": "integer"
+        }
+      ]
+    }
+  ],
+  "eventTypes": [
+    {
+      "name": "application_submitted",
+      "attributes": []
+    },
+    {
+      "name": "invoice_verified",
+      "attributes": []
+    },
+    {
+      "name": "collection_received",
+      "attributes": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "A1",
+      "type": "application",
+      "attributes": [],
+      "relationships": [
+        {
+          "objectId": "I1",
+          "qualifier": "contains"
+        },
+        {
+          "objectId": "I2",
+          "qualifier": "contains"
+        }
+      ]
+    },
+    {
+      "id": "I1",
+      "type": "invoice",
+      "attributes": [
+        {
+          "name": "nominal_clp",
+          "time": "2026-01-05T08:00:00Z",
+          "value": 6000000
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "I2",
+      "type": "invoice",
+      "attributes": [
+        {
+          "name": "nominal_clp",
+          "time": "2026-01-05T08:00:00Z",
+          "value": 4000000
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "P1",
+      "type": "payment",
+      "attributes": [
+        {
+          "name": "amount_clp",
+          "time": "2026-02-04T08:00:00Z",
+          "value": 10000000
+        }
+      ],
+      "relationships": []
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "type": "application_submitted",
+      "time": "2026-01-05T08:00:00Z",
+      "attributes": [],
+      "relationships": [
+        {
+          "objectId": "A1",
+          "qualifier": "subject"
+        },
+        {
+          "objectId": "I1",
+          "qualifier": "included"
+        },
+        {
+          "objectId": "I2",
+          "qualifier": "included"
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "type": "invoice_verified",
+      "time": "2026-01-05T09:00:00Z",
+      "attributes": [],
+      "relationships": [
+        {
+          "objectId": "I1",
+          "qualifier": "verified"
+        },
+        {
+          "objectId": "I2",
+          "qualifier": "verified"
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "type": "collection_received",
+      "time": "2026-02-04T08:00:00Z",
+      "attributes": [],
+      "relationships": [
+        {
+          "objectId": "P1",
+          "qualifier": "movement"
+        },
+        {
+          "objectId": "I1",
+          "qualifier": "allocated"
+        },
+        {
+          "objectId": "I2",
+          "qualifier": "allocated"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "method": "Bounded structural token enumeration of R04-B XML; guards/time/messages ignored; not formal BPMN verification.",
+  "baseline": "cdb7fa6566ca78205dff54c7c3e5be78348efbe7",
+  "graphs": {
+    "FOI-BPMN-001-Factoring-ASIS-REF.bpmn": {
+      "nodes": 29,
+      "edges": 28,
+      "completePaths": 8,
+      "paths": [
+        "s a b c d ex",
+        "s a b c d r er",
+        "s a b c d r o w eo",
+        "s a b c d r o w f ec",
+        "s a b c d r o w f t v eb",
+        "s a b c d r o w f t v p cl ef",
+        "s a b c d r o w f t v p eu",
+        "s a b ret ep"
+      ]
+    },
+    "FOI-BPMN-002-Factoring-TOBE-REF.bpmn": {
+      "nodes": 34,
+      "edges": 34,
+      "completePaths": 17,
+      "paths": [
+        "s a b doc kyb ex",
+        "s a b doc kyb r er",
+        "s a b doc kyb r o msg ed",
+        "s a b doc kyb r o msg f ec",
+        "s a b doc kyb r o msg f t v eb",
+        "s a b doc kyb r o msg f t v p cl ef",
+        "s a b doc kyb r o msg f t v p eu",
+        "s a b doc kyb r o timer eo",
+        "s a b kyb doc ex",
+        "s a b kyb doc r er",
+        "s a b kyb doc r o msg ed",
+        "s a b kyb doc r o msg f ec",
+        "s a b kyb doc r o msg f t v eb",
+        "s a b kyb doc r o msg f t v p cl ef",
+        "s a b kyb doc r o msg f t v p eu",
+        "s a b kyb doc r o timer eo",
+        "s a b ret ep"
+      ]
+    },
+    "FOI-BPMN-003-Confirming-REF.bpmn": {
+      "nodes": 27,
+      "edges": 26,
+      "completePaths": 7,
+      "paths": [
+        "s a k r b c d e2",
+        "s a k r b c d o w e3",
+        "s a k r b c d o w f e4",
+        "s a k r b c d o w f t v e5",
+        "s a k r b c d o w f t v p c2 end",
+        "s a k r b c d o w f t v p e6",
+        "s a k r e1"
+      ]
+    },
+    "FOI-BPMN-004-Cartera-Cobranza-REF.bpmn": {
+      "nodes": 19,
+      "edges": 18,
+      "completePaths": 5,
+      "paths": [
+        "s a b c e1",
+        "s a b d r e2",
+        "s a b m f e4",
+        "s a b m f z end",
+        "s a b m p e3"
+      ]
+    }
+  },
+  "tests": [
+    {
+      "model": "FOI-BPMN-001-Factoring-ASIS-REF.bpmn",
+      "path": "s a b c d r o w f t v p cl ef",
+      "expected": true,
+      "actual": true,
+      "label": "ASIS funded"
+    },
+    {
+      "model": "FOI-BPMN-001-Factoring-ASIS-REF.bpmn",
+      "path": "s a b c d r o w f t p cl ef",
+      "expected": false,
+      "actual": false,
+      "label": "ASIS without checker"
+    },
+    {
+      "model": "FOI-BPMN-002-Factoring-TOBE-REF.bpmn",
+      "path": "s a b doc kyb r o msg f t v p cl ef",
+      "expected": true,
+      "actual": true,
+      "label": "TOBE doc before KYB"
+    },
+    {
+      "model": "FOI-BPMN-002-Factoring-TOBE-REF.bpmn",
+      "path": "s a b kyb doc r o msg f t v p cl ef",
+      "expected": true,
+      "actual": true,
+      "label": "TOBE KYB before doc"
+    },
+    {
+      "model": "FOI-BPMN-002-Factoring-TOBE-REF.bpmn",
+      "path": "s a b doc r o msg f t v p cl ef",
+      "expected": false,
+      "actual": false,
+      "label": "TOBE missing KYB"
+    },
+    {
+      "model": "FOI-BPMN-002-Factoring-TOBE-REF.bpmn",
+      "path": "s a b doc kyb r o timer eo",
+      "expected": true,
+      "actual": true,
+      "label": "TOBE expiration"
+    },
+    {
+      "model": "FOI-BPMN-002-Factoring-TOBE-REF.bpmn",
+      "path": "s a b ret ep",
+      "expected": true,
+      "actual": true,
+      "label": "TOBE suspend"
+    },
+    {
+      "model": "FOI-BPMN-002-Factoring-TOBE-REF.bpmn",
+      "path": "s a b doc kyb r o msg f t p v cl ef",
+      "expected": false,
+      "actual": false,
+      "label": "TOBE payment before checker"
+    },
+    {
+      "model": "FOI-BPMN-003-Confirming-REF.bpmn",
+      "path": "s a k r b c d o w f t v p c2 end",
+      "expected": true,
+      "actual": true,
+      "label": "Confirming advance"
+    },
+    {
+      "model": "FOI-BPMN-003-Confirming-REF.bpmn",
+      "path": "s a k r b c d o w e3",
+      "expected": true,
+      "actual": true,
+      "label": "Confirming declined"
+    },
+    {
+      "model": "FOI-BPMN-003-Confirming-REF.bpmn",
+      "path": "s a k r b c d o w f t p c2 end",
+      "expected": false,
+      "actual": false,
+      "label": "Confirming without checker"
+    },
+    {
+      "model": "FOI-BPMN-004-Cartera-Cobranza-REF.bpmn",
+      "path": "s a b m f z end",
+      "expected": true,
+      "actual": true,
+      "label": "Collection closed"
+    },
+    {
+      "model": "FOI-BPMN-004-Cartera-Cobranza-REF.bpmn",
+      "path": "s a b m p e3",
+      "expected": true,
+      "actual": true,
+      "label": "Collection partial"
+    },
+    {
+      "model": "FOI-BPMN-004-Cartera-Cobranza-REF.bpmn",
+      "path": "s a b c e1",
+      "expected": true,
+      "actual": true,
+      "label": "Unidentified payment"
+    },
+    {
+      "model": "FOI-BPMN-004-Cartera-Cobranza-REF.bpmn",
+      "path": "s a b m z end",
+      "expected": false,
+      "actual": false,
+      "label": "Collection without reconciliation"
+    }
+  ],
+  "passed": 15
+}
