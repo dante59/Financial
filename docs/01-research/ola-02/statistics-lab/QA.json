@@ -1,6 +1,6 @@
 {
-  "total": 42,
-  "passed": 42,
+  "total": 44,
+  "passed": 44,
   "tests": [
     {
       "name": "quantile type 7",
@@ -252,6 +252,18 @@
       "name": "MC1",
       "actual": 69600,
       "expected": 69600,
+      "pass": true
+    },
+    {
+      "name": "injected standard",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "name": "injected complex",
+      "actual": 6,
+      "expected": 6,
       "pass": true
     }
   ]

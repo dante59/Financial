@@ -7,7 +7,7 @@ Contrato FOI V2.1 · Estado 2026-11-30 · aceptación humana pendiente.
 | XEP-RESEARCH-011 | R04-C Process Mining | [Informe V1.0](XEP-RESEARCH-011.md), [lab sintético](lab/README.md), entregado con reservas |
 | XEP-RESEARCH-012 | R04-D teoría de colas | [Informe V1.0](XEP-RESEARCH-012.md), [DES sintético](queue-lab/README.md), entregado para revisión |
 | XEP-RESEARCH-013 | R05-A KPIs | [Informe V1.0](XEP-RESEARCH-013.md), [catálogo](kpi-catalog/README.md), entregado para revisión |
-| XEP-RESEARCH-014 | R05-B estadística | [Informe V1.0](XEP-RESEARCH-014.md), [laboratorio](statistics-lab/README.md), entregado para revisión |
+| XEP-RESEARCH-014 | R05-B estadística | [Informe V1.1](XEP-RESEARCH-014.md), [laboratorio](statistics-lab/README.md), entregado para revisión |
 | XEP-RESEARCH-015 | R05-C dashboards | Pendiente de autorización |
 | — | R06-A modelación de datos | No iniciada |
 | — | R06-B SQL/PostgreSQL | No iniciada |

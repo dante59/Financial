@@ -97,3 +97,5 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-067 | Forecast leakage | 36/18/18 rolling one-step, selección validación; banda empírica no calibrada |
 | AUD-068 | QA y fuentes | 42 aserciones, JS ejecutado, CLI no separado; fuentes por páginas/fichas, dos timeout; sin datos reales |
 | AUD-069 | Gate | 014 entregado para revisión, R05-C no autorizado; pendientes OLA1/BPI/PM4Py preservados |
+
+| AUD-070 | R05-B V1.0 inyección concentrada en complejos y descripción imprecisa sobre FP | V1.1 balancea 6/6, recalcula matrices, añade 2 pruebas, 44/44; corrige etiqueta L1; preserva commit 46b50caac958e0a37f3b9b24557f5aa3b2a974f1 |
