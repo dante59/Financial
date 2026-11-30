@@ -71,3 +71,16 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-049 | Riesgo/fondeo | conservar guardrails y modelos, ΔEL560k escenario, no confundir margen con caja |
 | AUD-050 | Límites de DES y acceso | no red BPMN completa, inicio vacío, sin datos reales; JS ejecutado, no SimPy; reservas BPI/PM4Py previas intactas |
 | AUD-051 | Gate y avance | R04-D entregado para revisión, R05-A no autorizado; E04 4/4 entregado, no aceptado |
+
+## R05-A — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-052 | KPI con grano/perímetro diferente | 184 fichas ID/version, fuentes lógicas, cohorte, unidad, responsable, limitaciones y prueba |
+| AUD-053 | Sumas y ratios pueden duplicar saldos/importes | stock mismo corte, ratios recomputados, OCEL movimiento único; no promediar percentiles |
+| AUD-054 | Denominadores cero/faltantes y maduración | N/D con motivo; cero solo observado, abiertos vencidos incluidos en SLA exigible |
+| AUD-055 | EL, ECL, PAR, NPE, LCR y NSFR diferentes | referencia contable/prudencial condicionada; R09 aplicabilidad pendiente |
+| AUD-056 | SLA 011 y 012 diferentes | 180 min corridos cohortes financiadas vs 60 min prácticos media por réplica; no sumar ni comparar directamente |
+| AUD-057 | IA y software no desplegados | NIST/SRE/DORA y métricas propuestas, no producción ni benchmark; control humano y cálculo determinístico |
+| AUD-058 | QA de fórmulas | 184 ejemplos + 24 bordes + 20 conciliaciones aritméticas, sin fallo; no validación de ETL/SQL ni datos reales |
+| AUD-059 | Artefactos de investigación | Markdown, JSON y CSV generados de registro único; funciones ejecutadas JS aislado; CLI Node no probado separadamente |
+| AUD-060 | Gate | E05 entregado para revisión, R05-B pendiente de autorización; conservar reservas OLA1/BPI/PM4Py |

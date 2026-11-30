@@ -2,7 +2,7 @@
 
 Laboratorio independiente de investigación, ingeniería financiera, datos, operaciones e inteligencia artificial para factoring, confirming y financiamiento B2B. No está afiliado a ninguna de las instituciones investigadas.
 
-**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D entregadas para revisión, 4/10 (R04-C con reservas de acceso BPI/PM4Py; R04-D DES sintético ejecutado); OLA 3–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
+**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D y R05-A entregadas para revisión, 5/10 (R04-C con reservas BPI/PM4Py; R04-D DES sintético; R05-A diccionario KPI); OLA 3–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
 
 ## Inicio de continuidad
 1. [Estado canónico](docs/00-governance/STATE.md)
@@ -17,3 +17,5 @@ Laboratorio independiente de investigación, ingeniería financiera, datos, oper
 10. [OLA 2 — índice](docs/01-research/ola-02/INDEX.md)
 
 Destino previsto: Cloudflare + Supabase PostgreSQL + GitHub. El MVP se elegirá después de validar datos y caso de negocio. La demo no ejecutará crédito, cesiones, cobros ni pagos reales. No hay infraestructura, datos privados, modelos entrenados ni credenciales en este repositorio.
+
+- [FOI-KPI-MASTER-001](docs/01-research/ola-02/kpi-catalog/README.md) — catálogo candidato de 184 indicadores.

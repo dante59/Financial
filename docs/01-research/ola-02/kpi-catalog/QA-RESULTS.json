@@ -1,0 +1,1395 @@
+{
+  "evidence": "D5 on D6. Operator formulas tested with predefined expected values; not data pipeline or production acceptance.",
+  "baseline": "eef3503b8a209b4ab5f406dd484b7f66a397b49c",
+  "counts": {
+    "FIN": 27,
+    "COM": 22,
+    "OPS": 34,
+    "RSK": 24,
+    "TRY": 21,
+    "TEC": 23,
+    "AIM": 33
+  },
+  "checks": [
+    {
+      "id": "FOI-KPI-FIN-01",
+      "actual": 30000000,
+      "expected": 30000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-02",
+      "actual": 29400000,
+      "expected": 29400000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-03",
+      "actual": 200000,
+      "expected": 200000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-04",
+      "actual": 200000,
+      "expected": 200000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-05",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-06",
+      "actual": 235200,
+      "expected": 235200,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-07",
+      "actual": 69600,
+      "expected": 69600,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-08",
+      "actual": 34.8,
+      "expected": 34.8,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-09",
+      "actual": 12000,
+      "expected": 12000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-10",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-11",
+      "actual": 67200,
+      "expected": 67200,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-12",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-13",
+      "actual": 500,
+      "expected": 500,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-14",
+      "actual": 50,
+      "expected": 50,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-15",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-16",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-17",
+      "actual": 15120,
+      "expected": 15120,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-18",
+      "actual": 16800,
+      "expected": 16800,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-19",
+      "actual": 28.618421052631575,
+      "expected": 28.6184210526,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-20",
+      "actual": 300000,
+      "expected": 300000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-21",
+      "actual": 120000,
+      "expected": 120000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-22",
+      "actual": 41.32231404958662,
+      "expected": 41.3223140496,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-23",
+      "actual": 9.999999999999998,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-24",
+      "actual": 96.20253164556962,
+      "expected": 96.2025316456,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-25",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-26",
+      "actual": 120000,
+      "expected": 120000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-FIN-27",
+      "actual": 8532000,
+      "expected": 8532000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-01",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-02",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-03",
+      "actual": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-04",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-05",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-06",
+      "actual": 83.33333333333334,
+      "expected": 83.3333333333,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-07",
+      "actual": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-08",
+      "actual": 27,
+      "expected": 27,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-09",
+      "actual": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-10",
+      "actual": 120000,
+      "expected": 120000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-11",
+      "actual": 340617.3302990637,
+      "expected": 340617.330299,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-12",
+      "actual": 2.838477752491667,
+      "expected": 2.83847775249,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-13",
+      "actual": 220617.33029900002,
+      "expected": 220617.330299,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-14",
+      "actual": 70,
+      "expected": 70,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-15",
+      "actual": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-16",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-17",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-18",
+      "actual": 15000000,
+      "expected": 15000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-19",
+      "actual": 5.555555555555555,
+      "expected": 5.55555555556,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-20",
+      "actual": 487200,
+      "expected": 487200,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-21",
+      "actual": 852240,
+      "expected": 852240,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-COM-22",
+      "actual": 40,
+      "expected": 40,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-01",
+      "actual": 110,
+      "expected": 110,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-02",
+      "actual": 0.175,
+      "expected": 0.175,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-03",
+      "actual": 48,
+      "expected": 48,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-04",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-05",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-06",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-07",
+      "actual": 183.33333333333334,
+      "expected": 183.3333333333,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-08",
+      "actual": 25,
+      "expected": 25,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-09",
+      "actual": 46,
+      "expected": 46,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-10",
+      "actual": 20,
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-11",
+      "actual": 82.35294117647058,
+      "expected": 82.3529411765,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-12",
+      "actual": 25,
+      "expected": 25,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-13",
+      "actual": 24000,
+      "expected": 24000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-14",
+      "actual": 15600,
+      "expected": 15600,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-15",
+      "actual": 91,
+      "expected": 91,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-16",
+      "actual": 65,
+      "expected": 65,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-17",
+      "actual": 8400,
+      "expected": 8400,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-18",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-19",
+      "actual": 3120000,
+      "expected": 3120000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-20",
+      "actual": 1680000,
+      "expected": 1680000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-21",
+      "actual": 3.8461538461538463,
+      "expected": 3.84615384615,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-22",
+      "actual": 2.5,
+      "expected": 2.5,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-23",
+      "actual": 88,
+      "expected": 88,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-24",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-25",
+      "actual": 0.15,
+      "expected": 0.15,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-26",
+      "actual": 30000,
+      "expected": 30000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-27",
+      "actual": 708000,
+      "expected": 708000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-28",
+      "actual": 1008000,
+      "expected": 1008000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-29",
+      "actual": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-30",
+      "actual": 11.76470588235294,
+      "expected": 11.7647058824,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-31",
+      "actual": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-32",
+      "actual": 1030,
+      "expected": 1030,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-33",
+      "actual": 98,
+      "expected": 98,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-OPS-34",
+      "actual": 2688,
+      "expected": 2688,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-01",
+      "actual": 1000000000,
+      "expected": 1000000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-02",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-03",
+      "actual": 2.275,
+      "expected": 2.275,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-04",
+      "actual": 40,
+      "expected": 40,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-05",
+      "actual": 40000,
+      "expected": 40000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-06",
+      "actual": 9512500,
+      "expected": 9512500,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-07",
+      "actual": 0.95125,
+      "expected": 0.95125,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-08",
+      "actual": 800000,
+      "expected": 800000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-09",
+      "actual": 1200000,
+      "expected": 1200000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-10",
+      "actual": 1000000000,
+      "expected": 1000000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-11",
+      "actual": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-12",
+      "actual": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-13",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-14",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-15",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-16",
+      "actual": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-17",
+      "actual": 2250,
+      "expected": 2250,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-18",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-19",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-20",
+      "actual": 20,
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-21",
+      "actual": 30,
+      "expected": 30,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-22",
+      "actual": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-23",
+      "actual": 800000,
+      "expected": 800000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-RSK-24",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-01",
+      "actual": 40000000,
+      "expected": 40000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-02",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-03",
+      "actual": 7930400,
+      "expected": 7930400,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-04",
+      "actual": 2069600,
+      "expected": 2069600,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-05",
+      "actual": -43000000,
+      "expected": -43000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-06",
+      "actual": 63000000,
+      "expected": 63000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-07",
+      "actual": 7930400,
+      "expected": 7930400,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-08",
+      "actual": 800000000,
+      "expected": 800000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-09",
+      "actual": 12.6,
+      "expected": 12.6,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-10",
+      "actual": 78400,
+      "expected": 78400,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-11",
+      "actual": 3.2,
+      "expected": 3.2,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-12",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-13",
+      "actual": 20000000,
+      "expected": 20000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-14",
+      "actual": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-15",
+      "actual": -93,
+      "expected": -93,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-16",
+      "actual": 36,
+      "expected": 36,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-17",
+      "actual": 1.2,
+      "expected": 1.2,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-18",
+      "actual": 120,
+      "expected": 120,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-19",
+      "actual": 110.00000000000001,
+      "expected": 110,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-20",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TRY-21",
+      "actual": 5226.666666666667,
+      "expected": 5226.66666667,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-01",
+      "actual": 99.9,
+      "expected": 99.9,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-02",
+      "actual": 0.1,
+      "expected": 0.1,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-03",
+      "actual": 480,
+      "expected": 480,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-04",
+      "actual": 95,
+      "expected": 95,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-05",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-06",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-07",
+      "actual": 100.00000000000009,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-08",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-09",
+      "actual": 1.1428571428571428,
+      "expected": 1.14285714286,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-10",
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-11",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-12",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-13",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-14",
+      "actual": 98,
+      "expected": 98,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-15",
+      "actual": 0.2643171806167401,
+      "expected": 0.264317180617,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-16",
+      "actual": 0.1762114537444934,
+      "expected": 0.176211453744,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-17",
+      "actual": 98,
+      "expected": 98,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-18",
+      "actual": 4.8,
+      "expected": 4.8,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-19",
+      "actual": 99,
+      "expected": 99,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-20",
+      "actual": 1000,
+      "expected": 1000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-21",
+      "actual": 95,
+      "expected": 95,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-22",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-TEC-23",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-01",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-02",
+      "actual": 70,
+      "expected": 70,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-03",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-04",
+      "actual": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-05",
+      "actual": 75,
+      "expected": 75,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-06",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-07",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-08",
+      "actual": 66.66666666666666,
+      "expected": 66.6666666667,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-09",
+      "actual": 20,
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-10",
+      "actual": 40,
+      "expected": 40,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-11",
+      "actual": 0.75,
+      "expected": 0.75,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-12",
+      "actual": 0.025,
+      "expected": 0.025,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-13",
+      "actual": 0.03,
+      "expected": 0.03,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-14",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-15",
+      "actual": 9.67741935483871,
+      "expected": 9.67741935484,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-16",
+      "actual": 0.04054651081081642,
+      "expected": 0.04054651081,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-17",
+      "actual": 95,
+      "expected": 95,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-18",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-19",
+      "actual": 98,
+      "expected": 98,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-20",
+      "actual": 95,
+      "expected": 95,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-21",
+      "actual": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-22",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-23",
+      "actual": 80,
+      "expected": 80,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-24",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-25",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-26",
+      "actual": 90,
+      "expected": 90,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-27",
+      "actual": 98,
+      "expected": 98,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-28",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-29",
+      "actual": 350000,
+      "expected": 350000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-30",
+      "actual": 350,
+      "expected": 350,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-31",
+      "actual": 4.8,
+      "expected": 4.8,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-32",
+      "actual": 48000,
+      "expected": 48000,
+      "pass": true
+    },
+    {
+      "id": "FOI-KPI-AIM-33",
+      "actual": 88,
+      "expected": 88,
+      "pass": true
+    }
+  ],
+  "edgeTests": [
+    {
+      "name": "zero denominator",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "negative denominator",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "missing input",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "valid observed zero",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "empty sum unknown",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "empty percentile",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "mismatched vectors",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "HHI zero exposure",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "HHI single group",
+      "actual": 10000,
+      "expected": 10000,
+      "pass": true
+    },
+    {
+      "name": "Brier out of range",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "AUC no negatives",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "AUC ties",
+      "actual": 0.5,
+      "expected": 0.5,
+      "pass": true
+    },
+    {
+      "name": "WAPE all zero",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "PSI zero bin",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "IRR unconventional",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "payback no recovery",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "overload 110.5%",
+      "actual": 110.5,
+      "expected": 110.5,
+      "pass": true
+    },
+    {
+      "name": "stock identity",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "name": "ratio weighting",
+      "actual": 89.2156862745098,
+      "expected": 89.2156862745098,
+      "pass": true
+    },
+    {
+      "name": "signed negative gap",
+      "actual": -93,
+      "expected": -93,
+      "pass": true
+    },
+    {
+      "name": "no negative shortfall",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "SLO zero budget",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "empty LTV horizon",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "out of range PD",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    }
+  ],
+  "historical": [
+    {
+      "name": "PL MC1",
+      "actual": 69600,
+      "expected": 69600,
+      "pass": true
+    },
+    {
+      "name": "PL result",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "TDABC reconciliation",
+      "actual": 4800000,
+      "expected": 4800000,
+      "pass": true
+    },
+    {
+      "name": "MC2 reconciliation",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "EL HHI portfolio",
+      "actual": 2250,
+      "expected": 2250,
+      "pass": true
+    },
+    {
+      "name": "A1 VAN",
+      "actual": 6865138.675488415,
+      "expected": 6865138.675488416,
+      "pass": true
+    },
+    {
+      "name": "A2 VAN",
+      "actual": 6418861.368927109,
+      "expected": 6418861.368927108,
+      "pass": true
+    },
+    {
+      "name": "C1 VAN",
+      "actual": 1897905.8856827198,
+      "expected": 1897905.8856827198,
+      "pass": true
+    },
+    {
+      "name": "C2 net",
+      "actual": 852240,
+      "expected": 852240,
+      "pass": true
+    },
+    {
+      "name": "R04-C raw reconcile",
+      "actual": 1135,
+      "expected": 1135,
+      "pass": true
+    },
+    {
+      "name": "R04-C SLA",
+      "actual": 82.35294117647058,
+      "expected": 82.3529411764706,
+      "pass": true
+    },
+    {
+      "name": "R04-C DFG",
+      "actual": 1030,
+      "expected": 1030,
+      "pass": true
+    },
+    {
+      "name": "R04-D utilization",
+      "actual": 79.80000000000001,
+      "expected": 79.8,
+      "pass": true
+    },
+    {
+      "name": "R04-D capacity freed",
+      "actual": 44.8,
+      "expected": 44.8,
+      "pass": true
+    },
+    {
+      "name": "R04-D ROI VAN",
+      "actual": 11876464.73613893,
+      "expected": 11876464.73613893,
+      "pass": true
+    },
+    {
+      "name": "R04-D no saving VAN",
+      "actual": -8361582.816488143,
+      "expected": -8361582.816488143,
+      "pass": true
+    },
+    {
+      "name": "Risk stress reserve",
+      "actual": 125000000,
+      "expected": 125000000,
+      "pass": true
+    },
+    {
+      "name": "C1 cost reconcile",
+      "actual": 354000,
+      "expected": 354000,
+      "pass": true
+    },
+    {
+      "name": "OCEL unique money",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "name": "Funding need",
+      "actual": 784000000,
+      "expected": 784000000,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "kpis": 184,
+    "arithmetic": 184,
+    "edge": 24,
+    "baseline": 20,
+    "total": 228,
+    "passed": 228
+  }
+}
