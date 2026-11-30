@@ -226,3 +226,25 @@ D4 referencias relacionales/dimensionales/temporales e institucionales, páginas
 | DATA-219 | Fowler, M. (2021, 7 de abril). *Bitemporal history*. | https://martinfowler.com/articles/bitemporal-history.html | D4 | Vigencia y conocimiento; referencia técnica no normativa. |
 | DATA-220 | OCEL Standard. (s. f.). *Object-centric event log 2.0*. | https://www.ocel-standard.org/ | D4 | Objetos/eventos/calificadores; no certificación OCEL. |
 | DATA-221 | Object Management Group. (2014). *Business Process Model and Notation (BPMN), version 2.0.2*. | https://www.omg.org/spec/BPMN/2.0.2 | D4 | Ficha oficial; no análisis integral PDF ni validación XSD. |
+
+## R06-B — 2026-11-30
+D4 referencias de SQL/PostgreSQL y SQLite, HTML y ficha académica, no datasets ni aprobación de versión de producto.
+| ID | Referencia | URL | Evidencia | Alcance |
+|---|---|---|---|---|
+| DATA-222 | PostgreSQL Global Development Group. (s. f.-a). SELECT. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/sql-select.html | D4 | Sintaxis/orden lógico, joins, agrupación. |
+| DATA-223 | PostgreSQL Global Development Group. (s. f.-b). Window functions. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/tutorial-window.html | D4 | Ventanas y marcos. |
+| DATA-224 | PostgreSQL Global Development Group. (s. f.-c). WITH queries (common table expressions). En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/queries-with.html | D4 | CTE, recursión y materialización. |
+| DATA-225 | PostgreSQL Global Development Group. (s. f.-d). Using EXPLAIN. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/using-explain.html | D4 | Planes, estimaciones y ejecución. |
+| DATA-226 | PostgreSQL Global Development Group. (s. f.-e). Multicolumn indexes. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/indexes-multicolumn.html | D4 | Índices compuestos. |
+| DATA-227 | PostgreSQL Global Development Group. (s. f.-f). Partial indexes. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/indexes-partial.html | D4 | Predicados y selectividad. |
+| DATA-228 | PostgreSQL Global Development Group. (s. f.-g). Privileges. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/ddl-priv.html | D4 | GRANT/REVOKE, PUBLIC, propietario. |
+| DATA-229 | PostgreSQL Global Development Group. (s. f.-h). Row security policies. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/ddl-rowsecurity.html | D4 | USING/WITH CHECK, default-deny, bypass. |
+| DATA-230 | PostgreSQL Global Development Group. (s. f.-i). CREATE VIEW. En PostgreSQL documentation. | https://www.postgresql.org/docs/current/sql-createview.html | D4 | Vista, security_invoker/barrier, permisos. |
+| DATA-231 | PostgreSQL Global Development Group. (s. f.-j). Explicit locking. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/explicit-locking.html | D4 | Bloqueos, deadlocks, consistencia. |
+| DATA-232 | PostgreSQL Global Development Group. (s. f.-k). Transaction isolation. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/transaction-iso.html | D4 | MVCC, niveles, SSI, reintentos. |
+| DATA-233 | PostgreSQL Global Development Group. (s. f.-l). Constraints. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/ddl-constraints.html | D4 | Restricciones de fila y FK. |
+| DATA-234 | PostgreSQL Global Development Group. (s. f.-m). Data types. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/datatype.html | D4 | Tipos numeric, fecha, interval, JSONB. |
+| DATA-235 | PostgreSQL Global Development Group. (s. f.-n). Index types. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/indexes-types.html | D4 | B-tree, Hash, GiST, SP-GiST, GIN, BRIN. |
+| DATA-236 | PostgreSQL Global Development Group. (s. f.-o). Routine vacuuming. En PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/routine-vacuuming.html | D4 | Estadísticas, MVCC, mantenimiento. |
+| DATA-237 | Selinger, P. G., Astrahan, M. M., Chamberlin, D. D., Lorie, R. A., & Price, T. G. (1979). Access path selection in a relational database management system. En Proceedings of the 1979 ACM SIGMOD international conference on management of data (pp. 23–34). ACM. | https://doi.org/10.1145/582095.582099 | D4 | Ficha/resumen académico, no lectura PDF íntegro. |
+| DATA-238 | SQLite. (s. f.). EXPLAIN QUERY PLAN. | https://www.sqlite.org/eqp.html | D4 | Plan real SQLite; no extrapolar a PostgreSQL. |

@@ -57,3 +57,6 @@ FOI-BI-LAB-001 / FOI-BI-CROSSWALK-001 D6/D5. 184 definiciones intactas, ocho vis
 
 ## Addendum R06-A — v0.9.0 (2026-11-30)
 FOI-DATA-CONCEPT-001 / FOI-DATA-LAB-001 D6/D5, 48 conceptos, 21 familias, 184 KPI mapeados sin redefinir. Fixture independiente cobros14M=aplicado13,5M+pendiente.5M; derechos15M=aplicado13,5M+saldo1,5M. Reverso aplicación −.5M y reaplicación +.5M sin flujo bancario; suma cortes25M inválida; join24M. Bitemporal límite10M original/12M restated, no caja ni autorización retroactiva. Recalculados PL34,8M, MC1 69,6M, MC2 66,48M, TDABC3,12M+1,68M, EL9,5125M, HHI2250, brechas63/125M, VAN A1/A2, C2; independientes, no modificación de modelos originales. 86 aserciones selectivas, no SQL/DB/ACID real. Ver 016, data-model-lab.
+
+## Addendum R06-B — v0.10.0 (2026-11-30)
+FOI-SQL-LAB-001 D6/D5: SQL real SQLite3.46.1, 42/42; 1000 ops PL34,8M, MC1 69,6M/MC2 66,48M, TDABC3,12/1,68M, EL9,5125M, HHI2250, stress63/125M, C2 852240; cobranza14M/aplicado13,5M/.5M pendiente y saldo1,5M; reconciliación independiente neto0/gross2,02M. Nuevo Aging proxy saldo=EAD DPD0,15,30,60,90, PAR30/90 50/15%, no NPE; Vintage cohortes maduras de R05-B. Índice parcial SQLite resultado35k, no benchmark. PG no ejecutado, scripts/RLS/concurrencia pendientes. 184 KPI y 21 familias vinculadas, no alterar modelos originales. Ver 017 y sql-lab.

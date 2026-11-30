@@ -10,6 +10,6 @@ Contrato FOI V2.1 · Estado 2026-11-30 · aceptación humana pendiente.
 | XEP-RESEARCH-014 | R05-B estadística | [Informe V1.1](XEP-RESEARCH-014.md), [laboratorio](statistics-lab/README.md), entregado para revisión |
 | XEP-RESEARCH-015 | R05-C dashboards | [Informe V1.0](XEP-RESEARCH-015.md), [mapa/lab](bi-lab/README.md), entregado para revisión |
 | XEP-RESEARCH-016 | R06-A modelación de datos | [Informe V1.0](XEP-RESEARCH-016.md), [modelo/lab](data-model-lab/README.md), entregado para revisión |
-| XEP-RESEARCH-017 | R06-B SQL/PostgreSQL | Pendiente de autorización |
-| — | R06-C ETL/ELT | No iniciada |
-No iniciar siguientes unidades sin autorización; ver STATE y contrato. 8/10 entregadas, 0/10 aceptadas explícitamente.
+| XEP-RESEARCH-017 | R06-B SQL/PostgreSQL | [Informe V1.0](XEP-RESEARCH-017.md), [lab](sql-lab/README.md), entregado con reserva PostgreSQL no ejecutado |
+| XEP-RESEARCH-018 | R06-C ETL/ELT | Pendiente de autorización |
+No iniciar siguientes unidades sin autorización; ver STATE y contrato. 9/10 entregadas, 0/10 aceptadas explícitamente.

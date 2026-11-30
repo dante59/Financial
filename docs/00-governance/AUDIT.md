@@ -126,3 +126,17 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-087 | KPI/BI | 184 IDs y mapa semántico intactos; 21 familias candidatas, no tablas |
 | AUD-088 | QA | 86 aserciones selectivas, JS aislado, no Node CLI, no SQL ni seguridad real |
 | AUD-089 | Gate | 016 entregado para revisión, 017 requiere autorización, reservas previas preservadas |
+
+## R06-B — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-090 | PostgreSQL no disponible, apt DNS falla | SQLite real aislado; PG SQL y dos sesiones pendientes, no equivalencia |
+| AUD-091 | Agregación monetaria | P&L34,8M, TDABC reconciliado, integer CLP fixture, NUMERIC PG propuesto |
+| AUD-092 | Join N:M/conciliación | 24M incorrecto vs14M; neto0/gross2,02M, cuatro excepciones |
+| AUD-093 | Riesgo y Aging | EL9,5125M HHI2250; proxy saldo=EAD, PAR30/90 50/15%, no NPE |
+| AUD-094 | Vintage y liquidez | N/D cohortes inmaduras, escenarios independientes y reserva63/125M |
+| AUD-095 | Constraints y rollback | SQLite rechazos/rollback/savepoint, cross-row −100k detectado y revertido; no PG ACID |
+| AUD-096 | Plan SQLite | SCAN→SEARCH índice parcial, mismo35k; no latencia/PG plan |
+| AUD-097 | Roles/RLS/concurrencia | script PG no ejecutado, roles/USING/WITH CHECK y dos sesiones por verificar |
+| AUD-098 | KPI/familias | 184 IDs/21 familias, 20 ejemplos/24 componentes/140 diseños; 42 QA SQLite |
+| AUD-099 | Gate | reserva PG, no implementación, R06-C requiere autorización |
