@@ -1,0 +1,1012 @@
+{
+  "normalization": {
+    "flat": [
+      {
+        "req": "Q1",
+        "party": "P1",
+        "partyName": "Empresa A",
+        "invoice": "I1",
+        "issuer": "P1",
+        "face": 6000000,
+        "requested": 6000000
+      },
+      {
+        "req": "Q1",
+        "party": "P1",
+        "partyName": "Empresa A",
+        "invoice": "I2",
+        "issuer": "P1",
+        "face": 4000000,
+        "requested": 4000000
+      },
+      {
+        "req": "Q2",
+        "party": "P1",
+        "partyName": "Empresa A",
+        "invoice": "I1",
+        "issuer": "P1",
+        "face": 6000000,
+        "requested": 2000000
+      },
+      {
+        "req": "Q3",
+        "party": "P2",
+        "partyName": "Empresa B",
+        "invoice": "I3",
+        "issuer": "P2",
+        "face": 5000000,
+        "requested": 5000000
+      }
+    ],
+    "parties": [
+      {
+        "party": "P1",
+        "partyName": "Empresa A"
+      },
+      {
+        "party": "P2",
+        "partyName": "Empresa B"
+      }
+    ],
+    "requests": [
+      {
+        "req": "Q1",
+        "party": "P1"
+      },
+      {
+        "req": "Q2",
+        "party": "P1"
+      },
+      {
+        "req": "Q3",
+        "party": "P2"
+      }
+    ],
+    "invoices": [
+      {
+        "invoice": "I1",
+        "issuer": "P1",
+        "face": 6000000
+      },
+      {
+        "invoice": "I2",
+        "issuer": "P1",
+        "face": 4000000
+      },
+      {
+        "invoice": "I3",
+        "issuer": "P2",
+        "face": 5000000
+      }
+    ],
+    "requestInvoice": [
+      {
+        "req": "Q1",
+        "invoice": "I1",
+        "requested": 6000000
+      },
+      {
+        "req": "Q1",
+        "invoice": "I2",
+        "requested": 4000000
+      },
+      {
+        "req": "Q2",
+        "invoice": "I1",
+        "requested": 2000000
+      },
+      {
+        "req": "Q3",
+        "invoice": "I3",
+        "requested": 5000000
+      }
+    ],
+    "rebuilt": [
+      {
+        "req": "Q1",
+        "party": "P1",
+        "partyName": "Empresa A",
+        "invoice": "I1",
+        "issuer": "P1",
+        "face": 6000000,
+        "requested": 6000000
+      },
+      {
+        "req": "Q1",
+        "party": "P1",
+        "partyName": "Empresa A",
+        "invoice": "I2",
+        "issuer": "P1",
+        "face": 4000000,
+        "requested": 4000000
+      },
+      {
+        "req": "Q2",
+        "party": "P1",
+        "partyName": "Empresa A",
+        "invoice": "I1",
+        "issuer": "P1",
+        "face": 6000000,
+        "requested": 2000000
+      },
+      {
+        "req": "Q3",
+        "party": "P2",
+        "partyName": "Empresa B",
+        "invoice": "I3",
+        "issuer": "P2",
+        "face": 5000000,
+        "requested": 5000000
+      }
+    ],
+    "fd": {
+      "requestParty": true,
+      "partyName": true,
+      "invoiceFace": true,
+      "requestInvoiceAmount": true,
+      "invoiceAmountNotDetermined": false,
+      "conflictDetected": true
+    },
+    "naiveFace": 21000000,
+    "uniqueFace": 15000000
+  },
+  "identity": {
+    "businessInvoices": [
+      {
+        "tenant": "A",
+        "country": "CL",
+        "issuer": "P1",
+        "type": "DTE-DEMO",
+        "folio": "0007"
+      },
+      {
+        "tenant": "A",
+        "country": "CL",
+        "issuer": "P2",
+        "type": "DTE-DEMO",
+        "folio": "0007"
+      },
+      {
+        "tenant": "B",
+        "country": "CL",
+        "issuer": "P1",
+        "type": "DTE-DEMO",
+        "folio": "0007"
+      }
+    ],
+    "roles": [
+      {
+        "party": "P1",
+        "context": "FCT-01",
+        "role": "cedente"
+      },
+      {
+        "party": "P1",
+        "context": "CNF-02",
+        "role": "comprador"
+      },
+      {
+        "party": "P2",
+        "context": "FCT-01",
+        "role": "deudor"
+      }
+    ]
+  },
+  "txLab": {
+    "rights": [
+      {
+        "id": "R01",
+        "tenant": "A",
+        "currency": "CLP",
+        "face": 6000000
+      },
+      {
+        "id": "R02",
+        "tenant": "A",
+        "currency": "CLP",
+        "face": 4000000
+      },
+      {
+        "id": "R03",
+        "tenant": "A",
+        "currency": "CLP",
+        "face": 5000000
+      },
+      {
+        "id": "R04",
+        "tenant": "B",
+        "currency": "CLP",
+        "face": 1000000
+      },
+      {
+        "id": "R05",
+        "tenant": "A",
+        "currency": "MXN",
+        "face": 1000000
+      }
+    ],
+    "movements": [
+      {
+        "id": "B01",
+        "tenant": "A",
+        "currency": "CLP",
+        "amount": 10000000,
+        "valueDate": "2026-11-05"
+      },
+      {
+        "id": "B02",
+        "tenant": "A",
+        "currency": "CLP",
+        "amount": 4000000,
+        "valueDate": "2026-11-10"
+      }
+    ],
+    "commands": [
+      {
+        "key": "K1",
+        "tenant": "A",
+        "expected": 0,
+        "lines": [
+          {
+            "id": "A1",
+            "movement": "B01",
+            "right": "R01",
+            "amount": 6000000
+          },
+          {
+            "id": "A2",
+            "movement": "B01",
+            "right": "R02",
+            "amount": 4000000
+          }
+        ]
+      },
+      {
+        "key": "K1",
+        "tenant": "A",
+        "expected": 0,
+        "lines": [
+          {
+            "id": "A1",
+            "movement": "B01",
+            "right": "R01",
+            "amount": 6000000
+          },
+          {
+            "id": "A2",
+            "movement": "B01",
+            "right": "R02",
+            "amount": 4000000
+          }
+        ]
+      },
+      {
+        "key": "K1",
+        "tenant": "A",
+        "expected": 1,
+        "lines": [
+          {
+            "id": "A3",
+            "movement": "B02",
+            "right": "R03",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "key": "K2",
+        "tenant": "A",
+        "expected": 1,
+        "lines": [
+          {
+            "id": "A3",
+            "movement": "B02",
+            "right": "R03",
+            "amount": 3500000
+          }
+        ],
+        "fail": true
+      },
+      {
+        "key": "K2",
+        "tenant": "A",
+        "expected": 1,
+        "lines": [
+          {
+            "id": "A3",
+            "movement": "B02",
+            "right": "R03",
+            "amount": 3500000
+          }
+        ]
+      },
+      {
+        "key": "K3",
+        "tenant": "A",
+        "expected": 1,
+        "lines": [
+          {
+            "id": "A4",
+            "movement": "B02",
+            "right": "R03",
+            "amount": 100000
+          }
+        ]
+      },
+      {
+        "key": "K4",
+        "tenant": "A",
+        "expected": 2,
+        "lines": [
+          {
+            "id": "A4",
+            "movement": "B02",
+            "right": "R03",
+            "amount": 100000
+          },
+          {
+            "id": "A5",
+            "movement": "B02",
+            "right": "R03",
+            "amount": 500001
+          }
+        ]
+      },
+      {
+        "key": "K5",
+        "tenant": "A",
+        "expected": 2,
+        "lines": [
+          {
+            "id": "A4",
+            "movement": "B02",
+            "right": "R04",
+            "amount": 100000
+          }
+        ]
+      },
+      {
+        "key": "K6",
+        "tenant": "A",
+        "expected": 2,
+        "lines": [
+          {
+            "id": "A4",
+            "movement": "B02",
+            "right": "R05",
+            "amount": 100000
+          }
+        ]
+      },
+      {
+        "key": "K7",
+        "tenant": "A",
+        "expected": 2,
+        "lines": [
+          {
+            "id": "A4",
+            "movement": "B02",
+            "right": "NO-SUCH",
+            "amount": 100000
+          }
+        ]
+      },
+      {
+        "key": "K8",
+        "tenant": "A",
+        "expected": 2,
+        "lines": [
+          {
+            "id": "A4",
+            "movement": "B02",
+            "right": "R03",
+            "amount": -4000000,
+            "reverses": "A3"
+          }
+        ]
+      },
+      {
+        "key": "K9",
+        "tenant": "A",
+        "expected": 2,
+        "lines": [
+          {
+            "id": "A4",
+            "movement": "B02",
+            "right": "R03",
+            "amount": -500000,
+            "reverses": "A3"
+          }
+        ]
+      },
+      {
+        "key": "K10",
+        "tenant": "A",
+        "expected": 3,
+        "lines": [
+          {
+            "id": "A5",
+            "movement": "B02",
+            "right": "R03",
+            "amount": 500000
+          }
+        ]
+      }
+    ],
+    "traces": [
+      {
+        "key": "K1",
+        "status": "COMMIT",
+        "version": 1,
+        "unchanged": false,
+        "applied": 10000000,
+        "portfolio": 5000000
+      },
+      {
+        "key": "K1",
+        "status": "IDEMPOTENT",
+        "version": 1,
+        "unchanged": true,
+        "applied": 10000000,
+        "portfolio": 5000000
+      },
+      {
+        "key": "K1",
+        "status": "KEY_CONFLICT",
+        "version": 1,
+        "unchanged": true,
+        "applied": 10000000,
+        "portfolio": 5000000
+      },
+      {
+        "key": "K2",
+        "status": "INJECTED_FAILURE",
+        "version": 1,
+        "unchanged": true,
+        "applied": 10000000,
+        "portfolio": 5000000
+      },
+      {
+        "key": "K2",
+        "status": "COMMIT",
+        "version": 2,
+        "unchanged": false,
+        "applied": 13500000,
+        "portfolio": 1500000
+      },
+      {
+        "key": "K3",
+        "status": "STALE_VERSION",
+        "version": 2,
+        "unchanged": true,
+        "applied": 13500000,
+        "portfolio": 1500000
+      },
+      {
+        "key": "K4",
+        "status": "OVER_APPLICATION",
+        "version": 2,
+        "unchanged": true,
+        "applied": 13500000,
+        "portfolio": 1500000
+      },
+      {
+        "key": "K5",
+        "status": "SCOPE",
+        "version": 2,
+        "unchanged": true,
+        "applied": 13500000,
+        "portfolio": 1500000
+      },
+      {
+        "key": "K6",
+        "status": "SCOPE",
+        "version": 2,
+        "unchanged": true,
+        "applied": 13500000,
+        "portfolio": 1500000
+      },
+      {
+        "key": "K7",
+        "status": "ORPHAN",
+        "version": 2,
+        "unchanged": true,
+        "applied": 13500000,
+        "portfolio": 1500000
+      },
+      {
+        "key": "K8",
+        "status": "BAD_REVERSAL",
+        "version": 2,
+        "unchanged": true,
+        "applied": 13500000,
+        "portfolio": 1500000
+      },
+      {
+        "key": "K9",
+        "status": "COMMIT",
+        "version": 3,
+        "unchanged": false,
+        "applied": 13000000,
+        "portfolio": 2000000
+      },
+      {
+        "key": "K10",
+        "status": "COMMIT",
+        "version": 4,
+        "unchanged": false,
+        "applied": 13500000,
+        "portfolio": 1500000
+      }
+    ],
+    "final": {
+      "version": 4,
+      "apps": [
+        {
+          "id": "A1",
+          "movement": "B01",
+          "right": "R01",
+          "amount": 6000000
+        },
+        {
+          "id": "A2",
+          "movement": "B01",
+          "right": "R02",
+          "amount": 4000000
+        },
+        {
+          "id": "A3",
+          "movement": "B02",
+          "right": "R03",
+          "amount": 3500000
+        },
+        {
+          "id": "A4",
+          "movement": "B02",
+          "right": "R03",
+          "amount": -500000,
+          "reverses": "A3"
+        },
+        {
+          "id": "A5",
+          "movement": "B02",
+          "right": "R03",
+          "amount": 500000
+        }
+      ],
+      "committed": [
+        {
+          "key": "K1",
+          "tenant": "A",
+          "signature": "{\"tenant\":\"A\",\"lines\":[{\"id\":\"A1\",\"movement\":\"B01\",\"right\":\"R01\",\"amount\":6000000},{\"id\":\"A2\",\"movement\":\"B01\",\"right\":\"R02\",\"amount\":4000000}]}"
+        },
+        {
+          "key": "K2",
+          "tenant": "A",
+          "signature": "{\"tenant\":\"A\",\"lines\":[{\"id\":\"A3\",\"movement\":\"B02\",\"right\":\"R03\",\"amount\":3500000}]}"
+        },
+        {
+          "key": "K9",
+          "tenant": "A",
+          "signature": "{\"tenant\":\"A\",\"lines\":[{\"id\":\"A4\",\"movement\":\"B02\",\"right\":\"R03\",\"amount\":-500000,\"reverses\":\"A3\"}]}"
+        },
+        {
+          "key": "K10",
+          "tenant": "A",
+          "signature": "{\"tenant\":\"A\",\"lines\":[{\"id\":\"A5\",\"movement\":\"B02\",\"right\":\"R03\",\"amount\":500000}]}"
+        }
+      ]
+    },
+    "snapshots": [
+      {
+        "date": "2026-11-01",
+        "version": 0,
+        "balance": 15000000,
+        "applied": 0,
+        "cashReceived": 0
+      },
+      {
+        "date": "2026-11-05",
+        "version": 1,
+        "balance": 5000000,
+        "applied": 10000000,
+        "cashReceived": 10000000
+      },
+      {
+        "date": "2026-11-10",
+        "version": 2,
+        "balance": 1500000,
+        "applied": 13500000,
+        "cashReceived": 14000000
+      },
+      {
+        "date": "2026-11-12",
+        "version": 3,
+        "balance": 2000000,
+        "applied": 13000000,
+        "cashReceived": 14000000
+      },
+      {
+        "date": "2026-11-15",
+        "version": 4,
+        "balance": 1500000,
+        "applied": 13500000,
+        "cashReceived": 14000000
+      }
+    ],
+    "finalBalances": [
+      {
+        "right": "R01",
+        "face": 6000000,
+        "applied": 6000000,
+        "balance": 0
+      },
+      {
+        "right": "R02",
+        "face": 4000000,
+        "applied": 4000000,
+        "balance": 0
+      },
+      {
+        "right": "R03",
+        "face": 5000000,
+        "applied": 3500000,
+        "balance": 1500000
+      }
+    ],
+    "cash": 14000000,
+    "netApplied": 13500000,
+    "unapplied": 500000,
+    "wrongJoin": 24000000,
+    "invalidSnapshotSum": 25000000,
+    "closingBalance": 1500000
+  },
+  "ledger": [
+    {
+      "journal": "J01",
+      "line": 1,
+      "account": "Caja",
+      "debit": 10000000,
+      "credit": 0
+    },
+    {
+      "journal": "J01",
+      "line": 2,
+      "account": "Cobros pendientes de aplicación",
+      "debit": 0,
+      "credit": 10000000
+    },
+    {
+      "journal": "J02",
+      "line": 1,
+      "account": "Cobros pendientes de aplicación",
+      "debit": 10000000,
+      "credit": 0
+    },
+    {
+      "journal": "J02",
+      "line": 2,
+      "account": "Derecho R01",
+      "debit": 0,
+      "credit": 6000000
+    },
+    {
+      "journal": "J02",
+      "line": 3,
+      "account": "Derecho R02",
+      "debit": 0,
+      "credit": 4000000
+    }
+  ],
+  "temporal": {
+    "scd": [
+      {
+        "sk": 101,
+        "party": "P1",
+        "segment": "Pequeña",
+        "from": "2026-01-01",
+        "to": "2026-11-10"
+      },
+      {
+        "sk": 102,
+        "party": "P1",
+        "segment": "Mediana",
+        "from": "2026-11-10",
+        "to": null
+      }
+    ],
+    "factSCD": [
+      {
+        "id": "O1",
+        "party": "P1",
+        "eventDate": "2026-11-05",
+        "recordedAt": "2026-11-20",
+        "nominal": 10000000,
+        "sk": 101,
+        "segment": "Pequeña"
+      },
+      {
+        "id": "O2",
+        "party": "P1",
+        "eventDate": "2026-11-10",
+        "recordedAt": "2026-11-10",
+        "nominal": 20000000,
+        "sk": 102,
+        "segment": "Mediana"
+      }
+    ],
+    "limitHistory": [
+      {
+        "id": "H1",
+        "validFrom": "2026-11-01",
+        "validTo": null,
+        "knownFrom": "2026-11-01",
+        "knownTo": "2026-11-20",
+        "limit": 10000000
+      },
+      {
+        "id": "H2",
+        "validFrom": "2026-11-01",
+        "validTo": "2026-11-10",
+        "knownFrom": "2026-11-20",
+        "knownTo": null,
+        "limit": 10000000
+      },
+      {
+        "id": "H3",
+        "validFrom": "2026-11-10",
+        "validTo": null,
+        "knownFrom": "2026-11-20",
+        "knownTo": null,
+        "limit": 12000000
+      }
+    ],
+    "original": 10000000,
+    "restated": 12000000,
+    "earlier": 10000000,
+    "overlapDetected": true
+  },
+  "oc": {
+    "objects": [
+      {
+        "id": "Q1",
+        "type": "request"
+      },
+      {
+        "id": "I1",
+        "type": "invoice"
+      },
+      {
+        "id": "I2",
+        "type": "invoice"
+      },
+      {
+        "id": "B01",
+        "type": "movement"
+      },
+      {
+        "id": "D1",
+        "type": "decision"
+      }
+    ],
+    "events": [
+      {
+        "id": "EV1",
+        "activity": "request_received",
+        "at": "2026-11-01T12:00:00Z",
+        "known": "2026-11-01T12:01:00Z"
+      },
+      {
+        "id": "EV2",
+        "activity": "document_checked",
+        "at": "2026-11-01T12:15:00Z",
+        "known": "2026-11-01T12:16:00Z"
+      },
+      {
+        "id": "EV3",
+        "activity": "kyb_checked",
+        "at": "2026-11-01T12:15:00Z",
+        "known": "2026-11-01T12:17:00Z"
+      },
+      {
+        "id": "EV4",
+        "activity": "risk_decision",
+        "at": "2026-11-01T12:30:00Z",
+        "known": "2026-11-01T12:31:00Z"
+      },
+      {
+        "id": "EV5",
+        "activity": "receipt_confirmed",
+        "at": "2026-11-05T12:00:00Z",
+        "known": "2026-11-05T12:01:00Z",
+        "amount": 10000000
+      }
+    ],
+    "e2o": [
+      {
+        "event": "EV1",
+        "object": "Q1",
+        "qualifier": "case"
+      },
+      {
+        "event": "EV2",
+        "object": "Q1",
+        "qualifier": "case"
+      },
+      {
+        "event": "EV2",
+        "object": "I1",
+        "qualifier": "validated"
+      },
+      {
+        "event": "EV2",
+        "object": "I2",
+        "qualifier": "validated"
+      },
+      {
+        "event": "EV3",
+        "object": "Q1",
+        "qualifier": "case"
+      },
+      {
+        "event": "EV4",
+        "object": "Q1",
+        "qualifier": "case"
+      },
+      {
+        "event": "EV4",
+        "object": "D1",
+        "qualifier": "decision"
+      },
+      {
+        "event": "EV5",
+        "object": "B01",
+        "qualifier": "movement"
+      },
+      {
+        "event": "EV5",
+        "object": "I1",
+        "qualifier": "applied_to"
+      },
+      {
+        "event": "EV5",
+        "object": "I2",
+        "qualifier": "applied_to"
+      }
+    ],
+    "o2o": [
+      {
+        "from": "Q1",
+        "to": "I1",
+        "qualifier": "contains"
+      },
+      {
+        "from": "Q1",
+        "to": "I2",
+        "qualifier": "contains"
+      },
+      {
+        "from": "B01",
+        "to": "I1",
+        "qualifier": "applies_to"
+      },
+      {
+        "from": "B01",
+        "to": "I2",
+        "qualifier": "applies_to"
+      }
+    ],
+    "projected": [
+      {
+        "id": "EV1",
+        "activity": "request_received",
+        "at": "2026-11-01T12:00:00Z",
+        "known": "2026-11-01T12:01:00Z"
+      },
+      {
+        "id": "EV2",
+        "activity": "document_checked",
+        "at": "2026-11-01T12:15:00Z",
+        "known": "2026-11-01T12:16:00Z"
+      },
+      {
+        "id": "EV3",
+        "activity": "kyb_checked",
+        "at": "2026-11-01T12:15:00Z",
+        "known": "2026-11-01T12:17:00Z"
+      },
+      {
+        "id": "EV4",
+        "activity": "risk_decision",
+        "at": "2026-11-01T12:30:00Z",
+        "known": "2026-11-01T12:31:00Z"
+      }
+    ],
+    "uniqueAmount": 10000000,
+    "naiveAllLinks": 30000000,
+    "naiveInvoiceLinks": 20000000,
+    "parallelTie": true,
+    "prior": {
+      "cases": 100,
+      "events": 1130,
+      "transitions": 1030,
+      "funded": 85,
+      "sla": 0.8235294117647058
+    }
+  },
+  "dim": {
+    "roll": {
+      "n": 1000,
+      "nominal": 10000000000,
+      "disbursement": 9800000000,
+      "income": 200000000,
+      "funding": 78400000,
+      "el": 40000000,
+      "variable": 12000000,
+      "active": 15600,
+      "mc1": 69600000,
+      "tdabc": 3120000,
+      "mc2": 66480000,
+      "result": 34800000,
+      "idle": 1680000
+    },
+    "risk": {
+      "portfolio": [
+        {
+          "group": "G1",
+          "ead": 200000000,
+          "pd": 0.01,
+          "lgd": 0.3,
+          "el": 600000
+        },
+        {
+          "group": "G2",
+          "ead": 300000000,
+          "pd": 0.02,
+          "lgd": 0.4,
+          "el": 2400000
+        },
+        {
+          "group": "G3",
+          "ead": 100000000,
+          "pd": 0.05,
+          "lgd": 0.5,
+          "el": 2500000
+        },
+        {
+          "group": "G4",
+          "ead": 250000000,
+          "pd": 0.015,
+          "lgd": 0.35,
+          "el": 1312500
+        },
+        {
+          "group": "G5",
+          "ead": 150000000,
+          "pd": 0.04,
+          "lgd": 0.45,
+          "el": 2700000
+        }
+      ],
+      "ead": 1000000000,
+      "el": 9512500,
+      "hhi": 2250
+    },
+    "funding": {
+      "baseNeed": 63,
+      "adverseNeed": 125
+    },
+    "roi": {
+      "a1": 6865138.675488416,
+      "a2": 6418861.368927108
+    },
+    "conversion": 0.27,
+    "incremental": 852240,
+    "priorContext": {
+      "pm": 0.8235294117647058,
+      "des": 0.7169402462547757,
+      "forecast": 5.773548315896294,
+      "recGross": 2020000
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Laboratorio independiente de investigación, ingeniería financiera, datos, operaciones e inteligencia artificial para factoring, confirming y financiamiento B2B. No está afiliado a ninguna de las instituciones investigadas.
 
-**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D y R05-A/B/C entregadas para revisión, 7/10 (R04-C con reservas BPI/PM4Py; R04-D DES sintético; R05-A diccionario KPI; R05-B estadística sintética; R05-C BI conceptual); OLA 3–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
+**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D, R05-A/B/C y R06-A entregadas para revisión, 8/10 (R04-C con reservas BPI/PM4Py; R04-D DES sintético; R05-A diccionario KPI; R05-B estadística sintética; R05-C BI conceptual; R06-A modelación conceptual); OLA 3–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
 
 ## Inicio de continuidad
 1. [Estado canónico](docs/00-governance/STATE.md)
@@ -23,3 +23,5 @@ Destino previsto: Cloudflare + Supabase PostgreSQL + GitHub. El MVP se elegirá 
 - [FOI-STAT-LAB-001](docs/01-research/ola-02/statistics-lab/README.md) — laboratorios estadísticos D6.
 
 - [FOI-BI-LAB-001](docs/01-research/ola-02/bi-lab/README.md) — mapa 184 KPI, reporting, conciliación y alertas D6.
+
+- [FOI-DATA-LAB-001](docs/01-research/ola-02/data-model-lab/README.md) — modelo conceptual, mapa KPI/BPMN y laboratorios D6.

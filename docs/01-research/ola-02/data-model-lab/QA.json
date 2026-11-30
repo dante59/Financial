@@ -1,0 +1,1006 @@
+{
+  "total": 86,
+  "passed": 86,
+  "tests": [
+    {
+      "name": "entities unique",
+      "actual": 48,
+      "expected": 48,
+      "pass": true
+    },
+    {
+      "name": "families unique",
+      "actual": 21,
+      "expected": 21,
+      "pass": true
+    },
+    {
+      "name": "family entity references",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "catalog size",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "BI size",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "primary definitions unique",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "primary mapping 184",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "IDs in exact order",
+      "actual": [
+        "FOI-KPI-FIN-01",
+        "FOI-KPI-FIN-02",
+        "FOI-KPI-FIN-03",
+        "FOI-KPI-FIN-04",
+        "FOI-KPI-FIN-05",
+        "FOI-KPI-FIN-06",
+        "FOI-KPI-FIN-07",
+        "FOI-KPI-FIN-08",
+        "FOI-KPI-FIN-09",
+        "FOI-KPI-FIN-10",
+        "FOI-KPI-FIN-11",
+        "FOI-KPI-FIN-12",
+        "FOI-KPI-FIN-13",
+        "FOI-KPI-FIN-14",
+        "FOI-KPI-FIN-15",
+        "FOI-KPI-FIN-16",
+        "FOI-KPI-FIN-17",
+        "FOI-KPI-FIN-18",
+        "FOI-KPI-FIN-19",
+        "FOI-KPI-FIN-20",
+        "FOI-KPI-FIN-21",
+        "FOI-KPI-FIN-22",
+        "FOI-KPI-FIN-23",
+        "FOI-KPI-FIN-24",
+        "FOI-KPI-FIN-25",
+        "FOI-KPI-FIN-26",
+        "FOI-KPI-FIN-27",
+        "FOI-KPI-COM-01",
+        "FOI-KPI-COM-02",
+        "FOI-KPI-COM-03",
+        "FOI-KPI-COM-04",
+        "FOI-KPI-COM-05",
+        "FOI-KPI-COM-06",
+        "FOI-KPI-COM-07",
+        "FOI-KPI-COM-08",
+        "FOI-KPI-COM-09",
+        "FOI-KPI-COM-10",
+        "FOI-KPI-COM-11",
+        "FOI-KPI-COM-12",
+        "FOI-KPI-COM-13",
+        "FOI-KPI-COM-14",
+        "FOI-KPI-COM-15",
+        "FOI-KPI-COM-16",
+        "FOI-KPI-COM-17",
+        "FOI-KPI-COM-18",
+        "FOI-KPI-COM-19",
+        "FOI-KPI-COM-20",
+        "FOI-KPI-COM-21",
+        "FOI-KPI-COM-22",
+        "FOI-KPI-OPS-01",
+        "FOI-KPI-OPS-02",
+        "FOI-KPI-OPS-03",
+        "FOI-KPI-OPS-04",
+        "FOI-KPI-OPS-05",
+        "FOI-KPI-OPS-06",
+        "FOI-KPI-OPS-07",
+        "FOI-KPI-OPS-08",
+        "FOI-KPI-OPS-09",
+        "FOI-KPI-OPS-10",
+        "FOI-KPI-OPS-11",
+        "FOI-KPI-OPS-12",
+        "FOI-KPI-OPS-13",
+        "FOI-KPI-OPS-14",
+        "FOI-KPI-OPS-15",
+        "FOI-KPI-OPS-16",
+        "FOI-KPI-OPS-17",
+        "FOI-KPI-OPS-18",
+        "FOI-KPI-OPS-19",
+        "FOI-KPI-OPS-20",
+        "FOI-KPI-OPS-21",
+        "FOI-KPI-OPS-22",
+        "FOI-KPI-OPS-23",
+        "FOI-KPI-OPS-24",
+        "FOI-KPI-OPS-25",
+        "FOI-KPI-OPS-26",
+        "FOI-KPI-OPS-27",
+        "FOI-KPI-OPS-28",
+        "FOI-KPI-OPS-29",
+        "FOI-KPI-OPS-30",
+        "FOI-KPI-OPS-31",
+        "FOI-KPI-OPS-32",
+        "FOI-KPI-OPS-33",
+        "FOI-KPI-OPS-34",
+        "FOI-KPI-RSK-01",
+        "FOI-KPI-RSK-02",
+        "FOI-KPI-RSK-03",
+        "FOI-KPI-RSK-04",
+        "FOI-KPI-RSK-05",
+        "FOI-KPI-RSK-06",
+        "FOI-KPI-RSK-07",
+        "FOI-KPI-RSK-08",
+        "FOI-KPI-RSK-09",
+        "FOI-KPI-RSK-10",
+        "FOI-KPI-RSK-11",
+        "FOI-KPI-RSK-12",
+        "FOI-KPI-RSK-13",
+        "FOI-KPI-RSK-14",
+        "FOI-KPI-RSK-15",
+        "FOI-KPI-RSK-16",
+        "FOI-KPI-RSK-17",
+        "FOI-KPI-RSK-18",
+        "FOI-KPI-RSK-19",
+        "FOI-KPI-RSK-20",
+        "FOI-KPI-RSK-21",
+        "FOI-KPI-RSK-22",
+        "FOI-KPI-RSK-23",
+        "FOI-KPI-RSK-24",
+        "FOI-KPI-TRY-01",
+        "FOI-KPI-TRY-02",
+        "FOI-KPI-TRY-03",
+        "FOI-KPI-TRY-04",
+        "FOI-KPI-TRY-05",
+        "FOI-KPI-TRY-06",
+        "FOI-KPI-TRY-07",
+        "FOI-KPI-TRY-08",
+        "FOI-KPI-TRY-09",
+        "FOI-KPI-TRY-10",
+        "FOI-KPI-TRY-11",
+        "FOI-KPI-TRY-12",
+        "FOI-KPI-TRY-13",
+        "FOI-KPI-TRY-14",
+        "FOI-KPI-TRY-15",
+        "FOI-KPI-TRY-16",
+        "FOI-KPI-TRY-17",
+        "FOI-KPI-TRY-18",
+        "FOI-KPI-TRY-19",
+        "FOI-KPI-TRY-20",
+        "FOI-KPI-TRY-21",
+        "FOI-KPI-TEC-01",
+        "FOI-KPI-TEC-02",
+        "FOI-KPI-TEC-03",
+        "FOI-KPI-TEC-04",
+        "FOI-KPI-TEC-05",
+        "FOI-KPI-TEC-06",
+        "FOI-KPI-TEC-07",
+        "FOI-KPI-TEC-08",
+        "FOI-KPI-TEC-09",
+        "FOI-KPI-TEC-10",
+        "FOI-KPI-TEC-11",
+        "FOI-KPI-TEC-12",
+        "FOI-KPI-TEC-13",
+        "FOI-KPI-TEC-14",
+        "FOI-KPI-TEC-15",
+        "FOI-KPI-TEC-16",
+        "FOI-KPI-TEC-17",
+        "FOI-KPI-TEC-18",
+        "FOI-KPI-TEC-19",
+        "FOI-KPI-TEC-20",
+        "FOI-KPI-TEC-21",
+        "FOI-KPI-TEC-22",
+        "FOI-KPI-TEC-23",
+        "FOI-KPI-AIM-01",
+        "FOI-KPI-AIM-02",
+        "FOI-KPI-AIM-03",
+        "FOI-KPI-AIM-04",
+        "FOI-KPI-AIM-05",
+        "FOI-KPI-AIM-06",
+        "FOI-KPI-AIM-07",
+        "FOI-KPI-AIM-08",
+        "FOI-KPI-AIM-09",
+        "FOI-KPI-AIM-10",
+        "FOI-KPI-AIM-11",
+        "FOI-KPI-AIM-12",
+        "FOI-KPI-AIM-13",
+        "FOI-KPI-AIM-14",
+        "FOI-KPI-AIM-15",
+        "FOI-KPI-AIM-16",
+        "FOI-KPI-AIM-17",
+        "FOI-KPI-AIM-18",
+        "FOI-KPI-AIM-19",
+        "FOI-KPI-AIM-20",
+        "FOI-KPI-AIM-21",
+        "FOI-KPI-AIM-22",
+        "FOI-KPI-AIM-23",
+        "FOI-KPI-AIM-24",
+        "FOI-KPI-AIM-25",
+        "FOI-KPI-AIM-26",
+        "FOI-KPI-AIM-27",
+        "FOI-KPI-AIM-28",
+        "FOI-KPI-AIM-29",
+        "FOI-KPI-AIM-30",
+        "FOI-KPI-AIM-31",
+        "FOI-KPI-AIM-32",
+        "FOI-KPI-AIM-33"
+      ],
+      "expected": [
+        "FOI-KPI-FIN-01",
+        "FOI-KPI-FIN-02",
+        "FOI-KPI-FIN-03",
+        "FOI-KPI-FIN-04",
+        "FOI-KPI-FIN-05",
+        "FOI-KPI-FIN-06",
+        "FOI-KPI-FIN-07",
+        "FOI-KPI-FIN-08",
+        "FOI-KPI-FIN-09",
+        "FOI-KPI-FIN-10",
+        "FOI-KPI-FIN-11",
+        "FOI-KPI-FIN-12",
+        "FOI-KPI-FIN-13",
+        "FOI-KPI-FIN-14",
+        "FOI-KPI-FIN-15",
+        "FOI-KPI-FIN-16",
+        "FOI-KPI-FIN-17",
+        "FOI-KPI-FIN-18",
+        "FOI-KPI-FIN-19",
+        "FOI-KPI-FIN-20",
+        "FOI-KPI-FIN-21",
+        "FOI-KPI-FIN-22",
+        "FOI-KPI-FIN-23",
+        "FOI-KPI-FIN-24",
+        "FOI-KPI-FIN-25",
+        "FOI-KPI-FIN-26",
+        "FOI-KPI-FIN-27",
+        "FOI-KPI-COM-01",
+        "FOI-KPI-COM-02",
+        "FOI-KPI-COM-03",
+        "FOI-KPI-COM-04",
+        "FOI-KPI-COM-05",
+        "FOI-KPI-COM-06",
+        "FOI-KPI-COM-07",
+        "FOI-KPI-COM-08",
+        "FOI-KPI-COM-09",
+        "FOI-KPI-COM-10",
+        "FOI-KPI-COM-11",
+        "FOI-KPI-COM-12",
+        "FOI-KPI-COM-13",
+        "FOI-KPI-COM-14",
+        "FOI-KPI-COM-15",
+        "FOI-KPI-COM-16",
+        "FOI-KPI-COM-17",
+        "FOI-KPI-COM-18",
+        "FOI-KPI-COM-19",
+        "FOI-KPI-COM-20",
+        "FOI-KPI-COM-21",
+        "FOI-KPI-COM-22",
+        "FOI-KPI-OPS-01",
+        "FOI-KPI-OPS-02",
+        "FOI-KPI-OPS-03",
+        "FOI-KPI-OPS-04",
+        "FOI-KPI-OPS-05",
+        "FOI-KPI-OPS-06",
+        "FOI-KPI-OPS-07",
+        "FOI-KPI-OPS-08",
+        "FOI-KPI-OPS-09",
+        "FOI-KPI-OPS-10",
+        "FOI-KPI-OPS-11",
+        "FOI-KPI-OPS-12",
+        "FOI-KPI-OPS-13",
+        "FOI-KPI-OPS-14",
+        "FOI-KPI-OPS-15",
+        "FOI-KPI-OPS-16",
+        "FOI-KPI-OPS-17",
+        "FOI-KPI-OPS-18",
+        "FOI-KPI-OPS-19",
+        "FOI-KPI-OPS-20",
+        "FOI-KPI-OPS-21",
+        "FOI-KPI-OPS-22",
+        "FOI-KPI-OPS-23",
+        "FOI-KPI-OPS-24",
+        "FOI-KPI-OPS-25",
+        "FOI-KPI-OPS-26",
+        "FOI-KPI-OPS-27",
+        "FOI-KPI-OPS-28",
+        "FOI-KPI-OPS-29",
+        "FOI-KPI-OPS-30",
+        "FOI-KPI-OPS-31",
+        "FOI-KPI-OPS-32",
+        "FOI-KPI-OPS-33",
+        "FOI-KPI-OPS-34",
+        "FOI-KPI-RSK-01",
+        "FOI-KPI-RSK-02",
+        "FOI-KPI-RSK-03",
+        "FOI-KPI-RSK-04",
+        "FOI-KPI-RSK-05",
+        "FOI-KPI-RSK-06",
+        "FOI-KPI-RSK-07",
+        "FOI-KPI-RSK-08",
+        "FOI-KPI-RSK-09",
+        "FOI-KPI-RSK-10",
+        "FOI-KPI-RSK-11",
+        "FOI-KPI-RSK-12",
+        "FOI-KPI-RSK-13",
+        "FOI-KPI-RSK-14",
+        "FOI-KPI-RSK-15",
+        "FOI-KPI-RSK-16",
+        "FOI-KPI-RSK-17",
+        "FOI-KPI-RSK-18",
+        "FOI-KPI-RSK-19",
+        "FOI-KPI-RSK-20",
+        "FOI-KPI-RSK-21",
+        "FOI-KPI-RSK-22",
+        "FOI-KPI-RSK-23",
+        "FOI-KPI-RSK-24",
+        "FOI-KPI-TRY-01",
+        "FOI-KPI-TRY-02",
+        "FOI-KPI-TRY-03",
+        "FOI-KPI-TRY-04",
+        "FOI-KPI-TRY-05",
+        "FOI-KPI-TRY-06",
+        "FOI-KPI-TRY-07",
+        "FOI-KPI-TRY-08",
+        "FOI-KPI-TRY-09",
+        "FOI-KPI-TRY-10",
+        "FOI-KPI-TRY-11",
+        "FOI-KPI-TRY-12",
+        "FOI-KPI-TRY-13",
+        "FOI-KPI-TRY-14",
+        "FOI-KPI-TRY-15",
+        "FOI-KPI-TRY-16",
+        "FOI-KPI-TRY-17",
+        "FOI-KPI-TRY-18",
+        "FOI-KPI-TRY-19",
+        "FOI-KPI-TRY-20",
+        "FOI-KPI-TRY-21",
+        "FOI-KPI-TEC-01",
+        "FOI-KPI-TEC-02",
+        "FOI-KPI-TEC-03",
+        "FOI-KPI-TEC-04",
+        "FOI-KPI-TEC-05",
+        "FOI-KPI-TEC-06",
+        "FOI-KPI-TEC-07",
+        "FOI-KPI-TEC-08",
+        "FOI-KPI-TEC-09",
+        "FOI-KPI-TEC-10",
+        "FOI-KPI-TEC-11",
+        "FOI-KPI-TEC-12",
+        "FOI-KPI-TEC-13",
+        "FOI-KPI-TEC-14",
+        "FOI-KPI-TEC-15",
+        "FOI-KPI-TEC-16",
+        "FOI-KPI-TEC-17",
+        "FOI-KPI-TEC-18",
+        "FOI-KPI-TEC-19",
+        "FOI-KPI-TEC-20",
+        "FOI-KPI-TEC-21",
+        "FOI-KPI-TEC-22",
+        "FOI-KPI-TEC-23",
+        "FOI-KPI-AIM-01",
+        "FOI-KPI-AIM-02",
+        "FOI-KPI-AIM-03",
+        "FOI-KPI-AIM-04",
+        "FOI-KPI-AIM-05",
+        "FOI-KPI-AIM-06",
+        "FOI-KPI-AIM-07",
+        "FOI-KPI-AIM-08",
+        "FOI-KPI-AIM-09",
+        "FOI-KPI-AIM-10",
+        "FOI-KPI-AIM-11",
+        "FOI-KPI-AIM-12",
+        "FOI-KPI-AIM-13",
+        "FOI-KPI-AIM-14",
+        "FOI-KPI-AIM-15",
+        "FOI-KPI-AIM-16",
+        "FOI-KPI-AIM-17",
+        "FOI-KPI-AIM-18",
+        "FOI-KPI-AIM-19",
+        "FOI-KPI-AIM-20",
+        "FOI-KPI-AIM-21",
+        "FOI-KPI-AIM-22",
+        "FOI-KPI-AIM-23",
+        "FOI-KPI-AIM-24",
+        "FOI-KPI-AIM-25",
+        "FOI-KPI-AIM-26",
+        "FOI-KPI-AIM-27",
+        "FOI-KPI-AIM-28",
+        "FOI-KPI-AIM-29",
+        "FOI-KPI-AIM-30",
+        "FOI-KPI-AIM-31",
+        "FOI-KPI-AIM-32",
+        "FOI-KPI-AIM-33"
+      ],
+      "pass": true
+    },
+    {
+      "name": "all KPI assigned",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "all supplements exist",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "four models",
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "name": "scoped node unique",
+      "actual": 109,
+      "expected": 109,
+      "pass": true
+    },
+    {
+      "name": "BPMN node refs",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "FD request party",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "FD party name",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "FD invoice face",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "FD composite",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "not invoice requested FD",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "detect inconsistency",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "lossless reconstruction fixture",
+      "actual": [
+        {
+          "req": "Q1",
+          "party": "P1",
+          "partyName": "Empresa A",
+          "invoice": "I1",
+          "issuer": "P1",
+          "face": 6000000,
+          "requested": 6000000
+        },
+        {
+          "req": "Q1",
+          "party": "P1",
+          "partyName": "Empresa A",
+          "invoice": "I2",
+          "issuer": "P1",
+          "face": 4000000,
+          "requested": 4000000
+        },
+        {
+          "req": "Q2",
+          "party": "P1",
+          "partyName": "Empresa A",
+          "invoice": "I1",
+          "issuer": "P1",
+          "face": 6000000,
+          "requested": 2000000
+        },
+        {
+          "req": "Q3",
+          "party": "P2",
+          "partyName": "Empresa B",
+          "invoice": "I3",
+          "issuer": "P2",
+          "face": 5000000,
+          "requested": 5000000
+        }
+      ],
+      "expected": [
+        {
+          "req": "Q1",
+          "party": "P1",
+          "partyName": "Empresa A",
+          "invoice": "I1",
+          "issuer": "P1",
+          "face": 6000000,
+          "requested": 6000000
+        },
+        {
+          "req": "Q1",
+          "party": "P1",
+          "partyName": "Empresa A",
+          "invoice": "I2",
+          "issuer": "P1",
+          "face": 4000000,
+          "requested": 4000000
+        },
+        {
+          "req": "Q2",
+          "party": "P1",
+          "partyName": "Empresa A",
+          "invoice": "I1",
+          "issuer": "P1",
+          "face": 6000000,
+          "requested": 2000000
+        },
+        {
+          "req": "Q3",
+          "party": "P2",
+          "partyName": "Empresa B",
+          "invoice": "I3",
+          "issuer": "P2",
+          "face": 5000000,
+          "requested": 5000000
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "flat repeated face",
+      "actual": 21000000,
+      "expected": 21000000,
+      "pass": true
+    },
+    {
+      "name": "unique nominal",
+      "actual": 15000000,
+      "expected": 15000000,
+      "pass": true
+    },
+    {
+      "name": "same folio distinct scoped keys",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "name": "party P1 multiple roles",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "transaction statuses",
+      "actual": [
+        "COMMIT",
+        "IDEMPOTENT",
+        "KEY_CONFLICT",
+        "INJECTED_FAILURE",
+        "COMMIT",
+        "STALE_VERSION",
+        "OVER_APPLICATION",
+        "SCOPE",
+        "SCOPE",
+        "ORPHAN",
+        "BAD_REVERSAL",
+        "COMMIT",
+        "COMMIT"
+      ],
+      "expected": [
+        "COMMIT",
+        "IDEMPOTENT",
+        "KEY_CONFLICT",
+        "INJECTED_FAILURE",
+        "COMMIT",
+        "STALE_VERSION",
+        "OVER_APPLICATION",
+        "SCOPE",
+        "SCOPE",
+        "ORPHAN",
+        "BAD_REVERSAL",
+        "COMMIT",
+        "COMMIT"
+      ],
+      "pass": true
+    },
+    {
+      "name": "noncommit unchanged",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "four commits",
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "name": "five application entries including reversal",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "name": "initial app receipt total",
+      "actual": 13500000,
+      "expected": 13500000,
+      "pass": true
+    },
+    {
+      "name": "cash receipt total",
+      "actual": 14000000,
+      "expected": 14000000,
+      "pass": true
+    },
+    {
+      "name": "wrong joined receipt",
+      "actual": 24000000,
+      "expected": 24000000,
+      "pass": true
+    },
+    {
+      "name": "unapplied",
+      "actual": 500000,
+      "expected": 500000,
+      "pass": true
+    },
+    {
+      "name": "application conservation",
+      "actual": 14000000,
+      "expected": 14000000,
+      "pass": true
+    },
+    {
+      "name": "right conservation",
+      "actual": 15000000,
+      "expected": 15000000,
+      "pass": true
+    },
+    {
+      "name": "snapshot balances",
+      "actual": [
+        15000000,
+        5000000,
+        1500000,
+        2000000,
+        1500000
+      ],
+      "expected": [
+        15000000,
+        5000000,
+        1500000,
+        2000000,
+        1500000
+      ],
+      "pass": true
+    },
+    {
+      "name": "invalid sum snapshots",
+      "actual": 25000000,
+      "expected": 25000000,
+      "pass": true
+    },
+    {
+      "name": "all balances nonnegative",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "prior reconciliation receipt",
+      "actual": 14000000,
+      "expected": 14000000,
+      "pass": true
+    },
+    {
+      "name": "prior join trap",
+      "actual": 24000000,
+      "expected": 24000000,
+      "pass": true
+    },
+    {
+      "name": "ledger balanced J01",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "name": "ledger balanced J02",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "name": "cash not double counted on application",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "name": "late arrival maps old key",
+      "actual": 101,
+      "expected": 101,
+      "pass": true
+    },
+    {
+      "name": "boundary maps new key",
+      "actual": 102,
+      "expected": 102,
+      "pass": true
+    },
+    {
+      "name": "no coverage before start",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "overlap detected",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "as known",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "name": "restated",
+      "actual": 12000000,
+      "expected": 12000000,
+      "pass": true
+    },
+    {
+      "name": "prior effective date",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "name": "no future knowledge",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "restatement unique",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "event referential integrity",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "O2O referential integrity",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "events have object",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "qualified link unique",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "name": "case projection 4 events",
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "name": "parallel tie",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "one event amount",
+      "actual": 10000000,
+      "expected": 10000000,
+      "pass": true
+    },
+    {
+      "name": "all links amount wrong",
+      "actual": 30000000,
+      "expected": 30000000,
+      "pass": true
+    },
+    {
+      "name": "invoice links amount wrong",
+      "actual": 20000000,
+      "expected": 20000000,
+      "pass": true
+    },
+    {
+      "name": "prior transitions",
+      "actual": 1030,
+      "expected": 1030,
+      "pass": true
+    },
+    {
+      "name": "PL nominal",
+      "actual": 10000000000,
+      "expected": 10000000000,
+      "pass": true
+    },
+    {
+      "name": "PL disbursement",
+      "actual": 9800000000,
+      "expected": 9800000000,
+      "pass": true
+    },
+    {
+      "name": "PL income",
+      "actual": 200000000,
+      "expected": 200000000,
+      "pass": true
+    },
+    {
+      "name": "PL funding",
+      "actual": 78400000,
+      "expected": 78400000,
+      "pass": true
+    },
+    {
+      "name": "PL el",
+      "actual": 40000000,
+      "expected": 40000000,
+      "pass": true
+    },
+    {
+      "name": "PL variable",
+      "actual": 12000000,
+      "expected": 12000000,
+      "pass": true
+    },
+    {
+      "name": "PL active",
+      "actual": 15600,
+      "expected": 15600,
+      "pass": true
+    },
+    {
+      "name": "PL mc1",
+      "actual": 69600000,
+      "expected": 69600000,
+      "pass": true
+    },
+    {
+      "name": "PL tdabc",
+      "actual": 3120000,
+      "expected": 3120000,
+      "pass": true
+    },
+    {
+      "name": "PL mc2",
+      "actual": 66480000,
+      "expected": 66480000,
+      "pass": true
+    },
+    {
+      "name": "PL total result",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "TDABC reconciliation",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "risk EAD",
+      "actual": 1000000000,
+      "expected": 1000000000,
+      "pass": true
+    },
+    {
+      "name": "risk EL",
+      "actual": 9512500,
+      "expected": 9512500,
+      "pass": true
+    },
+    {
+      "name": "risk HHI",
+      "actual": 2250,
+      "expected": 2250,
+      "pass": true
+    },
+    {
+      "name": "liquidity base",
+      "actual": 63,
+      "expected": 63,
+      "pass": true
+    },
+    {
+      "name": "liquidity adverse",
+      "actual": 125,
+      "expected": 125,
+      "pass": true
+    },
+    {
+      "name": "VAN A1",
+      "actual": 6865138.675488416,
+      "expected": 6865138.675488416,
+      "pass": true
+    },
+    {
+      "name": "VAN A2",
+      "actual": 6418861.368927108,
+      "expected": 6418861.368927108,
+      "pass": true
+    },
+    {
+      "name": "C2 conversion",
+      "actual": 0.27,
+      "expected": 0.27,
+      "pass": true
+    },
+    {
+      "name": "C2 contribution",
+      "actual": 852240,
+      "expected": 852239.9999999995,
+      "pass": true
+    },
+    {
+      "name": "independent SLA definitions differ",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "R05-C gross",
+      "actual": 2020000,
+      "expected": 2020000,
+      "pass": true
+    },
+    {
+      "name": "nonadditive ratio",
+      "actual": 0.8921568627450981,
+      "expected": 0.8921568627450981,
+      "pass": true
+    },
+    {
+      "name": "empty denominator",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    }
+  ]
+}

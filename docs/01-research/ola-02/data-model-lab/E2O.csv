@@ -1,0 +1,11 @@
+event,object,qualifier
+"EV1","Q1","case"
+"EV2","Q1","case"
+"EV2","I1","validated"
+"EV2","I2","validated"
+"EV3","Q1","case"
+"EV4","Q1","case"
+"EV4","D1","decision"
+"EV5","B01","movement"
+"EV5","I1","applied_to"
+"EV5","I2","applied_to"

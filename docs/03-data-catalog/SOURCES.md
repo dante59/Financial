@@ -202,3 +202,27 @@ D4 referencias de BI/visualización/gobierno, páginas HTML/fichas consultadas; 
 | DATA-200 | Google. (s. f.). *Alerting on SLOs*. En *The site reliability workbook*. | https://sre.google/workbook/alerting-on-slos/ | D4 | Burn rate y múltiples ventanas; no aplicar tasas de API a riesgo crediticio. |
 | DATA-201 | Microsoft. (s. f.-e). *Use report page drillthrough*. Microsoft Learn. | https://learn.microsoft.com/en-us/power-bi/guidance/report-drillthrough | D4 | Continuidad de filtros, retorno y detalle. |
 | DATA-202 | Microsoft. (s. f.-f). *Types of filters in Power BI reports*. Microsoft Learn. | https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-report-filter-types | D4 | Tipos de filtros y restricciones; referencia conceptual. |
+
+## R06-A — 2026-11-30
+D4 referencias relacionales/dimensionales/temporales e institucionales, páginas y fichas; no nuevos datasets, no versión futura aprobada. Fuentes previas intactas.
+| ID | Referencia | URL | Evidencia | Alcance |
+|---|---|---|---|---|
+| DATA-203 | Codd, E. F. (1970). A relational model of data for large shared data banks. *Communications of the ACM, 13*(6), 377–387. | https://doi.org/10.1145/362384.362685 | D4 | Ficha ACM y resumen IBM; fundamento relacional. |
+| DATA-204 | Chen, P. P. S. (1976). The entity-relationship model—toward a unified view of data. *ACM Transactions on Database Systems, 1*(1), 9–36. | https://doi.org/10.1145/320434.320440 | D4 | Ficha ACM, referencia DBLP/MIT; ER. |
+| DATA-205 | IBM. (s. f.). *What is database normalization?* | https://www.ibm.com/think/topics/database-normalization | D4 | Dependencias y formas normales. |
+| DATA-206 | University of Iowa. (s. f.). *Normalization*. Fundamentals of Database Management. | https://pressbooks.uiowa.edu/fundamentalsofdatabasemanagement/chapter/chapter-4/ | D4 | Dependencias/anomalías y descomposición. |
+| DATA-207 | PostgreSQL Global Development Group. (s. f.-a). *Constraints*. PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/ddl-constraints.html | D4 | PK, FK, NOT NULL, UNIQUE, CHECK, exclusión; restricciones entre filas. |
+| DATA-208 | PostgreSQL Global Development Group. (s. f.-b). *Transactions*. PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/tutorial-transactions.html | D4 | Atomicidad y durabilidad conceptual; no ejecución PostgreSQL. |
+| DATA-209 | PostgreSQL Global Development Group. (s. f.-c). *Transaction isolation*. PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/transaction-iso.html | D4 | Aislamiento, serialización y reintentos; no prueba motor. |
+| DATA-210 | PostgreSQL Global Development Group. (s. f.-d). *Numeric types*. PostgreSQL 18 documentation. | https://www.postgresql.org/docs/18/datatype-numeric.html | D4 | NUMERIC/decimal exacto vs float. |
+| DATA-211 | Kimball Group. (s. f.-a). *Four-step dimensional design process*. | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/four-4-step-design-process/ | D4 | Proceso, grano, dimensiones y hechos. |
+| DATA-212 | Kimball, R. (2008, noviembre). *Fact tables*. Kimball Group. | https://www.kimballgroup.com/2008/11/fact-tables/ | D4 | Tres granos de hechos. |
+| DATA-213 | Kimball Group. (s. f.-b). *Additive, semi-additive, and non-additive facts*. | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/additive-semi-additive-non-additive-fact/ | D4 | Aditividad y componentes. |
+| DATA-214 | Kimball Group. (s. f.-c). *Type 2: Add new row*. | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-2/ | D4 | Surrogate key y vigencia. |
+| DATA-215 | Kimball Group. (s. f.-d). *Multivalued dimensions and bridge tables*. | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/multivalued-dimension-bridge-table/ | D4 | Puentes N:M y temporalidad. |
+| DATA-216 | Kimball Group. (s. f.-e). *Dimensional modeling techniques*. | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/ | D4 | Dimensiones conformadas, SCD0–7, matriz bus y multipass. |
+| DATA-217 | Kimball Group. (s. f.-f). *Late arriving fact*. | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/late-arriving-fact/ | D4 | Hechos tardíos y dimensión efectiva. |
+| DATA-218 | Kimball Group. (s. f.-g). *Factless fact tables*. | https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/factless-fact-table/ | D4 | Eventos y cobertura sin medida. |
+| DATA-219 | Fowler, M. (2021, 7 de abril). *Bitemporal history*. | https://martinfowler.com/articles/bitemporal-history.html | D4 | Vigencia y conocimiento; referencia técnica no normativa. |
+| DATA-220 | OCEL Standard. (s. f.). *Object-centric event log 2.0*. | https://www.ocel-standard.org/ | D4 | Objetos/eventos/calificadores; no certificación OCEL. |
+| DATA-221 | Object Management Group. (2014). *Business Process Model and Notation (BPMN), version 2.0.2*. | https://www.omg.org/spec/BPMN/2.0.2 | D4 | Ficha oficial; no análisis integral PDF ni validación XSD. |

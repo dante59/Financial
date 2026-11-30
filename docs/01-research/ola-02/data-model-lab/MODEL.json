@@ -1,0 +1,676 @@
+{
+  "id": "FOI-DATA-CONCEPT-001",
+  "version": "1.0",
+  "baseline": "22c559d932107918988972aa4e1856b954e4087b",
+  "status": "candidate",
+  "entities": [
+    {
+      "id": "E01",
+      "name": "Perímetro",
+      "grain": "entidad financiera/tenant y escenario",
+      "key": "tenant_id + scenario_id",
+      "rule": "Aísla contexto; no representa autorización real",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E02",
+      "name": "Parte",
+      "grain": "persona jurídica o contraparte",
+      "key": "party_id",
+      "rule": "Identidad durable; identificador legal separado, roles contextuales",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E03",
+      "name": "Identificador de parte",
+      "grain": "parte × jurisdicción × tipo × identificador",
+      "key": "identifier_id",
+      "rule": "Unicidad válida según régimen/tiempo; sin RUT real",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E04",
+      "name": "Rol de parte",
+      "grain": "parte × contexto × rol × vigencia",
+      "key": "role_id",
+      "rule": "Cedente, deudor, proveedor, comprador, fondeador; no duplicar identidad",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E05",
+      "name": "Grupo económico histórico",
+      "grain": "grupo × miembro × vigencia",
+      "key": "membership_id",
+      "rule": "HHI al corte; reglas de grupo y evidencia versionadas",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E06",
+      "name": "Prospecto/oportunidad",
+      "grain": "lead comercial",
+      "key": "lead_id",
+      "rule": "Cohorte captación, no solicitud ni cliente financiado",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E07",
+      "name": "Solicitud",
+      "grain": "caso durable",
+      "key": "request_id",
+      "rule": "Una oportunidad puede generar varias solicitudes",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E08",
+      "name": "Versión de expediente",
+      "grain": "solicitud × versión",
+      "key": "request_id + version",
+      "rule": "Reingreso, documentos y huella de evidencia",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E09",
+      "name": "Documento y revisión",
+      "grain": "documento × versión; revisión separada",
+      "key": "document_version_id",
+      "rule": "Integridad/validación, tipo, origen y resultado",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E10",
+      "name": "Factura/obligación",
+      "grain": "documento tributario u obligación identificable",
+      "key": "invoice_id",
+      "rule": "Clave de negocio candidata: jurisdicción, emisor, tipo, folio; estado no es titularidad",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E11",
+      "name": "Derecho de cobro",
+      "grain": "derecho económico identificable",
+      "key": "right_id",
+      "rule": "Valor nominal y condiciones, relación factura no implica propiedad actual",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E12",
+      "name": "Cesión/transferencia del derecho",
+      "grain": "derecho × acto/versión",
+      "key": "assignment_id",
+      "rule": "Evidencia, titular, vigencia y fracción; legalidad D7",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E13",
+      "name": "Programa confirming",
+      "grain": "programa × comprador × versión",
+      "key": "program_version_id",
+      "rule": "Condiciones del programa y límite; no confundir aceptación de factura con anticipo",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E14",
+      "name": "Elegibilidad de proveedor",
+      "grain": "programa × proveedor × vigencia",
+      "key": "eligibility_id",
+      "rule": "Participación y cobertura",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E15",
+      "name": "Evaluación y decisión de riesgo",
+      "grain": "decisión × versión/política",
+      "key": "decision_id",
+      "rule": "Datos conocidos al decidir, resultado y responsable",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E16",
+      "name": "Límite y reserva",
+      "grain": "límite × reserva/movimiento",
+      "key": "reservation_id",
+      "rule": "Límite vigente, exposición y reservas no duplicadas",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E17",
+      "name": "Oferta",
+      "grain": "oferta × versión",
+      "key": "offer_id + version",
+      "rule": "Precio, plazo, vigencia; aceptación referencia versión exacta",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E18",
+      "name": "Respuesta a oferta",
+      "grain": "evento de respuesta a versión",
+      "key": "response_id",
+      "rule": "Aceptación, rechazo, expiración y actor",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E19",
+      "name": "Contrato",
+      "grain": "contrato × versión",
+      "key": "contract_version_id",
+      "rule": "Condiciones y evidencia formal; no mutar historia",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E20",
+      "name": "Operación financiada",
+      "grain": "operación/originación",
+      "key": "operation_id",
+      "rule": "Una operación puede agrupar derechos, no igual a desembolso",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E21",
+      "name": "Asignación operación-derecho",
+      "grain": "operación × derecho × tramo",
+      "key": "allocation_id",
+      "rule": "Nominal/importe atribuible y conservación por unidad",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E22",
+      "name": "Instrucción de desembolso",
+      "grain": "instrucción única",
+      "key": "instruction_id",
+      "rule": "Idempotency key contextual, maker/checker y referencia externa",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E23",
+      "name": "Autorización/control",
+      "grain": "control × objeto × versión",
+      "key": "control_id",
+      "rule": "Actor, evidencia, vigencia; separación de funciones",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E24",
+      "name": "Movimiento monetario",
+      "grain": "movimiento confirmado único",
+      "key": "movement_id",
+      "rule": "Importe firmado, moneda, fecha valor, fuente y referencia; intentos separados",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E25",
+      "name": "Aplicación monetaria",
+      "grain": "movimiento × derecho × aplicación",
+      "key": "application_id",
+      "rule": "Parcialidades/reversos, no repetir importe bruto del movimiento",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E26",
+      "name": "Exposición",
+      "grain": "posición crediticia/instrumento",
+      "key": "exposure_id",
+      "rule": "EAD y saldo distintos; snapshot separado, política y horizonte",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E27",
+      "name": "Estado cartera al corte",
+      "grain": "derecho/exposición × corte × versión",
+      "key": "snapshot_id",
+      "rule": "Saldo, DPD, aging, cobertura y versión",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E28",
+      "name": "Default y recuperación",
+      "grain": "episodio de default × hecho de recuperación",
+      "key": "default_episode_id / recovery_id",
+      "rule": "Evento y flujo; madurez y pérdida neta",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E29",
+      "name": "Línea de fondeo",
+      "grain": "línea × versión",
+      "key": "facility_version_id",
+      "rule": "Límite comprometido y condiciones, disponibilidad condicionada",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E30",
+      "name": "Deuda/tramo y calendario",
+      "grain": "draw_id × vencimiento/tramo",
+      "key": "debt_id / installment_id",
+      "rule": "Principal, intereses, base días, moneda",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E31",
+      "name": "Registro contable",
+      "grain": "asiento × línea",
+      "key": "journal_id + line_no",
+      "rule": "Debe/haber y período; reverso explícito, contabilidad separada",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E32",
+      "name": "Conciliación y excepción",
+      "grain": "corte × partida × revisión",
+      "key": "recon_case_id",
+      "rule": "Neto, residual, evidencia, responsable y resolución",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E33",
+      "name": "Instancia de proceso",
+      "grain": "instancia × modelo/versión",
+      "key": "instance_id",
+      "rule": "No equivale al caso durable ni al derecho",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E34",
+      "name": "Evento operacional",
+      "grain": "evento único",
+      "key": "event_id",
+      "rule": "Actividad, ocurrencia, registro, lifecycle, fuente y secuencia",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E35",
+      "name": "Relación evento-objeto",
+      "grain": "evento × objeto × calificador",
+      "key": "event_id + object_id + qualifier",
+      "rule": "OCEL E2O; no duplicar monto",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E36",
+      "name": "Relación objeto-objeto",
+      "grain": "objeto origen × destino × rol × vigencia",
+      "key": "relationship_id",
+      "rule": "OCEL O2O, evidencia y temporalidad",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E37",
+      "name": "Recursos/capacidad",
+      "grain": "pool × período × versión",
+      "key": "capacity_id",
+      "rule": "Minutos prácticos suministrados, costo y calendario",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E38",
+      "name": "Trabajo y defecto",
+      "grain": "actividad × registro activo; defecto por oportunidad",
+      "key": "work_id / defect_id",
+      "rule": "Tiempo activo y espera, CTQ versionado",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E39",
+      "name": "Costos y presupuesto",
+      "grain": "centro/partida × período × versión",
+      "key": "cost_id / budget_id",
+      "rule": "Fijo/variable, real/plan y asignación explícita",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E40",
+      "name": "Iniciativa y escenarios",
+      "grain": "iniciativa × alternativa × horizonte/versión",
+      "key": "scenario_version_id",
+      "rule": "FC incremental, beneficios, supuestos y TCO",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E41",
+      "name": "Pronóstico/plan congelado",
+      "grain": "serie × emisión × objetivo × versión",
+      "key": "forecast_id",
+      "rule": "Fecha de origen y horizonte; evitar leakage",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E42",
+      "name": "Telemetría y entrega",
+      "grain": "evento técnico/deployment/ventana",
+      "key": "telemetry_id / deployment_id",
+      "rule": "SLI, incidentes y SLO versionados",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E43",
+      "name": "Evaluación de calidad de datos",
+      "grain": "lote/registro/campo × regla × versión",
+      "key": "quality_check_id",
+      "rule": "Cobertura, cuarentena, conciliación y lineage",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E44",
+      "name": "Ejecución de automatización/IA",
+      "grain": "tarea × ejecución × modelo/workflow versión",
+      "key": "run_id",
+      "rule": "Entradas autorizadas, costo, tiempo, salida, excepción",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E45",
+      "name": "Evaluación y revisión humana IA",
+      "grain": "ejemplo/tarea/campo/afirmación × criterio × versión",
+      "key": "evaluation_id",
+      "rule": "Etiqueta, holdout, umbral, revisión, evidencia",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E46",
+      "name": "Incidente y alerta",
+      "grain": "regla × objeto × episodio",
+      "key": "incident_id / alert_id",
+      "rule": "Apertura, ACK, investigación, recuperación, cierre",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E47",
+      "name": "Observación de KPI",
+      "grain": "métrica versión × contexto × corte × ejecución",
+      "key": "observation_id",
+      "rule": "Valor, componentes, estado, procedencia y definición",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    },
+    {
+      "id": "E48",
+      "name": "Bitácora de evidencia",
+      "grain": "registro/actividad/agente × versión",
+      "key": "audit_id",
+      "rule": "Quién/cuándo/qué/por qué, sin datos privados públicos",
+      "status": "candidato documental; E01 contexto en toda relación; no esquema físico"
+    }
+  ],
+  "families": [
+    {
+      "id": "F01",
+      "name": "Originación y margen esperado",
+      "type": "transacción",
+      "grain": "operación-derecho asignado × versión origen",
+      "entities": [
+        "E20",
+        "E21",
+        "E17",
+        "E26",
+        "E38"
+      ],
+      "measures": "nominal asignado, ingreso esperado, EL, costo variable; operación única para conteo",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F02",
+      "name": "Movimientos monetarios",
+      "type": "transacción",
+      "grain": "movimiento confirmado × fecha valor × moneda",
+      "entities": [
+        "E24"
+      ],
+      "measures": "importe firmado; clasificar flujo sin duplicar",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F03",
+      "name": "Registro contable",
+      "type": "transacción",
+      "grain": "línea contable × período × moneda",
+      "entities": [
+        "E31",
+        "E39"
+      ],
+      "measures": "debe/haber, categoría y devengo; no igual a caja",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F04",
+      "name": "Costos/capacidad",
+      "type": "snapshot periódico / subhechos",
+      "grain": "pool o centro costo × período × versión; trabajo por actividad separado",
+      "entities": [
+        "E37",
+        "E38",
+        "E39"
+      ],
+      "measures": "minutos, costo suministrado/consumido, gasto, presupuesto",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F05",
+      "name": "Resultados financieros y escenarios",
+      "type": "observación derivada",
+      "grain": "perímetro × período/cohorte × escenario × versión",
+      "entities": [
+        "E47",
+        "E40",
+        "E31",
+        "E39"
+      ],
+      "measures": "componentes reconciliados; ratios no aditivos",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F06",
+      "name": "Innovación",
+      "type": "transacción / proyección",
+      "grain": "iniciativa × escenario × período de flujo × versión",
+      "entities": [
+        "E40",
+        "E39"
+      ],
+      "measures": "FC, costos, beneficios realizados separados de supuestos",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F07",
+      "name": "Comercial/cohortes",
+      "type": "hecho sin medida / acumulativo",
+      "grain": "lead × cohorte; empresa × primera financiación; recurrencia cliente-ventana separada",
+      "entities": [
+        "E06",
+        "E07",
+        "E20",
+        "E02"
+      ],
+      "measures": "cobertura, hitos, flags; distinct count",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F08",
+      "name": "Decisiones y ofertas",
+      "type": "transacción / acumulativo",
+      "grain": "decisión; oferta × versión; respuesta; solicitud × hito (separados)",
+      "entities": [
+        "E15",
+        "E17",
+        "E18",
+        "E07"
+      ],
+      "measures": "elegibilidad y aceptación; no sumar versiones",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F09",
+      "name": "Pipeline, programa y elegibilidad",
+      "type": "snapshot / cobertura sin medida",
+      "grain": "oportunidad-corte; programa-proveedor-vigencia separados",
+      "entities": [
+        "E06",
+        "E13",
+        "E14",
+        "E17"
+      ],
+      "measures": "probabilidad supuesta, nominal potencial, cobertura",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F10",
+      "name": "Proceso y eventos",
+      "type": "transacción / acumulativo",
+      "grain": "evento; caso/instancia × versión de proyección; hitos separados",
+      "entities": [
+        "E07",
+        "E33",
+        "E34",
+        "E35",
+        "E36"
+      ],
+      "measures": "duraciones, SLA, variante, transiciones, precedencia",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F11",
+      "name": "Cola y backlog",
+      "type": "snapshot / intervalos",
+      "grain": "pool × corte; estado de cola × intervalo",
+      "entities": [
+        "E33",
+        "E34",
+        "E37"
+      ],
+      "measures": "WIP/cola, tiempo ponderado, cierres",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F12",
+      "name": "Calidad y controles",
+      "type": "transacción / cobertura",
+      "grain": "defecto-oportunidad; control-objeto; excepción (subhechos)",
+      "entities": [
+        "E23",
+        "E32",
+        "E38",
+        "E46"
+      ],
+      "measures": "numeradores, denominadores CTQ, costo y evidencia",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F13",
+      "name": "Exposición y riesgo al corte",
+      "type": "snapshot periódico",
+      "grain": "exposición × corte × política × horizonte × escenario",
+      "entities": [
+        "E26",
+        "E27",
+        "E15",
+        "E05",
+        "E16"
+      ],
+      "measures": "EAD/PD/LGD/EL; ECL contable aparte",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F14",
+      "name": "Default, vintage y cobranza",
+      "type": "transacción / cohortes",
+      "grain": "default/recuperación; derecho-vencimiento; cohorte-MOB derivados",
+      "entities": [
+        "E28",
+        "E25",
+        "E27"
+      ],
+      "measures": "evento maduro, recuperación, saldo elegible",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F15",
+      "name": "Aplicaciones y conciliación",
+      "type": "transacción",
+      "grain": "aplicación; caso reconciliación × partida × revisión separados",
+      "entities": [
+        "E25",
+        "E32",
+        "E24"
+      ],
+      "measures": "importe aplicado, residual, estado, no duplicar cobro",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F16",
+      "name": "Caja, deuda y límites al corte",
+      "type": "snapshot periódico",
+      "grain": "cuenta/contrato/línea/exposición × corte × moneda (hechos separados)",
+      "entities": [
+        "E24",
+        "E29",
+        "E30",
+        "E16",
+        "E31"
+      ],
+      "measures": "saldo, deuda, reservas, headroom; semiaditivo",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F17",
+      "name": "Calendario y pronósticos",
+      "type": "proyección",
+      "grain": "serie × emisión × bucket objetivo × escenario × versión",
+      "entities": [
+        "E30",
+        "E41",
+        "E40",
+        "E24"
+      ],
+      "measures": "cobros/egresos proyectados, brecha, error con real compatible",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F18",
+      "name": "Telemetría y entregas",
+      "type": "transacción / ventana",
+      "grain": "solicitud técnica; deployment; recurso-ventana (subhechos)",
+      "entities": [
+        "E42",
+        "E46"
+      ],
+      "measures": "éxitos, error, latencia, incidentes, restauración",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F19",
+      "name": "Calidad y auditoría de datos",
+      "type": "transacción / cobertura",
+      "grain": "regla × lote/registro/campo/control × versión",
+      "entities": [
+        "E43",
+        "E48",
+        "E32"
+      ],
+      "measures": "checks, faltantes, frescura, trazabilidad",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F20",
+      "name": "Automatización e IA",
+      "type": "transacción",
+      "grain": "tarea × run × modelo/workflow/versión",
+      "entities": [
+        "E44",
+        "E23",
+        "E46"
+      ],
+      "measures": "uso, costo, latencia, revisión, resultado",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    },
+    {
+      "id": "F21",
+      "name": "Evaluación IA/ML",
+      "type": "transacción / holdout",
+      "grain": "unidad de evaluación (ejemplo/campo/afirmación/test) × criterio/versión",
+      "entities": [
+        "E45",
+        "E44",
+        "E41"
+      ],
+      "measures": "etiqueta y score, prueba, k/umbral, no mezclar unidades",
+      "status": "familia conceptual; subhechos separados, no tabla física"
+    }
+  ]
+}

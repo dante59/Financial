@@ -112,3 +112,17 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-077 | Gráficos e interpretación | contexto/escala/unidad y accesibilidad propuesta; no UX ni WCAG certificada |
 | AUD-078 | QA | 94 aserciones selectivas, JS aislado; CLI no separado, datos D6, no producción |
 | AUD-079 | Gate | R05 3/3 entregadas; R06-A requiere autorización; pendientes previos preservados |
+
+## R06-A — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-080 | Identidades y roles | clave durable, scope y natural candidata, no folio global |
+| AUD-081 | Normalización | FD y reconstrucción 4 filas, plano21M vs único15M, no prueba universal |
+| AUD-082 | ACID | simulación clone/commit/rollback, idempotencia y versión; sin motor/concurrencia/durabilidad |
+| AUD-083 | Aplicaciones | 14M vs join24M, 13,5M aplicado y .5M pendiente; reverso aplicación no caja |
+| AUD-084 | Snapshots | saldo final1,5M, suma25M inválida; grain/corte/moneda |
+| AUD-085 | Historia | SCD2 hecho tardío, bitemporal10M original/12M restated, no leakage |
+| AUD-086 | BPMN/OCEL | 109 nodos mapeados heurísticamente, eventos únicos y calificadores; sin XSD/PM4Py |
+| AUD-087 | KPI/BI | 184 IDs y mapa semántico intactos; 21 familias candidatas, no tablas |
+| AUD-088 | QA | 86 aserciones selectivas, JS aislado, no Node CLI, no SQL ni seguridad real |
+| AUD-089 | Gate | 016 entregado para revisión, 017 requiere autorización, reservas previas preservadas |
