@@ -45,3 +45,34 @@ Inventario recuperado de OLA1. No se han descargado microdatos ni vuelto a abrir
 
 ## Auditoría R12
 Por fuente: owner, URL, fecha, período, formato, bytes, conteo efectivo, unidad/grano, variables, moneda, licencia/restricciones, sensibilidad, calidad/duplicados/nulos/sesgo, representatividad, transformaciones, estado y checksum. No combinar organizaciones como mismo universo. Los archivos descargados con restricciones no se publican; conservar solo metadatos/links o derivados autorizados. D3 exige procedencia verificable; D6 visible en todos los resultados.
+
+## R04-A — referencias consultadas 2026-11-30
+No son datasets descargados. DATA-081–106 nuevas referencias y alternativas bibliográficas (104/106 complementan referencias OLA1); acceso abierto o ficha/resumen, sin atribuir efectos reales al caso sintético. Bibliografía APA 7 en informe 009.
+| ID | Referencia | URL | Evidencia | Acceso/alcance |
+|---|---|---|---|---|
+| DATA-081 | Dumas, M., La Rosa, M., Mendling, J., & Reijers, H. A. (2018). *Fundamentals of business process management* (2.ª ed.). Springer. | https://doi.org/10.1007/978-3-662-56509-4 | D4 | Ficha editorial; ciclo BPM |
+| DATA-082 | Hammer, M. (1990). Reengineering work: Don't automate, obliterate. *Harvard Business Review, 68*(4), 104–112. | https://hbr.org/1990/07/reengineering-work-dont-automate-obliterate | D4 | Artículo; BPR y rediseño |
+| DATA-083 | Lean Enterprise Institute. (s. f.-a). *Lean thinking and practice*. | https://www.lean.org/lexicon-terms/lean-thinking-and-practice/ | D4 | Principios de Lean |
+| DATA-084 | Toyota Motor Corporation. (s. f.). *Basic concept of the Toyota Production System*. | https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html | Corporativa externa | Historia TPS; JIT/jidoka |
+| DATA-085 | Lean Enterprise Institute. (s. f.-b). *7 wastes*. | https://www.lean.org/lexicon-terms/seven-wastes/ | D4 | Clasificación clásica |
+| DATA-086 | Shingo Institute. (s. f.). *Shingo model*. | https://shingo.org/shingo-model/ | D4 | Marco institucional de excelencia |
+| DATA-087 | American Society for Quality. (s. f.-a). *Six Sigma*. | https://asq.org/quality-resources/six-sigma | D4 | Fundamentos calidad y DPMO |
+| DATA-088 | American Society for Quality. (s. f.-b). *DMAIC*. | https://asq.org/quality-resources/dmaic | D4 | Fases y herramientas |
+| DATA-089 | American Society for Quality. (s. f.-c). *SIPOC+CM diagram*. | https://asq.org/quality-resources/sipoc/ | D4 | Alcance, restricciones, medición |
+| DATA-090 | Lean Enterprise Institute. (s. f.-c). *Value stream mapping*. | https://www.lean.org/lexicon-terms/value-stream-mapping/ | D4 | Mapa de flujo de valor |
+| DATA-091 | Lean Enterprise Institute. (s. f.-d). *Kaizen*. | https://www.lean.org/lexicon-terms/kaizen/ | D4 | Mejora continua |
+| DATA-092 | American Society for Quality. (s. f.-d). *What is the plan-do-check-act (PDCA) cycle?*. | https://asq.org/quality-resources/pdca-cycle | D4 | PDCA |
+| DATA-093 | Theory of Constraints Institute. (s. f.). *The five focusing steps (POOGI)*. | https://www.tocinstitute.org/five-focusing-steps.html | D4 | Restricciones; no usar afirmaciones promocionales cuantitativas |
+| DATA-094 | American Society for Quality. (s. f.-e). *Cost of quality (COQ)*. | https://asq.org/quality-resources/cost-of-quality | D4 | Costos de prevención, evaluación y fallas |
+| DATA-095 | American Society for Quality. (s. f.-f). *What is a Pareto chart?*. | https://asq.org/quality-resources/pareto | D4 | Frecuencia y costo |
+| DATA-096 | American Society for Quality. (s. f.-g). *What is root cause analysis (RCA)?*. | https://asq.org/quality-resources/root-cause-analysis | D4 | Investigación causal |
+| DATA-097 | American Society for Quality. (s. f.-h). *Fishbone*. | https://asq.org/quality-resources/fishbone | D4 | Ishikawa |
+| DATA-098 | U.S. Environmental Protection Agency. (2001). *Guidance for preparing standard operating procedures (EPA QA/G-6)*. | https://www.epa.gov/quality/guidance-preparing-standard-operating-procedures-epa-qag-6-march-2001 | D2 institucional metodológica | Ficha de guía; no norma financiera |
+| DATA-099 | Lean Enterprise Institute. (s. f.-e). *Standardized work*. | https://www.lean.org/lexicon-terms/standardized-work/ | D4 | Trabajo estándar |
+| DATA-100 | National Institute of Standards and Technology. (s. f.). *What is process capability?*. En *NIST/SEMATECH e-handbook of statistical methods*. | https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm | D2 institucional metodológica | Cp/Cpk y supuestos |
+| DATA-101 | Basel Committee on Banking Supervision. (2021, 31 de marzo). *Revisions to the principles for the sound management of operational risk*. Bank for International Settlements. | https://www.bis.org/publications/202103-guidelines-revisions-principles-sound-management-operational-risk | D4 estándar institucional | Principios bancarios; no extrapolar obligaciones |
+| DATA-102 | Sunder M., V., Ganesh, L. S., & Marathe, R. R. (2019). Lean Six Sigma in consumer banking – An empirical inquiry. *International Journal of Quality & Reliability Management, 36*(8), 1345–1369. | https://doi.org/10.1108/IJQRM-01-2019-0012 | D4 estudio empírico | Resumen y metadatos consultados; DOI directo redirigió a recurso inaccesible |
+| DATA-103 | Ojha, K., & Deen, S. (2024). Applying lean practices in retail lending sector of a bank in Trinidad and Tobago: A case study. *International Journal of Services and Operations Management, 47*(2), 211–235. | https://doi.org/10.1504/IJSOM.2024.136799 | D4 estudio empírico | Resumen editorial consultado: https://www.inderscience.com/info/inarticle.php?artid=136799 |
+| DATA-104 | Klapper, L. (2006). The role of factoring for financing small and medium enterprises. *Journal of Banking & Finance, 30*(11), 3111–3130. | https://doi.org/10.1016/j.jbankfin.2006.05.001 | D4 | Resumen editorial; antecedente de OLA1 |
+| DATA-105 | Servicio de Impuestos Internos. (s. f.). *Cesión de facturas*. | https://www.sii.cl/destacados/factura_electronica/cesion_facturas.html | D2 | Referencia institucional chilena; alcance jurídico en R09 |
+| DATA-106 | Kaplan, R. S., & Anderson, S. R. (2004). Time-driven activity-based costing. *Harvard Business Review, 82*(11), 131–138, 150. | https://pubmed.ncbi.nlm.nih.gov/15559451/ | D4 | Ficha y resumen bibliográfico; complementa DATA-069 |

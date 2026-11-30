@@ -1,21 +1,14 @@
-# FOI STATE PACKET — v0.1.0 — 2026-11-30
-
-- Repositorio: dante59/Financial; rama principal main; base antes del bootstrap: 96415e3325f5db33e4a5e1bd81d119151159f2f5.
-- Fuente de verdad para el estado documental a partir de esta publicación: este archivo y el historial de Git. Leer HEAD efectivo; no fijar un SHA futuro en el propio commit.
-- Contrato original: XEP-RESEARCH-MASTER-001 V1.0 (reconstrucción de alcance en este repositorio).
-- Contrato vigente propuesto: FOI-RESEARCH-MASTER-002 V2.1 (continuidad del V2.0 conversacional).
-- Objetivo: especialización profesional transferible y demo pública independiente de innovación financiera.
-- Stack exigido por responsable: Cloudflare, PostgreSQL en Supabase; GitHub como repositorio. Otras opciones son candidatas.
-- OLA 1: 8/8 investigaciones entregadas conversacionalmente, 0/8 transcripciones íntegras verificadas en GitHub. R01-A/B/C: síntesis parcial recuperada; R01-D y R02-A: reconstrucción parcial con alcance y referencias posteriores; R02-B/R03-A/R03-B: síntesis técnica detallada del contenido visible. Aceptación definitiva pendiente. No hay archivos originales independientes recuperados.
-- OLA 2: no iniciada; próxima unidad XEP-RESEARCH-009 R04-A (Business Operations y Operational Excellence).
-- OLA 3: no iniciada; R07–R10.
-- OLA 4: no iniciada; R11–R13.
-- OLA 5: ingeniería de producto futura; no autorizada.
-- OLA 6: despliegue y portafolio futuros; no autorizada.
-- Modelos: PL-MASTER-001, TDABC, XEP-FIN-INNOV-001; controles de R02-B y R03-A. Ver BASELINE.md. Se recalcularon selectivamente VAN, LTV, ECL y HHI en bootstrap; no se reauditaron todas las fuentes.
-- Fuentes: DATA-001–049 no recuperadas como inventario íntegro; DATA-050–080 reconstruidas a partir de las unidades visibles, sin nuevas comprobaciones de acceso. No se descargaron microdatos.
-- E01–E03: contenido conversacional; E11/E15 preliminares; demás E pendientes.
-- Bloqueos: archivos íntegros OLA1, bibliografía completa, datos BPI/UCI, validación empírica, costes internos desconocidos. Ver AUDIT.md.
-- Software: ninguno. Infraestructura: ninguna. Base de datos: ninguna. No hay enlace de demo.
-- Próximo gate: FOI-CONTINUITY-001 (conciliar inventario, recuperar originales si disponibles, congelar brechas); después R04-A si autorizado por el prompt de reanudación. No repetir OLA1 ni avanzar a R04-B sin autorización.
-- Responsable de aceptación: titular del proyecto. La publicación de documentación no equivale a aceptación financiera, regulatoria o técnica.
+# FOI STATE PACKET — v0.2.0 — 2026-11-30
+- Repositorio: dante59/Financial; rama main; baseline de esta unidad 0913cb92da44b9ee6be337607aabdf6abc7e494c. Commit de publicación: consultar HEAD/historial; no se autorreferencia SHA futuro.
+- Contrato vigente FOI-RESEARCH-MASTER-002 V2.1, ratificado por solicitud de reanudación; original V1 reconstruido. Ver [continuidad](FOI-CONTINUITY-001.md).
+- OLA1: 8/8 entregadas conversacionalmente, 8/8 fichas recuperadas; 0/8 originales íntegros verificados. R01-A/B/C síntesis parciales, R01-D/R02-A reconstrucciones parciales, R02-B/R03-A/R03-B síntesis detalladas. Aceptación pendiente. Búsqueda adicional no recuperó originales. DATA-001–049 incompletos.
+- OLA2: 1/10 unidades entregadas para revisión, 0/10 aceptadas. XEP-RESEARCH-009 · R04-A · V1.0, 2026-11-30. Estado documental: desarrollado; verificar publicación por commit/lectura. [Informe](../01-research/ola-02/XEP-RESEARCH-009.md), [índice](../01-research/ola-02/INDEX.md).
+- Baseline/modelos: PL-MASTER-001, UNIT-FCT-001, TDABC, cartera EL/HHI, LTV, XEP-FIN-INNOV-001 comprobados en los cálculos reutilizados. A1 VAN 6.865.138,68, A2 6.418.861,37 CLP. Sin corrección material en estos cálculos; no auditoría integral previa. Nuevos FOI-OPS-QA-001/C1, FOI-VSM-001 y FOI-TOC-001 (D6), documentados en 009 y BASELINE.
+- Fuentes: DATA-081–106 nuevas referencias/alternativas consultadas; D2/D4 y corporativa externa; sin D3 nuevos; datos D6, derivados D5. No se descargaron microdatos. Catálogo anterior preservado.
+- Hallazgos: integrar gestión de flujo, variabilidad, restricciones y costo de calidad con riesgo y P&L; capacidad no es ahorro. C1 COPQ 708k→354k, flujo neto supuesto 120k/mes; no sumar con A1/A2. VSM lead 312→128 min en subproceso estándar ilustrativo; TOC mejora de recurso no restrictivo no crea throughput. Fórmulas y ejemplos en informe.
+- Correcciones/limitaciones: originales y evidencia operacional faltantes, acceso a algunos estudios por resumen/ficha, sin validación causal ni datos internos. Auditoría AUD-017 en adelante.
+- Decisiones: stack obligatorio Cloudflare + Supabase PostgreSQL + GitHub; no aprobar módulos/MVP antes de R13. No software, infraestructura, DB, URL demo, credenciales, datos privados ni decisiones financieras autónomas.
+- OLA3–4 no iniciadas; OLA5–6 requieren aprobación. E01–E03 contenidos de OLA1, E04 iniciado con 009, E11/E15 preliminares ampliados; demás pendientes.
+- Entregables: informe 009, índice OLA2, FOI-CONTINUITY-001, catálogo, BASELINE, AUDIT, este State Packet.
+- Dependencias: R04-B modelará procesos y controles hipotéticos, usando 004/005/006/009; R04-C/D requieren etapas y datos/eventos definidos.
+- Próximo gate: aceptación de XEP-RESEARCH-009 y autorización expresa para XEP-RESEARCH-010 R04-B. No ejecutar R04-B automáticamente, no otras olas. Responsable conserva aceptación final.

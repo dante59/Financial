@@ -20,3 +20,15 @@ Fecha 2026-11-30. Bootstrap documental; no es auditoría independiente.
 | AUD-016 | OLA1 entregada ≠ aceptada | aprobación humana y validación empírica pendientes |
 
 En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eurocapital posteriores y vacante; texto y fuentes alternativas se utilizaron donde disponibles. No se descargaron datasets ni se entrenaron modelos. No se verificaron todos los enlaces de la bibliografía previa. La revisión de archivos disponibles en esta ejecución no encontró originales XEP independientes. No publicar PDFs de terceros sin licencia. Mantener histórico de correcciones.
+
+## R04-A / FOI-CONTINUITY-001 — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-017 | Inspección de HEAD y 19 documentos; búsqueda adicional sin originales íntegros | mantener 8 fichas, 0 transcripciones verificadas; no afirmar recuperación total |
+| AUD-018 | Recalcular dependencias financieras reutilizadas | MC1 69.600, resultado 34,8M, TDABC 15.600 min, EL cartera 9,5125M, HHI 2250, LTV 340.617,33, VAN/TIR/ROI/payback A1/A2 comprobados; sin corrección material; no auditoría completa |
+| AUD-019 | COPQ contiene capacidad y gasto | C1 separa 84k valor capacidad, 270k gasto evitable supuesto y 150k prevención; flujo neto 120k; no doble conteo con alternativas A1/A2 |
+| AUD-020 | Distintos granos de caso, solicitud, defecto y factura | DPMO usa 5 oportunidades por caso hipotético; FPY usa casos distintos; no mezclar cohortes |
+| AUD-021 | TOC/VSM son ejemplos independientes | no confundir 312 min corridos con minutos de capacidad; no atribuir crecimiento o ahorro sin restricción, demanda, fondeo y riesgo |
+| AUD-022 | Artículos restringidos y fuentes dinámicas | usar resúmenes/fichas y fecha de consulta, no declarar texto íntegro; revalidar referencias heredadas cuando necesarias |
+| AUD-023 | Sin microdatos, piloto ni evidencia causal propia | conservar D6 y D5; no atribuir a Xepelin ni empresa real |
+| AUD-024 | Aceptación y publicación diferenciadas | investigación documental desarrollada; verificar commit; responsable decide aceptación, R04-B no autorizado |

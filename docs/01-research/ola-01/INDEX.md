@@ -12,3 +12,6 @@
 | 008 | R03-B ROI/escenarios | [008](XEP-RESEARCH-008.md) | síntesis técnica detallada, no literal |
 
 Referencias: catálogo SOURCES.md. Modelos numéricos: BASELINE.md. No borrar estas fichas si se recuperan versiones originales; añadir originales a una carpeta originals/ con procedencia y fecha, actualizar índice. D1–D7 según contrato. No inventar contenido faltante.
+
+## Seguimiento de continuidad (2026-11-30)
+FOI-CONTINUITY-001 inspeccionó las ocho fichas y buscó originales adicionales en contexto/archivos disponibles sin recuperarlos íntegros. No cambia la calidad de recuperación ni la aceptación. Los modelos necesarios para 009 fueron recalculados selectivamente; no repetir OLA1.
