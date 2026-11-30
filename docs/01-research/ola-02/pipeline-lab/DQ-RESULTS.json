@@ -1,0 +1,72 @@
+[
+  {
+    "id": "FOI-KPI-TEC-14",
+    "n": 12,
+    "d": 15,
+    "value": 80,
+    "unit": "%",
+    "fixture": "four records; conditional approval; required fields valid"
+  },
+  {
+    "id": "FOI-KPI-TEC-15",
+    "n": 3,
+    "d": 1135,
+    "value": 0.2643171806167401,
+    "unit": "%",
+    "fixture": "R04-C raw event log"
+  },
+  {
+    "id": "FOI-KPI-TEC-16",
+    "n": 2,
+    "d": 1135,
+    "value": 0.1762114537444934,
+    "unit": "%",
+    "fixture": "R04-C raw event log"
+  },
+  {
+    "id": "FOI-KPI-TEC-17",
+    "n": 4,
+    "d": 5,
+    "value": 80,
+    "unit": "%",
+    "fixture": "five required relations; one invalid"
+  },
+  {
+    "id": "FOI-KPI-TEC-18",
+    "n": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "d": 0.95,
+    "value": 4.8,
+    "unit": "min",
+    "fixture": "five published observations; synthetic elapsed from availability"
+  },
+  {
+    "id": "FOI-KPI-TEC-19",
+    "n": 2,
+    "d": 4,
+    "value": 50,
+    "unit": "%",
+    "fixture": "four due logical runs including absent; retries not extra runs"
+  },
+  {
+    "id": "FOI-KPI-TEC-20",
+    "n": 7069600,
+    "d": 7069600,
+    "value": 0,
+    "unit": "CLP",
+    "fixture": "R05-C net absolute; separate gross and exceptions"
+  },
+  {
+    "id": "FOI-KPI-TEC-21",
+    "n": 2,
+    "d": 3,
+    "value": 66.66666666666667,
+    "unit": "%",
+    "fixture": "three required controls; actors synthetic valid by definition"
+  }
+]

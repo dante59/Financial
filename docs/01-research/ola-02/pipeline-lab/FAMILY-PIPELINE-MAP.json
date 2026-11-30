@@ -1,0 +1,238 @@
+{
+  "id": "FOI-PIPELINE-FAMILY-MAP-001",
+  "version": "1.0",
+  "baseline": "002dec13e43cdcd20a541976b2b31e4feff8f854",
+  "rows": [
+    {
+      "id": "F01",
+      "name": "Originación y margen esperado",
+      "source": "Originación, contrato/derecho y decisión versionada",
+      "grain": "operación-derecho/tramo × versión × origen",
+      "gate": "cuentas de control nominal/desembolso, unicidad asignaciones, no oferta ni caja",
+      "cadence": "diario/cierre",
+      "owner": "Finanzas/Operaciones",
+      "coverage": "L1 ejecutado fixture PL",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F02",
+      "name": "Movimientos monetarios",
+      "source": "Movimientos confirmados de banco/tesorería",
+      "grain": "movimiento × moneda × fecha valor",
+      "gate": "ID fuente, signo, cuenta, duplicidad, completitud y conciliación",
+      "cadence": "diario/cierre",
+      "owner": "Tesorería",
+      "coverage": "L4 conciliación desde fixture BI; no API real",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F03",
+      "name": "Registro contable",
+      "source": "Mayor/auxiliar y cierre contable",
+      "grain": "asiento-línea × período/moneda",
+      "gate": "Debe=Haber; devengo no caja; reverso y versión de cierre",
+      "cadence": "cierre",
+      "owner": "Contabilidad",
+      "coverage": "diseño",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F04",
+      "name": "Costos/capacidad",
+      "source": "Capacidad, trabajo activo, costo y presupuesto",
+      "grain": "pool/período; trabajo-actividad separado",
+      "gate": "minutos prácticos, costo suministrado=consumido+ocioso; no doble OPEX",
+      "cadence": "semanal/mensual",
+      "owner": "Operaciones/Finanzas",
+      "coverage": "L1 TDABC ejemplo",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F05",
+      "name": "Resultados financieros y escenarios",
+      "source": "Resultados esperados/observaciones gerenciales",
+      "grain": "perímetro × cohorte/período × escenario/versión",
+      "gate": "conciliar componentes al mismo grano, evitar sumar ratios, presupuesto vs real",
+      "cadence": "mensual",
+      "owner": "Finanzas",
+      "coverage": "L1 resultado gerencial ejemplo",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F06",
+      "name": "Innovación",
+      "source": "Flujos de iniciativas y supuestos",
+      "grain": "iniciativa × escenario × período/versión",
+      "gate": "flujo incremental, descuento, no sumar alternativas ni capacidad=ahorro",
+      "cadence": "por versión/mensual",
+      "owner": "Finanzas/Innovación",
+      "coverage": "diseño; VAN heredado",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F07",
+      "name": "Comercial/cohortes",
+      "source": "CRM, lead y originación vinculada",
+      "grain": "lead/cohorte; cliente × ventana separados",
+      "gate": "denominador elegible, primera operación y recurrencia; dedup por identidad",
+      "cadence": "diario/semanal",
+      "owner": "Comercial",
+      "coverage": "diseño; C2 SQL heredado",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F08",
+      "name": "Decisiones y ofertas",
+      "source": "Ofertas, respuestas y decisiones",
+      "grain": "decisión/versión, oferta/versión, respuesta separados",
+      "gate": "vigencia, aceptación exacta, fecha conocimiento, evidencia",
+      "cadence": "por evento/diario",
+      "owner": "Riesgo/Comercial",
+      "coverage": "L3 límite temporal relacionado; no decisión real",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F09",
+      "name": "Pipeline, programa y elegibilidad",
+      "source": "Pipeline y programa confirming",
+      "grain": "oportunidad/corte; programa-proveedor-vigencia",
+      "gate": "elegibilidad, anticipo voluntario vs obligación, no sumar versiones",
+      "cadence": "diario",
+      "owner": "Comercial/Operaciones",
+      "coverage": "diseño",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F10",
+      "name": "Proceso y eventos",
+      "source": "Event logs y referencias BPMN/OCEL",
+      "grain": "evento; instancia/hito; E2O separado",
+      "gate": "ID evento, secuencia y fecha, proyección, control precedencia, no duplicar monto",
+      "cadence": "por lote/evento",
+      "owner": "Operaciones",
+      "coverage": "L5 auditoría del CSV real del laboratorio D6",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F11",
+      "name": "Cola y backlog",
+      "source": "Estados de cola/intervalos y capacidad",
+      "grain": "pool/corte o intervalo",
+      "gate": "WIP ponderado, backlog y calendario; separar SLA práctico y corrido",
+      "cadence": "diario",
+      "owner": "Operaciones",
+      "coverage": "diseño; DES heredado",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F12",
+      "name": "Calidad y controles",
+      "source": "Controles, defectos y excepciones",
+      "grain": "control-objeto/versión; defecto-oportunidad separados",
+      "gate": "universo CTQ/control, actor/evidencia, bloqueo y revisión humana",
+      "cadence": "diario",
+      "owner": "Control/Operaciones",
+      "coverage": "L6 TEC21 ejemplo",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F13",
+      "name": "Exposición y riesgo al corte",
+      "source": "Exposición y política crediticia",
+      "grain": "exposición × corte × política/horizonte/escenario",
+      "gate": "EAD distinto saldo; PD/LGD compatibles; grupo vigente, concentración, cobertura",
+      "cadence": "diario/cierre",
+      "owner": "Riesgo",
+      "coverage": "diseño; EL/HHI SQL heredados",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F14",
+      "name": "Default, vintage y cobranza",
+      "source": "Default, cobro y cohortes",
+      "grain": "episodio, recuperación, derecho/vencimiento y cohorte-MOB separados",
+      "gate": "madurez, eventos únicos, recuperaciones netas y denominador",
+      "cadence": "diario/mensual",
+      "owner": "Riesgo/Cobranza",
+      "coverage": "diseño; Aging/Vintage SQL heredados",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F15",
+      "name": "Aplicaciones y conciliación",
+      "source": "Aplicaciones, banco, auxiliar, conciliación",
+      "grain": "aplicación; partida-corte/revisión separados",
+      "gate": "14M no 24M, residual, neto/gross, no cierre si fuente incompleta",
+      "cadence": "diario/cierre",
+      "owner": "Tesorería/Control",
+      "coverage": "L4 ejecutado conciliación; aplicaciones SQL heredadas",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F16",
+      "name": "Caja, deuda y límites al corte",
+      "source": "Caja, deuda, reservas y límites",
+      "grain": "instrumento/cuenta × corte × moneda",
+      "gate": "saldos semiaditivos, reservas y disponibilidad condicionada",
+      "cadence": "diario/cierre",
+      "owner": "Tesorería/Riesgo",
+      "coverage": "L3 límite ejemplo; deuda SQL heredada",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F17",
+      "name": "Calendario y pronósticos",
+      "source": "Calendarios, flujo proyectado y pronóstico",
+      "grain": "serie × emisión × bucket objetivo × escenario/versión",
+      "gate": "no leakage, fecha valor, saldo inicial, error forecast sobre misma ventana",
+      "cadence": "por emisión/diario",
+      "owner": "Tesorería/BI",
+      "coverage": "diseño; stress SQL heredado",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F18",
+      "name": "Telemetría y entregas",
+      "source": "Telemetría, servicio, despliegue e incidentes",
+      "grain": "request/deploy o ventana servicio",
+      "gate": "SLO/version, latencia y error, cardinalidad limitada y sin datos sensibles",
+      "cadence": "por evento/agregado diario",
+      "owner": "Tecnología",
+      "coverage": "diseño; no instrumentación",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F19",
+      "name": "Calidad y auditoría de datos",
+      "source": "Checks de calidad y ejecución, lineage",
+      "grain": "regla × lote/registro/campo/versión; run lógico",
+      "gate": "completitud, duplicados, cuarentena, FK, frescura, éxito, conciliación; no publicar sin coverage",
+      "cadence": "por lote",
+      "owner": "Data Engineering/Control",
+      "coverage": "L1/L2/L5/L6 ejecutados",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F20",
+      "name": "Automatización e IA",
+      "source": "Tareas y ejecución de automatización/IA",
+      "grain": "tarea × run × workflow/modelo versión",
+      "gate": "costo/latencia, controles y revisión, input autorizado; no decisión autónoma",
+      "cadence": "por ejecución",
+      "owner": "Tecnología/Control",
+      "coverage": "diseño; OLA3 no iniciada",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    },
+    {
+      "id": "F21",
+      "name": "Evaluación IA/ML",
+      "source": "Evaluación de modelos/IA",
+      "grain": "ejemplo/campo/afirmación × criterio/versión",
+      "gate": "holdout, etiqueta, métrica por unidad, no combinar conjuntos ni usar información futura",
+      "cadence": "por evaluación",
+      "owner": "Riesgo/Control/Tecnología",
+      "coverage": "diseño; OLA3 no iniciada",
+      "status": "propuesta D4/FOI, D7 fuentes reales; no pipeline de producción"
+    }
+  ]
+}

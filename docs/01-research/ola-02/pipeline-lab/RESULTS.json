@@ -1,0 +1,904 @@
+{
+  "evidence": "D6 inputs / D5 calculations; deterministic JS isolated, no actual API/broker/orchestrator/PostgreSQL",
+  "manifest": {
+    "dataset": "PL-D6",
+    "tenant": "A",
+    "currency": "CLP",
+    "snapshot": "SRC-V2",
+    "expectedUnique": 1000,
+    "expectedNominal": 10000000000,
+    "evidence": "D6",
+    "sourceAuthority": "simulated upstream independent control totals"
+  },
+  "origin": {
+    "counts": {
+      "raw": 1008,
+      "accepted": 999,
+      "duplicate": 2,
+      "quarantine": 5,
+      "out_of_scope": 2
+    },
+    "corrected": {
+      "raw": 1000,
+      "accepted": 1000,
+      "duplicate": 0,
+      "quarantine": 0,
+      "out_of_scope": 0
+    },
+    "firstGate": {
+      "pass": false,
+      "reasons": [
+        "QUARANTINE",
+        "COUNT_MISMATCH",
+        "NOMINAL_MISMATCH"
+      ]
+    },
+    "nextGate": {
+      "pass": true,
+      "reasons": []
+    },
+    "history": {
+      "statuses": [
+        "BLOCKED",
+        "INJECTED_FAILURE",
+        "PUBLISHED",
+        "IDEMPOTENT",
+        "ID_CONFLICT",
+        "BLOCKED"
+      ],
+      "checkpoint": "SRC-V2",
+      "publicationCount": 1,
+      "blockedReasons": [
+        "QUARANTINE",
+        "COUNT_MISMATCH",
+        "NOMINAL_MISMATCH"
+      ],
+      "unchanged": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "pl": {
+      "nominal": 10000000000,
+      "disb": 9800000000,
+      "income": 200000000,
+      "funding": 78400000,
+      "el": 40000000,
+      "cv": 12000000,
+      "mc1": 69600000,
+      "active": 15600,
+      "tdabc": 3120000,
+      "n": 1000,
+      "mc2": 66480000,
+      "idle": 1680000,
+      "result": 34800000
+    },
+    "aggregateLineage": {
+      "output": "FOI-KPI-FIN-01",
+      "dataset": "CURATED-PL-D6-V1",
+      "publication": "RUN-2",
+      "formula": "SUM(nominal)",
+      "catalogVersion": "1.0",
+      "inputCount": 1000,
+      "rawSnapshot": "SRC-V2",
+      "value": 10000000000,
+      "unit": "CLP",
+      "grain": "1 operation = 1 right in fixture",
+      "rule": "FOI-ORIGIN-V1",
+      "evidence": "D5 on D6"
+    }
+  },
+  "api": {
+    "ok": {
+      "status": "COMPLETE",
+      "items": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "pageCount": 3,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 429
+        },
+        {
+          "cursor": "START",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C2",
+          "attempt": 1,
+          "code": 503
+        },
+        {
+          "cursor": "C2",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C3",
+          "attempt": 1,
+          "code": 200
+        }
+      ],
+      "waits": [
+        2,
+        4
+      ],
+      "checkpoint": "S1"
+    },
+    "loop": {
+      "status": "CURSOR_LOOP",
+      "items": [],
+      "observed": 5,
+      "pageCount": 3,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 429
+        },
+        {
+          "cursor": "START",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C2",
+          "attempt": 1,
+          "code": 503
+        },
+        {
+          "cursor": "C2",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C3",
+          "attempt": 1,
+          "code": 200
+        }
+      ],
+      "waits": [
+        2,
+        4
+      ],
+      "checkpoint": null
+    },
+    "auth": {
+      "status": "NON_RETRYABLE",
+      "items": [],
+      "observed": 0,
+      "pageCount": 0,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 401
+        }
+      ],
+      "waits": [],
+      "checkpoint": null
+    },
+    "change": {
+      "status": "SNAPSHOT_CHANGED",
+      "items": [],
+      "observed": 4,
+      "pageCount": 2,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 429
+        },
+        {
+          "cursor": "START",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C2",
+          "attempt": 1,
+          "code": 503
+        },
+        {
+          "cursor": "C2",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C3",
+          "attempt": 1,
+          "code": 200
+        }
+      ],
+      "waits": [
+        2,
+        4
+      ],
+      "checkpoint": null
+    },
+    "missing": {
+      "status": "COVERAGE_MISMATCH",
+      "items": [],
+      "observed": 4,
+      "pageCount": 3,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 429
+        },
+        {
+          "cursor": "START",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C2",
+          "attempt": 1,
+          "code": 503
+        },
+        {
+          "cursor": "C2",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C3",
+          "attempt": 1,
+          "code": 200
+        }
+      ],
+      "waits": [
+        2,
+        4
+      ],
+      "checkpoint": null
+    },
+    "exhausted": {
+      "status": "RETRY_EXHAUSTED",
+      "items": [],
+      "observed": 0,
+      "pageCount": 0,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 503
+        },
+        {
+          "cursor": "START",
+          "attempt": 2,
+          "code": 503
+        },
+        {
+          "cursor": "START",
+          "attempt": 3,
+          "code": 503
+        }
+      ],
+      "waits": [
+        4,
+        8
+      ],
+      "checkpoint": null
+    },
+    "noPage": {
+      "status": "MISSING_PAGE",
+      "items": [],
+      "observed": 1,
+      "pageCount": 1,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 200
+        }
+      ],
+      "waits": [],
+      "checkpoint": null
+    },
+    "duplicate": {
+      "status": "DUPLICATE_PAGE_ITEM",
+      "items": [],
+      "observed": 4,
+      "pageCount": 2,
+      "attempts": [
+        {
+          "cursor": "START",
+          "attempt": 1,
+          "code": 429
+        },
+        {
+          "cursor": "START",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C2",
+          "attempt": 1,
+          "code": 503
+        },
+        {
+          "cursor": "C2",
+          "attempt": 2,
+          "code": 200
+        },
+        {
+          "cursor": "C3",
+          "attempt": 1,
+          "code": 200
+        }
+      ],
+      "waits": [
+        2,
+        4
+      ],
+      "checkpoint": null
+    }
+  },
+  "events": {
+    "accepted": [
+      {
+        "source": "limit-demo",
+        "tenant": "A",
+        "currency": "CLP",
+        "object": "L1",
+        "id": "E1",
+        "version": 1,
+        "effective": "2026-11-01",
+        "known": "2026-11-01",
+        "value": 10000000,
+        "evidence": "D6"
+      },
+      {
+        "source": "limit-demo",
+        "tenant": "A",
+        "currency": "CLP",
+        "object": "L1",
+        "id": "E2",
+        "version": 2,
+        "effective": "2026-11-10",
+        "known": "2026-11-20",
+        "value": 12000000,
+        "evidence": "D6"
+      }
+    ],
+    "duplicates": [
+      "E2"
+    ],
+    "conflicts": [
+      {
+        "id": "E2",
+        "reason": "PAYLOAD_CONFLICT"
+      }
+    ],
+    "conflictSurvivors": [
+      "E1"
+    ],
+    "original": 10000000,
+    "restated": 12000000,
+    "early": 10000000,
+    "beforeCoverage": null,
+    "windows": [
+      {
+        "id": "S1",
+        "minute": 5,
+        "watermarkBefore": null,
+        "late": false,
+        "windowStart": 5
+      },
+      {
+        "id": "S2",
+        "minute": 10,
+        "watermarkBefore": 3,
+        "late": false,
+        "windowStart": 10
+      },
+      {
+        "id": "S3",
+        "minute": 7,
+        "watermarkBefore": 8,
+        "late": true,
+        "windowStart": 5
+      },
+      {
+        "id": "S4",
+        "minute": 15,
+        "watermarkBefore": 8,
+        "late": false,
+        "windowStart": 15
+      },
+      {
+        "id": "S5",
+        "minute": 14,
+        "watermarkBefore": 13,
+        "late": false,
+        "windowStart": 10
+      }
+    ],
+    "lateCount": 1
+  },
+  "pm": {
+    "raw": 1135,
+    "accepted": 1130,
+    "duplicates": 3,
+    "quarantine": 2,
+    "conflicts": 0,
+    "cases": 100,
+    "edges": 22,
+    "transitions": 1030,
+    "critical": 10,
+    "exactClean": true,
+    "oldMetrics": {
+      "raw": 1135,
+      "clean": 1130,
+      "duplicates": 3,
+      "quarantine": 2,
+      "cases": 100,
+      "activities": 16,
+      "variants": 7,
+      "dfgEdges": 22,
+      "transitions": 1030,
+      "fitting": 90,
+      "exactFit": 0.9,
+      "critical": 10,
+      "criticalFunded": 0.11764705882352941,
+      "totalMoves": 15,
+      "funded": 85,
+      "approved": 90,
+      "rejected": 10,
+      "expired": 5,
+      "rework": 15,
+      "avgFunded": 162.94117647058823,
+      "p50": 140,
+      "p90": 270,
+      "slaFunded": 0.8235294117647058,
+      "reworkElapsed": 1800,
+      "capacityMin": 90,
+      "capacityValue": 18000,
+      "nominalFlagged": 100000000,
+      "disbursementFlagged": 98000000,
+      "mc1Illustrative": 5916000
+    },
+    "quarantineRows": [
+      {
+        "rawIndex": 1131,
+        "id": "SYN-001-01",
+        "status": "DUPLICATE"
+      },
+      {
+        "rawIndex": 1132,
+        "id": "SYN-001-02",
+        "status": "DUPLICATE"
+      },
+      {
+        "rawIndex": 1133,
+        "id": "SYN-001-03",
+        "status": "DUPLICATE"
+      },
+      {
+        "rawIndex": 1134,
+        "id": "BAD-001",
+        "status": "QUARANTINE"
+      },
+      {
+        "rawIndex": 1135,
+        "id": "BAD-002",
+        "status": "QUARANTINE"
+      }
+    ]
+  },
+  "rec": {
+    "initial": {
+      "status": "BLOCKED_RECON",
+      "bankTotal": 7069600,
+      "bookTotal": 7069600,
+      "net": 0,
+      "gross": 2020000,
+      "exceptions": 4,
+      "details": [
+        {
+          "id": "B01",
+          "bank": 10000000,
+          "book": 10000000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B02",
+          "bank": 4000000,
+          "book": 4000000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B03",
+          "bank": -7840000,
+          "book": -7840000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B04",
+          "bank": -78400,
+          "book": -68400,
+          "delta": -10000,
+          "match": false
+        },
+        {
+          "id": "B05",
+          "bank": -12000,
+          "book": -22000,
+          "delta": 10000,
+          "match": false
+        },
+        {
+          "id": "B06",
+          "bank": 500000,
+          "book": 500000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B07",
+          "bank": -500000,
+          "book": -500000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B08",
+          "bank": 1000000,
+          "book": null,
+          "delta": 1000000,
+          "match": false
+        },
+        {
+          "id": "B09",
+          "bank": null,
+          "book": 1000000,
+          "delta": -1000000,
+          "match": false
+        }
+      ]
+    },
+    "resolved": {
+      "status": "PASS",
+      "bankTotal": 7069600,
+      "bookTotal": 7069600,
+      "net": 0,
+      "gross": 0,
+      "exceptions": 0,
+      "details": [
+        {
+          "id": "B01",
+          "bank": 10000000,
+          "book": 10000000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B02",
+          "bank": 4000000,
+          "book": 4000000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B03",
+          "bank": -7840000,
+          "book": -7840000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B04",
+          "bank": -78400,
+          "book": -78400,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B05",
+          "bank": -12000,
+          "book": -12000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B06",
+          "bank": 500000,
+          "book": 500000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B07",
+          "bank": -500000,
+          "book": -500000,
+          "delta": 0,
+          "match": true
+        },
+        {
+          "id": "B08",
+          "bank": 1000000,
+          "book": 1000000,
+          "delta": 0,
+          "match": true
+        }
+      ]
+    },
+    "missing": {
+      "status": "BLOCKED_INCOMPLETE",
+      "net": null,
+      "gross": null,
+      "exceptions": null
+    },
+    "dup": {
+      "status": "BLOCKED_KEY",
+      "net": null,
+      "gross": null,
+      "exceptions": null
+    }
+  },
+  "dq": [
+    {
+      "id": "FOI-KPI-TEC-14",
+      "n": 12,
+      "d": 15,
+      "value": 80,
+      "unit": "%",
+      "fixture": "four records; conditional approval; required fields valid"
+    },
+    {
+      "id": "FOI-KPI-TEC-15",
+      "n": 3,
+      "d": 1135,
+      "value": 0.2643171806167401,
+      "unit": "%",
+      "fixture": "R04-C raw event log"
+    },
+    {
+      "id": "FOI-KPI-TEC-16",
+      "n": 2,
+      "d": 1135,
+      "value": 0.1762114537444934,
+      "unit": "%",
+      "fixture": "R04-C raw event log"
+    },
+    {
+      "id": "FOI-KPI-TEC-17",
+      "n": 4,
+      "d": 5,
+      "value": 80,
+      "unit": "%",
+      "fixture": "five required relations; one invalid"
+    },
+    {
+      "id": "FOI-KPI-TEC-18",
+      "n": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "d": 0.95,
+      "value": 4.8,
+      "unit": "min",
+      "fixture": "five published observations; synthetic elapsed from availability"
+    },
+    {
+      "id": "FOI-KPI-TEC-19",
+      "n": 2,
+      "d": 4,
+      "value": 50,
+      "unit": "%",
+      "fixture": "four due logical runs including absent; retries not extra runs"
+    },
+    {
+      "id": "FOI-KPI-TEC-20",
+      "n": 7069600,
+      "d": 7069600,
+      "value": 0,
+      "unit": "CLP",
+      "fixture": "R05-C net absolute; separate gross and exceptions"
+    },
+    {
+      "id": "FOI-KPI-TEC-21",
+      "n": 2,
+      "d": 3,
+      "value": 66.66666666666667,
+      "unit": "%",
+      "fixture": "three required controls; actors synthetic valid by definition"
+    }
+  ],
+  "dqInputs": {
+    "fields": [
+      {
+        "id": "Q1",
+        "currency": "CLP",
+        "amount": 100,
+        "stage": "funded",
+        "approval": "A1"
+      },
+      {
+        "id": "Q2",
+        "currency": "CLP",
+        "amount": null,
+        "stage": "funded",
+        "approval": "A2"
+      },
+      {
+        "id": "Q3",
+        "currency": "MXN",
+        "amount": 100,
+        "stage": "offer",
+        "approval": null
+      },
+      {
+        "id": "Q4",
+        "currency": "CLP",
+        "amount": 200,
+        "stage": "funded",
+        "approval": null
+      }
+    ],
+    "checksField": [
+      {
+        "field": "id",
+        "valid": true,
+        "id": "Q1"
+      },
+      {
+        "field": "currency",
+        "valid": true,
+        "id": "Q1"
+      },
+      {
+        "field": "amount",
+        "valid": true,
+        "id": "Q1"
+      },
+      {
+        "field": "approval",
+        "valid": true,
+        "id": "Q1"
+      },
+      {
+        "field": "id",
+        "valid": true,
+        "id": "Q2"
+      },
+      {
+        "field": "currency",
+        "valid": true,
+        "id": "Q2"
+      },
+      {
+        "field": "amount",
+        "valid": false,
+        "id": "Q2"
+      },
+      {
+        "field": "approval",
+        "valid": true,
+        "id": "Q2"
+      },
+      {
+        "field": "id",
+        "valid": true,
+        "id": "Q3"
+      },
+      {
+        "field": "currency",
+        "valid": false,
+        "id": "Q3"
+      },
+      {
+        "field": "amount",
+        "valid": true,
+        "id": "Q3"
+      },
+      {
+        "field": "id",
+        "valid": true,
+        "id": "Q4"
+      },
+      {
+        "field": "currency",
+        "valid": true,
+        "id": "Q4"
+      },
+      {
+        "field": "amount",
+        "valid": true,
+        "id": "Q4"
+      },
+      {
+        "field": "approval",
+        "valid": false,
+        "id": "Q4"
+      }
+    ],
+    "refChecks": [
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "fresh": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "schedule": [
+      {
+        "id": "J1",
+        "attempts": [
+          "FAIL",
+          "PASS"
+        ],
+        "complete": true
+      },
+      {
+        "id": "J2",
+        "attempts": [
+          "PASS"
+        ],
+        "complete": true
+      },
+      {
+        "id": "J3",
+        "attempts": [
+          "FAIL"
+        ],
+        "complete": false
+      },
+      {
+        "id": "J4",
+        "attempts": [],
+        "complete": false
+      }
+    ],
+    "controls": [
+      {
+        "id": "C1",
+        "evidence": "ref1",
+        "version": "1",
+        "actor": "actor-A"
+      },
+      {
+        "id": "C2",
+        "evidence": "ref2",
+        "version": "1",
+        "actor": "actor-B"
+      },
+      {
+        "id": "C3",
+        "evidence": null,
+        "version": "1",
+        "actor": "actor-C"
+      }
+    ]
+  },
+  "bpmnCounts": {
+    "FOI-BPMN-001": 29,
+    "FOI-BPMN-002": 34,
+    "FOI-BPMN-003": 27,
+    "FOI-BPMN-004": 19
+  }
+}

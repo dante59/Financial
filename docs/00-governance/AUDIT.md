@@ -140,3 +140,19 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-097 | Roles/RLS/concurrencia | script PG no ejecutado, roles/USING/WITH CHECK y dos sesiones por verificar |
 | AUD-098 | KPI/familias | 184 IDs/21 familias, 20 ejemplos/24 componentes/140 diseños; 42 QA SQLite |
 | AUD-099 | Gate | reserva PG, no implementación, R06-C requiere autorización |
+
+## R06-C — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-100 | Capas y synthetic | raw/clean/curated, evidencia D6 transversal separada; no arquitectura física |
+| AUD-101 | Disposición de origen | 1008=999+2+5+2; conflicto ambas filas; gate bloqueado, snapshot corregido1000 |
+| AUD-102 | Publicación y retry | 1 publicación, fallo/replay no cambio de checkpoint; JS memoria no persistencia |
+| AUD-103 | API paginada | mock3 páginas/5 intentos/7 fallos; no HTTP/auth real |
+| AUD-104 | Eventos tardíos e historia | as-known10/restated12M, watermark ejemplo; no broker |
+| AUD-105 | PM audit | CSV raw/clean exacto1135/1130, 3 duplicados/2 cuarentena, 1030 transiciones, 10 precedencias; no PM4Py |
+| AUD-106 | Conciliación | movimientos netos7.069.600 + apertura20M=saldo27.069.600; bruto2,02M, 4 excepciones, N/D si cobertura ausente |
+| AUD-107 | Lineage | 1000 refs de fixture, comparación canónica no hash real de fuente; catálogo/manifest candidatos |
+| AUD-108 | Calidad | 8 TEC14–21 ejemplos independientes; 184/21 mapa, SQL cobertura previa intacta |
+| AUD-109 | QA | 96/96 JS; PG binarios ausentes, 42 SQLite históricas no reejecutadas; no CLI aparte, API/CDC/OTel/RLS pendientes |
+| AUD-110 | Cierre OLA2 | 10/10 entregadas, 0 aceptadas; OLA1, BPI, BPMN/OCEL y PG reservas explícitas |
+| AUD-111 | Gate | 018 entregado, 019 requiere autorización; sin OLA3 ni software/infra |
