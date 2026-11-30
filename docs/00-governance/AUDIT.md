@@ -32,3 +32,16 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-022 | Artículos restringidos y fuentes dinámicas | usar resúmenes/fichas y fecha de consulta, no declarar texto íntegro; revalidar referencias heredadas cuando necesarias |
 | AUD-023 | Sin microdatos, piloto ni evidencia causal propia | conservar D6 y D5; no atribuir a Xepelin ni empresa real |
 | AUD-024 | Aceptación y publicación diferenciadas | investigación documental desarrollada; verificar commit; responsable decide aceptación, R04-B no autorizado |
+
+## R04-B — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-025 | R04-B autorizada; R04-A no aceptada explícitamente | conservar ambas aceptaciones pendientes |
+| AUD-026 | AS-IS de referencia no observado | etiquetar D6, no atribuir a empresas; levantar proceso solo con autorización |
+| AUD-027 | Controles de cesión/DDC aplicables dependen de régimen | fuentes oficiales Chile consultadas; revisión jurídica R09 pendiente |
+| AUD-028 | XML BPMN no ejecutable; grafo comprobado, no XSD/visual/soundness | revisión formal e importación futura; no afirmar validación completa |
+| AUD-029 | Caja sin default y margen esperado diferentes | reconciliar UNIT-FCT-001; excedente109.600 vs MC1 69.600; brecha7.930.400 bajo estrés |
+| AUD-030 | Caso confirming nuevo con supuestos propios | no sustituir ejemplo R03-A; no asumir riesgo cero |
+| AUD-031 | Conversión y comisión hipotéticas, no datos privados | C2 independiente; no doble contar, no prometer remuneración ni crecimiento |
+| AUD-032 | Perspectiva comercial candidata | incorporar a evaluación R13 sin seleccionar MVP o nuevo módulo; no contactar empresas |
+| AUD-033 | Datos y aceptación | no microdatos, no desarrollo/infra; R04-C pendiente de autorización |
