@@ -99,3 +99,16 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-069 | Gate | 014 entregado para revisión, R05-C no autorizado; pendientes OLA1/BPI/PM4Py preservados |
 
 | AUD-070 | R05-B V1.0 inyección concentrada en complejos y descripción imprecisa sobre FP | V1.1 balancea 6/6, recalcula matrices, añade 2 pruebas, 44/44; corrige etiqueta L1; preserva commit 46b50caac958e0a37f3b9b24557f5aa3b2a974f1 |
+
+## R05-C — 2026-11-30
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-071 | Proliferación KPI | crosswalk 184 IDs completos, niveles y vistas candidatos, sin aprobación de MVP |
+| AUD-072 | SSOT no implica una fuente física | autoridad por hecho, versión/corte/evidencia, estados N/D/stale/blocked |
+| AUD-073 | P&L gerencial y comparación | puente −7,412M reconciliado; escenario/presupuesto D6, no causa ni NIIF |
+| AUD-074 | Filtros y scope | ejercicios de aislamiento y contexto; no prueba de seguridad/RLS real |
+| AUD-075 | Neto cero oculta diferencias | gross2,02M, cuatro excepciones, conflicto bloquea, movimiento único y aplicaciones |
+| AUD-076 | Fatiga de alertas | persistencia, histéresis, ACK distinto de cierre, stale/no datos no resuelve, dedup; sin notificaciones |
+| AUD-077 | Gráficos e interpretación | contexto/escala/unidad y accesibilidad propuesta; no UX ni WCAG certificada |
+| AUD-078 | QA | 94 aserciones selectivas, JS aislado; CLI no separado, datos D6, no producción |
+| AUD-079 | Gate | R05 3/3 entregadas; R06-A requiere autorización; pendientes previos preservados |

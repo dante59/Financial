@@ -1,0 +1,1094 @@
+{
+  "counts": {
+    "FIN": 20,
+    "INV": 7,
+    "COM": 22,
+    "OPS": 34,
+    "RSK": 24,
+    "TRY": 21,
+    "TEC": 23,
+    "AIM": 33
+  },
+  "tiers": {
+    "L1": 22,
+    "L2": 83,
+    "L3": 79
+  },
+  "guardrails": 50,
+  "executive": [
+    "FOI-KPI-FIN-01",
+    "FOI-KPI-FIN-07",
+    "FOI-KPI-FIN-12",
+    "FOI-KPI-FIN-22",
+    "FOI-KPI-COM-08",
+    "FOI-KPI-COM-10",
+    "FOI-KPI-COM-12",
+    "FOI-KPI-OPS-04",
+    "FOI-KPI-OPS-11",
+    "FOI-KPI-OPS-16",
+    "FOI-KPI-OPS-23",
+    "FOI-KPI-RSK-07",
+    "FOI-KPI-RSK-12",
+    "FOI-KPI-RSK-16",
+    "FOI-KPI-TRY-01",
+    "FOI-KPI-TRY-06",
+    "FOI-KPI-TRY-12",
+    "FOI-KPI-TEC-01",
+    "FOI-KPI-TEC-20",
+    "FOI-KPI-AIM-20",
+    "FOI-KPI-AIM-24",
+    "FOI-KPI-AIM-28"
+  ],
+  "pl": {
+    "period": "2026-11",
+    "scenario": "PL-MASTER-001-D6",
+    "tenant": "DEMO-A",
+    "currency": "CLP",
+    "total": {
+      "count": 1000,
+      "nominal": 10000000000,
+      "income": 200000000,
+      "disbursement": 9800000000,
+      "fundingPrincipal": 7840000000,
+      "fundingCost": 78400000,
+      "el": 40000000,
+      "variable": 12000000,
+      "activeMin": 15600,
+      "mc1": 69600000,
+      "tdabc": 3120000,
+      "mc2": 66480000,
+      "mc1Margin": 0.348,
+      "costToServe": 15120
+    },
+    "groups": [
+      {
+        "channel": "Digital",
+        "count": 700,
+        "nominal": 7000000000,
+        "income": 140000000,
+        "disbursement": 6860000000,
+        "fundingPrincipal": 5488000000,
+        "fundingCost": 54880000,
+        "el": 28000000,
+        "variable": 8400000,
+        "activeMin": 10200,
+        "mc1": 48720000,
+        "tdabc": 2040000,
+        "mc2": 46680000,
+        "mc1Margin": 0.348,
+        "costToServe": 14914.285714285714
+      },
+      {
+        "channel": "Directo",
+        "count": 300,
+        "nominal": 3000000000,
+        "income": 60000000,
+        "disbursement": 2940000000,
+        "fundingPrincipal": 2352000000,
+        "fundingCost": 23520000,
+        "el": 12000000,
+        "variable": 3600000,
+        "activeMin": 5400,
+        "mc1": 20880000,
+        "tdabc": 1080000,
+        "mc2": 19800000,
+        "mc1Margin": 0.348,
+        "costToServe": 15600
+      }
+    ],
+    "complexity": [
+      {
+        "complexity": "Estándar",
+        "count": 800,
+        "nominal": 8000000000,
+        "income": 160000000,
+        "disbursement": 7840000000,
+        "fundingPrincipal": 6272000000,
+        "fundingCost": 62720000,
+        "el": 32000000,
+        "variable": 9600000,
+        "activeMin": 9600,
+        "mc1": 55680000,
+        "tdabc": 1920000,
+        "mc2": 53760000,
+        "mc1Margin": 0.348,
+        "costToServe": 14400
+      },
+      {
+        "complexity": "Compleja",
+        "count": 200,
+        "nominal": 2000000000,
+        "income": 40000000,
+        "disbursement": 1960000000,
+        "fundingPrincipal": 1568000000,
+        "fundingCost": 15680000,
+        "el": 8000000,
+        "variable": 2400000,
+        "activeMin": 6000,
+        "mc1": 13920000,
+        "tdabc": 1200000,
+        "mc2": 12720000,
+        "mc1Margin": 0.348,
+        "costToServe": 18000
+      }
+    ],
+    "team": 4800000,
+    "other": 30000000,
+    "fixed": 34800000,
+    "unused": 1680000,
+    "expectedResult": 34800000,
+    "budget": {
+      "n": 900,
+      "nominalPer": 10000000,
+      "incomePer": 210000,
+      "disbursementPer": 9790000,
+      "debtPer": 7832000,
+      "fundingPer": 78320,
+      "elPer": 36000,
+      "variablePer": 11000,
+      "fixed": 34000000,
+      "mc1Per": 84680,
+      "result": 42212000
+    },
+    "bridge": [
+      {
+        "driver": "Volumen",
+        "delta": 8468000,
+        "from": 42212000,
+        "to": 50680000
+      },
+      {
+        "driver": "Precio contractual",
+        "delta": -10000000,
+        "from": 50680000,
+        "to": 40680000
+      },
+      {
+        "driver": "Costo fondeo",
+        "delta": -80000,
+        "from": 40680000,
+        "to": 40600000
+      },
+      {
+        "driver": "Pérdida esperada",
+        "delta": -4000000,
+        "from": 40600000,
+        "to": 36600000
+      },
+      {
+        "driver": "Costo variable",
+        "delta": -1000000,
+        "from": 36600000,
+        "to": 35600000
+      },
+      {
+        "driver": "Costos fijos",
+        "delta": -800000,
+        "from": 35600000,
+        "to": 34800000
+      }
+    ],
+    "variance": -7412000,
+    "bridgeEnd": 34800000
+  },
+  "contexts": [
+    {
+      "id": "PL",
+      "scenario": "PL-MASTER-001-D6",
+      "period": "2026-11",
+      "currency": "CLP",
+      "grain": "cohorte originación mensual",
+      "value": 34800000,
+      "kpi": "FOI-KPI-FIN-12"
+    },
+    {
+      "id": "RISK",
+      "scenario": "R02-B-PORTFOLIO-D6",
+      "period": "corte ilustrativo",
+      "currency": "CLP",
+      "grain": "snapshot cartera",
+      "value": 9512500,
+      "kpi": "FOI-KPI-RSK-06"
+    },
+    {
+      "id": "STRESS",
+      "scenario": "R02-B-STRESS-D6",
+      "period": "horizonte 3 meses",
+      "currency": "CLP",
+      "grain": "escenario/bucket",
+      "value": 63000000,
+      "kpi": "FOI-KPI-TRY-06"
+    },
+    {
+      "id": "COM",
+      "scenario": "FOI-COM-FUNNEL-001",
+      "period": "cohorte madura hipotética",
+      "currency": "%",
+      "grain": "lead/cohorte",
+      "value": 27,
+      "kpi": "FOI-KPI-COM-08"
+    },
+    {
+      "id": "PM",
+      "scenario": "FOI-PM-LAB-001",
+      "period": "ejercicio 011",
+      "currency": "%",
+      "grain": "financiadas, 180 min corridos",
+      "value": 82.35294117647058,
+      "kpi": "FOI-KPI-OPS-11"
+    },
+    {
+      "id": "QUEUE",
+      "scenario": "FOI-QUEUE-LAB-001-S1",
+      "period": "100 réplicas",
+      "currency": "%",
+      "grain": "media SLA 60 min prácticos",
+      "value": 71.69402462547757,
+      "kpi": "FOI-KPI-OPS-11"
+    },
+    {
+      "id": "FORECAST",
+      "scenario": "FOI-STAT-LAB-001-L7",
+      "period": "18 meses test",
+      "currency": "CLP M",
+      "grain": "MAE rolling one-step",
+      "value": 5.773548315896294,
+      "kpi": "FOI-KPI-AIM-14"
+    }
+  ],
+  "statusFixtures": [
+    {
+      "id": "zero_observed",
+      "value": 0,
+      "coverage": true,
+      "applicable": true,
+      "recon": "PASS",
+      "age": 5,
+      "maxAge": 60,
+      "status": "VALID_D6"
+    },
+    {
+      "id": "missing",
+      "value": null,
+      "coverage": false,
+      "applicable": true,
+      "recon": "PASS",
+      "age": 5,
+      "maxAge": 60,
+      "status": "N/D"
+    },
+    {
+      "id": "stale",
+      "value": 27,
+      "coverage": true,
+      "applicable": true,
+      "recon": "PASS",
+      "age": 80,
+      "maxAge": 60,
+      "status": "STALE"
+    },
+    {
+      "id": "difference",
+      "value": 100,
+      "coverage": true,
+      "applicable": true,
+      "recon": "FAIL",
+      "age": 5,
+      "maxAge": 60,
+      "status": "BLOCKED"
+    },
+    {
+      "id": "pending_close",
+      "value": 34,
+      "coverage": true,
+      "applicable": true,
+      "recon": "PENDING",
+      "age": 5,
+      "maxAge": 60,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "not_applicable",
+      "value": null,
+      "coverage": true,
+      "applicable": false,
+      "recon": "PASS",
+      "age": 5,
+      "maxAge": 60,
+      "status": "N/A"
+    }
+  ],
+  "reconciliation": {
+    "bank": [
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B01",
+        "amount": 10000000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B02",
+        "amount": 4000000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B03",
+        "amount": -7840000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B04",
+        "amount": -78400,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B05",
+        "amount": -12000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B06",
+        "amount": 500000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B07",
+        "amount": -500000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B08",
+        "amount": 1000000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B01",
+        "amount": 10000000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-B",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B01",
+        "amount": 900000,
+        "source": "bank"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "MXN",
+        "period": "2026-11",
+        "id": "B10",
+        "amount": 1000000,
+        "source": "bank"
+      }
+    ],
+    "book": [
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B01",
+        "amount": 10000000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B02",
+        "amount": 4000000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B03",
+        "amount": -7840000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B04",
+        "amount": -68400,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B05",
+        "amount": -22000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B06",
+        "amount": 500000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B07",
+        "amount": -500000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B09",
+        "amount": 1000000,
+        "source": "book"
+      }
+    ],
+    "corrected": [
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B01",
+        "amount": 10000000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B02",
+        "amount": 4000000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B03",
+        "amount": -7840000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B04",
+        "amount": -78400,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B05",
+        "amount": -12000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B06",
+        "amount": 500000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B07",
+        "amount": -500000,
+        "source": "book"
+      },
+      {
+        "tenant": "DEMO-A",
+        "currency": "CLP",
+        "period": "2026-11",
+        "id": "B08",
+        "amount": 1000000,
+        "source": "book"
+      }
+    ],
+    "initial": {
+      "bankTotal": 7069600,
+      "bookTotal": 7069600,
+      "netDifference": 0,
+      "grossDifference": 2020000,
+      "matched": 5,
+      "exceptions": 4,
+      "coverage": true,
+      "bankDuplicates": 1,
+      "bankOutOfScope": 2,
+      "bookDuplicates": 0,
+      "conflicts": [],
+      "gate": "FAIL",
+      "detail": [
+        {
+          "id": "B01",
+          "bank": 10000000,
+          "book": 10000000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B02",
+          "bank": 4000000,
+          "book": 4000000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B03",
+          "bank": -7840000,
+          "book": -7840000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B04",
+          "bank": -78400,
+          "book": -68400,
+          "delta": -10000,
+          "status": "AMOUNT_MISMATCH"
+        },
+        {
+          "id": "B05",
+          "bank": -12000,
+          "book": -22000,
+          "delta": 10000,
+          "status": "AMOUNT_MISMATCH"
+        },
+        {
+          "id": "B06",
+          "bank": 500000,
+          "book": 500000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B07",
+          "bank": -500000,
+          "book": -500000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B08",
+          "bank": 1000000,
+          "book": null,
+          "delta": 1000000,
+          "status": "BANK_ONLY"
+        },
+        {
+          "id": "B09",
+          "bank": null,
+          "book": 1000000,
+          "delta": -1000000,
+          "status": "BOOK_ONLY"
+        }
+      ]
+    },
+    "resolved": {
+      "bankTotal": 7069600,
+      "bookTotal": 7069600,
+      "netDifference": 0,
+      "grossDifference": 0,
+      "matched": 8,
+      "exceptions": 0,
+      "coverage": true,
+      "bankDuplicates": 1,
+      "bankOutOfScope": 2,
+      "bookDuplicates": 0,
+      "conflicts": [],
+      "gate": "PASS",
+      "detail": [
+        {
+          "id": "B01",
+          "bank": 10000000,
+          "book": 10000000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B02",
+          "bank": 4000000,
+          "book": 4000000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B03",
+          "bank": -7840000,
+          "book": -7840000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B04",
+          "bank": -78400,
+          "book": -78400,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B05",
+          "bank": -12000,
+          "book": -12000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B06",
+          "bank": 500000,
+          "book": 500000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B07",
+          "bank": -500000,
+          "book": -500000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B08",
+          "bank": 1000000,
+          "book": 1000000,
+          "delta": 0,
+          "status": "MATCH"
+        }
+      ]
+    },
+    "conflict": {
+      "bankTotal": -2930400,
+      "bookTotal": 7069600,
+      "netDifference": null,
+      "grossDifference": null,
+      "matched": 4,
+      "exceptions": 5,
+      "coverage": false,
+      "bankDuplicates": 1,
+      "bankOutOfScope": 2,
+      "bookDuplicates": 0,
+      "conflicts": [
+        "B01"
+      ],
+      "gate": "FAIL",
+      "detail": [
+        {
+          "id": "B01",
+          "bank": null,
+          "book": 10000000,
+          "delta": null,
+          "status": "CONFLICT"
+        },
+        {
+          "id": "B02",
+          "bank": 4000000,
+          "book": 4000000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B03",
+          "bank": -7840000,
+          "book": -7840000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B04",
+          "bank": -78400,
+          "book": -68400,
+          "delta": -10000,
+          "status": "AMOUNT_MISMATCH"
+        },
+        {
+          "id": "B05",
+          "bank": -12000,
+          "book": -22000,
+          "delta": 10000,
+          "status": "AMOUNT_MISMATCH"
+        },
+        {
+          "id": "B06",
+          "bank": 500000,
+          "book": 500000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B07",
+          "bank": -500000,
+          "book": -500000,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "id": "B08",
+          "bank": 1000000,
+          "book": null,
+          "delta": 1000000,
+          "status": "BANK_ONLY"
+        },
+        {
+          "id": "B09",
+          "bank": null,
+          "book": 1000000,
+          "delta": -1000000,
+          "status": "BOOK_ONLY"
+        }
+      ]
+    },
+    "applications": [
+      {
+        "movement": "B01",
+        "right": "R01",
+        "amount": 6000000
+      },
+      {
+        "movement": "B01",
+        "right": "R02",
+        "amount": 4000000
+      },
+      {
+        "movement": "B02",
+        "right": "R03",
+        "amount": 3500000
+      }
+    ],
+    "receipts": [
+      {
+        "id": "B01",
+        "amount": 10000000,
+        "applied": 10000000,
+        "unapplied": 0
+      },
+      {
+        "id": "B02",
+        "amount": 4000000,
+        "applied": 3500000,
+        "unapplied": 500000
+      }
+    ],
+    "wrongJoinedCash": 24000000,
+    "uniqueReceiptCash": 14000000,
+    "unapplied": 500000,
+    "openingCash": 20000000,
+    "closingBank": 27069600,
+    "closingBook": 27069600
+  },
+  "alerts": {
+    "trace": [
+      {
+        "id": "T1",
+        "at": 1,
+        "sla": 98,
+        "fresh": true,
+        "state": "NORMAL",
+        "action": "none",
+        "episodes": 0,
+        "notices": 0
+      },
+      {
+        "id": "T2",
+        "at": 2,
+        "sla": 90,
+        "fresh": true,
+        "state": "NORMAL",
+        "action": "none",
+        "episodes": 0,
+        "notices": 0
+      },
+      {
+        "id": "T3",
+        "at": 3,
+        "sla": 93,
+        "fresh": true,
+        "state": "OPEN",
+        "action": "opened",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T3",
+        "at": 3,
+        "sla": 93,
+        "fresh": true,
+        "state": "OPEN",
+        "action": "ignored_duplicate_or_old",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T4",
+        "at": 4,
+        "ack": true,
+        "sla": 92,
+        "fresh": true,
+        "state": "ACKNOWLEDGED",
+        "action": "ack",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T5",
+        "at": 5,
+        "sla": 99,
+        "fresh": false,
+        "state": "ACKNOWLEDGED",
+        "action": "unknown_no_clear",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T6",
+        "at": 6,
+        "sla": 96,
+        "fresh": true,
+        "state": "ACKNOWLEDGED",
+        "action": "none",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T7",
+        "at": 7,
+        "sla": 98,
+        "fresh": true,
+        "state": "ACKNOWLEDGED",
+        "action": "none",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T8",
+        "at": 8,
+        "sla": 99,
+        "fresh": true,
+        "state": "NORMAL",
+        "action": "resolved_after_recovery",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T9",
+        "at": 9,
+        "sla": 94,
+        "fresh": true,
+        "state": "NORMAL",
+        "action": "none",
+        "episodes": 1,
+        "notices": 1
+      },
+      {
+        "id": "T10",
+        "at": 10,
+        "sla": 94,
+        "fresh": true,
+        "state": "OPEN",
+        "action": "opened",
+        "episodes": 2,
+        "notices": 2
+      },
+      {
+        "id": "T11",
+        "at": 11,
+        "sla": null,
+        "fresh": true,
+        "state": "OPEN",
+        "action": "unknown_no_clear",
+        "episodes": 2,
+        "notices": 2
+      },
+      {
+        "id": "T12",
+        "at": 12,
+        "sla": 99,
+        "fresh": true,
+        "state": "OPEN",
+        "action": "none",
+        "episodes": 2,
+        "notices": 2
+      },
+      {
+        "id": "T13",
+        "at": 13,
+        "sla": 99,
+        "fresh": true,
+        "state": "NORMAL",
+        "action": "resolved_after_recovery",
+        "episodes": 2,
+        "notices": 2
+      }
+    ],
+    "episodes": 2,
+    "notices": 2,
+    "final": "NORMAL"
+  },
+  "critical": [
+    {
+      "rule": "REC-GATE",
+      "value": 4,
+      "trigger": true,
+      "owner": "Finanzas/Control",
+      "action": "Bloquear publicación del indicador afectado; investigar diferencias por movimiento"
+    },
+    {
+      "rule": "LIQ-RESERVE",
+      "value": 125,
+      "trigger": true,
+      "owner": "Tesorería",
+      "action": "Escalar escenario y revisar fondeo disponible; no ejecutar giro"
+    },
+    {
+      "rule": "AUTH-EVIDENCE",
+      "value": 10,
+      "trigger": true,
+      "owner": "Control independiente",
+      "action": "Revisar evidencia de precedencia; no afirmar fraude"
+    }
+  ],
+  "liquidity": {
+    "baseCash": [
+      50,
+      -43,
+      97.8,
+      271.1
+    ],
+    "adverseCash": [
+      50,
+      -105,
+      94.75,
+      232.625
+    ],
+    "reserve": 20,
+    "baseNeed": 63,
+    "adverseNeed": 125
+  },
+  "burn": {
+    "slo": 0.999,
+    "error1h": 0.02,
+    "error5m": 0.017,
+    "rate1h": 19.999999999999982,
+    "rate5m": 16.999999999999986,
+    "page": true
+  },
+  "analysis": {
+    "commercial": {
+      "base": 0.27,
+      "candidate": 0.35,
+      "delta": 0.07999999999999996,
+      "pvalue": 0.08367398030053463,
+      "ci": [
+        -0.010633432586865582,
+        0.1688602508948664
+      ],
+      "benefit": {
+        "point": 852239.9999999995,
+        "low": -283215.643448252,
+        "high": 1965481.2232108861,
+        "breakEvenDelta": 0.011973180076628353
+      },
+      "trial": {
+        "a": 160,
+        "n": 600,
+        "b": 202,
+        "m": 600,
+        "p": 0.26666666666666666,
+        "r": 0.33666666666666667,
+        "delta": 0.07,
+        "relative": 0.2625,
+        "z": 2.641579094021189,
+        "pvalue": 0.008252135095243807,
+        "ci": [
+          0.01805977315081394,
+          0.12142854916772346
+        ],
+        "wilsonA": [
+          0.23284852244066429,
+          0.30345360469906274
+        ],
+        "wilsonB": [
+          0.2999991284980691,
+          0.3754123604997399
+        ]
+      }
+    },
+    "pm": {
+      "funded": 85,
+      "critical": 10,
+      "sla": 0.8235294117647058,
+      "p90": 270
+    },
+    "queue": {
+      "s1": 0.7169402462547757,
+      "s2": 0.9225733311600334,
+      "pair": {
+        "mean": 0.20563308490525783,
+        "sd": 0.10832275857722477,
+        "half95": 0.021491235301721395
+      }
+    },
+    "statistics": {
+      "forecast": {
+        "n": 18,
+        "bias": 1.0049242918782997,
+        "mae": 5.773548315896294,
+        "rmse": 9.143212616057765,
+        "wape": 0.02230673881487691,
+        "mase": 0.2890150813558431
+      },
+      "anomaly": {
+        "tp": 12,
+        "fp": 0,
+        "tn": 108,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1,
+        "fpr": 0
+      },
+      "spcWeeks": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    }
+  }
+}

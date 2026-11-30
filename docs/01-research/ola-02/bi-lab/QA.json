@@ -1,0 +1,958 @@
+{
+  "total": 94,
+  "passed": 94,
+  "tests": [
+    {
+      "name": "catalog count",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "crosswalk count",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "unique IDs",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "exact ID sequence",
+      "actual": [
+        "FOI-KPI-FIN-01",
+        "FOI-KPI-FIN-02",
+        "FOI-KPI-FIN-03",
+        "FOI-KPI-FIN-04",
+        "FOI-KPI-FIN-05",
+        "FOI-KPI-FIN-06",
+        "FOI-KPI-FIN-07",
+        "FOI-KPI-FIN-08",
+        "FOI-KPI-FIN-09",
+        "FOI-KPI-FIN-10",
+        "FOI-KPI-FIN-11",
+        "FOI-KPI-FIN-12",
+        "FOI-KPI-FIN-13",
+        "FOI-KPI-FIN-14",
+        "FOI-KPI-FIN-15",
+        "FOI-KPI-FIN-16",
+        "FOI-KPI-FIN-17",
+        "FOI-KPI-FIN-18",
+        "FOI-KPI-FIN-19",
+        "FOI-KPI-FIN-20",
+        "FOI-KPI-FIN-21",
+        "FOI-KPI-FIN-22",
+        "FOI-KPI-FIN-23",
+        "FOI-KPI-FIN-24",
+        "FOI-KPI-FIN-25",
+        "FOI-KPI-FIN-26",
+        "FOI-KPI-FIN-27",
+        "FOI-KPI-COM-01",
+        "FOI-KPI-COM-02",
+        "FOI-KPI-COM-03",
+        "FOI-KPI-COM-04",
+        "FOI-KPI-COM-05",
+        "FOI-KPI-COM-06",
+        "FOI-KPI-COM-07",
+        "FOI-KPI-COM-08",
+        "FOI-KPI-COM-09",
+        "FOI-KPI-COM-10",
+        "FOI-KPI-COM-11",
+        "FOI-KPI-COM-12",
+        "FOI-KPI-COM-13",
+        "FOI-KPI-COM-14",
+        "FOI-KPI-COM-15",
+        "FOI-KPI-COM-16",
+        "FOI-KPI-COM-17",
+        "FOI-KPI-COM-18",
+        "FOI-KPI-COM-19",
+        "FOI-KPI-COM-20",
+        "FOI-KPI-COM-21",
+        "FOI-KPI-COM-22",
+        "FOI-KPI-OPS-01",
+        "FOI-KPI-OPS-02",
+        "FOI-KPI-OPS-03",
+        "FOI-KPI-OPS-04",
+        "FOI-KPI-OPS-05",
+        "FOI-KPI-OPS-06",
+        "FOI-KPI-OPS-07",
+        "FOI-KPI-OPS-08",
+        "FOI-KPI-OPS-09",
+        "FOI-KPI-OPS-10",
+        "FOI-KPI-OPS-11",
+        "FOI-KPI-OPS-12",
+        "FOI-KPI-OPS-13",
+        "FOI-KPI-OPS-14",
+        "FOI-KPI-OPS-15",
+        "FOI-KPI-OPS-16",
+        "FOI-KPI-OPS-17",
+        "FOI-KPI-OPS-18",
+        "FOI-KPI-OPS-19",
+        "FOI-KPI-OPS-20",
+        "FOI-KPI-OPS-21",
+        "FOI-KPI-OPS-22",
+        "FOI-KPI-OPS-23",
+        "FOI-KPI-OPS-24",
+        "FOI-KPI-OPS-25",
+        "FOI-KPI-OPS-26",
+        "FOI-KPI-OPS-27",
+        "FOI-KPI-OPS-28",
+        "FOI-KPI-OPS-29",
+        "FOI-KPI-OPS-30",
+        "FOI-KPI-OPS-31",
+        "FOI-KPI-OPS-32",
+        "FOI-KPI-OPS-33",
+        "FOI-KPI-OPS-34",
+        "FOI-KPI-RSK-01",
+        "FOI-KPI-RSK-02",
+        "FOI-KPI-RSK-03",
+        "FOI-KPI-RSK-04",
+        "FOI-KPI-RSK-05",
+        "FOI-KPI-RSK-06",
+        "FOI-KPI-RSK-07",
+        "FOI-KPI-RSK-08",
+        "FOI-KPI-RSK-09",
+        "FOI-KPI-RSK-10",
+        "FOI-KPI-RSK-11",
+        "FOI-KPI-RSK-12",
+        "FOI-KPI-RSK-13",
+        "FOI-KPI-RSK-14",
+        "FOI-KPI-RSK-15",
+        "FOI-KPI-RSK-16",
+        "FOI-KPI-RSK-17",
+        "FOI-KPI-RSK-18",
+        "FOI-KPI-RSK-19",
+        "FOI-KPI-RSK-20",
+        "FOI-KPI-RSK-21",
+        "FOI-KPI-RSK-22",
+        "FOI-KPI-RSK-23",
+        "FOI-KPI-RSK-24",
+        "FOI-KPI-TRY-01",
+        "FOI-KPI-TRY-02",
+        "FOI-KPI-TRY-03",
+        "FOI-KPI-TRY-04",
+        "FOI-KPI-TRY-05",
+        "FOI-KPI-TRY-06",
+        "FOI-KPI-TRY-07",
+        "FOI-KPI-TRY-08",
+        "FOI-KPI-TRY-09",
+        "FOI-KPI-TRY-10",
+        "FOI-KPI-TRY-11",
+        "FOI-KPI-TRY-12",
+        "FOI-KPI-TRY-13",
+        "FOI-KPI-TRY-14",
+        "FOI-KPI-TRY-15",
+        "FOI-KPI-TRY-16",
+        "FOI-KPI-TRY-17",
+        "FOI-KPI-TRY-18",
+        "FOI-KPI-TRY-19",
+        "FOI-KPI-TRY-20",
+        "FOI-KPI-TRY-21",
+        "FOI-KPI-TEC-01",
+        "FOI-KPI-TEC-02",
+        "FOI-KPI-TEC-03",
+        "FOI-KPI-TEC-04",
+        "FOI-KPI-TEC-05",
+        "FOI-KPI-TEC-06",
+        "FOI-KPI-TEC-07",
+        "FOI-KPI-TEC-08",
+        "FOI-KPI-TEC-09",
+        "FOI-KPI-TEC-10",
+        "FOI-KPI-TEC-11",
+        "FOI-KPI-TEC-12",
+        "FOI-KPI-TEC-13",
+        "FOI-KPI-TEC-14",
+        "FOI-KPI-TEC-15",
+        "FOI-KPI-TEC-16",
+        "FOI-KPI-TEC-17",
+        "FOI-KPI-TEC-18",
+        "FOI-KPI-TEC-19",
+        "FOI-KPI-TEC-20",
+        "FOI-KPI-TEC-21",
+        "FOI-KPI-TEC-22",
+        "FOI-KPI-TEC-23",
+        "FOI-KPI-AIM-01",
+        "FOI-KPI-AIM-02",
+        "FOI-KPI-AIM-03",
+        "FOI-KPI-AIM-04",
+        "FOI-KPI-AIM-05",
+        "FOI-KPI-AIM-06",
+        "FOI-KPI-AIM-07",
+        "FOI-KPI-AIM-08",
+        "FOI-KPI-AIM-09",
+        "FOI-KPI-AIM-10",
+        "FOI-KPI-AIM-11",
+        "FOI-KPI-AIM-12",
+        "FOI-KPI-AIM-13",
+        "FOI-KPI-AIM-14",
+        "FOI-KPI-AIM-15",
+        "FOI-KPI-AIM-16",
+        "FOI-KPI-AIM-17",
+        "FOI-KPI-AIM-18",
+        "FOI-KPI-AIM-19",
+        "FOI-KPI-AIM-20",
+        "FOI-KPI-AIM-21",
+        "FOI-KPI-AIM-22",
+        "FOI-KPI-AIM-23",
+        "FOI-KPI-AIM-24",
+        "FOI-KPI-AIM-25",
+        "FOI-KPI-AIM-26",
+        "FOI-KPI-AIM-27",
+        "FOI-KPI-AIM-28",
+        "FOI-KPI-AIM-29",
+        "FOI-KPI-AIM-30",
+        "FOI-KPI-AIM-31",
+        "FOI-KPI-AIM-32",
+        "FOI-KPI-AIM-33"
+      ],
+      "expected": [
+        "FOI-KPI-FIN-01",
+        "FOI-KPI-FIN-02",
+        "FOI-KPI-FIN-03",
+        "FOI-KPI-FIN-04",
+        "FOI-KPI-FIN-05",
+        "FOI-KPI-FIN-06",
+        "FOI-KPI-FIN-07",
+        "FOI-KPI-FIN-08",
+        "FOI-KPI-FIN-09",
+        "FOI-KPI-FIN-10",
+        "FOI-KPI-FIN-11",
+        "FOI-KPI-FIN-12",
+        "FOI-KPI-FIN-13",
+        "FOI-KPI-FIN-14",
+        "FOI-KPI-FIN-15",
+        "FOI-KPI-FIN-16",
+        "FOI-KPI-FIN-17",
+        "FOI-KPI-FIN-18",
+        "FOI-KPI-FIN-19",
+        "FOI-KPI-FIN-20",
+        "FOI-KPI-FIN-21",
+        "FOI-KPI-FIN-22",
+        "FOI-KPI-FIN-23",
+        "FOI-KPI-FIN-24",
+        "FOI-KPI-FIN-25",
+        "FOI-KPI-FIN-26",
+        "FOI-KPI-FIN-27",
+        "FOI-KPI-COM-01",
+        "FOI-KPI-COM-02",
+        "FOI-KPI-COM-03",
+        "FOI-KPI-COM-04",
+        "FOI-KPI-COM-05",
+        "FOI-KPI-COM-06",
+        "FOI-KPI-COM-07",
+        "FOI-KPI-COM-08",
+        "FOI-KPI-COM-09",
+        "FOI-KPI-COM-10",
+        "FOI-KPI-COM-11",
+        "FOI-KPI-COM-12",
+        "FOI-KPI-COM-13",
+        "FOI-KPI-COM-14",
+        "FOI-KPI-COM-15",
+        "FOI-KPI-COM-16",
+        "FOI-KPI-COM-17",
+        "FOI-KPI-COM-18",
+        "FOI-KPI-COM-19",
+        "FOI-KPI-COM-20",
+        "FOI-KPI-COM-21",
+        "FOI-KPI-COM-22",
+        "FOI-KPI-OPS-01",
+        "FOI-KPI-OPS-02",
+        "FOI-KPI-OPS-03",
+        "FOI-KPI-OPS-04",
+        "FOI-KPI-OPS-05",
+        "FOI-KPI-OPS-06",
+        "FOI-KPI-OPS-07",
+        "FOI-KPI-OPS-08",
+        "FOI-KPI-OPS-09",
+        "FOI-KPI-OPS-10",
+        "FOI-KPI-OPS-11",
+        "FOI-KPI-OPS-12",
+        "FOI-KPI-OPS-13",
+        "FOI-KPI-OPS-14",
+        "FOI-KPI-OPS-15",
+        "FOI-KPI-OPS-16",
+        "FOI-KPI-OPS-17",
+        "FOI-KPI-OPS-18",
+        "FOI-KPI-OPS-19",
+        "FOI-KPI-OPS-20",
+        "FOI-KPI-OPS-21",
+        "FOI-KPI-OPS-22",
+        "FOI-KPI-OPS-23",
+        "FOI-KPI-OPS-24",
+        "FOI-KPI-OPS-25",
+        "FOI-KPI-OPS-26",
+        "FOI-KPI-OPS-27",
+        "FOI-KPI-OPS-28",
+        "FOI-KPI-OPS-29",
+        "FOI-KPI-OPS-30",
+        "FOI-KPI-OPS-31",
+        "FOI-KPI-OPS-32",
+        "FOI-KPI-OPS-33",
+        "FOI-KPI-OPS-34",
+        "FOI-KPI-RSK-01",
+        "FOI-KPI-RSK-02",
+        "FOI-KPI-RSK-03",
+        "FOI-KPI-RSK-04",
+        "FOI-KPI-RSK-05",
+        "FOI-KPI-RSK-06",
+        "FOI-KPI-RSK-07",
+        "FOI-KPI-RSK-08",
+        "FOI-KPI-RSK-09",
+        "FOI-KPI-RSK-10",
+        "FOI-KPI-RSK-11",
+        "FOI-KPI-RSK-12",
+        "FOI-KPI-RSK-13",
+        "FOI-KPI-RSK-14",
+        "FOI-KPI-RSK-15",
+        "FOI-KPI-RSK-16",
+        "FOI-KPI-RSK-17",
+        "FOI-KPI-RSK-18",
+        "FOI-KPI-RSK-19",
+        "FOI-KPI-RSK-20",
+        "FOI-KPI-RSK-21",
+        "FOI-KPI-RSK-22",
+        "FOI-KPI-RSK-23",
+        "FOI-KPI-RSK-24",
+        "FOI-KPI-TRY-01",
+        "FOI-KPI-TRY-02",
+        "FOI-KPI-TRY-03",
+        "FOI-KPI-TRY-04",
+        "FOI-KPI-TRY-05",
+        "FOI-KPI-TRY-06",
+        "FOI-KPI-TRY-07",
+        "FOI-KPI-TRY-08",
+        "FOI-KPI-TRY-09",
+        "FOI-KPI-TRY-10",
+        "FOI-KPI-TRY-11",
+        "FOI-KPI-TRY-12",
+        "FOI-KPI-TRY-13",
+        "FOI-KPI-TRY-14",
+        "FOI-KPI-TRY-15",
+        "FOI-KPI-TRY-16",
+        "FOI-KPI-TRY-17",
+        "FOI-KPI-TRY-18",
+        "FOI-KPI-TRY-19",
+        "FOI-KPI-TRY-20",
+        "FOI-KPI-TRY-21",
+        "FOI-KPI-TEC-01",
+        "FOI-KPI-TEC-02",
+        "FOI-KPI-TEC-03",
+        "FOI-KPI-TEC-04",
+        "FOI-KPI-TEC-05",
+        "FOI-KPI-TEC-06",
+        "FOI-KPI-TEC-07",
+        "FOI-KPI-TEC-08",
+        "FOI-KPI-TEC-09",
+        "FOI-KPI-TEC-10",
+        "FOI-KPI-TEC-11",
+        "FOI-KPI-TEC-12",
+        "FOI-KPI-TEC-13",
+        "FOI-KPI-TEC-14",
+        "FOI-KPI-TEC-15",
+        "FOI-KPI-TEC-16",
+        "FOI-KPI-TEC-17",
+        "FOI-KPI-TEC-18",
+        "FOI-KPI-TEC-19",
+        "FOI-KPI-TEC-20",
+        "FOI-KPI-TEC-21",
+        "FOI-KPI-TEC-22",
+        "FOI-KPI-TEC-23",
+        "FOI-KPI-AIM-01",
+        "FOI-KPI-AIM-02",
+        "FOI-KPI-AIM-03",
+        "FOI-KPI-AIM-04",
+        "FOI-KPI-AIM-05",
+        "FOI-KPI-AIM-06",
+        "FOI-KPI-AIM-07",
+        "FOI-KPI-AIM-08",
+        "FOI-KPI-AIM-09",
+        "FOI-KPI-AIM-10",
+        "FOI-KPI-AIM-11",
+        "FOI-KPI-AIM-12",
+        "FOI-KPI-AIM-13",
+        "FOI-KPI-AIM-14",
+        "FOI-KPI-AIM-15",
+        "FOI-KPI-AIM-16",
+        "FOI-KPI-AIM-17",
+        "FOI-KPI-AIM-18",
+        "FOI-KPI-AIM-19",
+        "FOI-KPI-AIM-20",
+        "FOI-KPI-AIM-21",
+        "FOI-KPI-AIM-22",
+        "FOI-KPI-AIM-23",
+        "FOI-KPI-AIM-24",
+        "FOI-KPI-AIM-25",
+        "FOI-KPI-AIM-26",
+        "FOI-KPI-AIM-27",
+        "FOI-KPI-AIM-28",
+        "FOI-KPI-AIM-29",
+        "FOI-KPI-AIM-30",
+        "FOI-KPI-AIM-31",
+        "FOI-KPI-AIM-32",
+        "FOI-KPI-AIM-33"
+      ],
+      "pass": true
+    },
+    {
+      "name": "all eight primary pages",
+      "actual": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "name": "primary count",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "tier count",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "all owners and definitions",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "exec candidates",
+      "actual": 22,
+      "expected": 22,
+      "pass": true
+    },
+    {
+      "name": "no approved targets",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "1000 operations",
+      "actual": 1000,
+      "expected": 1000,
+      "pass": true
+    },
+    {
+      "name": "nominal",
+      "actual": 10000000000,
+      "expected": 10000000000,
+      "pass": true
+    },
+    {
+      "name": "income",
+      "actual": 200000000,
+      "expected": 200000000,
+      "pass": true
+    },
+    {
+      "name": "funding cost",
+      "actual": 78400000,
+      "expected": 78400000,
+      "pass": true
+    },
+    {
+      "name": "EL",
+      "actual": 40000000,
+      "expected": 40000000,
+      "pass": true
+    },
+    {
+      "name": "MC1",
+      "actual": 69600000,
+      "expected": 69600000,
+      "pass": true
+    },
+    {
+      "name": "MC1 unit",
+      "actual": 69600,
+      "expected": 69600,
+      "pass": true
+    },
+    {
+      "name": "active min",
+      "actual": 15600,
+      "expected": 15600,
+      "pass": true
+    },
+    {
+      "name": "TDABC used",
+      "actual": 3120000,
+      "expected": 3120000,
+      "pass": true
+    },
+    {
+      "name": "TDABC idle",
+      "actual": 1680000,
+      "expected": 1680000,
+      "pass": true
+    },
+    {
+      "name": "TDABC fixed reconciliation",
+      "actual": 4800000,
+      "expected": 4800000,
+      "pass": true
+    },
+    {
+      "name": "MC2",
+      "actual": 66480000,
+      "expected": 66480000,
+      "pass": true
+    },
+    {
+      "name": "result",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "MC2 reconciled",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "channel count",
+      "actual": 1000,
+      "expected": 1000,
+      "pass": true
+    },
+    {
+      "name": "channel MC1 sum",
+      "actual": 69600000,
+      "expected": 69600000,
+      "pass": true
+    },
+    {
+      "name": "channel MC2 sum",
+      "actual": 66480000,
+      "expected": 66480000,
+      "pass": true
+    },
+    {
+      "name": "standard count",
+      "actual": 800,
+      "expected": 800,
+      "pass": true
+    },
+    {
+      "name": "complex count",
+      "actual": 200,
+      "expected": 200,
+      "pass": true
+    },
+    {
+      "name": "budget debt",
+      "actual": 7832000,
+      "expected": 7832000,
+      "pass": true
+    },
+    {
+      "name": "budget interest",
+      "actual": 78320,
+      "expected": 78320,
+      "pass": true
+    },
+    {
+      "name": "budget MC1",
+      "actual": 84680,
+      "expected": 84680,
+      "pass": true
+    },
+    {
+      "name": "budget result",
+      "actual": 42212000,
+      "expected": 42212000,
+      "pass": true
+    },
+    {
+      "name": "bridge variance",
+      "actual": -7412000,
+      "expected": -7412000,
+      "pass": true
+    },
+    {
+      "name": "bridge end",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "variance",
+      "actual": -7412000,
+      "expected": -7412000,
+      "pass": true
+    },
+    {
+      "name": "drill all",
+      "actual": 1000,
+      "expected": 1000,
+      "pass": true
+    },
+    {
+      "name": "drill Digital",
+      "actual": 700,
+      "expected": 700,
+      "pass": true
+    },
+    {
+      "name": "drill Directo",
+      "actual": 300,
+      "expected": 300,
+      "pass": true
+    },
+    {
+      "name": "restrict Digital",
+      "actual": 700,
+      "expected": 700,
+      "pass": true
+    },
+    {
+      "name": "forbidden channel",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "tenant isolation fixture",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "wrong scenario",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "wrong currency",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "wrong period",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "distinct SLA not compatible",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "same context compatible",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "different scenario not compatible",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "name": "weighted ratio",
+      "actual": 0.8921568627450981,
+      "expected": 0.8921568627450981,
+      "pass": true
+    },
+    {
+      "name": "zero denominator",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "no unweighted mean",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "display states",
+      "actual": [
+        "VALID_D6",
+        "N/D",
+        "STALE",
+        "BLOCKED",
+        "PROVISIONAL",
+        "N/A"
+      ],
+      "expected": [
+        "VALID_D6",
+        "N/D",
+        "STALE",
+        "BLOCKED",
+        "PROVISIONAL",
+        "N/A"
+      ],
+      "pass": true
+    },
+    {
+      "name": "bank duplicate",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "bank scope exclusions",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "net zero",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "gross mismatch",
+      "actual": 2020000,
+      "expected": 2020000,
+      "pass": true
+    },
+    {
+      "name": "matched",
+      "actual": 5,
+      "expected": 5,
+      "pass": true
+    },
+    {
+      "name": "exceptions",
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "name": "failed close",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "pass": true
+    },
+    {
+      "name": "same closing aggregate",
+      "actual": 27069600,
+      "expected": 27069600,
+      "pass": true
+    },
+    {
+      "name": "bank closing cash",
+      "actual": 27069600,
+      "expected": 27069600,
+      "pass": true
+    },
+    {
+      "name": "corrected gate",
+      "actual": "PASS",
+      "expected": "PASS",
+      "pass": true
+    },
+    {
+      "name": "corrected matched",
+      "actual": 8,
+      "expected": 8,
+      "pass": true
+    },
+    {
+      "name": "corrected gross",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "conflicting id quarantine",
+      "actual": [
+        "B01"
+      ],
+      "expected": [
+        "B01"
+      ],
+      "pass": true
+    },
+    {
+      "name": "conflict total unknown",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "name": "conflict blocks",
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "pass": true
+    },
+    {
+      "name": "unique receipts",
+      "actual": 14000000,
+      "expected": 14000000,
+      "pass": true
+    },
+    {
+      "name": "wrong join",
+      "actual": 24000000,
+      "expected": 24000000,
+      "pass": true
+    },
+    {
+      "name": "unapplied",
+      "actual": 500000,
+      "expected": 500000,
+      "pass": true
+    },
+    {
+      "name": "applied plus unapplied",
+      "actual": 14000000,
+      "expected": 14000000,
+      "pass": true
+    },
+    {
+      "name": "two alert episodes",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "two notices",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "first trigger T3",
+      "actual": "T3",
+      "expected": "T3",
+      "pass": true
+    },
+    {
+      "name": "duplicate ignored",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "ack still active",
+      "actual": "ACKNOWLEDGED",
+      "expected": "ACKNOWLEDGED",
+      "pass": true
+    },
+    {
+      "name": "stale not resolve",
+      "actual": "ACKNOWLEDGED",
+      "expected": "ACKNOWLEDGED",
+      "pass": true
+    },
+    {
+      "name": "hysteresis",
+      "actual": "ACKNOWLEDGED",
+      "expected": "ACKNOWLEDGED",
+      "pass": true
+    },
+    {
+      "name": "first recovery",
+      "actual": "T8",
+      "expected": "T8",
+      "pass": true
+    },
+    {
+      "name": "missing not resolve",
+      "actual": "OPEN",
+      "expected": "OPEN",
+      "pass": true
+    },
+    {
+      "name": "last state",
+      "actual": "NORMAL",
+      "expected": "NORMAL",
+      "pass": true
+    },
+    {
+      "name": "base liquidity need",
+      "actual": 63,
+      "expected": 63,
+      "pass": true
+    },
+    {
+      "name": "adverse liquidity need",
+      "actual": 125,
+      "expected": 125,
+      "pass": true
+    },
+    {
+      "name": "critical candidates",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "name": "burn 1h",
+      "actual": 19.999999999999982,
+      "expected": 20,
+      "pass": true
+    },
+    {
+      "name": "burn short",
+      "actual": 16.999999999999986,
+      "expected": 17,
+      "pass": true
+    },
+    {
+      "name": "burn page",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "PM numerator",
+      "actual": 85,
+      "expected": 85,
+      "pass": true
+    },
+    {
+      "name": "PM SLA",
+      "actual": 0.8235294117647058,
+      "expected": 0.8235294117647058,
+      "pass": true
+    },
+    {
+      "name": "paired SLA",
+      "actual": 0.20563308490525767,
+      "expected": 0.20563308490525783,
+      "pass": true
+    },
+    {
+      "name": "C2 net",
+      "actual": 852239.9999999995,
+      "expected": 852240,
+      "pass": true
+    },
+    {
+      "name": "C2 IC crosses zero",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "anomaly recalled",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "name": "forecast n",
+      "actual": 18,
+      "expected": 18,
+      "pass": true
+    }
+  ]
+}
