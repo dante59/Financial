@@ -1,0 +1,112 @@
+{
+  "version": "1.1",
+  "executed": 26,
+  "passed": 26,
+  "checks": [
+    {
+      "name": "mature train/cal/validation before next origin",
+      "pass": true
+    },
+    {
+      "name": "unique ids",
+      "pass": true
+    },
+    {
+      "name": "as-of availability and label excluded",
+      "pass": true
+    },
+    {
+      "name": "nested targets",
+      "pass": true
+    },
+    {
+      "name": "local logit additive",
+      "pass": true
+    },
+    {
+      "name": "P&L baseline",
+      "pass": true
+    },
+    {
+      "name": "EL identity",
+      "pass": true
+    },
+    {
+      "name": "test policy cap",
+      "pass": true
+    },
+    {
+      "name": "confusion totals",
+      "pass": true
+    },
+    {
+      "name": "class metrics bounded",
+      "pass": true
+    },
+    {
+      "name": "constant AUC",
+      "pass": true
+    },
+    {
+      "name": "same quota",
+      "pass": true
+    },
+    {
+      "name": "mature holdouts",
+      "pass": true
+    },
+    {
+      "name": "group partition",
+      "pass": true
+    },
+    {
+      "name": "forecast chronological",
+      "pass": true
+    },
+    {
+      "name": "forecast error valid",
+      "pass": true
+    },
+    {
+      "name": "cash balance",
+      "pass": true
+    },
+    {
+      "name": "PSI nonnegative",
+      "pass": true
+    },
+    {
+      "name": "graph signals not labels",
+      "pass": true
+    },
+    {
+      "name": "negative zero benefit",
+      "pass": true
+    },
+    {
+      "name": "no salary cash savings",
+      "pass": true
+    },
+    {
+      "name": "collection randomization sample",
+      "pass": true
+    },
+    {
+      "name": "corrected break-even yields zero NPV",
+      "pass": true
+    },
+    {
+      "name": "original headline reproduced",
+      "pass": true
+    },
+    {
+      "name": "two independent deterministic executions identical",
+      "pass": true
+    },
+    {
+      "name": "184 unique inherited KPI, 21 family, 109 BPMN node maps",
+      "pass": true
+    }
+  ],
+  "execution": "V8 aislado: dos ejecuciones idénticas; lectura del JSON y mapas; Node CLI no ejecutado"
+}
