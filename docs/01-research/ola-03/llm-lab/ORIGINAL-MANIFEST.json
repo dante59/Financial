@@ -1,0 +1,33 @@
+{
+  "id": "FOI-LLM-LAB-001",
+  "provenance": "Informe de Investigación Avanzada aportado en conversación; archivos originales no accesibles en esta sesión",
+  "status": "REPORTED_NOT_REVERIFIED",
+  "archive": "FOI-R07C-LAB-001.tar.gz",
+  "sha256_reported": "58acfe2d9f0d58266a12d62911b9517229b928e4f0cc26580149841778df93dc",
+  "files_reported": {
+    "lab.py": "a2aac7a9384bb8d66383373f509254cd74710825f576ad185ce4e398fdd44324",
+    "RESULTS.json": "1860ca20b14a0c12a2c35c486306280a33f1b8e359c00b9c310802489d9e7ffb",
+    "QA.json": "b146c3dbc4bc2fccca82d96e4a630b711a97dcb635b305fd1c3ef7e015b263a5"
+  },
+  "original_bytes_verified": false,
+  "original_lab_reexecuted": false,
+  "reported": {
+    "seed": 20261202,
+    "documents": 43,
+    "queries": 30,
+    "recall_at_3": 1,
+    "mrr_at_3": 1,
+    "cross_tenant_with_acl": 0,
+    "cross_tenant_without_acl": 20,
+    "abstention_correct": 2,
+    "abstention_total": 6,
+    "qa_pass": 12,
+    "qa_total": 13
+  },
+  "open_blockers": [
+    "Recover original archive and verify hashes; rerun offline without altering original results",
+    "ABSTENTION_FAIL: similarity alone not sufficient; no production gate",
+    "No real provider, OCR, embedding, MCP or agent execution"
+  ],
+  "source": "XEP-RESEARCH-021.md"
+}
