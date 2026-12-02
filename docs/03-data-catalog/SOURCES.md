@@ -316,3 +316,26 @@ D4 literatura/documentación y condiciones proveedor observadas; no datos empres
 | DATA-289 | Basel Committee on Banking Supervision. (2020). *CRE34: IRB approach: RWA for purchased receivables*, edición en vigor 2023. | https://www.bis.org/committees/bcbs/basel-framework/standard/cre/34/inforce/2023-01-01/published/2020-11-26 | D4/referencia bancaria | Riesgo de default y dilución, no aplicación automática a factoring no bancario; versión fechada, no dictamen jurídico. |
 | DATA-290 | NIST. (s. f.). *AI RMF Playbook: Measure*. | https://airc.nist.gov/airmf-resources/playbook/measure/ | D4 | Evaluación de riesgo, Playbook en actualización; R08 no iniciado. |
 | DATA-291 | Yeh, I.-C. (2016). *Default of Credit Card Clients*. UCI Machine Learning Repository. | https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients | D3 candidato externo, metadata D4 | Taiwan, crédito consumo, 30.000 filas/23 features según ficha; no descarga, licencia/periodo/calidad/representatividad pendientes R12; no factoring B2B. |
+
+## R07-C — referencias recuperadas del informe de Investigación Avanzada (consulta original reportada: 2026-12-02; no reconsulta en recuperación)
+| ID | Fuente | URL | Naturaleza | Uso y límites |
+|---|---|---|---|---|
+| DATA-292 | OpenAI. (s. f.). *Structured model outputs*. | https://developers.openai.com/api/docs/guides/structured-outputs | D4/proveedor | Schema no prueba veracidad. |
+| DATA-293 | OpenAI. (s. f.). *Function calling*. | https://developers.openai.com/api/docs/guides/function-calling | D4/proveedor | Propuesta de tools, validación externa. |
+| DATA-294 | OpenAI. (s. f.). *Prompt engineering*. | https://developers.openai.com/api/docs/guides/prompt-engineering | D4/proveedor | Versionado, regresiones. |
+| DATA-295 | OpenAI. (s. f.). *Vector embeddings*. | https://developers.openai.com/api/docs/guides/embeddings | D4/proveedor | Vectores; no API ejecutada. |
+| DATA-296 | Lewis et al. (2020). *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. | https://arxiv.org/abs/2005.11401 | D4 | RAG. |
+| DATA-297 | Krumdick et al. (2024). *BizBench: A Quantitative Reasoning Benchmark for Business and Finance*. | https://aclanthology.org/2024.acl-long.452/ | D4 | Razonamiento financiero, no factoring local. |
+| DATA-298 | Zhang et al. (2025). *XFinBench*. | https://aclanthology.org/2025.findings-acl.457/ | D4 | Razonamiento complejo. |
+| DATA-299 | Long et al. (2025). *FinLFQA*. | https://aclanthology.org/2025.findings-emnlp.908/ | D4 | Atribución financiera. |
+| DATA-300 | Anthropic. (2024). *Building effective AI agents*. | https://www.anthropic.com/research/building-effective-agents | D4/proveedor | Complejidad progresiva. |
+| DATA-301 | Anthropic. (2025). *How we built our multi-agent research system*. | https://www.anthropic.com/research/multi-agent-research-system | D4/proveedor | No benchmark FOI. |
+| DATA-302 | Model Context Protocol. (2026-07-28, fecha reportada). *The 2026-07-28 Specification*. | https://blog.modelcontextprotocol.io/posts/2026-07-28/ | D4 | Reconfirmar versión vigente. |
+| DATA-303 | OWASP. (2026, edición reportada). *LLM01: Prompt Injection*. | https://genai.owasp.org/llm2026/llm012026-prompt-injection/ | D4 | No scanner suficiente. |
+| DATA-304 | NIST. (2024). *AI RMF: Generative AI Profile*. | https://doi.org/10.6028/NIST.AI.600-1 | D4 | Riesgos GenAI. |
+| DATA-305 | OpenAI. (s. f.). *Agents SDK; guardrails and human review*. | https://developers.openai.com/api/docs/guides/agents/sdk ; https://developers.openai.com/api/docs/guides/agents/guardrails-approvals | D4/proveedor | No SDK ejecutado. |
+| DATA-306 | OpenAI. (s. f.). *Evaluate agent workflows; migrate from Evals*. | https://developers.openai.com/api/docs/guides/agent-evals ; https://developers.openai.com/api/docs/guides/evals | D4/proveedor | Retiro Evals 30-11-2026 reportado; reconfirmar. |
+| DATA-307 | OpenAI. (s. f.). *API pricing*. | https://developers.openai.com/api/docs/pricing | D4/tarifa proveedor | Snapshot reportado 2026-12-02; no cotización vigente verificada en recuperación. |
+| DATA-308 | SII. (s. f.). *Cesión de facturas y formatos electrónicos*. | https://www.sii.cl/destacados/factura_electronica/cesion_facturas.html ; https://www.sii.cl/factura_electronica/form_ele.htm | D2 | Publicación no inscripción; API no ejecutada. |
+| DATA-309 | SII. (2026-11-12, fecha reportada). *Avances en factoring electrónico y nueva API del Registro de Cesiones*. | https://www.sii.cl/noticias/2026/121126noti02aav.htm | D2 | R12 auditar disponibilidad/acceso; no datos descargados. |
+| DATA-310 | OpenAI. (s. f.). *Integrations and observability*. | https://developers.openai.com/api/docs/guides/agents/integrations-observability | D4/proveedor | Trazas, métricas ausentes N/D. |
