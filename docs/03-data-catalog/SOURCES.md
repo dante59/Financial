@@ -302,3 +302,17 @@ D4 literatura/documentación y condiciones proveedor observadas; no datos empres
 | DATA-279 | Temporal Technologies. (s. f.). *Temporal Workflow Execution overview*. Temporal Documentation. | https://docs.temporal.io/workflow-execution | D4 | Workflow durable y replay. |
 | DATA-280 | OWASP Foundation. (2023). *OWASP Top 10 API Security Risks – 2023*. | https://api-security.owasp.org/editions/2023/en/0x11-t10/ | D4 | Autorización de objetos, propiedades, funciones. |
 | DATA-281 | Zapier. (s. f.). *Special step run statuses in Human in the Loop actions*. Zapier Help Center. | https://help.zapier.com/hc/en-us/articles/38838306755981-Special-step-run-statuses-in-Human-in-the-Loop-actions | D4/proveedor | Decline/timeout configurable; no fail-closed automático. |
+
+## R07-B — consulta 2026-12-02
+| ID | Fuente | URL | Naturaleza | Uso y límites |
+|---|---|---|---|---|
+| DATA-282 | Scikit-learn developers. (s. f.-a). *Probability calibration*. | https://scikit-learn.org/stable/modules/calibration.html | D4 | Curvas, Brier, calibración independiente; no librería ejecutada. |
+| DATA-283 | Scikit-learn developers. (s. f.-b). *Common pitfalls and recommended practices*. | https://scikit-learn.org/stable/common_pitfalls.html | D4 | Leakage, transformaciones y evaluación. |
+| DATA-284 | Scikit-learn developers. (s. f.-c). *Permutation feature importance*. | https://scikit-learn.org/stable/modules/permutation_importance.html | D4 | Importancia predictiva, correlaciones y conjunto separado. |
+| DATA-285 | XGBoost developers. (s. f.). *XGBoost documentation*. | https://xgboost.readthedocs.io/en/stable/ | D4 | Boosting, no ejecución oficial. |
+| DATA-286 | LightGBM developers. (s. f.). *Features*. | https://lightgbm.readthedocs.io/en/stable/Features.html | D4 | Histogramas y crecimiento, no ejecución oficial. |
+| DATA-287 | SHAP developers. (s. f.). *TreeExplainer*. | https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html | D4 | Dependencia de features, no ejecución oficial. |
+| DATA-288 | Hyndman, R. J., & Athanasopoulos, G. (2021). *Forecasting: Principles and Practice* (3a ed.). OTexts. | https://otexts.com/fpp3/ | D4 | Validación temporal y forecasting; consultada edición web. |
+| DATA-289 | Basel Committee on Banking Supervision. (2020). *CRE34: IRB approach: RWA for purchased receivables*, edición en vigor 2023. | https://www.bis.org/committees/bcbs/basel-framework/standard/cre/34/inforce/2023-01-01/published/2020-11-26 | D4/referencia bancaria | Riesgo de default y dilución, no aplicación automática a factoring no bancario; versión fechada, no dictamen jurídico. |
+| DATA-290 | NIST. (s. f.). *AI RMF Playbook: Measure*. | https://airc.nist.gov/airmf-resources/playbook/measure/ | D4 | Evaluación de riesgo, Playbook en actualización; R08 no iniciado. |
+| DATA-291 | Yeh, I.-C. (2016). *Default of Credit Card Clients*. UCI Machine Learning Repository. | https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients | D3 candidato externo, metadata D4 | Taiwan, crédito consumo, 30.000 filas/23 features según ficha; no descarga, licencia/periodo/calidad/representatividad pendientes R12; no factoring B2B. |
