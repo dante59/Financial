@@ -1,0 +1,216 @@
+{
+  "id": "FOI-FAMILY-ML-MAP-001",
+  "baseline": "76533d522a7fea46381f06d0cb9d8edd9648e1f3",
+  "rows": [
+    {
+      "id": "F01",
+      "name": "Originación y margen esperado",
+      "workflow": "Validar expediente, unicidad de derechos y cálculo contractual determinístico",
+      "human": "No aprobar originación, cesión ni desembolso; humano competente",
+      "evidence": "L1; R06-C",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F02",
+      "name": "Movimientos monetarios",
+      "workflow": "Ingerir confirmaciones autorizadas; deduplicar y conciliar movimiento",
+      "human": "No ordenar pagos ni convertir evento en caja sin evidencia",
+      "evidence": "L3/L4; DQ01/06",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F03",
+      "name": "Registro contable",
+      "workflow": "Verificar balance y preparar propuestas de registro contable",
+      "human": "Revisar asientos y reversos autorizados; no contabilización autónoma",
+      "evidence": "DQ05/06; diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F04",
+      "name": "Costos/capacidad",
+      "workflow": "Medir tiempo activo, revisión y retrabajo; TDABC",
+      "human": "Capacidad no ahorro salarial; validar recurso y período",
+      "evidence": "L6",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F05",
+      "name": "Resultados financieros y escenarios",
+      "workflow": "Calcular P&L por escenario y gate de calidad",
+      "human": "No publicar corte bloqueado ni atribuir beneficio no observado",
+      "evidence": "R06-C; L6",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F06",
+      "name": "Innovación",
+      "workflow": "Simular VAN/TIR/ROI y sensibilidad",
+      "human": "Responsable aprueba inversión y supuestos; no sumar alternativas",
+      "evidence": "L6",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F07",
+      "name": "Comercial/cohortes",
+      "workflow": "Preclasificar leads y tareas administrativas",
+      "human": "Sin contacto automático ni cambio de comisiones",
+      "evidence": "L1; diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F08",
+      "name": "Decisiones y ofertas",
+      "workflow": "Versionar expediente/decisión/oferta y preparar revisión",
+      "human": "Riesgo, oferta y autorización a cargo de personas competentes",
+      "evidence": "L2",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F09",
+      "name": "Pipeline, programa y elegibilidad",
+      "workflow": "Controlar unicidad, elegibilidad y aceptación vigente confirming",
+      "human": "No anticipo automático; obligación y financiación separadas",
+      "evidence": "L1 R07",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F10",
+      "name": "Proceso y eventos",
+      "workflow": "Registrar eventos, correlación, precedencia y excepción",
+      "human": "Log no equivale autorización; validar semántica BPMN",
+      "evidence": "L5",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F11",
+      "name": "Cola y backlog",
+      "workflow": "Organizar colas, tareas y alertas SLA",
+      "human": "No capacidad=ventas; no priorización sin política",
+      "evidence": "R04-D; diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F12",
+      "name": "Calidad y controles",
+      "workflow": "Validar CTQ, reglas y evidencias maker/checker",
+      "human": "No cerrar excepción crítica por timeout ni saltar gate",
+      "evidence": "L1/L2",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F13",
+      "name": "Exposición y riesgo al corte",
+      "workflow": "Verificar vigencia y entradas de exposición",
+      "human": "No scoring, aprobación crediticia ni cambio de límite autónomo",
+      "evidence": "R06-A/C; diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F14",
+      "name": "Default, vintage y cobranza",
+      "workflow": "Clasificar vencimiento y preparar seguimiento",
+      "human": "No enviar comunicaciones ni alterar default; no modelo nuevo",
+      "evidence": "R06-B; diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F15",
+      "name": "Aplicaciones y conciliación",
+      "workflow": "Deduplicar, conciliar y preparar aplicación a derechos",
+      "human": "Bloquear diferencias, revisión de aplicaciones y reversos",
+      "evidence": "L1 R08/L5",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F16",
+      "name": "Caja, deuda y límites al corte",
+      "workflow": "Verificar estado observado y alertar liquidez",
+      "human": "No reservar/liberar/mover dinero automáticamente; incertidumbre en hold",
+      "evidence": "L4; diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F17",
+      "name": "Calendario y pronósticos",
+      "workflow": "Calendarizar reportes y versionar previsiones",
+      "human": "No modificar historia ni financiación autónoma",
+      "evidence": "DQ07; diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F18",
+      "name": "Telemetría y entregas",
+      "workflow": "Registrar run/attempt/error/costo/tiempo",
+      "human": "No secretos; separar éxito técnico de negocio",
+      "evidence": "L3/L4",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F19",
+      "name": "Calidad y auditoría de datos",
+      "workflow": "Aplicar cobertura/calidad/lineage de R06-C",
+      "human": "No saltar cuarentena o conciliación por automatización",
+      "evidence": "L1/L5; R06-C",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F20",
+      "name": "Automatización e IA",
+      "workflow": "Orquestar reglas, revisión y métricas de tareas",
+      "human": "Sin ML/LLM, sólo efectos administrativos ficticios",
+      "evidence": "L1–L6",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    },
+    {
+      "id": "F21",
+      "name": "Evaluación IA/ML",
+      "workflow": "Conservar rúbricas/etiquetas y futura evaluación",
+      "human": "R07-B/C no iniciadas; no entrenar ni certificar modelos",
+      "evidence": "diseño",
+      "status": "candidato; fuente real D7; no implementación",
+      "mlBoundary": "Versioned as-known input, approved access and deterministic controls; no real feature store",
+      "mlUse": "Assess point-in-time eligibility, outcome maturity, data quality and lineage; use only relevant approved features"
+    }
+  ]
+}
