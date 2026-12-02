@@ -1,0 +1,1933 @@
+{
+  "evidence": "D6 inputs / D5 derived; reconstructed lab executed in isolated JS. No real HTTP, RPA, vendor, database, authorization, payment or financial effect.",
+  "rules": [
+    [
+      "R00",
+      "DENY_SCOPE",
+      "authenticated fixture scope and D6"
+    ],
+    [
+      "R01",
+      "HOLD_CONTRACT",
+      "typed known schema, scope, currency, safe positive integer"
+    ],
+    [
+      "R02",
+      "HOLD_SOURCE",
+      "complete source"
+    ],
+    [
+      "R03",
+      "HOLD_STALE",
+      "current snapshot"
+    ],
+    [
+      "R04",
+      "HOLD_CONFLICT",
+      "no identity conflict"
+    ],
+    [
+      "R05",
+      "HOLD_DOCUMENT",
+      "documents complete"
+    ],
+    [
+      "R06",
+      "HOLD_RIGHT",
+      "documentary reference (mock)"
+    ],
+    [
+      "R07",
+      "HOLD_CONSENT",
+      "confirming acceptance current offer version"
+    ],
+    [
+      "R08",
+      "HOLD_RECON",
+      "collection reconciliation gate"
+    ],
+    [
+      "R09",
+      "REVIEW_REQUIRED",
+      "planned administrative review"
+    ],
+    [
+      "R10",
+      "READY_ADMIN",
+      "technical preparation only"
+    ]
+  ],
+  "decisions": [
+    {
+      "id": "complete",
+      "patch": {},
+      "expected": "READY_ADMIN",
+      "result": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "planned_review",
+      "patch": {
+        "review": true
+      },
+      "expected": "REVIEW_REQUIRED",
+      "result": {
+        "rule": "R09",
+        "status": "REVIEW_REQUIRED",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "wrong_tenant",
+      "patch": {
+        "tenant": "B"
+      },
+      "expected": "DENY_SCOPE",
+      "result": {
+        "rule": "R00",
+        "status": "DENY_SCOPE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "real_evidence",
+      "patch": {
+        "evidence": "D3"
+      },
+      "expected": "DENY_SCOPE",
+      "result": {
+        "rule": "R00",
+        "status": "DENY_SCOPE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "null_bool",
+      "patch": {
+        "docsComplete": null
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "unknown_schema",
+      "patch": {
+        "schema": "2"
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "negative",
+      "patch": {
+        "amount": -1
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "wrong_currency",
+      "patch": {
+        "currency": "MXN"
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "source_missing",
+      "patch": {
+        "sourceComplete": false
+      },
+      "expected": "HOLD_SOURCE",
+      "result": {
+        "rule": "R02",
+        "status": "HOLD_SOURCE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "stale",
+      "patch": {
+        "current": false
+      },
+      "expected": "HOLD_STALE",
+      "result": {
+        "rule": "R03",
+        "status": "HOLD_STALE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "identity_conflict",
+      "patch": {
+        "conflict": true
+      },
+      "expected": "HOLD_CONFLICT",
+      "result": {
+        "rule": "R04",
+        "status": "HOLD_CONFLICT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "missing_document",
+      "patch": {
+        "docsComplete": false
+      },
+      "expected": "HOLD_DOCUMENT",
+      "result": {
+        "rule": "R05",
+        "status": "HOLD_DOCUMENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "no_right",
+      "patch": {
+        "rightRef": false
+      },
+      "expected": "HOLD_RIGHT",
+      "result": {
+        "rule": "R06",
+        "status": "HOLD_RIGHT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "confirming_no_accept",
+      "patch": {
+        "product": "confirming"
+      },
+      "expected": "HOLD_CONSENT",
+      "result": {
+        "rule": "R07",
+        "status": "HOLD_CONSENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "confirming_stale_accept",
+      "patch": {
+        "product": "confirming",
+        "offerVersion": 2,
+        "acceptedOfferVersion": 1
+      },
+      "expected": "HOLD_CONSENT",
+      "result": {
+        "rule": "R07",
+        "status": "HOLD_CONSENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "confirming_current",
+      "patch": {
+        "product": "confirming",
+        "offerVersion": 2,
+        "acceptedOfferVersion": 2
+      },
+      "expected": "READY_ADMIN",
+      "result": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "collection_unreconciled",
+      "patch": {
+        "product": "collection",
+        "reconciled": false
+      },
+      "expected": "HOLD_RECON",
+      "result": {
+        "rule": "R08",
+        "status": "HOLD_RECON",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "collection_confirmed",
+      "patch": {
+        "product": "collection",
+        "reconciled": true
+      },
+      "expected": "READY_ADMIN",
+      "result": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "multi_fault_priority",
+      "patch": {
+        "sourceComplete": false,
+        "docsComplete": false
+      },
+      "expected": "HOLD_SOURCE",
+      "result": {
+        "rule": "R02",
+        "status": "HOLD_SOURCE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "blocked_cannot_review",
+      "patch": {
+        "docsComplete": false,
+        "review": true
+      },
+      "expected": "HOLD_DOCUMENT",
+      "result": {
+        "rule": "R05",
+        "status": "HOLD_DOCUMENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    }
+  ],
+  "hitl": {
+    "approved": "REVIEWED_ADMIN_ONLY",
+    "negatives": [
+      {
+        "id": "maker",
+        "status": "DENY_REVIEWER",
+        "expected": "DENY_REVIEWER"
+      },
+      {
+        "id": "wrong_role",
+        "status": "DENY_REVIEWER",
+        "expected": "DENY_REVIEWER"
+      },
+      {
+        "id": "revoked",
+        "status": "DENY_REVIEWER",
+        "expected": "DENY_REVIEWER"
+      },
+      {
+        "id": "wrong_tenant",
+        "status": "DENY_REVIEWER",
+        "expected": "DENY_REVIEWER"
+      },
+      {
+        "id": "expiry",
+        "status": "EXPIRED_REVIEW",
+        "expected": "EXPIRED_REVIEW"
+      },
+      {
+        "id": "new_version",
+        "status": "STALE_REVIEW",
+        "expected": "STALE_REVIEW"
+      },
+      {
+        "id": "changed_payload",
+        "status": "STALE_REVIEW",
+        "expected": "STALE_REVIEW"
+      },
+      {
+        "id": "policy_changed",
+        "status": "STALE_REVIEW",
+        "expected": "STALE_REVIEW"
+      },
+      {
+        "id": "no_reason",
+        "status": "INVALID_DECISION",
+        "expected": "INVALID_DECISION"
+      },
+      {
+        "id": "forbidden_action",
+        "status": "INVALID_DECISION",
+        "expected": "INVALID_DECISION"
+      }
+    ],
+    "replay": "IDEMPOTENT_DECISION",
+    "conflict": "DECISION_CONFLICT",
+    "differentDecision": "REQUEST_ALREADY_DECIDED",
+    "decline": "DECLINED",
+    "registered": "REGISTERED_ADMIN_ONLY",
+    "replayTicket": "ALREADY_REGISTERED",
+    "staleTicket": "HOLD_REVALIDATE",
+    "expiredTicket": "HOLD_REVALIDATE",
+    "declinedTicket": "HOLD_REVALIDATE",
+    "absentTicket": "HOLD_REVALIDATE",
+    "wrongTenant": "DENY_SERVICE",
+    "ticketCount": 1,
+    "effect": 0,
+    "audit": [
+      {
+        "id": "DEC1",
+        "requestId": "RV1",
+        "caseId": "H01",
+        "caseVersion": 1,
+        "decision": "ACCEPT_ADMIN_PACKET",
+        "actor": "checker-A",
+        "reason": "synthetic documents checked",
+        "at": 10,
+        "rule": "FOI-RULE-V1"
+      }
+    ],
+    "binding": {
+      "extendedExpiry": "HOLD_REVALIDATE",
+      "forgedFingerprint": "HOLD_REVALIDATE",
+      "beforeDecision": "HOLD_REVALIDATE",
+      "revokedChecker": "HOLD_REVALIDATE",
+      "invalidExpiry": "EXPIRED_REVIEW"
+    }
+  },
+  "delivery": {
+    "fail": "FAIL_BEFORE_COMMIT",
+    "ok": "ACK_COMMITTED",
+    "duplicate": "ACK_DUPLICATE",
+    "changed": "EVENT_CONFLICT",
+    "semantic": "ACK_COMMITTED",
+    "unauth": "REJECT_AUTH",
+    "cross": "REJECT_AUTH",
+    "late": "REJECT_CONTRACT_OR_AGE",
+    "schema": "REJECT_CONTRACT_OR_AGE",
+    "unknown": "REJECT_CONTRACT_OR_AGE",
+    "inbox": 2,
+    "outbox": 1,
+    "sink": "ADMIN_TASK_CREATED",
+    "sinkReplay": "DUPLICATE_EFFECT",
+    "sinkConflict": "EFFECT_CONFLICT",
+    "effects": 1,
+    "financialEffect": 0,
+    "stateUnchanged": true,
+    "businessConflict": "BUSINESS_KEY_CONFLICT",
+    "historical": "ACK_COMMITTED",
+    "missingRef": "REJECT_CONTRACT_OR_AGE"
+  },
+  "http": {
+    "read": {
+      "status": "OK",
+      "attempts": [
+        429,
+        503,
+        200
+      ],
+      "waits": [
+        3,
+        2
+      ]
+    },
+    "auth": {
+      "status": "DENIED",
+      "attempts": [
+        401
+      ],
+      "waits": []
+    },
+    "forbidden": {
+      "status": "DENIED",
+      "attempts": [
+        403
+      ],
+      "waits": []
+    },
+    "conflict": {
+      "status": "CONFLICT_REVIEW",
+      "attempts": [
+        409
+      ],
+      "waits": []
+    },
+    "exhausted": {
+      "status": "EXHAUSTED",
+      "attempts": [
+        503,
+        503,
+        503
+      ],
+      "waits": [
+        1,
+        2
+      ]
+    },
+    "postTimeout": {
+      "status": "UNKNOWN_NO_RETRY",
+      "attempts": [
+        "TIMEOUT"
+      ],
+      "waits": []
+    },
+    "post503": {
+      "status": "UNKNOWN_NO_RETRY",
+      "attempts": [
+        503
+      ],
+      "waits": []
+    },
+    "badRequest": {
+      "status": "FAILED",
+      "attempts": [
+        400
+      ],
+      "waits": []
+    },
+    "notFound": {
+      "status": "FAILED",
+      "attempts": [
+        404
+      ],
+      "waits": []
+    }
+  },
+  "uncertainty": {
+    "missing": "UNKNOWN_HOLD",
+    "none": "MANUAL_EXCEPTION",
+    "one": "OBSERVED_ADMIN_TICKET",
+    "wrong": "MANUAL_EXCEPTION",
+    "many": "MANUAL_EXCEPTION"
+  },
+  "pmAudit": {
+    "events": 1130,
+    "cases": 100,
+    "confirmed": 85,
+    "flags": 10,
+    "rate": 11.764705882352942,
+    "caseAudit": [
+      {
+        "case": "SYN-001",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-002",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-003",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-004",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-005",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-006",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-007",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-008",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-009",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-010",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-011",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-012",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-013",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-014",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-015",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-016",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-017",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-018",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-019",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-020",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-021",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-022",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-023",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-024",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-025",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-026",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-027",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-028",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-029",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-030",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-031",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-032",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-033",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-034",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-035",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-036",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-037",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-038",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-039",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-040",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-041",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-042",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-043",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-044",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-045",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-046",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-047",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-048",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-049",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-050",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-051",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-052",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-053",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-054",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-055",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-056",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-057",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-058",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-059",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-060",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-061",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-062",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-063",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-064",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-065",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-066",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-067",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-068",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-069",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-070",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-071",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-072",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-073",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-074",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-075",
+        "events": 14,
+        "confirmed": true,
+        "priorAuth": true,
+        "status": "PRIOR_AUTH_RECORDED",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-076",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-077",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-078",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-079",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-080",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-081",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-082",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-083",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-084",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-085",
+        "events": 5,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-086",
+        "events": 7,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-087",
+        "events": 7,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-088",
+        "events": 7,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-089",
+        "events": 7,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-090",
+        "events": 7,
+        "confirmed": false,
+        "priorAuth": false,
+        "status": "NO_CONFIRMATION",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-091",
+        "events": 11,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-092",
+        "events": 11,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-093",
+        "events": 11,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-094",
+        "events": 11,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-095",
+        "events": 11,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-096",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-097",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-098",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-099",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      },
+      {
+        "case": "SYN-100",
+        "events": 12,
+        "confirmed": true,
+        "priorAuth": false,
+        "status": "EXCEPTION_PRECEDENCE",
+        "evidence": "D6"
+      }
+    ]
+  },
+  "rec": {
+    "net": 0,
+    "gross": 2020000,
+    "exceptions": 4,
+    "status": "BLOCKED_RECON"
+  },
+  "tasks": [
+    {
+      "id": "T1",
+      "eligible": true,
+      "treated": true,
+      "patch": {},
+      "status": "READY_ADMIN",
+      "requiredReview": false,
+      "reviewValid": false,
+      "escalated": false,
+      "valid": true,
+      "attempts": 1
+    },
+    {
+      "id": "T2",
+      "eligible": true,
+      "treated": true,
+      "patch": {},
+      "status": "READY_ADMIN",
+      "requiredReview": false,
+      "reviewValid": false,
+      "escalated": false,
+      "valid": true,
+      "attempts": 1
+    },
+    {
+      "id": "T3",
+      "eligible": true,
+      "treated": true,
+      "patch": {},
+      "status": "READY_ADMIN",
+      "requiredReview": false,
+      "reviewValid": false,
+      "escalated": false,
+      "valid": true,
+      "attempts": 1
+    },
+    {
+      "id": "T4",
+      "eligible": true,
+      "treated": true,
+      "patch": {},
+      "status": "READY_ADMIN",
+      "requiredReview": false,
+      "reviewValid": false,
+      "escalated": false,
+      "valid": true,
+      "attempts": 1
+    },
+    {
+      "id": "T5",
+      "eligible": true,
+      "treated": true,
+      "patch": {
+        "review": true
+      },
+      "status": "REGISTERED_ADMIN_ONLY",
+      "requiredReview": true,
+      "reviewValid": true,
+      "escalated": false,
+      "valid": true,
+      "attempts": 1
+    },
+    {
+      "id": "T6",
+      "eligible": true,
+      "treated": true,
+      "patch": {
+        "review": true
+      },
+      "status": "REGISTERED_ADMIN_ONLY",
+      "requiredReview": true,
+      "reviewValid": true,
+      "escalated": false,
+      "valid": true,
+      "attempts": 1
+    },
+    {
+      "id": "T7",
+      "eligible": true,
+      "treated": true,
+      "patch": {
+        "docsComplete": false
+      },
+      "status": "HOLD_DOCUMENT",
+      "requiredReview": true,
+      "reviewValid": false,
+      "escalated": true,
+      "valid": false,
+      "attempts": 1
+    },
+    {
+      "id": "T8",
+      "eligible": true,
+      "treated": true,
+      "patch": {
+        "conflict": true
+      },
+      "status": "HOLD_CONFLICT",
+      "requiredReview": true,
+      "reviewValid": false,
+      "escalated": true,
+      "valid": false,
+      "attempts": 1
+    },
+    {
+      "id": "T9",
+      "eligible": true,
+      "treated": true,
+      "patch": {
+        "current": false
+      },
+      "status": "HOLD_STALE",
+      "requiredReview": true,
+      "reviewValid": false,
+      "escalated": true,
+      "valid": false,
+      "attempts": 1
+    },
+    {
+      "id": "T10",
+      "eligible": true,
+      "treated": true,
+      "patch": {
+        "sourceComplete": false
+      },
+      "status": "HOLD_SOURCE",
+      "requiredReview": false,
+      "reviewValid": false,
+      "escalated": true,
+      "valid": false,
+      "attempts": 2
+    },
+    {
+      "id": "T11",
+      "eligible": true,
+      "treated": false,
+      "patch": {},
+      "status": "NOT_TREATED",
+      "requiredReview": false,
+      "reviewValid": false,
+      "escalated": false,
+      "valid": false,
+      "attempts": 0
+    },
+    {
+      "id": "T12",
+      "eligible": true,
+      "treated": false,
+      "patch": {},
+      "status": "NOT_TREATED",
+      "requiredReview": false,
+      "reviewValid": false,
+      "escalated": false,
+      "valid": false,
+      "attempts": 0
+    }
+  ],
+  "metrics": [
+    {
+      "id": "FOI-KPI-AIM-01",
+      "n": 10,
+      "d": 12,
+      "value": 83.33333333333333,
+      "unit": "%",
+      "fixture": "12 eligible,10 treated"
+    },
+    {
+      "id": "FOI-KPI-AIM-02",
+      "n": 6,
+      "d": 10,
+      "value": 60,
+      "unit": "%",
+      "fixture": "4 technical and 2 planned administrative reviews; no unplanned intervention"
+    },
+    {
+      "id": "FOI-KPI-AIM-03",
+      "n": 4,
+      "d": 10,
+      "value": 40,
+      "unit": "%",
+      "fixture": "3 business and 1 technical escalation"
+    },
+    {
+      "id": "FOI-KPI-AIM-24",
+      "n": 2,
+      "d": 5,
+      "value": 40,
+      "unit": "%",
+      "fixture": "5 due,2 valid,3 held without action"
+    },
+    {
+      "id": "FOI-KPI-AIM-30",
+      "n": 4100,
+      "d": 6,
+      "value": 683.3333333333334,
+      "unit": "CLP/tarea",
+      "fixture": "hypothetical costs; no provider invoice"
+    },
+    {
+      "id": "FOI-KPI-AIM-33",
+      "n": 6,
+      "d": 10,
+      "value": 60,
+      "unit": "%",
+      "fixture": "10 tasks due,6 valid"
+    },
+    {
+      "id": "FOI-KPI-OPS-30",
+      "n": 10,
+      "d": 85,
+      "value": 11.764705882352942,
+      "unit": "%",
+      "fixture": "existing synthetic log, recorded precedence"
+    }
+  ],
+  "economics": {
+    "k": 0.01171491691985338,
+    "baseline": {
+      "id": "A1",
+      "n": 480,
+      "I": 1500000,
+      "s": 1500,
+      "v": 100,
+      "prob": 0.001,
+      "loss": 100000,
+      "fixed": 200000,
+      "active": 8,
+      "monthlySteady": 424000,
+      "flows": [
+        -1500000,
+        112000,
+        268000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000,
+        424000
+      ],
+      "net": 8208000,
+      "npv": 6865138.675488415,
+      "roi": 96.20253164556962,
+      "irrMonthly": 0.22649196339552435,
+      "payback": 4.6415094339622645,
+      "discountPayback": 4.783288598293365,
+      "gross": 16740000,
+      "cost": 8532000,
+      "freedMin": 1920,
+      "freedHours": 32,
+      "capacityValue": 384000,
+      "cashSalarySavings": 0,
+      "breakEvenSavings": 787.6392260154439
+    },
+    "alternative": {
+      "id": "A2",
+      "n": 640,
+      "I": 3000000,
+      "s": 2000,
+      "v": 200,
+      "prob": 0.005,
+      "loss": 100000,
+      "fixed": 350000,
+      "active": 4,
+      "monthlySteady": 482000,
+      "flows": [
+        -3000000,
+        66000,
+        274000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000,
+        482000
+      ],
+      "net": 7944000,
+      "npv": 6418861.368927108,
+      "roi": 36.41364136413641,
+      "irrMonthly": 0.12907305514917844,
+      "payback": 7.518672199170124,
+      "discountPayback": 7.895203644962478,
+      "gross": 29760000,
+      "cost": 21816000,
+      "freedMin": 5120,
+      "freedHours": 85.33333333333333,
+      "capacityValue": 1024000,
+      "cashSalarySavings": 0,
+      "breakEvenSavings": 1500.460376438444
+    },
+    "hitl": {
+      "id": "C3-HITL",
+      "n": 480,
+      "I": 1500000,
+      "s": 1500,
+      "v": 200,
+      "prob": 0.0005,
+      "loss": 100000,
+      "fixed": 200000,
+      "active": 8,
+      "extraReviewRate": 0.2,
+      "reviewMin": 3,
+      "monthlySteady": 400000,
+      "flows": [
+        -1500000,
+        100000,
+        250000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000,
+        400000
+      ],
+      "net": 7650000,
+      "npv": 6383280.400425866,
+      "roi": 84.15841584158416,
+      "irrMonthly": 0.2143113221893712,
+      "payback": 4.875,
+      "discountPayback": 5.030790161113241,
+      "gross": 16740000,
+      "cost": 9090000,
+      "freedMin": 1632,
+      "freedHours": 27.2,
+      "capacityValue": 326400,
+      "cashSalarySavings": 0,
+      "breakEvenSavings": 837.6392260154439
+    },
+    "noExternalSavings": {
+      "id": "A1-NO-CASH",
+      "n": 480,
+      "I": 1500000,
+      "s": 0,
+      "v": 100,
+      "prob": 0.001,
+      "loss": 100000,
+      "fixed": 200000,
+      "active": 8,
+      "monthlySteady": -296000,
+      "flows": [
+        -1500000,
+        -248000,
+        -272000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000,
+        -296000
+      ],
+      "net": -8532000,
+      "npv": -7590609.576388064,
+      "roi": -100,
+      "irrMonthly": null,
+      "payback": null,
+      "discountPayback": null,
+      "gross": 0,
+      "cost": 8532000,
+      "freedMin": 1920,
+      "freedHours": 32,
+      "capacityValue": 384000,
+      "cashSalarySavings": 0,
+      "breakEvenSavings": 787.6392260154439
+    },
+    "halfAdoption": {
+      "id": "A1-HALF",
+      "n": 240,
+      "I": 1500000,
+      "s": 1500,
+      "v": 100,
+      "prob": 0.001,
+      "loss": 100000,
+      "fixed": 200000,
+      "active": 8,
+      "monthlySteady": 112000,
+      "flows": [
+        -1500000,
+        -44000,
+        34000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000,
+        112000
+      ],
+      "net": 954000,
+      "npv": 600981.0996752745,
+      "roi": 12.864077669902912,
+      "irrMonthly": 0.03916504899852791,
+      "payback": 15.482142857142858,
+      "discountPayback": 17.14404122925614,
+      "gross": 8370000,
+      "cost": 7416000,
+      "freedMin": 960,
+      "freedHours": 16,
+      "capacityValue": 192000,
+      "cashSalarySavings": 0,
+      "breakEvenSavings": 1375.2784520308878
+    },
+    "errorStress": {
+      "id": "A1-ERROR",
+      "n": 480,
+      "I": 1500000,
+      "s": 1500,
+      "v": 100,
+      "prob": 0.01,
+      "loss": 100000,
+      "fixed": 200000,
+      "active": 8,
+      "monthlySteady": -8000,
+      "flows": [
+        -1500000,
+        -104000,
+        -56000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000,
+        -8000
+      ],
+      "net": -1836000,
+      "npv": -1808310.275637472,
+      "roi": -9.883720930232558,
+      "irrMonthly": null,
+      "payback": null,
+      "discountPayback": null,
+      "gross": 16740000,
+      "cost": 18576000,
+      "freedMin": 1920,
+      "freedHours": 32,
+      "capacityValue": 384000,
+      "cashSalarySavings": 0,
+      "breakEvenSavings": 1687.639226015444
+    },
+    "tdabc": {
+      "supplied": 24000,
+      "used": 15600,
+      "idle": 8400,
+      "rate": 200,
+      "cost": 4800000
+    },
+    "notes": "Independent D6 scenarios; C3 review reduction assumed, no salary saving."
+  },
+  "bpmnCounts": {
+    "FOI-BPMN-001": 29,
+    "FOI-BPMN-002": 34,
+    "FOI-BPMN-003": 27,
+    "FOI-BPMN-004": 19
+  },
+  "queue": [
+    {
+      "id": "S1",
+      "sla": 0.7169402462547757
+    },
+    {
+      "id": "S2",
+      "sla": 0.9225733311600334
+    }
+  ]
+}

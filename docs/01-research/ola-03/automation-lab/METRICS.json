@@ -1,0 +1,58 @@
+[
+  {
+    "id": "FOI-KPI-AIM-01",
+    "n": 10,
+    "d": 12,
+    "value": 83.33333333333333,
+    "unit": "%",
+    "fixture": "12 eligible,10 treated"
+  },
+  {
+    "id": "FOI-KPI-AIM-02",
+    "n": 6,
+    "d": 10,
+    "value": 60,
+    "unit": "%",
+    "fixture": "4 technical and 2 planned administrative reviews; no unplanned intervention"
+  },
+  {
+    "id": "FOI-KPI-AIM-03",
+    "n": 4,
+    "d": 10,
+    "value": 40,
+    "unit": "%",
+    "fixture": "3 business and 1 technical escalation"
+  },
+  {
+    "id": "FOI-KPI-AIM-24",
+    "n": 2,
+    "d": 5,
+    "value": 40,
+    "unit": "%",
+    "fixture": "5 due,2 valid,3 held without action"
+  },
+  {
+    "id": "FOI-KPI-AIM-30",
+    "n": 4100,
+    "d": 6,
+    "value": 683.3333333333334,
+    "unit": "CLP/tarea",
+    "fixture": "hypothetical costs; no provider invoice"
+  },
+  {
+    "id": "FOI-KPI-AIM-33",
+    "n": 6,
+    "d": 10,
+    "value": 60,
+    "unit": "%",
+    "fixture": "10 tasks due,6 valid"
+  },
+  {
+    "id": "FOI-KPI-OPS-30",
+    "n": 10,
+    "d": 85,
+    "value": 11.764705882352942,
+    "unit": "%",
+    "fixture": "existing synthetic log, recorded precedence"
+  }
+]

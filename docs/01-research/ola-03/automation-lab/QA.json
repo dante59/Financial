@@ -1,0 +1,1258 @@
+{
+  "total": 139,
+  "passed": 139,
+  "tests": [
+    {
+      "name": "rule complete",
+      "actual": "READY_ADMIN",
+      "expected": "READY_ADMIN",
+      "pass": true
+    },
+    {
+      "name": "rule planned_review",
+      "actual": "REVIEW_REQUIRED",
+      "expected": "REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "name": "rule wrong_tenant",
+      "actual": "DENY_SCOPE",
+      "expected": "DENY_SCOPE",
+      "pass": true
+    },
+    {
+      "name": "rule real_evidence",
+      "actual": "DENY_SCOPE",
+      "expected": "DENY_SCOPE",
+      "pass": true
+    },
+    {
+      "name": "rule null_bool",
+      "actual": "HOLD_CONTRACT",
+      "expected": "HOLD_CONTRACT",
+      "pass": true
+    },
+    {
+      "name": "rule unknown_schema",
+      "actual": "HOLD_CONTRACT",
+      "expected": "HOLD_CONTRACT",
+      "pass": true
+    },
+    {
+      "name": "rule negative",
+      "actual": "HOLD_CONTRACT",
+      "expected": "HOLD_CONTRACT",
+      "pass": true
+    },
+    {
+      "name": "rule wrong_currency",
+      "actual": "HOLD_CONTRACT",
+      "expected": "HOLD_CONTRACT",
+      "pass": true
+    },
+    {
+      "name": "rule source_missing",
+      "actual": "HOLD_SOURCE",
+      "expected": "HOLD_SOURCE",
+      "pass": true
+    },
+    {
+      "name": "rule stale",
+      "actual": "HOLD_STALE",
+      "expected": "HOLD_STALE",
+      "pass": true
+    },
+    {
+      "name": "rule identity_conflict",
+      "actual": "HOLD_CONFLICT",
+      "expected": "HOLD_CONFLICT",
+      "pass": true
+    },
+    {
+      "name": "rule missing_document",
+      "actual": "HOLD_DOCUMENT",
+      "expected": "HOLD_DOCUMENT",
+      "pass": true
+    },
+    {
+      "name": "rule no_right",
+      "actual": "HOLD_RIGHT",
+      "expected": "HOLD_RIGHT",
+      "pass": true
+    },
+    {
+      "name": "rule confirming_no_accept",
+      "actual": "HOLD_CONSENT",
+      "expected": "HOLD_CONSENT",
+      "pass": true
+    },
+    {
+      "name": "rule confirming_stale_accept",
+      "actual": "HOLD_CONSENT",
+      "expected": "HOLD_CONSENT",
+      "pass": true
+    },
+    {
+      "name": "rule confirming_current",
+      "actual": "READY_ADMIN",
+      "expected": "READY_ADMIN",
+      "pass": true
+    },
+    {
+      "name": "rule collection_unreconciled",
+      "actual": "HOLD_RECON",
+      "expected": "HOLD_RECON",
+      "pass": true
+    },
+    {
+      "name": "rule collection_confirmed",
+      "actual": "READY_ADMIN",
+      "expected": "READY_ADMIN",
+      "pass": true
+    },
+    {
+      "name": "rule multi_fault_priority",
+      "actual": "HOLD_SOURCE",
+      "expected": "HOLD_SOURCE",
+      "pass": true
+    },
+    {
+      "name": "rule blocked_cannot_review",
+      "actual": "HOLD_DOCUMENT",
+      "expected": "HOLD_DOCUMENT",
+      "pass": true
+    },
+    {
+      "name": "rule replay",
+      "actual": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      },
+      "expected": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      },
+      "pass": true
+    },
+    {
+      "name": "scope trusted",
+      "actual": "DENY_SCOPE",
+      "expected": "DENY_SCOPE",
+      "pass": true
+    },
+    {
+      "name": "rule only administrative",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "review maker",
+      "actual": "DENY_REVIEWER",
+      "expected": "DENY_REVIEWER",
+      "pass": true
+    },
+    {
+      "name": "review wrong_role",
+      "actual": "DENY_REVIEWER",
+      "expected": "DENY_REVIEWER",
+      "pass": true
+    },
+    {
+      "name": "review revoked",
+      "actual": "DENY_REVIEWER",
+      "expected": "DENY_REVIEWER",
+      "pass": true
+    },
+    {
+      "name": "review wrong_tenant",
+      "actual": "DENY_REVIEWER",
+      "expected": "DENY_REVIEWER",
+      "pass": true
+    },
+    {
+      "name": "review expiry",
+      "actual": "EXPIRED_REVIEW",
+      "expected": "EXPIRED_REVIEW",
+      "pass": true
+    },
+    {
+      "name": "review new_version",
+      "actual": "STALE_REVIEW",
+      "expected": "STALE_REVIEW",
+      "pass": true
+    },
+    {
+      "name": "review changed_payload",
+      "actual": "STALE_REVIEW",
+      "expected": "STALE_REVIEW",
+      "pass": true
+    },
+    {
+      "name": "review policy_changed",
+      "actual": "STALE_REVIEW",
+      "expected": "STALE_REVIEW",
+      "pass": true
+    },
+    {
+      "name": "review no_reason",
+      "actual": "INVALID_DECISION",
+      "expected": "INVALID_DECISION",
+      "pass": true
+    },
+    {
+      "name": "review forbidden_action",
+      "actual": "INVALID_DECISION",
+      "expected": "INVALID_DECISION",
+      "pass": true
+    },
+    {
+      "name": "HITL approved",
+      "actual": "REVIEWED_ADMIN_ONLY",
+      "expected": "REVIEWED_ADMIN_ONLY",
+      "pass": true
+    },
+    {
+      "name": "HITL replay",
+      "actual": "IDEMPOTENT_DECISION",
+      "expected": "IDEMPOTENT_DECISION",
+      "pass": true
+    },
+    {
+      "name": "HITL conflict",
+      "actual": "DECISION_CONFLICT",
+      "expected": "DECISION_CONFLICT",
+      "pass": true
+    },
+    {
+      "name": "HITL differentDecision",
+      "actual": "REQUEST_ALREADY_DECIDED",
+      "expected": "REQUEST_ALREADY_DECIDED",
+      "pass": true
+    },
+    {
+      "name": "HITL decline",
+      "actual": "DECLINED",
+      "expected": "DECLINED",
+      "pass": true
+    },
+    {
+      "name": "HITL registered",
+      "actual": "REGISTERED_ADMIN_ONLY",
+      "expected": "REGISTERED_ADMIN_ONLY",
+      "pass": true
+    },
+    {
+      "name": "HITL replayTicket",
+      "actual": "ALREADY_REGISTERED",
+      "expected": "ALREADY_REGISTERED",
+      "pass": true
+    },
+    {
+      "name": "HITL staleTicket",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "HITL expiredTicket",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "HITL declinedTicket",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "HITL absentTicket",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "HITL wrongTenant",
+      "actual": "DENY_SERVICE",
+      "expected": "DENY_SERVICE",
+      "pass": true
+    },
+    {
+      "name": "HITL ticketCount",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "HITL effect",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "no mutation rejected review",
+      "actual": {
+        "decisions": [],
+        "tickets": [],
+        "used": []
+      },
+      "expected": {
+        "decisions": [],
+        "tickets": [],
+        "used": []
+      },
+      "pass": true
+    },
+    {
+      "name": "binding extendedExpiry",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "binding forgedFingerprint",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "binding beforeDecision",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "binding revokedChecker",
+      "actual": "HOLD_REVALIDATE",
+      "expected": "HOLD_REVALIDATE",
+      "pass": true
+    },
+    {
+      "name": "binding invalidExpiry",
+      "actual": "EXPIRED_REVIEW",
+      "expected": "EXPIRED_REVIEW",
+      "pass": true
+    },
+    {
+      "name": "delivery fail",
+      "actual": "FAIL_BEFORE_COMMIT",
+      "expected": "FAIL_BEFORE_COMMIT",
+      "pass": true
+    },
+    {
+      "name": "delivery ok",
+      "actual": "ACK_COMMITTED",
+      "expected": "ACK_COMMITTED",
+      "pass": true
+    },
+    {
+      "name": "delivery duplicate",
+      "actual": "ACK_DUPLICATE",
+      "expected": "ACK_DUPLICATE",
+      "pass": true
+    },
+    {
+      "name": "delivery changed",
+      "actual": "EVENT_CONFLICT",
+      "expected": "EVENT_CONFLICT",
+      "pass": true
+    },
+    {
+      "name": "delivery semantic",
+      "actual": "ACK_COMMITTED",
+      "expected": "ACK_COMMITTED",
+      "pass": true
+    },
+    {
+      "name": "delivery unauth",
+      "actual": "REJECT_AUTH",
+      "expected": "REJECT_AUTH",
+      "pass": true
+    },
+    {
+      "name": "delivery cross",
+      "actual": "REJECT_AUTH",
+      "expected": "REJECT_AUTH",
+      "pass": true
+    },
+    {
+      "name": "delivery late",
+      "actual": "REJECT_CONTRACT_OR_AGE",
+      "expected": "REJECT_CONTRACT_OR_AGE",
+      "pass": true
+    },
+    {
+      "name": "delivery schema",
+      "actual": "REJECT_CONTRACT_OR_AGE",
+      "expected": "REJECT_CONTRACT_OR_AGE",
+      "pass": true
+    },
+    {
+      "name": "delivery unknown",
+      "actual": "REJECT_CONTRACT_OR_AGE",
+      "expected": "REJECT_CONTRACT_OR_AGE",
+      "pass": true
+    },
+    {
+      "name": "delivery inbox",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "name": "delivery outbox",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "delivery sink",
+      "actual": "ADMIN_TASK_CREATED",
+      "expected": "ADMIN_TASK_CREATED",
+      "pass": true
+    },
+    {
+      "name": "delivery sinkReplay",
+      "actual": "DUPLICATE_EFFECT",
+      "expected": "DUPLICATE_EFFECT",
+      "pass": true
+    },
+    {
+      "name": "delivery sinkConflict",
+      "actual": "EFFECT_CONFLICT",
+      "expected": "EFFECT_CONFLICT",
+      "pass": true
+    },
+    {
+      "name": "delivery effects",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "delivery financialEffect",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "delivery stateUnchanged",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "semantic conflict",
+      "actual": "BUSINESS_KEY_CONFLICT",
+      "expected": "BUSINESS_KEY_CONFLICT",
+      "pass": true
+    },
+    {
+      "name": "semantic conflict no mutation",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "historical accepted",
+      "actual": "ACK_COMMITTED",
+      "expected": "ACK_COMMITTED",
+      "pass": true
+    },
+    {
+      "name": "historical event time",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "reference required",
+      "actual": "REJECT_CONTRACT_OR_AGE",
+      "expected": "REJECT_CONTRACT_OR_AGE",
+      "pass": true
+    },
+    {
+      "name": "HTTP read",
+      "actual": "OK",
+      "expected": "OK",
+      "pass": true
+    },
+    {
+      "name": "HTTP auth",
+      "actual": "DENIED",
+      "expected": "DENIED",
+      "pass": true
+    },
+    {
+      "name": "HTTP forbidden",
+      "actual": "DENIED",
+      "expected": "DENIED",
+      "pass": true
+    },
+    {
+      "name": "HTTP conflict",
+      "actual": "CONFLICT_REVIEW",
+      "expected": "CONFLICT_REVIEW",
+      "pass": true
+    },
+    {
+      "name": "HTTP exhausted",
+      "actual": "EXHAUSTED",
+      "expected": "EXHAUSTED",
+      "pass": true
+    },
+    {
+      "name": "HTTP postTimeout",
+      "actual": "UNKNOWN_NO_RETRY",
+      "expected": "UNKNOWN_NO_RETRY",
+      "pass": true
+    },
+    {
+      "name": "HTTP post503",
+      "actual": "UNKNOWN_NO_RETRY",
+      "expected": "UNKNOWN_NO_RETRY",
+      "pass": true
+    },
+    {
+      "name": "HTTP badRequest",
+      "actual": "FAILED",
+      "expected": "FAILED",
+      "pass": true
+    },
+    {
+      "name": "HTTP notFound",
+      "actual": "FAILED",
+      "expected": "FAILED",
+      "pass": true
+    },
+    {
+      "name": "HTTP waits",
+      "actual": [
+        3,
+        2
+      ],
+      "expected": [
+        3,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "name": "HTTP max attempts",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "name": "POST one attempt",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "unknown missing",
+      "actual": "UNKNOWN_HOLD",
+      "expected": "UNKNOWN_HOLD",
+      "pass": true
+    },
+    {
+      "name": "unknown none",
+      "actual": "MANUAL_EXCEPTION",
+      "expected": "MANUAL_EXCEPTION",
+      "pass": true
+    },
+    {
+      "name": "unknown one",
+      "actual": "OBSERVED_ADMIN_TICKET",
+      "expected": "OBSERVED_ADMIN_TICKET",
+      "pass": true
+    },
+    {
+      "name": "unknown wrong",
+      "actual": "MANUAL_EXCEPTION",
+      "expected": "MANUAL_EXCEPTION",
+      "pass": true
+    },
+    {
+      "name": "unknown many",
+      "actual": "MANUAL_EXCEPTION",
+      "expected": "MANUAL_EXCEPTION",
+      "pass": true
+    },
+    {
+      "name": "PM clean",
+      "actual": 1130,
+      "expected": 1130,
+      "pass": true
+    },
+    {
+      "name": "PM cases",
+      "actual": 100,
+      "expected": 100,
+      "pass": true
+    },
+    {
+      "name": "PM confirmations",
+      "actual": 85,
+      "expected": 85,
+      "pass": true
+    },
+    {
+      "name": "PM critical",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "name": "PM pipeline",
+      "actual": 10,
+      "expected": 10,
+      "pass": true
+    },
+    {
+      "name": "OPS30",
+      "actual": 11.764705882352942,
+      "expected": 11.764705882352942,
+      "pass": true
+    },
+    {
+      "name": "recon blocked",
+      "actual": {
+        "net": 0,
+        "gross": 2020000,
+        "exceptions": 4,
+        "status": "BLOCKED_RECON"
+      },
+      "expected": {
+        "net": 0,
+        "gross": 2020000,
+        "exceptions": 4,
+        "status": "BLOCKED_RECON"
+      },
+      "pass": true
+    },
+    {
+      "name": "prior gate",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "name": "prior PL",
+      "actual": 34800000,
+      "expected": 34800000,
+      "pass": true
+    },
+    {
+      "name": "KPI FOI-KPI-AIM-01",
+      "actual": 83.33333333333333,
+      "expected": 83.33333333333333,
+      "pass": true
+    },
+    {
+      "name": "KPI FOI-KPI-AIM-02",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "name": "KPI FOI-KPI-AIM-03",
+      "actual": 40,
+      "expected": 40,
+      "pass": true
+    },
+    {
+      "name": "KPI FOI-KPI-AIM-24",
+      "actual": 40,
+      "expected": 40,
+      "pass": true
+    },
+    {
+      "name": "KPI FOI-KPI-AIM-30",
+      "actual": 683.3333333333334,
+      "expected": 683.3333333333334,
+      "pass": true
+    },
+    {
+      "name": "KPI FOI-KPI-AIM-33",
+      "actual": 60,
+      "expected": 60,
+      "pass": true
+    },
+    {
+      "name": "KPI FOI-KPI-OPS-30",
+      "actual": 11.764705882352942,
+      "expected": 11.764705882352942,
+      "pass": true
+    },
+    {
+      "name": "attempts",
+      "actual": 11,
+      "expected": 11,
+      "pass": true
+    },
+    {
+      "name": "valid tasks",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "name": "held reviews not completed",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "no financial effect",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "KPI canonical units",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "A1 NPV",
+      "actual": 6865138.675488415,
+      "expected": 6865138.675488416,
+      "pass": true
+    },
+    {
+      "name": "A2 NPV",
+      "actual": 6418861.368927108,
+      "expected": 6418861.368927108,
+      "pass": true
+    },
+    {
+      "name": "A1 ROI",
+      "actual": 96.20253164556962,
+      "expected": 96.2025316,
+      "pass": true
+    },
+    {
+      "name": "A2 ROI",
+      "actual": 36.41364136413641,
+      "expected": 36.4136414,
+      "pass": true
+    },
+    {
+      "name": "A1 payback",
+      "actual": 4.6415094339622645,
+      "expected": 4.641509433962264,
+      "pass": true
+    },
+    {
+      "name": "A1 hours",
+      "actual": 32,
+      "expected": 32,
+      "pass": true
+    },
+    {
+      "name": "A2 hours",
+      "actual": 85.33333333333333,
+      "expected": 85.33333333333333,
+      "pass": true
+    },
+    {
+      "name": "C3 monthly",
+      "actual": 400000,
+      "expected": 400000,
+      "pass": true
+    },
+    {
+      "name": "C3 hours",
+      "actual": 27.2,
+      "expected": 27.2,
+      "pass": true
+    },
+    {
+      "name": "C3 salary savings",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "C3 lower NPV",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "no cash NPV negative",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "error stress negative",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "TDABC capacity",
+      "actual": 24000,
+      "expected": 24000,
+      "pass": true
+    },
+    {
+      "name": "TDABC cost",
+      "actual": 4800000,
+      "expected": 4800000,
+      "pass": true
+    },
+    {
+      "name": "break-even",
+      "actual": 4.656612873077393e-10,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "half IRR positive",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "half IRR root",
+      "actual": -1.2005330063402653e-9,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "name": "catalog size",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "catalog unique",
+      "actual": 184,
+      "expected": 184,
+      "pass": true
+    },
+    {
+      "name": "map IDs",
+      "actual": [
+        "FOI-KPI-FIN-01",
+        "FOI-KPI-FIN-02",
+        "FOI-KPI-FIN-03",
+        "FOI-KPI-FIN-04",
+        "FOI-KPI-FIN-05",
+        "FOI-KPI-FIN-06",
+        "FOI-KPI-FIN-07",
+        "FOI-KPI-FIN-08",
+        "FOI-KPI-FIN-09",
+        "FOI-KPI-FIN-10",
+        "FOI-KPI-FIN-11",
+        "FOI-KPI-FIN-12",
+        "FOI-KPI-FIN-13",
+        "FOI-KPI-FIN-14",
+        "FOI-KPI-FIN-15",
+        "FOI-KPI-FIN-16",
+        "FOI-KPI-FIN-17",
+        "FOI-KPI-FIN-18",
+        "FOI-KPI-FIN-19",
+        "FOI-KPI-FIN-20",
+        "FOI-KPI-FIN-21",
+        "FOI-KPI-FIN-22",
+        "FOI-KPI-FIN-23",
+        "FOI-KPI-FIN-24",
+        "FOI-KPI-FIN-25",
+        "FOI-KPI-FIN-26",
+        "FOI-KPI-FIN-27",
+        "FOI-KPI-COM-01",
+        "FOI-KPI-COM-02",
+        "FOI-KPI-COM-03",
+        "FOI-KPI-COM-04",
+        "FOI-KPI-COM-05",
+        "FOI-KPI-COM-06",
+        "FOI-KPI-COM-07",
+        "FOI-KPI-COM-08",
+        "FOI-KPI-COM-09",
+        "FOI-KPI-COM-10",
+        "FOI-KPI-COM-11",
+        "FOI-KPI-COM-12",
+        "FOI-KPI-COM-13",
+        "FOI-KPI-COM-14",
+        "FOI-KPI-COM-15",
+        "FOI-KPI-COM-16",
+        "FOI-KPI-COM-17",
+        "FOI-KPI-COM-18",
+        "FOI-KPI-COM-19",
+        "FOI-KPI-COM-20",
+        "FOI-KPI-COM-21",
+        "FOI-KPI-COM-22",
+        "FOI-KPI-OPS-01",
+        "FOI-KPI-OPS-02",
+        "FOI-KPI-OPS-03",
+        "FOI-KPI-OPS-04",
+        "FOI-KPI-OPS-05",
+        "FOI-KPI-OPS-06",
+        "FOI-KPI-OPS-07",
+        "FOI-KPI-OPS-08",
+        "FOI-KPI-OPS-09",
+        "FOI-KPI-OPS-10",
+        "FOI-KPI-OPS-11",
+        "FOI-KPI-OPS-12",
+        "FOI-KPI-OPS-13",
+        "FOI-KPI-OPS-14",
+        "FOI-KPI-OPS-15",
+        "FOI-KPI-OPS-16",
+        "FOI-KPI-OPS-17",
+        "FOI-KPI-OPS-18",
+        "FOI-KPI-OPS-19",
+        "FOI-KPI-OPS-20",
+        "FOI-KPI-OPS-21",
+        "FOI-KPI-OPS-22",
+        "FOI-KPI-OPS-23",
+        "FOI-KPI-OPS-24",
+        "FOI-KPI-OPS-25",
+        "FOI-KPI-OPS-26",
+        "FOI-KPI-OPS-27",
+        "FOI-KPI-OPS-28",
+        "FOI-KPI-OPS-29",
+        "FOI-KPI-OPS-30",
+        "FOI-KPI-OPS-31",
+        "FOI-KPI-OPS-32",
+        "FOI-KPI-OPS-33",
+        "FOI-KPI-OPS-34",
+        "FOI-KPI-RSK-01",
+        "FOI-KPI-RSK-02",
+        "FOI-KPI-RSK-03",
+        "FOI-KPI-RSK-04",
+        "FOI-KPI-RSK-05",
+        "FOI-KPI-RSK-06",
+        "FOI-KPI-RSK-07",
+        "FOI-KPI-RSK-08",
+        "FOI-KPI-RSK-09",
+        "FOI-KPI-RSK-10",
+        "FOI-KPI-RSK-11",
+        "FOI-KPI-RSK-12",
+        "FOI-KPI-RSK-13",
+        "FOI-KPI-RSK-14",
+        "FOI-KPI-RSK-15",
+        "FOI-KPI-RSK-16",
+        "FOI-KPI-RSK-17",
+        "FOI-KPI-RSK-18",
+        "FOI-KPI-RSK-19",
+        "FOI-KPI-RSK-20",
+        "FOI-KPI-RSK-21",
+        "FOI-KPI-RSK-22",
+        "FOI-KPI-RSK-23",
+        "FOI-KPI-RSK-24",
+        "FOI-KPI-TRY-01",
+        "FOI-KPI-TRY-02",
+        "FOI-KPI-TRY-03",
+        "FOI-KPI-TRY-04",
+        "FOI-KPI-TRY-05",
+        "FOI-KPI-TRY-06",
+        "FOI-KPI-TRY-07",
+        "FOI-KPI-TRY-08",
+        "FOI-KPI-TRY-09",
+        "FOI-KPI-TRY-10",
+        "FOI-KPI-TRY-11",
+        "FOI-KPI-TRY-12",
+        "FOI-KPI-TRY-13",
+        "FOI-KPI-TRY-14",
+        "FOI-KPI-TRY-15",
+        "FOI-KPI-TRY-16",
+        "FOI-KPI-TRY-17",
+        "FOI-KPI-TRY-18",
+        "FOI-KPI-TRY-19",
+        "FOI-KPI-TRY-20",
+        "FOI-KPI-TRY-21",
+        "FOI-KPI-TEC-01",
+        "FOI-KPI-TEC-02",
+        "FOI-KPI-TEC-03",
+        "FOI-KPI-TEC-04",
+        "FOI-KPI-TEC-05",
+        "FOI-KPI-TEC-06",
+        "FOI-KPI-TEC-07",
+        "FOI-KPI-TEC-08",
+        "FOI-KPI-TEC-09",
+        "FOI-KPI-TEC-10",
+        "FOI-KPI-TEC-11",
+        "FOI-KPI-TEC-12",
+        "FOI-KPI-TEC-13",
+        "FOI-KPI-TEC-14",
+        "FOI-KPI-TEC-15",
+        "FOI-KPI-TEC-16",
+        "FOI-KPI-TEC-17",
+        "FOI-KPI-TEC-18",
+        "FOI-KPI-TEC-19",
+        "FOI-KPI-TEC-20",
+        "FOI-KPI-TEC-21",
+        "FOI-KPI-TEC-22",
+        "FOI-KPI-TEC-23",
+        "FOI-KPI-AIM-01",
+        "FOI-KPI-AIM-02",
+        "FOI-KPI-AIM-03",
+        "FOI-KPI-AIM-04",
+        "FOI-KPI-AIM-05",
+        "FOI-KPI-AIM-06",
+        "FOI-KPI-AIM-07",
+        "FOI-KPI-AIM-08",
+        "FOI-KPI-AIM-09",
+        "FOI-KPI-AIM-10",
+        "FOI-KPI-AIM-11",
+        "FOI-KPI-AIM-12",
+        "FOI-KPI-AIM-13",
+        "FOI-KPI-AIM-14",
+        "FOI-KPI-AIM-15",
+        "FOI-KPI-AIM-16",
+        "FOI-KPI-AIM-17",
+        "FOI-KPI-AIM-18",
+        "FOI-KPI-AIM-19",
+        "FOI-KPI-AIM-20",
+        "FOI-KPI-AIM-21",
+        "FOI-KPI-AIM-22",
+        "FOI-KPI-AIM-23",
+        "FOI-KPI-AIM-24",
+        "FOI-KPI-AIM-25",
+        "FOI-KPI-AIM-26",
+        "FOI-KPI-AIM-27",
+        "FOI-KPI-AIM-28",
+        "FOI-KPI-AIM-29",
+        "FOI-KPI-AIM-30",
+        "FOI-KPI-AIM-31",
+        "FOI-KPI-AIM-32",
+        "FOI-KPI-AIM-33"
+      ],
+      "expected": [
+        "FOI-KPI-FIN-01",
+        "FOI-KPI-FIN-02",
+        "FOI-KPI-FIN-03",
+        "FOI-KPI-FIN-04",
+        "FOI-KPI-FIN-05",
+        "FOI-KPI-FIN-06",
+        "FOI-KPI-FIN-07",
+        "FOI-KPI-FIN-08",
+        "FOI-KPI-FIN-09",
+        "FOI-KPI-FIN-10",
+        "FOI-KPI-FIN-11",
+        "FOI-KPI-FIN-12",
+        "FOI-KPI-FIN-13",
+        "FOI-KPI-FIN-14",
+        "FOI-KPI-FIN-15",
+        "FOI-KPI-FIN-16",
+        "FOI-KPI-FIN-17",
+        "FOI-KPI-FIN-18",
+        "FOI-KPI-FIN-19",
+        "FOI-KPI-FIN-20",
+        "FOI-KPI-FIN-21",
+        "FOI-KPI-FIN-22",
+        "FOI-KPI-FIN-23",
+        "FOI-KPI-FIN-24",
+        "FOI-KPI-FIN-25",
+        "FOI-KPI-FIN-26",
+        "FOI-KPI-FIN-27",
+        "FOI-KPI-COM-01",
+        "FOI-KPI-COM-02",
+        "FOI-KPI-COM-03",
+        "FOI-KPI-COM-04",
+        "FOI-KPI-COM-05",
+        "FOI-KPI-COM-06",
+        "FOI-KPI-COM-07",
+        "FOI-KPI-COM-08",
+        "FOI-KPI-COM-09",
+        "FOI-KPI-COM-10",
+        "FOI-KPI-COM-11",
+        "FOI-KPI-COM-12",
+        "FOI-KPI-COM-13",
+        "FOI-KPI-COM-14",
+        "FOI-KPI-COM-15",
+        "FOI-KPI-COM-16",
+        "FOI-KPI-COM-17",
+        "FOI-KPI-COM-18",
+        "FOI-KPI-COM-19",
+        "FOI-KPI-COM-20",
+        "FOI-KPI-COM-21",
+        "FOI-KPI-COM-22",
+        "FOI-KPI-OPS-01",
+        "FOI-KPI-OPS-02",
+        "FOI-KPI-OPS-03",
+        "FOI-KPI-OPS-04",
+        "FOI-KPI-OPS-05",
+        "FOI-KPI-OPS-06",
+        "FOI-KPI-OPS-07",
+        "FOI-KPI-OPS-08",
+        "FOI-KPI-OPS-09",
+        "FOI-KPI-OPS-10",
+        "FOI-KPI-OPS-11",
+        "FOI-KPI-OPS-12",
+        "FOI-KPI-OPS-13",
+        "FOI-KPI-OPS-14",
+        "FOI-KPI-OPS-15",
+        "FOI-KPI-OPS-16",
+        "FOI-KPI-OPS-17",
+        "FOI-KPI-OPS-18",
+        "FOI-KPI-OPS-19",
+        "FOI-KPI-OPS-20",
+        "FOI-KPI-OPS-21",
+        "FOI-KPI-OPS-22",
+        "FOI-KPI-OPS-23",
+        "FOI-KPI-OPS-24",
+        "FOI-KPI-OPS-25",
+        "FOI-KPI-OPS-26",
+        "FOI-KPI-OPS-27",
+        "FOI-KPI-OPS-28",
+        "FOI-KPI-OPS-29",
+        "FOI-KPI-OPS-30",
+        "FOI-KPI-OPS-31",
+        "FOI-KPI-OPS-32",
+        "FOI-KPI-OPS-33",
+        "FOI-KPI-OPS-34",
+        "FOI-KPI-RSK-01",
+        "FOI-KPI-RSK-02",
+        "FOI-KPI-RSK-03",
+        "FOI-KPI-RSK-04",
+        "FOI-KPI-RSK-05",
+        "FOI-KPI-RSK-06",
+        "FOI-KPI-RSK-07",
+        "FOI-KPI-RSK-08",
+        "FOI-KPI-RSK-09",
+        "FOI-KPI-RSK-10",
+        "FOI-KPI-RSK-11",
+        "FOI-KPI-RSK-12",
+        "FOI-KPI-RSK-13",
+        "FOI-KPI-RSK-14",
+        "FOI-KPI-RSK-15",
+        "FOI-KPI-RSK-16",
+        "FOI-KPI-RSK-17",
+        "FOI-KPI-RSK-18",
+        "FOI-KPI-RSK-19",
+        "FOI-KPI-RSK-20",
+        "FOI-KPI-RSK-21",
+        "FOI-KPI-RSK-22",
+        "FOI-KPI-RSK-23",
+        "FOI-KPI-RSK-24",
+        "FOI-KPI-TRY-01",
+        "FOI-KPI-TRY-02",
+        "FOI-KPI-TRY-03",
+        "FOI-KPI-TRY-04",
+        "FOI-KPI-TRY-05",
+        "FOI-KPI-TRY-06",
+        "FOI-KPI-TRY-07",
+        "FOI-KPI-TRY-08",
+        "FOI-KPI-TRY-09",
+        "FOI-KPI-TRY-10",
+        "FOI-KPI-TRY-11",
+        "FOI-KPI-TRY-12",
+        "FOI-KPI-TRY-13",
+        "FOI-KPI-TRY-14",
+        "FOI-KPI-TRY-15",
+        "FOI-KPI-TRY-16",
+        "FOI-KPI-TRY-17",
+        "FOI-KPI-TRY-18",
+        "FOI-KPI-TRY-19",
+        "FOI-KPI-TRY-20",
+        "FOI-KPI-TRY-21",
+        "FOI-KPI-TEC-01",
+        "FOI-KPI-TEC-02",
+        "FOI-KPI-TEC-03",
+        "FOI-KPI-TEC-04",
+        "FOI-KPI-TEC-05",
+        "FOI-KPI-TEC-06",
+        "FOI-KPI-TEC-07",
+        "FOI-KPI-TEC-08",
+        "FOI-KPI-TEC-09",
+        "FOI-KPI-TEC-10",
+        "FOI-KPI-TEC-11",
+        "FOI-KPI-TEC-12",
+        "FOI-KPI-TEC-13",
+        "FOI-KPI-TEC-14",
+        "FOI-KPI-TEC-15",
+        "FOI-KPI-TEC-16",
+        "FOI-KPI-TEC-17",
+        "FOI-KPI-TEC-18",
+        "FOI-KPI-TEC-19",
+        "FOI-KPI-TEC-20",
+        "FOI-KPI-TEC-21",
+        "FOI-KPI-TEC-22",
+        "FOI-KPI-TEC-23",
+        "FOI-KPI-AIM-01",
+        "FOI-KPI-AIM-02",
+        "FOI-KPI-AIM-03",
+        "FOI-KPI-AIM-04",
+        "FOI-KPI-AIM-05",
+        "FOI-KPI-AIM-06",
+        "FOI-KPI-AIM-07",
+        "FOI-KPI-AIM-08",
+        "FOI-KPI-AIM-09",
+        "FOI-KPI-AIM-10",
+        "FOI-KPI-AIM-11",
+        "FOI-KPI-AIM-12",
+        "FOI-KPI-AIM-13",
+        "FOI-KPI-AIM-14",
+        "FOI-KPI-AIM-15",
+        "FOI-KPI-AIM-16",
+        "FOI-KPI-AIM-17",
+        "FOI-KPI-AIM-18",
+        "FOI-KPI-AIM-19",
+        "FOI-KPI-AIM-20",
+        "FOI-KPI-AIM-21",
+        "FOI-KPI-AIM-22",
+        "FOI-KPI-AIM-23",
+        "FOI-KPI-AIM-24",
+        "FOI-KPI-AIM-25",
+        "FOI-KPI-AIM-26",
+        "FOI-KPI-AIM-27",
+        "FOI-KPI-AIM-28",
+        "FOI-KPI-AIM-29",
+        "FOI-KPI-AIM-30",
+        "FOI-KPI-AIM-31",
+        "FOI-KPI-AIM-32",
+        "FOI-KPI-AIM-33"
+      ],
+      "pass": true
+    },
+    {
+      "name": "families",
+      "actual": 21,
+      "expected": 21,
+      "pass": true
+    },
+    {
+      "name": "family refs",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "name": "BPMN counts",
+      "actual": {
+        "FOI-BPMN-001": 29,
+        "FOI-BPMN-002": 34,
+        "FOI-BPMN-003": 27,
+        "FOI-BPMN-004": 19
+      },
+      "expected": {
+        "FOI-BPMN-001": 29,
+        "FOI-BPMN-002": 34,
+        "FOI-BPMN-003": 27,
+        "FOI-BPMN-004": 19
+      },
+      "pass": true
+    },
+    {
+      "name": "DES scenarios",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    }
+  ]
+}

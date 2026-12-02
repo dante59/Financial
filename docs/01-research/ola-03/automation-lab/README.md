@@ -1,0 +1,2 @@
+# FOI-AUTO-LAB-001 — V1.0
+Laboratorio D6/D5, 139/139 aserciones reejecutadas tras reconstrucción de artefactos temporales. Reproducir desde esta carpeta: `node lab.mjs > reproduced.json` (Node >=18, archivos ola-02 del repo). La función run se ejecutó en JS aislado; CLI no ejecutada separadamente. Sin HTTP, RPA, DB, auth real, proveedores, infraestructura, pago, crédito ni cesiones. Baseline 6ebd01c2ccde3793f6d47f67eae499497e749440. QA.json, RESULTS.json, RULES.json, METRICS.json, CASE-AUDIT.csv y ROI-FLOWS.csv.

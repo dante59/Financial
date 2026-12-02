@@ -1,0 +1,368 @@
+{
+  "version": "FOI-RULE-V1",
+  "rules": [
+    [
+      "R00",
+      "DENY_SCOPE",
+      "authenticated fixture scope and D6"
+    ],
+    [
+      "R01",
+      "HOLD_CONTRACT",
+      "typed known schema, scope, currency, safe positive integer"
+    ],
+    [
+      "R02",
+      "HOLD_SOURCE",
+      "complete source"
+    ],
+    [
+      "R03",
+      "HOLD_STALE",
+      "current snapshot"
+    ],
+    [
+      "R04",
+      "HOLD_CONFLICT",
+      "no identity conflict"
+    ],
+    [
+      "R05",
+      "HOLD_DOCUMENT",
+      "documents complete"
+    ],
+    [
+      "R06",
+      "HOLD_RIGHT",
+      "documentary reference (mock)"
+    ],
+    [
+      "R07",
+      "HOLD_CONSENT",
+      "confirming acceptance current offer version"
+    ],
+    [
+      "R08",
+      "HOLD_RECON",
+      "collection reconciliation gate"
+    ],
+    [
+      "R09",
+      "REVIEW_REQUIRED",
+      "planned administrative review"
+    ],
+    [
+      "R10",
+      "READY_ADMIN",
+      "technical preparation only"
+    ]
+  ],
+  "decisions": [
+    {
+      "id": "complete",
+      "patch": {},
+      "expected": "READY_ADMIN",
+      "result": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "planned_review",
+      "patch": {
+        "review": true
+      },
+      "expected": "REVIEW_REQUIRED",
+      "result": {
+        "rule": "R09",
+        "status": "REVIEW_REQUIRED",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "wrong_tenant",
+      "patch": {
+        "tenant": "B"
+      },
+      "expected": "DENY_SCOPE",
+      "result": {
+        "rule": "R00",
+        "status": "DENY_SCOPE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "real_evidence",
+      "patch": {
+        "evidence": "D3"
+      },
+      "expected": "DENY_SCOPE",
+      "result": {
+        "rule": "R00",
+        "status": "DENY_SCOPE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "null_bool",
+      "patch": {
+        "docsComplete": null
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "unknown_schema",
+      "patch": {
+        "schema": "2"
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "negative",
+      "patch": {
+        "amount": -1
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "wrong_currency",
+      "patch": {
+        "currency": "MXN"
+      },
+      "expected": "HOLD_CONTRACT",
+      "result": {
+        "rule": "R01",
+        "status": "HOLD_CONTRACT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "source_missing",
+      "patch": {
+        "sourceComplete": false
+      },
+      "expected": "HOLD_SOURCE",
+      "result": {
+        "rule": "R02",
+        "status": "HOLD_SOURCE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "stale",
+      "patch": {
+        "current": false
+      },
+      "expected": "HOLD_STALE",
+      "result": {
+        "rule": "R03",
+        "status": "HOLD_STALE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "identity_conflict",
+      "patch": {
+        "conflict": true
+      },
+      "expected": "HOLD_CONFLICT",
+      "result": {
+        "rule": "R04",
+        "status": "HOLD_CONFLICT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "missing_document",
+      "patch": {
+        "docsComplete": false
+      },
+      "expected": "HOLD_DOCUMENT",
+      "result": {
+        "rule": "R05",
+        "status": "HOLD_DOCUMENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "no_right",
+      "patch": {
+        "rightRef": false
+      },
+      "expected": "HOLD_RIGHT",
+      "result": {
+        "rule": "R06",
+        "status": "HOLD_RIGHT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "confirming_no_accept",
+      "patch": {
+        "product": "confirming"
+      },
+      "expected": "HOLD_CONSENT",
+      "result": {
+        "rule": "R07",
+        "status": "HOLD_CONSENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "confirming_stale_accept",
+      "patch": {
+        "product": "confirming",
+        "offerVersion": 2,
+        "acceptedOfferVersion": 1
+      },
+      "expected": "HOLD_CONSENT",
+      "result": {
+        "rule": "R07",
+        "status": "HOLD_CONSENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "confirming_current",
+      "patch": {
+        "product": "confirming",
+        "offerVersion": 2,
+        "acceptedOfferVersion": 2
+      },
+      "expected": "READY_ADMIN",
+      "result": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "collection_unreconciled",
+      "patch": {
+        "product": "collection",
+        "reconciled": false
+      },
+      "expected": "HOLD_RECON",
+      "result": {
+        "rule": "R08",
+        "status": "HOLD_RECON",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "collection_confirmed",
+      "patch": {
+        "product": "collection",
+        "reconciled": true
+      },
+      "expected": "READY_ADMIN",
+      "result": {
+        "rule": "R10",
+        "status": "READY_ADMIN",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "multi_fault_priority",
+      "patch": {
+        "sourceComplete": false,
+        "docsComplete": false
+      },
+      "expected": "HOLD_SOURCE",
+      "result": {
+        "rule": "R02",
+        "status": "HOLD_SOURCE",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    },
+    {
+      "id": "blocked_cannot_review",
+      "patch": {
+        "docsComplete": false,
+        "review": true
+      },
+      "expected": "HOLD_DOCUMENT",
+      "result": {
+        "rule": "R05",
+        "status": "HOLD_DOCUMENT",
+        "policy": "FOI-RULE-V1",
+        "permission": "ADMIN_ONLY",
+        "creditApproved": false,
+        "paymentSent": false
+      }
+    }
+  ]
+}
