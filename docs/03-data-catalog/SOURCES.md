@@ -273,3 +273,32 @@ D4 academia y documentación oficial, sin nuevos datasets reales ni revisión in
 | DATA-256 | dbt Labs. (s. f.-a). *Add data tests to your DAG*. | https://docs.getdbt.com/docs/build/data-tests | D4 | Pruebas not_null, unique, relationships, accepted_values. |
 | DATA-257 | dbt Labs. (s. f.-b). *Source freshness*. | https://docs.getdbt.com/docs/deploy/source-freshness | D4 | Frescura de fuentes y SLA, no ejecución dbt. |
 | DATA-258 | OpenTelemetry. (s. f.). *Signals*. | https://opentelemetry.io/docs/concepts/signals/ | D4 | Metrics/logs/traces; no instrumentación real. |
+
+
+## R07-A — 2026-12-02
+D4 literatura/documentación y condiciones proveedor observadas; no datos empresariales ni cotización. RFC9110 DATA248, OpenAPI DATA249 heredadas.
+| ID | Referencia | URL | Evidencia | Alcance |
+|---|---|---|---|---|
+| DATA-259 | van der Aalst, W. M. P., Bichler, M., & Heinzl, A. (2018). Robotic process automation. *Business & Information Systems Engineering, 60*(4), 269–272. | https://portal.fis.tum.de/en/publications/robotic-process-automation/ | D4 | Ficha editorial institucional; DOI 10.1007/s12599-018-0542-4. |
+| DATA-260 | Syed, R., Suriadi, S., Adams, M., Bandara, W., Leemans, S. J. J., Ouyang, C., ter Hofstede, A. H. M., van de Weerd, I., Wynn, M. T., & Reijers, H. A. (2020). Robotic process automation: Contemporary themes and challenges. *Computers in Industry, 115*, 103162. | https://doi.org/10.1016/j.compind.2019.103162 | D4 | Resumen indexado y ficha de autores; apertura editorial falló, no lectura íntegra. |
+| DATA-261 | Object Management Group. (2024). *Decision Model and Notation (DMN), version 1.5*. | https://www.omg.org/spec/DMN/1.5 | D4 | Ficha y descripción; no certificación DMN. |
+| DATA-262 | Fielding, R. T. (2000). *Architectural styles and the design of network-based software architectures* [Tesis doctoral, University of California, Irvine]. Cap. 5. | https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm | D4 | HTML, restricciones REST. |
+| DATA-263 | Cloud Native Computing Foundation, CloudEvents Working Group. (s. f.). *CloudEvents specification* (rama main, 1.0.3-wip observada). | https://github.com/cloudevents/spec/blob/main/cloudevents/spec.md | D4 | Borrador, source/id y envelope; no conformidad. |
+| DATA-264 | GitHub. (s. f.). *Validating webhook deliveries*. GitHub Docs. | https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries | D4 | Ejemplo de HMAC sobre cuerpo original; no prueba criptográfica. |
+| DATA-265 | Amazon Web Services. (s. f.-a). *Transactional outbox pattern*. AWS Prescriptive Guidance. | https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html | D4 | Atomicidad local, consumidor idempotente. |
+| DATA-266 | Amazon Web Services. (s. f.-b). *Saga patterns*. AWS Prescriptive Guidance. | https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/saga-patterns.html | D4 | Continuación y compensación, no rollback bancario. |
+| DATA-267 | n8n. (s. f.-a). *Handle errors gracefully*. n8n Docs. | https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md | D4 | Error workflows y Error Trigger. |
+| DATA-268 | n8n. (s. f.-b). *Webhook*. n8n Docs. | https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/ | D4 | Trigger, test y producción. |
+| DATA-269 | n8n. (s. f.-c). *Wait*. n8n Docs. | https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.wait/ | D4 | Pausa/reanudación. |
+| DATA-270 | n8n. (2026, 6 de octubre). *Which license do I need for my use case?* n8n Help Center. | https://support.n8n.io/article/can-i-use-your-license-for-my-use-case | D4/proveedor | FAQ actual; uso comercial según condiciones, enlace antiguo no disponible. |
+| DATA-271 | n8n. (s. f.-d). *Plans and pricing*. | https://n8n.io/pricing/ | D4/proveedor | Modelo de ejecuciones; proveedor, no cotización. |
+| DATA-272 | Zapier. (2026, 1 de diciembre-a). *What is replay?* Zapier Help Center. | https://help.zapier.com/hc/en-us/articles/19220226086797-What-is-replay | D4/proveedor | Classic Zaps, restricciones de replay. |
+| DATA-273 | Zapier. (2026, 1 de diciembre-b). *How is task usage measured in Zapier?* Zapier Help Center. | https://help.zapier.com/hc/en-us/articles/8496196837261-How-is-task-usage-measured-in-Zapier | D4/proveedor | Classic Zaps, acciones exitosas. |
+| DATA-274 | Zapier. (2026, 1 de diciembre-c). *Request approval to keep your workflow running with Human in the Loop*. Zapier Help Center. | https://help.zapier.com/hc/en-us/articles/38731463206029-Request-approval-to-keep-your-workflow-running-with-Human-in-the-Loop | D4/proveedor | Restricciones de plan, usuario, loops. |
+| DATA-275 | Make. (s. f.-a). *Webhooks*. Make Help Center. | https://help.make.com/webhooks | D4/proveedor | Colas y triggers instant/scheduled. |
+| DATA-276 | Make. (s. f.-b). *Incomplete executions*. Make Help Center. | https://help.make.com/incomplete-executions | D4/proveedor | Opt-in y resolución manual/retry. |
+| DATA-277 | Make. (s. f.-c). *Credits*. Make Help Center. | https://help.make.com/credits | D4/proveedor | Créditos y operaciones no IA. |
+| DATA-278 | Microsoft. (s. f.). *Types of Power Automate licenses*. Microsoft Learn. | https://learn.microsoft.com/power-platform/admin/power-automate-licensing/types | D4/proveedor | Attended/unattended/hosted. |
+| DATA-279 | Temporal Technologies. (s. f.). *Temporal Workflow Execution overview*. Temporal Documentation. | https://docs.temporal.io/workflow-execution | D4 | Workflow durable y replay. |
+| DATA-280 | OWASP Foundation. (2023). *OWASP Top 10 API Security Risks – 2023*. | https://api-security.owasp.org/editions/2023/en/0x11-t10/ | D4 | Autorización de objetos, propiedades, funciones. |
+| DATA-281 | Zapier. (s. f.). *Special step run statuses in Human in the Loop actions*. Zapier Help Center. | https://help.zapier.com/hc/en-us/articles/38838306755981-Special-step-run-statuses-in-Human-in-the-Loop-actions | D4/proveedor | Decline/timeout configurable; no fail-closed automático. |

@@ -156,3 +156,21 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-109 | QA | 96/96 JS; PG binarios ausentes, 42 SQLite históricas no reejecutadas; no CLI aparte, API/CDC/OTel/RLS pendientes |
 | AUD-110 | Cierre OLA2 | 10/10 entregadas, 0 aceptadas; OLA1, BPI, BPMN/OCEL y PG reservas explícitas |
 | AUD-111 | Gate | 018 entregado, 019 requiere autorización; sin OLA3 ni software/infra |
+
+## R07-A — 2026-12-02
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-112 | Inicio OLA3 | Sólo 019, no R07-B/producto |
+| AUD-113 | Reglas | 11 reglas/20 casos ADMIN_ONLY, fail-closed |
+| AUD-114 | HITL binding | Vincular request completo, revalidar expiry/tiempo/checker; regresiones |
+| AUD-115 | Dedup semántica | Mismo effect key distinto payload con event ID diferente, conflicto |
+| AUD-116 | Temporalidad | Ocurrencia histórica vs firma reciente; veredicto mock |
+| AUD-117 | HTTP/unknown | Retry GET acotado, POST incierto no retry, sin red |
+| AUD-118 | Outbox | copy-on-write y un efecto admin; sin relay/persistencia/concurrencia |
+| AUD-119 | BPMN/PM | 109 nodos mapeados, 100 casos/85 confirmados/10 flags, no fraude |
+| AUD-120 | KPI | 184/21 mapa,7 ejemplos,177 diseño/evidencia previa, SQL/DQ preservados |
+| AUD-121 | ROI | A1/A2 y C3/sensibilidades; IRR mitad adopción, capacidad no caja |
+| AUD-122 | Proveedores | FAQ n8n, Zapier Classic y Make créditos; no compra/selección |
+| AUD-123 | QA | 127 iniciales→139 finales; sin CLI/servicios/PG reales |
+| AUD-124 | GitHub | 422 árbol intermedio y 404 blob; main original intacto; reconstrucción/reprueba139/139, lab e2dc586569f03f91a94603b3a011f83199de9d2b; consolidación en siguiente commit |
+| AUD-125 | Gate | 019 entregado, 020 autorización expresa, no aceptación automática |

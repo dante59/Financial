@@ -2,7 +2,7 @@
 
 Laboratorio independiente de investigación, ingeniería financiera, datos, operaciones e inteligencia artificial para factoring, confirming y financiamiento B2B. No está afiliado a ninguna de las instituciones investigadas.
 
-**Estado (2026-11-30): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D, R05-A/B/C y R06-A/B/C entregadas para revisión, 10/10; cierre documental con reservas BPI/PM4Py, BPMN/OCEL, PostgreSQL/RLS y servicios reales; OLA 3–4: pendientes. OLA 5–6: desarrollo y publicación futuros.
+**Estado (2026-12-02): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D, R05-A/B/C y R06-A/B/C entregadas para revisión, 10/10; cierre documental con reservas BPI/PM4Py, BPMN/OCEL, PostgreSQL/RLS y servicios reales; OLA 3: R07-A entregada para revisión (1/7); R07-B pendiente de autorización. OLA 4: pendiente. OLA 5–6: desarrollo y publicación futuros.
 
 ## Inicio de continuidad
 1. [Estado canónico](docs/00-governance/STATE.md)
@@ -30,3 +30,6 @@ Destino previsto: Cloudflare + Supabase PostgreSQL + GitHub. El MVP se elegirá 
 
 - [FOI-PIPELINE-LAB-001](docs/01-research/ola-02/pipeline-lab/README.md) — ETL/ELT, calidad y lineage, 96 QA JS D6.
 - [FOI-OLA02-CLOSE-001](docs/01-research/ola-02/OLA02-CLOSE.md) — cierre documental 10/10, aceptación pendiente, OLA3 no iniciada.
+
+- [OLA 3](docs/01-research/ola-03/INDEX.md) — inicio controlado.
+- [FOI-AUTO-LAB-001](docs/01-research/ola-03/automation-lab/README.md) — reglas/HITL/idempotencia y ROI, 139 QA JS D6.
