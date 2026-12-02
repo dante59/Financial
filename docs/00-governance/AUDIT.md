@@ -174,3 +174,24 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-123 | QA | 127 iniciales→139 finales; sin CLI/servicios/PG reales |
 | AUD-124 | GitHub | 422 árbol intermedio y 404 blob; main original intacto; reconstrucción/reprueba139/139, lab e2dc586569f03f91a94603b3a011f83199de9d2b; consolidación en siguiente commit |
 | AUD-125 | Gate | 019 entregado, 020 autorización expresa, no aceptación automática |
+
+## R07-B — 2026-12-02
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-126 | Gate | Sólo 020, sin R07-C, software ni infraestructura. |
+| AUD-127 | Archivo inicial | Git 422 al construir árbol, sólo FAMILY-ML-MAP recuperado en 6e524e09c1b0b6faa163dfa6c0d22f80ce2c3c57; reconstituir código desde conversación, no declarar originales perdidos íntegros. |
+| AUD-128 | Recuperación V1.1 | Lab dos ejecuciones iguales; titulares coinciden V1.0; commits d51e0fad94c25752e7cac36051a1eecedec3ef2e y 129ce6ddc188b00d19b8fdeb1c09d005f13a9cf9. |
+| AUD-129 | Temporalidad | 7560 D6; train/cal/val/test/drift separados y etiquetas m+2; deudores repetidos, prueba out-of-group pendiente. |
+| AUD-130 | Scoring | Regla calibrada gana Brier validación; no seleccionar ex post por AUC test; modelos JS pedagógicos, no XGBoost/LightGBM oficiales. |
+| AUD-131 | Política | 172/900 revisados, TP27 FP145 FN24 TN704; cuota retrospectiva no capacidad mensual real; no aprobación. |
+| AUD-132 | EL | Cartera independiente, LGD .4 fija; no ECL, default por derecho no PD deudor. |
+| AUD-133 | XAI | Logit aditivo y permutación; no SHAP ni causalidad. |
+| AUD-134 | Cobranza | Experimento D6 +11,66pp IC Wald; no uplift entrenado ni beneficio real. |
+| AUD-135 | Forecast | Rolling one-step, cobertura65,38% vs objetivo90%; no forecast 13 semanas congelado. |
+| AUD-136 | Anomalía | 34/35 fuertes inyectadas, 20 FP, grafo ilustrativo; no fraude confirmado. |
+| AUD-137 | Equidad y drift | FPR segmento34,38% vs9,61%; PSI .5552, Brier empeora; no diagnóstico de discriminación ni umbral universal. |
+| AUD-138 | Economía | Escenarios ML-01 independientes; reducción EL no probada, salarios0; identidad umbral VAN explícita y comprobada. |
+| AUD-139 | Mapeo | 184 KPI (20 ejemplos/componentes y 164 diseño), 21 familias,109 nodos; revisión semántica pendiente. |
+| AUD-140 | QA | 26/26 aisladas: 25 lab/repetición y 1 mapa; no Node CLI ni producción; conservar reservas anteriores. |
+| AUD-141 | Fuentes | DATA282–291 consulta web, sin adquisición de microdatos ni dictamen normativo; R12 pendiente. |
+| AUD-142 | Gate | R07-B entregado documentalmente, aceptación humana pendiente; R07-C sólo autorización expresa. |
