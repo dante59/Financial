@@ -195,3 +195,16 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-140 | QA | 26/26 aisladas: 25 lab/repetición y 1 mapa; no Node CLI ni producción; conservar reservas anteriores. |
 | AUD-141 | Fuentes | DATA282–291 consulta web, sin adquisición de microdatos ni dictamen normativo; R12 pendiente. |
 | AUD-142 | Gate | R07-B entregado documentalmente, aceptación humana pendiente; R07-C sólo autorización expresa. |
+
+## R07-C — recuperación documental 2026-12-02
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-143 | Investigación avanzada ejecutada en otra sesión | Informe compartido por usuario; reconstrucción 1.0-R, no transcripción íntegra. |
+| AUD-144 | Archivo original no accesible | Paquete tar.gz y hashes reportados preservados en ORIGINAL-MANIFEST.json; no verificación ni reejecución, no fabricar archivos. |
+| AUD-145 | QA reportada 12/13 | 2/6 abstenciones correctas; mantener FAIL, no confundir score con soporte. |
+| AUD-146 | Retrieval y schema | TF-IDF bigramas, 43 docs/30 consultas, ACL 0 vs20 fugas; 40 mocks schema; no LLM/embeddings/API real. |
+| AUD-147 | Guardrails | Herramientas de efectos bloqueadas en simulación, HITL y dedup reportados; sin efecto financiero; scanner lexical no defensa universal. |
+| AUD-148 | Costos y latencia | Tokens D6 y precios históricos reportados; latencias locales no LLM; TCO/beneficio causal pendientes. |
+| AUD-149 | Integración | 184 KPI,21 familias,109 nodos referencias conceptuales; preservar TRY prefijo; sin mapeo individual original. |
+| AUD-150 | Fuentes | DATA292–310 provenientes de informe avanzado; no nueva consulta en recuperación, verificar antes de uso externo. |
+| AUD-151 | Gate | R07-C informe archivado con reserva de laboratorio, no aceptación; R07-D sólo autorización expresa y recuperación o excepción documentada. |
