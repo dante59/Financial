@@ -1,0 +1,86 @@
+{
+  "id": "FOI-REG-LAB-001",
+  "version": "1.0",
+  "groups": {
+    "CL_DATES": {
+      "pass": 14,
+      "total": 14
+    },
+    "CL_INVOICE": {
+      "pass": 25,
+      "total": 25
+    },
+    "CL_TERM": {
+      "pass": 12,
+      "total": 12
+    },
+    "MX_FACTOR": {
+      "pass": 9,
+      "total": 9
+    },
+    "BR_DUPLICATA": {
+      "pass": 7,
+      "total": 7
+    },
+    "PERIMETER": {
+      "pass": 12,
+      "total": 12
+    },
+    "VERSION": {
+      "pass": 8,
+      "total": 8
+    },
+    "PRIVACY": {
+      "pass": 9,
+      "total": 9
+    },
+    "AML": {
+      "pass": 6,
+      "total": 6
+    },
+    "NO_EFFECT": {
+      "pass": 12,
+      "total": 12
+    },
+    "FIN": {
+      "pass": 11,
+      "total": 11
+    }
+  },
+  "economics": [
+    {
+      "days": 0,
+      "additionalFundingCostCLP": 0,
+      "baselineMC1": 69600,
+      "illustrativeMC1AfterExtraFunding": 69600,
+      "legalInterest": "N/D",
+      "salarySavings": 0
+    },
+    {
+      "days": 2,
+      "additionalFundingCostCLP": 5226.66,
+      "baselineMC1": 69600,
+      "illustrativeMC1AfterExtraFunding": 64373.34,
+      "legalInterest": "N/D",
+      "salarySavings": 0
+    },
+    {
+      "days": 10,
+      "additionalFundingCostCLP": 26133.33,
+      "baselineMC1": 69600,
+      "illustrativeMC1AfterExtraFunding": 43466.67,
+      "legalInterest": "N/D",
+      "salarySavings": 0
+    },
+    {
+      "days": 30,
+      "additionalFundingCostCLP": 78400,
+      "baselineMC1": 69600,
+      "illustrativeMC1AfterExtraFunding": -8800,
+      "legalInterest": "N/D",
+      "salarySavings": 0
+    }
+  ],
+  "productionGate": "BLOCK",
+  "noExternalEffects": true
+}
