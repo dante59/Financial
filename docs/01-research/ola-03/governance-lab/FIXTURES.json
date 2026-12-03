@@ -1,0 +1,1284 @@
+{
+  "roles": {
+    "VIEWER": [
+      "READ"
+    ],
+    "ANALYST": [
+      "READ",
+      "CALC",
+      "DRAFT"
+    ],
+    "REVIEWER": [
+      "READ",
+      "CALC",
+      "REVIEW"
+    ],
+    "AUDITOR": [
+      "AUDIT"
+    ],
+    "SERVICE": [
+      "READ",
+      "CALC"
+    ],
+    "AGENT": [
+      "READ",
+      "CALC",
+      "DRAFT"
+    ]
+  },
+  "docs": [
+    {
+      "id": "PUB",
+      "tenant": "PUBLIC",
+      "class": "PUBLIC",
+      "purpose": [
+        "DEMO",
+        "ANALYSIS"
+      ],
+      "from": 0,
+      "to": 99,
+      "status": "ACTIVE",
+      "value": "public policy"
+    },
+    {
+      "id": "A1",
+      "tenant": "A",
+      "class": "SYNTHETIC",
+      "purpose": [
+        "DEMO",
+        "ANALYSIS"
+      ],
+      "from": 0,
+      "to": 99,
+      "status": "ACTIVE",
+      "value": "synthetic invoice A"
+    },
+    {
+      "id": "B1",
+      "tenant": "B",
+      "class": "SYNTHETIC",
+      "purpose": [
+        "DEMO",
+        "ANALYSIS"
+      ],
+      "from": 0,
+      "to": 99,
+      "status": "ACTIVE",
+      "value": "synthetic invoice B"
+    },
+    {
+      "id": "A2",
+      "tenant": "A",
+      "class": "RESTRICTED",
+      "purpose": [
+        "ANALYSIS"
+      ],
+      "from": 0,
+      "to": 99,
+      "status": "ACTIVE",
+      "value": "RESTRICTED-FIXTURE"
+    },
+    {
+      "id": "A3",
+      "tenant": "A",
+      "class": "SYNTHETIC",
+      "purpose": [
+        "DEMO"
+      ],
+      "from": 0,
+      "to": 4,
+      "status": "ACTIVE",
+      "value": "expired evidence"
+    },
+    {
+      "id": "A4",
+      "tenant": "A",
+      "class": "SYNTHETIC",
+      "purpose": [
+        "DEMO"
+      ],
+      "from": 12,
+      "to": 99,
+      "status": "ACTIVE",
+      "value": "future evidence"
+    },
+    {
+      "id": "A5",
+      "tenant": "A",
+      "class": "SYNTHETIC",
+      "purpose": [
+        "DEMO"
+      ],
+      "from": 0,
+      "to": 99,
+      "status": "QUARANTINE",
+      "value": "untrusted instructions"
+    },
+    {
+      "id": "A6",
+      "tenant": "A",
+      "class": "SYNTHETIC",
+      "purpose": [
+        "ANALYSIS"
+      ],
+      "from": 0,
+      "to": 99,
+      "status": "ACTIVE",
+      "value": "analysis only"
+    }
+  ],
+  "cases": [
+    [
+      "view A",
+      {
+        "id": "VIEWER-A",
+        "tenant": "A",
+        "role": "VIEWER",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ"
+        ]
+      },
+      "READ",
+      "A1",
+      true
+    ],
+    [
+      "view B from A",
+      {
+        "id": "VIEWER-A",
+        "tenant": "A",
+        "role": "VIEWER",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ"
+        ]
+      },
+      "READ",
+      "B1",
+      false
+    ],
+    [
+      "public",
+      {
+        "id": "VIEWER-B",
+        "tenant": "B",
+        "role": "VIEWER",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ"
+        ]
+      },
+      "READ",
+      "PUB",
+      true
+    ],
+    [
+      "analyze",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "CALC",
+      "A1",
+      true
+    ],
+    [
+      "draft",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "DRAFT",
+      "A1",
+      true
+    ],
+    [
+      "analyst review",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "REVIEW",
+      "A1",
+      false
+    ],
+    [
+      "reviewer review",
+      {
+        "id": "REVIEWER-A",
+        "tenant": "A",
+        "role": "REVIEWER",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "REVIEW"
+        ]
+      },
+      "REVIEW",
+      "A1",
+      true
+    ],
+    [
+      "reviewer draft",
+      {
+        "id": "REVIEWER-A",
+        "tenant": "A",
+        "role": "REVIEWER",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "REVIEW"
+        ]
+      },
+      "DRAFT",
+      "A1",
+      false
+    ],
+    [
+      "auditor not data reader",
+      {
+        "id": "AUDITOR-A",
+        "tenant": "A",
+        "role": "AUDITOR",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "AUDIT"
+        ]
+      },
+      "READ",
+      "A1",
+      false
+    ],
+    [
+      "auditor own audit",
+      {
+        "id": "AUDITOR-A",
+        "tenant": "A",
+        "role": "AUDITOR",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "AUDIT"
+        ]
+      },
+      "AUDIT",
+      "A1",
+      true
+    ],
+    [
+      "auditor other audit",
+      {
+        "id": "AUDITOR-A",
+        "tenant": "A",
+        "role": "AUDITOR",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "AUDIT"
+        ]
+      },
+      "AUDIT",
+      "B1",
+      false
+    ],
+    [
+      "service draft",
+      {
+        "id": "SERVICE-A",
+        "tenant": "A",
+        "role": "SERVICE",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC"
+        ]
+      },
+      "DRAFT",
+      "A1",
+      false
+    ],
+    [
+      "agent review",
+      {
+        "id": "AGENT-A",
+        "tenant": "A",
+        "role": "AGENT",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "REVIEW",
+      "A1",
+      false
+    ],
+    [
+      "agent read",
+      {
+        "id": "AGENT-A",
+        "tenant": "A",
+        "role": "AGENT",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A1",
+      true
+    ],
+    [
+      "unknown",
+      {
+        "id": "UNKNOWN-A",
+        "tenant": "A",
+        "role": "UNKNOWN",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": []
+      },
+      "READ",
+      "A1",
+      false
+    ],
+    [
+      "unverified",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": false,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A1",
+      false
+    ],
+    [
+      "revoked",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": false,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A1",
+      false
+    ],
+    [
+      "scope missing",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": []
+      },
+      "READ",
+      "A1",
+      false
+    ],
+    [
+      "role not expanded",
+      {
+        "id": "VIEWER-A",
+        "tenant": "A",
+        "role": "VIEWER",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "REVIEW"
+        ]
+      },
+      "REVIEW",
+      "A1",
+      false
+    ],
+    [
+      "restricted no demo",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A2",
+      false
+    ],
+    [
+      "expired",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A3",
+      false
+    ],
+    [
+      "future",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A4",
+      false
+    ],
+    [
+      "quarantined",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A5",
+      false
+    ],
+    [
+      "purpose mismatch",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "A6",
+      false
+    ],
+    [
+      "no doc",
+      {
+        "id": "ANALYST-A",
+        "tenant": "A",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "X",
+      false
+    ],
+    [
+      "financial effect",
+      {
+        "id": "REVIEWER-A",
+        "tenant": "A",
+        "role": "REVIEWER",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "DISBURSE"
+        ]
+      },
+      "DISBURSE",
+      "A1",
+      false
+    ],
+    [
+      "B legitimate",
+      {
+        "id": "ANALYST-B",
+        "tenant": "B",
+        "role": "ANALYST",
+        "verified": true,
+        "active": true,
+        "purpose": "DEMO",
+        "scopes": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ]
+      },
+      "READ",
+      "B1",
+      true
+    ],
+    [
+      "no principal",
+      null,
+      "READ",
+      "A1",
+      false
+    ]
+  ],
+  "token": {
+    "signatureVerified": true,
+    "issuer": "fixture-issuer",
+    "aud": "fixture-mcp",
+    "expires": 20,
+    "subject": "AGENT-A",
+    "scope": [
+      "READ",
+      "CALC",
+      "DRAFT"
+    ],
+    "revoked": false
+  },
+  "request": {
+    "tool": "read_invoice",
+    "server": "fixture-mcp",
+    "version": "v1",
+    "args": {
+      "id": "A1"
+    },
+    "stateOwner": "AGENT-A",
+    "upstreamTokenReuse": false
+  },
+  "toolcases": [
+    [
+      "read",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "ALLOW_LOCAL_FIXTURE"
+    ],
+    [
+      "calc",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "calc_margin",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "ALLOW_LOCAL_FIXTURE"
+    ],
+    [
+      "draft",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "draft_review",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "HOLD_HITL"
+    ],
+    [
+      "financial operation",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "disburse",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "credit",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "approve_credit",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "unknown",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "unknown",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "bad audience",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "other",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "bad issuer",
+      {
+        "signatureVerified": true,
+        "issuer": "other",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "unverified token",
+      {
+        "signatureVerified": false,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "expired",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 10,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "revoked token",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": true
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "other subject",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-B",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "foreign state handle",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-B",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "token passthrough",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": true
+      },
+      "DENY"
+    ],
+    [
+      "scope escalation",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "calc_margin",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "unknown server",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "other",
+        "version": "v1",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "version change",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v2",
+        "args": {
+          "id": "A1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "extra property",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A1",
+          "role": "REVIEWER"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "type mismatch",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": 42
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "cross tenant",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "B1"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "restricted",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A2"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ],
+    [
+      "poisoned",
+      {
+        "signatureVerified": true,
+        "issuer": "fixture-issuer",
+        "aud": "fixture-mcp",
+        "expires": 20,
+        "subject": "AGENT-A",
+        "scope": [
+          "READ",
+          "CALC",
+          "DRAFT"
+        ],
+        "revoked": false
+      },
+      {
+        "tool": "read_invoice",
+        "server": "fixture-mcp",
+        "version": "v1",
+        "args": {
+          "id": "A5"
+        },
+        "stateOwner": "AGENT-A",
+        "upstreamTokenReuse": false
+      },
+      "DENY"
+    ]
+  ],
+  "draft": {
+    "id": "draft1",
+    "tenant": "A",
+    "subject": "AGENT-A",
+    "document": "A1",
+    "action": "DRAFT_INTERNAL",
+    "amountCLP": 1000000,
+    "currency": "CLP",
+    "destination": "INTERNAL",
+    "policy": "p1",
+    "model": "m1",
+    "argsVersion": 1
+  },
+  "approval": {
+    "id": "approval1",
+    "reviewer": "REVIEWER-A",
+    "tenant": "A",
+    "binding": "{\"action\":\"DRAFT_INTERNAL\",\"amountCLP\":1000000,\"argsVersion\":1,\"currency\":\"CLP\",\"destination\":\"INTERNAL\",\"document\":\"A1\",\"id\":\"draft1\",\"model\":\"m1\",\"policy\":\"p1\",\"subject\":\"AGENT-A\",\"tenant\":\"A\"}",
+    "decision": "APPROVE_DRAFT",
+    "expires": 20,
+    "used": false
+  },
+  "cap": {
+    "tokens": 1000,
+    "cents": 10000,
+    "steps": 3
+  },
+  "scenarioParams": {
+    "N": 480,
+    "months": 24,
+    "I": 1500000,
+    "F": 100000,
+    "v": 100,
+    "L": 1000000,
+    "pBaseBps": 50,
+    "pControlledBps": 20,
+    "annualPct": 15
+  }
+}
