@@ -1,0 +1,276 @@
+{
+  "version": "1.1",
+  "defects": [
+    {
+      "id": "REG-DEF-01",
+      "v1": "Positive funding interest truncated at cent; 2 days 5226.66 versus baseline 5226.67",
+      "v11": "nearest cent; no legal interest inferred"
+    },
+    {
+      "id": "REG-DEF-02",
+      "v1": "unknown AML signals could be labeled complete",
+      "v11": "unknown holds, positive signal refers human even with incomplete DDC"
+    },
+    {
+      "id": "REG-DEF-03",
+      "v1": "consent flag unused because all real processing held; regulatory label at publication date could be mistaken for effective date",
+      "v11": "explicit lawful-basis review and MX transitional verification; always block real/demo and production without approval"
+    },
+    {
+      "id": "REG-DEF-04",
+      "v1": "registry status flags do not verify real documents",
+      "v11": "require fixture document verification, still human review, no real source"
+    }
+  ],
+  "correctedEconomics": [
+    {
+      "days": 0,
+      "v1FundingCLP": 0,
+      "fundingCLP": 0,
+      "MC1AfterCLP": 69600,
+      "legalInterest": "N/D",
+      "commissionExcluded": true
+    },
+    {
+      "days": 2,
+      "v1FundingCLP": 5226.66,
+      "fundingCLP": 5226.67,
+      "MC1AfterCLP": 64373.33,
+      "legalInterest": "N/D",
+      "commissionExcluded": true
+    },
+    {
+      "days": 10,
+      "v1FundingCLP": 26133.33,
+      "fundingCLP": 26133.33,
+      "MC1AfterCLP": 43466.67,
+      "legalInterest": "N/D",
+      "commissionExcluded": true
+    },
+    {
+      "days": 30,
+      "v1FundingCLP": 78400,
+      "fundingCLP": 78400,
+      "MC1AfterCLP": -8800,
+      "legalInterest": "N/D",
+      "commissionExcluded": true
+    }
+  ],
+  "productionGate": "BLOCK",
+  "qa": {
+    "total": 35,
+    "pass": 35,
+    "checks": [
+      {
+        "id": "READBACK_fixtures",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "READBACK_results",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "READBACK_qa",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "OBSERVED_V1_TRUNCATION",
+        "actual": 5226.66,
+        "expected": 5226.66,
+        "pass": true
+      },
+      {
+        "id": "ROUND_2D",
+        "actual": 5226.67,
+        "expected": 5226.67,
+        "pass": true
+      },
+      {
+        "id": "ROUND_10D",
+        "actual": 26133.33,
+        "expected": 26133.33,
+        "pass": true
+      },
+      {
+        "id": "MC1_30D",
+        "actual": -8800,
+        "expected": -8800,
+        "pass": true
+      },
+      {
+        "id": "NO_LEGAL_INTEREST_INFERRED",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "OBSERVED_V1_UNKNOWN_FLAG",
+        "actual": "DDC_FIXTURE_REVIEW_ONLY",
+        "expected": "DDC_FIXTURE_REVIEW_ONLY",
+        "pass": true
+      },
+      {
+        "id": "UNKNOWN_FLAG",
+        "actual": "HOLD_DDC_REVIEW",
+        "expected": "HOLD_DDC_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "UNKNOWN_PEP",
+        "actual": "HOLD_DDC_REVIEW",
+        "expected": "HOLD_DDC_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "SIGNAL_WITH_MISSING_KYB",
+        "actual": "REFER_COMPLIANCE_REVIEW",
+        "expected": "REFER_COMPLIANCE_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "PEP_NOT_AUTOMATIC_REJECTION",
+        "actual": "REFER_COMPLIANCE_REVIEW",
+        "expected": "REFER_COMPLIANCE_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "COMPLETE",
+        "actual": "DDC_FIXTURE_REVIEW_ONLY",
+        "expected": "DDC_FIXTURE_REVIEW_ONLY",
+        "pass": true
+      },
+      {
+        "id": "PRIVACY_basis unknown",
+        "actual": "HOLD_LAWFUL_BASIS",
+        "expected": "HOLD_LAWFUL_BASIS",
+        "pass": true
+      },
+      {
+        "id": "PRIVACY_consent invalid",
+        "actual": "HOLD_LAWFUL_BASIS",
+        "expected": "HOLD_LAWFUL_BASIS",
+        "pass": true
+      },
+      {
+        "id": "PRIVACY_consent valid",
+        "actual": "HOLD_REAL_DATA_R12_AND_RELEASE",
+        "expected": "HOLD_REAL_DATA_R12_AND_RELEASE",
+        "pass": true
+      },
+      {
+        "id": "PRIVACY_other basis",
+        "actual": "HOLD_REAL_DATA_R12_AND_RELEASE",
+        "expected": "HOLD_REAL_DATA_R12_AND_RELEASE",
+        "pass": true
+      },
+      {
+        "id": "PRIVACY_revoked",
+        "actual": "DENY",
+        "expected": "DENY",
+        "pass": true
+      },
+      {
+        "id": "PRIVACY_real demo",
+        "actual": "DENY",
+        "expected": "DENY",
+        "pass": true
+      },
+      {
+        "id": "PRIVACY_synthetic",
+        "actual": "ALLOW_SYNTHETIC_READ_ONLY",
+        "expected": "ALLOW_SYNTHETIC_READ_ONLY",
+        "pass": true
+      },
+      {
+        "id": "REGISTRY_VERIFIED_FIXTURE",
+        "actual": "REGISTRY_EVIDENCE_HUMAN_REVIEW",
+        "expected": "REGISTRY_EVIDENCE_HUMAN_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "REGISTRY_BOOLEAN_ONLY",
+        "actual": "HOLD",
+        "expected": "HOLD",
+        "pass": true
+      },
+      {
+        "id": "REGISTRY_CONFLICT",
+        "actual": "HOLD",
+        "expected": "HOLD",
+        "pass": true
+      },
+      {
+        "id": "REGISTRY_UNKNOWN_CONFLICT",
+        "actual": "HOLD",
+        "expected": "HOLD",
+        "pass": true
+      },
+      {
+        "id": "REGISTRY_OTHER_COUNTRY",
+        "actual": "HOLD",
+        "expected": "HOLD",
+        "pass": true
+      },
+      {
+        "id": "MX_NO_AUTOMATIC_REFORM_EFFECT",
+        "actual": "VERIFY_APPLICABLE_TEXT_AND_TRANSITIONALS",
+        "expected": "VERIFY_APPLICABLE_TEXT_AND_TRANSITIONALS",
+        "pass": true
+      },
+      {
+        "id": "CL_PRIVACY_BEFORE",
+        "actual": "PRIOR_VERSION_REVIEW",
+        "expected": "PRIOR_VERSION_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "CL_PRIVACY_AFTER",
+        "actual": "AMENDED_VERSION_REVIEW",
+        "expected": "AMENDED_VERSION_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "CL_SFA_FUTURE",
+        "actual": "NOT_ASSUMED_LIVE",
+        "expected": "NOT_ASSUMED_LIVE",
+        "pass": true
+      },
+      {
+        "id": "CL_SFA_PHASE",
+        "actual": "PHASE_PARTICIPANT_REVIEW",
+        "expected": "PHASE_PARTICIPANT_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "INVALID_DATE",
+        "actual": "UNKNOWN",
+        "expected": "UNKNOWN",
+        "pass": true
+      },
+      {
+        "id": "GATE_STAYS_BLOCK",
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "pass": true
+      },
+      {
+        "id": "NO_EFFECT",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "AUDIT_REPEAT",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ]
+  }
+}
