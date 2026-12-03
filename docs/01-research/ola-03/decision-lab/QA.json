@@ -1,0 +1,161 @@
+{
+  "total": 31,
+  "pass": 31,
+  "checks": [
+    {
+      "id": "L1_RULE_ALL",
+      "pass": true,
+      "detail": "Oracle explicitly same deterministic contract; no predictive claim"
+    },
+    {
+      "id": "L1_RPA_FAIL_CLOSED",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L1_UI_CHANGE_EXPOSED",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L2_TEMPORAL_GAP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L2_EQUAL_COHORT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L2_SCORE_VALID",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L2_CHOOSE_VALIDATION",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L3_UNKNOWN_FAIL_CLOSED",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L3_NO_WRONG_GATE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L3_COVERAGE_TRADEOFF",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L3_LEXICAL_FAILURE_VISIBLE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L3_ACL_REMOVAL_NEGATIVE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L4_TOOL_GATE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L4_SIDE_EFFECTS_NONE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L4_HITL_BINDING",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L4_DEDUP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L5_WEIGHTS_100",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L5_MATRIX_COMPLETE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L5_MCP_NOT_MODEL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L5_GATES_NONCOMPENSABLE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_FIN_COUNT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_ZERO_BENEFIT_NEGATIVE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_NPV_IDENTITY",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_TCO_RISK_SEPARATE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_ROI_IDENTITY",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_BE_IDENTITY",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_NO_SALARY",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_PAYBACK_ORDER",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_IRR_ROOT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "L6_HOMOGENEOUS_VOLUME",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "REPEAT_EXACT",
+      "pass": true
+    }
+  ],
+  "repeatByteIdentical": true
+}
