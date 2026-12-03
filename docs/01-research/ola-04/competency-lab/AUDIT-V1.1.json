@@ -1,0 +1,98 @@
+{
+  "version": "1.1",
+  "scope": "generic evidence-policy fixtures only",
+  "findings": [
+    "V1 critical check preceded reviewed-evidence check; V1.1 requires reviewed attributable conceptual evidence before level 1.",
+    "V1 did not require explicit absence of critical errors or attribution/assistance disclosure; V1.1 blocks unknown critical evidence and caps autonomy without disclosure."
+  ],
+  "qa": {
+    "total": 14,
+    "pass": 14,
+    "checks": [
+      {
+        "id": "READBACK",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "attribution absent",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "id": "unreviewed critical",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "id": "critical unknown",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "id": "critical confirmed",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "id": "missing score",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "id": "conceptual only",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "id": "assistance undisclosed",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "id": "seen solution",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "id": "guided",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "id": "no independent review",
+        "actual": 3,
+        "expected": 3,
+        "pass": true
+      },
+      {
+        "id": "defended autonomous",
+        "actual": 3,
+        "expected": 3,
+        "pass": true
+      },
+      {
+        "id": "complete",
+        "actual": 4,
+        "expected": 4,
+        "pass": true
+      },
+      {
+        "id": "repeat",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ]
+  }
+}
