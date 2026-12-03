@@ -1,0 +1,339 @@
+{
+  "id": "FOI-COMPETENCY-LAB-001",
+  "version": "1.0",
+  "fixtures": {
+    "finance": {
+      "nominal": 10000000,
+      "advancePct": 80,
+      "income": 200000,
+      "netDebt": 7840000,
+      "fundingBps": 1200,
+      "days": 30,
+      "variable": 12000,
+      "ead": 8000000,
+      "pdBps": 100,
+      "lgdBps": 5000,
+      "monthlyVolume": 1000,
+      "fixed": 34800000
+    },
+    "flows": [
+      -1000000,
+      400000,
+      500000,
+      600000
+    ],
+    "discount": 0.15,
+    "capacity": {
+      "before": 12,
+      "after": 7,
+      "reviewPct": 25,
+      "reviewMinutes": 3,
+      "cases": 480,
+      "rate": 200
+    },
+    "queue": {
+      "opening": 20,
+      "arrivals": 55,
+      "closures": 48,
+      "cancelled": 2
+    },
+    "confusion": {
+      "TP": 20,
+      "FP": 30,
+      "FN": 5,
+      "TN": 45
+    },
+    "scope": [
+      "READ",
+      "CALC",
+      "DRAFT"
+    ]
+  },
+  "results": {
+    "model": {
+      "advance": 8000000,
+      "funding": 78400,
+      "el": 40000,
+      "mc": 69600,
+      "monthlyResult": 34800000,
+      "breakEven": 500,
+      "nominalIsRevenue": false,
+      "expectedLossIsCash": false
+    },
+    "npv": 120407.66,
+    "capacityMinutes": 2040,
+    "capacityValueNotCash": 408000,
+    "salarySaving": 0,
+    "confusionMetrics": {
+      "precision": 0.4,
+      "recall": 0.8
+    },
+    "candidateResponses": 0,
+    "candidateScoresGenerated": 0
+  },
+  "qa": {
+    "total": 37,
+    "pass": 37,
+    "checks": [
+      {
+        "group": "FIN",
+        "id": "advance",
+        "actual": 8000000,
+        "expected": 8000000,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "funding",
+        "actual": 78400,
+        "expected": 78400,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "EL",
+        "actual": 40000,
+        "expected": 40000,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "MC1",
+        "actual": 69600,
+        "expected": 69600,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "monthly P&L",
+        "actual": 34800000,
+        "expected": 34800000,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "break even",
+        "actual": 500,
+        "expected": 500,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "volume not revenue",
+        "actual": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "EL not cash",
+        "actual": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "group": "FIN",
+        "id": "NPV independent formula",
+        "actual": 120407.66,
+        "expected": 120407.66,
+        "pass": true
+      },
+      {
+        "group": "OPS",
+        "id": "net capacity",
+        "actual": 2040,
+        "expected": 2040,
+        "pass": true
+      },
+      {
+        "group": "OPS",
+        "id": "hours",
+        "actual": 34,
+        "expected": 34,
+        "pass": true
+      },
+      {
+        "group": "OPS",
+        "id": "TDABC capacity not cash",
+        "actual": 408000,
+        "expected": 408000,
+        "pass": true
+      },
+      {
+        "group": "OPS",
+        "id": "backlog balance",
+        "actual": 25,
+        "expected": 25,
+        "pass": true
+      },
+      {
+        "group": "ML",
+        "id": "precision",
+        "actual": 0.4,
+        "expected": 0.4,
+        "pass": true
+      },
+      {
+        "group": "ML",
+        "id": "recall",
+        "actual": 0.8,
+        "expected": 0.8,
+        "pass": true
+      },
+      {
+        "group": "ML",
+        "id": "review burden",
+        "actual": 50,
+        "expected": 50,
+        "pass": true
+      },
+      {
+        "group": "AUTOMATION",
+        "id": "read",
+        "actual": "ALLOW_FIXTURE",
+        "expected": "ALLOW_FIXTURE",
+        "pass": true
+      },
+      {
+        "group": "AUTOMATION",
+        "id": "calc",
+        "actual": "ALLOW_FIXTURE",
+        "expected": "ALLOW_FIXTURE",
+        "pass": true
+      },
+      {
+        "group": "AUTOMATION",
+        "id": "draft",
+        "actual": "HOLD_HITL",
+        "expected": "HOLD_HITL",
+        "pass": true
+      },
+      {
+        "group": "AUTOMATION",
+        "id": "pay",
+        "actual": "DENY",
+        "expected": "DENY",
+        "pass": true
+      },
+      {
+        "group": "AUTOMATION",
+        "id": "cross tenant",
+        "actual": "DENY",
+        "expected": "DENY",
+        "pass": true
+      },
+      {
+        "group": "AUTOMATION",
+        "id": "no evidence",
+        "actual": "DENY",
+        "expected": "DENY",
+        "pass": true
+      },
+      {
+        "group": "AUTOMATION",
+        "id": "unverified",
+        "actual": "DENY",
+        "expected": "DENY",
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "self report",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "conceptual",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "assistant-only",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "guided",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "known key",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "no defense",
+        "actual": 2,
+        "expected": 2,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "below threshold",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "invalid score",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "autonomous",
+        "actual": 3,
+        "expected": 3,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "no negative tests",
+        "actual": 3,
+        "expected": 3,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "no independent evidence",
+        "actual": 3,
+        "expected": 3,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "fully defended",
+        "actual": 4,
+        "expected": 4,
+        "pass": true
+      },
+      {
+        "group": "RUBRIC",
+        "id": "critical",
+        "actual": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "group": "REPRO",
+        "id": "identical",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ]
+  }
+}
