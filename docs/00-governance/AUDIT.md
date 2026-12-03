@@ -243,3 +243,20 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-176 | QA/trace | 135/135 V1,33/33 auditoría V1.1,10/10 mapa =178 checks de alcance limitado incluidos defectos observados. 184/21/109 IDs preservados,0 KPI nuevos ejecutados; reproducción V8 y readback de ambos cuerpos coincide. |
 | AUD-177 | Archivo | lab 2b9d1f7fe6864e33d970d579e901b002a5973335, auditoría f33b75b9f066fabdcfcee2a886359ee3be3f0371, informe d065c335f96b7c1e85f14a72c4a3cfd049e0e480, manifiesto aaba5e587b38110e69ed2e8202c2d9e7adfaf539; SHA256 manifiesto 7a5f9d6b0f6e0a0a007dc55245ffbeffc60cfbd7e0084cf9732d9d2b86825eae. |
 | AUD-178 | Dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA; gate producción BLOCK, sin certificación, no aceptación; R09 sólo autorización expresa. |
+
+## R09 — regulación financiera, 2026-12-03
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-179 | Autorización contextual «puedes seguir» | Limitada R09, baseline 2d1d78a105b2c08dbe6e6d0bdffd4bfdc914b669; no aceptación R08 ni R10. |
+| AUD-180 | Chile Ley19.983 | 30 días desde recepción con excepciones; 8 días reclamo, cesión/notificación y exigibilidad separadas; publicación no cesión. Calendario fixture no oficial. |
+| AUD-181 | Perímetro y SFA | Ley21.521/NCG502 actividad real; NCG514 actualizada entrada 03-07-2027, gradual; preregistro no autorización. RPETC API no ejecutada. |
+| AUD-182 | Privacidad y AML Chile | Ley21.719 desde 01-12-2026, base/decisión/EIPD; factoring UAF, Circular62; Ley21.663 sujeto/trigger, OIV distinto. No reporte real ni análisis de empresa. |
+| AUD-183 | México | LGTOC, RUG y aviso/mandato distintos, LGOAAC/SOFOM, LRITF, LFPIORPI, LFPDPPP y CFDI; SAT/Banxico PDF capturas fallidas, revisión de detalle y transitorios pendiente. |
+| AUD-184 | Brasil | Duplicata escritural vs fiscal, fase verificable, factoring/COAF frente a SCD/SEP, LGPD/ANPD; no licencia ni status operativo certificado. |
+| AUD-185 | Registro y trazabilidad | 25 temas de revisión (12 CL/7 MX/6 BR) +2 políticas FOI; 184/21/109 crosswalk por controles, cero KPI nuevos, aplicabilidad/producción pendientes. |
+| AUD-186 | REG-DEF-01 | Fondeo 2d truncado 5.226,66, V1.1 redondeo 5.226,67 CLP; no tasa legal inferida. |
+| AUD-187 | REG-DEF-02 | Señal AML desconocida V1 podía parecer completa; V1.1 HOLD/escala positivo, PEP no rechazo automático. |
+| AUD-188 | REG-DEF-03/04 | Base licitud explícita, México transitorios revisión; estado registral booleano no prueba real; exige fixture documental y revisión humana. |
+| AUD-189 | QA | 126/126 V1,35/35 V1.1,10/10 mapa=171 checks limitados incluyendo defectos; V8 readback exacto, no Node CLI ni API/registro/calendario real. |
+| AUD-190 | Archivo | informe 736d338e9f32e6a0aafe49eebec36c35abf74ba8, auditoría 26da81c36439c9647e337a89ac08636c8d182bf3, manifiesto ec22eb3e969177e85c2663878a51d1a5e3f5efe3; SHA256 manifiesto f91717ae8815cd7dbbe1e81be17f0235617131bbea726f5e9779064fb896d067. |
+| AUD-191 | Dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA DE INVESTIGACIÓN; DATA341–369, no dictamen legal/certificación, gate BLOCK; R10 sólo autorización expresa. |
