@@ -274,3 +274,15 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-199 | QA y mapa | 54/54 lab,67/67 audit,12/12 mapa =133 checks específicos; 184/21/109 diseño,0 KPI nuevos. V8 reproducido y readback exacto, sin CLI Node separado. |
 | AUD-200 | Archivo | informe 8ceb91b9524a84c19b45e39162c407f257968f50, auditoría b7d2620bb35e81e8bb7dc9f74adb192452af2d75, cierre OLA3 80d73cac15685ed097d68dac31f196ae6750469e, manifiesto 12b57cbc83adf7014511d085e5268dfd396394e6, SHA256 manifiesto 36798a797265fbd8b820da0e3241df3aa8e2d3eadbd68d16df38a266d7462605. |
 | AUD-201 | Dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA; OLA3 cierre documental 7/7 informes,6/7 labs consolidados,0/7 aceptación, R07-C parcial. R11 autorización separada; sin MVP/app/infra. |
+
+## R11 — metodología de auditoría de competencias, 2026-12-03
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-202 | Continuidad autorizada R11 | Baseline 276bc91cf6bf130bb06b6174f4356b4ea1d0ebd9; no aceptar R10 ni abrir R12. |
+| AUD-203 | Privacidad | Evaluación individual fuera del repo público; solo rúbrica, referencias y fixtures genéricos. Sin CV, datos personales, puntuaciones ni evidencias privadas publicadas. |
+| AUD-204 | Escala 0–4 | No atribuir autoría de IA/equipo o autonomía por autorreporte. Evidencia revisada, atribución, prueba inédita, defensa, ayuda declarada y revisión independiente. DATA384–392. |
+| AUD-205 | Banco | 12 competencias,9 perfiles,10 ejercicios, rúbrica propuesta 40/25/20/15, umbral80 y veto crítico; no estándar de selección laboral ni validación psicométrica. |
+| AUD-206 | Referencias ejecutadas | 37/37 checks JS V8 (finanzas, operaciones, métricas, política y rúbrica); 6/6 SQL SQLite en memoria ejecutado dos veces; fuente y salida SHA256 idénticos a readback. No PostgreSQL/RLS, Excel/BI nativos, ML ni examen personal. |
+| AUD-207 | Auditoría V1.1 | 14/14 tests de evidencia previa, atribución, critical unknown y asistencia; conservar V1.0. Total57 checks del instrumento, 0 respuestas personales evaluadas en laboratorio. Reejecución V8 y readback exactos. |
+| AUD-208 | Archivo | informe d849b527796a66182964a1adb994bb80e41ec5fa, auditoría 311c11b19299042140eeffaea5ea83aed700469c, manifest 4ef15aa40c9651df9e6eca7c1a1156eab399e008; SHA256 manifiesto 589840a4263254fd6a13b45dd61e46abc4b271285976493ea7d24505a2c8f4a7. |
+| AUD-209 | Dictamen | Metodología apta con reservas para revisión humana; evaluación individual preliminar, práctica/defensa pendientes, NO certificación ni aceptación. R12 solo autorización expresa; no app/MVP. |
