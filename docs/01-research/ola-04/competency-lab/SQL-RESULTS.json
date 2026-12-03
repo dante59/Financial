@@ -1,0 +1,47 @@
+{
+  "engine": "SQLite in memory, not PostgreSQL/RLS",
+  "rows": [
+    [
+      "I1",
+      1000000,
+      500000,
+      500000,
+      "OVERDUE"
+    ],
+    [
+      "I2",
+      2000000,
+      0,
+      2000000,
+      "OTHER"
+    ],
+    [
+      "I3",
+      500000,
+      0,
+      500000,
+      "OVERDUE"
+    ]
+  ],
+  "outstanding_CLP": 3000000,
+  "overdue_CLP": 1000000,
+  "other_tenant_rows": [
+    [
+      "I1",
+      9000000,
+      9000000,
+      0,
+      "OTHER"
+    ]
+  ],
+  "checks": {
+    "rows": true,
+    "total": true,
+    "overdue": true,
+    "separate_tenant": true,
+    "no_future_receipts": true,
+    "no_unconfirmed": true
+  },
+  "pass": 6,
+  "total": 6
+}
