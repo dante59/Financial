@@ -260,3 +260,17 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-189 | QA | 126/126 V1,35/35 V1.1,10/10 mapa=171 checks limitados incluyendo defectos; V8 readback exacto, no Node CLI ni API/registro/calendario real. |
 | AUD-190 | Archivo | informe 736d338e9f32e6a0aafe49eebec36c35abf74ba8, auditoría 26da81c36439c9647e337a89ac08636c8d182bf3, manifiesto ec22eb3e969177e85c2663878a51d1a5e3f5efe3; SHA256 manifiesto f91717ae8815cd7dbbe1e81be17f0235617131bbea726f5e9779064fb896d067. |
 | AUD-191 | Dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA DE INVESTIGACIÓN; DATA341–369, no dictamen legal/certificación, gate BLOCK; R10 sólo autorización expresa. |
+
+## R10 — estrategia y transformación, 2026-12-03
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-192 | Autorización contextual «puedes seguir» | Exclusivamente R10, baseline d3c27cb35dec9b0ac85ceb6777a361766537803e; no aceptar R09 ni abrir R11. |
+| AUD-193 | Marcos | DATA370–383, BCBS/IFC contexto, BSC/Kotter/OKR/RICE/WSJF/Scrum2020/Kanban2025/DORA5/Green Book2026 y evaluación; sin aplicación legal automática ni datos empresa. |
+| AUD-194 | Portfolio y OKR | 9 iniciativas ficticias, 4 objetivos,12 KR,4 beneficios; targets D6, baseline/actual N/D, no MVP. I08 veto aunque RICE4800; I06/I07 evidencia pendiente. |
+| AUD-195 | Priorización y flujo | 9 perturbaciones, I03 ganador6/I04 3; 5 calendarios fixture 10/10/8/12/13 semanas, BFS independiente mínimos bajo condiciones; no plazo real ni equipos lanzados. |
+| AUD-196 | STR-DEF-01 | V1 claim conflictivo incluido 120k; V1.1 cuarentena de B01/B02/B09, total ficticio210k→90k, no beneficio real, solapamiento parcial requiere conciliación humana. |
+| AUD-197 | STR-DEF-02 | V1 telemetría no valida contadores/ausencia; V1.1 crítico precede, HOLD por error/telemetría inválida, N/D sin denominador. No producción. |
+| AUD-198 | Economía | 6 escenarios D6, VAN base6,722M, 50%−0,987M, demora3m reduce1,848M, cero−8,697M; umbral56,4033%, salario0, no beneficio causal ni TCO completo. |
+| AUD-199 | QA y mapa | 54/54 lab,67/67 audit,12/12 mapa =133 checks específicos; 184/21/109 diseño,0 KPI nuevos. V8 reproducido y readback exacto, sin CLI Node separado. |
+| AUD-200 | Archivo | informe 8ceb91b9524a84c19b45e39162c407f257968f50, auditoría b7d2620bb35e81e8bb7dc9f74adb192452af2d75, cierre OLA3 80d73cac15685ed097d68dac31f196ae6750469e, manifiesto 12b57cbc83adf7014511d085e5268dfd396394e6, SHA256 manifiesto 36798a797265fbd8b820da0e3241df3aa8e2d3eadbd68d16df38a266d7462605. |
+| AUD-201 | Dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA; OLA3 cierre documental 7/7 informes,6/7 labs consolidados,0/7 aceptación, R07-C parcial. R11 autorización separada; sin MVP/app/infra. |
