@@ -1,0 +1,449 @@
+{
+  "initiatives": [
+    {
+      "id": "I01",
+      "name": "Baseline and data reconciliation",
+      "mandatory": true,
+      "reach": 800,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 2,
+      "value": 8,
+      "criticality": 8,
+      "riskReduction": 13,
+      "size": 5,
+      "deps": [],
+      "gate": "RESEARCH"
+    },
+    {
+      "id": "I02",
+      "name": "Privacy and access evidence",
+      "mandatory": true,
+      "reach": 800,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 2,
+      "value": 8,
+      "criticality": 13,
+      "riskReduction": 13,
+      "size": 5,
+      "deps": [],
+      "gate": "RESEARCH"
+    },
+    {
+      "id": "I03",
+      "name": "Workflow and exception visibility",
+      "reach": 700,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 2,
+      "value": 8,
+      "criticality": 5,
+      "riskReduction": 5,
+      "size": 5,
+      "deps": [
+        "I01",
+        "I02"
+      ],
+      "gate": "RESEARCH"
+    },
+    {
+      "id": "I04",
+      "name": "Deterministic document triage",
+      "reach": 650,
+      "impact": 3,
+      "confidence": 0.8,
+      "effort": 3,
+      "value": 13,
+      "criticality": 8,
+      "riskReduction": 5,
+      "size": 8,
+      "deps": [
+        "I01",
+        "I02"
+      ],
+      "gate": "RESEARCH"
+    },
+    {
+      "id": "I05",
+      "name": "Review training and SOP",
+      "reach": 500,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 1.5,
+      "value": 8,
+      "criticality": 8,
+      "riskReduction": 8,
+      "size": 3,
+      "deps": [
+        "I03"
+      ],
+      "gate": "RESEARCH"
+    },
+    {
+      "id": "I06",
+      "name": "Predictive review experiment",
+      "reach": 400,
+      "impact": 2,
+      "confidence": 0.5,
+      "effort": 4,
+      "value": 8,
+      "criticality": 3,
+      "riskReduction": 5,
+      "size": 8,
+      "deps": [
+        "I01",
+        "I02"
+      ],
+      "gate": "DATA_AUDIT_REQUIRED"
+    },
+    {
+      "id": "I07",
+      "name": "Evidence-bound copilot experiment",
+      "reach": 500,
+      "impact": 2,
+      "confidence": 0.5,
+      "effort": 4,
+      "value": 8,
+      "criticality": 3,
+      "riskReduction": 5,
+      "size": 8,
+      "deps": [
+        "I01",
+        "I02",
+        "I04"
+      ],
+      "gate": "EVIDENCE_AND_PROVIDER_REQUIRED"
+    },
+    {
+      "id": "I08",
+      "name": "Autonomous disbursement",
+      "reach": 800,
+      "impact": 3,
+      "confidence": 1,
+      "effort": 0.5,
+      "value": 13,
+      "criticality": 13,
+      "riskReduction": 3,
+      "size": 1,
+      "deps": [
+        "I02"
+      ],
+      "gate": "PROHIBITED"
+    },
+    {
+      "id": "I09",
+      "name": "Benefits attribution and independent review",
+      "mandatory": true,
+      "reach": 700,
+      "impact": 1,
+      "confidence": 0.8,
+      "effort": 2,
+      "value": 5,
+      "criticality": 5,
+      "riskReduction": 13,
+      "size": 5,
+      "deps": [
+        "I03",
+        "I04",
+        "I05"
+      ],
+      "gate": "RESEARCH"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "initiative": "I01",
+      "pool": "ANALYSIS",
+      "dur": 2,
+      "deps": []
+    },
+    {
+      "id": "T02",
+      "initiative": "I02",
+      "pool": "ASSURANCE",
+      "dur": 2,
+      "deps": []
+    },
+    {
+      "id": "T03",
+      "initiative": "I03",
+      "pool": "ANALYSIS",
+      "dur": 2,
+      "deps": [
+        "T01",
+        "T02"
+      ]
+    },
+    {
+      "id": "T04",
+      "initiative": "I04",
+      "pool": "ANALYSIS",
+      "dur": 3,
+      "deps": [
+        "T01",
+        "T02"
+      ]
+    },
+    {
+      "id": "T05",
+      "initiative": "I05",
+      "pool": "ASSURANCE",
+      "dur": 1,
+      "deps": [
+        "T03"
+      ]
+    },
+    {
+      "id": "T06",
+      "initiative": "I09",
+      "pool": "ASSURANCE",
+      "dur": 2,
+      "deps": [
+        "T03",
+        "T04",
+        "T05"
+      ]
+    },
+    {
+      "id": "T07",
+      "initiative": "I09",
+      "pool": "ANALYSIS",
+      "dur": 1,
+      "deps": [
+        "T06"
+      ]
+    }
+  ],
+  "flow": [
+    {
+      "id": "C1",
+      "start": 1,
+      "finish": 3
+    },
+    {
+      "id": "C2",
+      "start": 1,
+      "finish": 5
+    },
+    {
+      "id": "C3",
+      "start": 2,
+      "finish": 4
+    },
+    {
+      "id": "C4",
+      "start": 4,
+      "finish": null
+    },
+    {
+      "id": "C5",
+      "start": 5,
+      "finish": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "B01",
+      "period": "M1",
+      "scope": "batchA",
+      "component": "external_invoice",
+      "kind": "CASH",
+      "amount": 120000,
+      "verified": true,
+      "causal": true,
+      "approved": true,
+      "source": "E1"
+    },
+    {
+      "id": "B02",
+      "period": "M1",
+      "scope": "batchA",
+      "component": "external_invoice",
+      "kind": "CASH",
+      "amount": 120000,
+      "verified": true,
+      "causal": true,
+      "approved": true,
+      "source": "E1"
+    },
+    {
+      "id": "B03",
+      "period": "M1",
+      "scope": "batchB",
+      "component": "minutes",
+      "kind": "CAPACITY",
+      "amount": 200000,
+      "verified": true,
+      "causal": true,
+      "approved": true,
+      "source": "E2"
+    },
+    {
+      "id": "B04",
+      "period": "M1",
+      "scope": "batchC",
+      "component": "gross_principal",
+      "kind": "PRINCIPAL",
+      "amount": 10000000,
+      "verified": true,
+      "causal": true,
+      "approved": true,
+      "source": "E3"
+    },
+    {
+      "id": "B05",
+      "period": "M1",
+      "scope": "batchD",
+      "component": "estimated_loss",
+      "kind": "EXPECTED_LOSS",
+      "amount": 500000,
+      "verified": false,
+      "causal": false,
+      "approved": false,
+      "source": null
+    },
+    {
+      "id": "B06",
+      "period": "M1",
+      "scope": "batchE",
+      "component": "external_invoice",
+      "kind": "CASH",
+      "amount": 80000,
+      "verified": false,
+      "causal": true,
+      "approved": false,
+      "source": null
+    },
+    {
+      "id": "B07",
+      "period": "M2",
+      "scope": "batchA",
+      "component": "external_invoice",
+      "kind": "CASH",
+      "amount": 90000,
+      "verified": true,
+      "causal": true,
+      "approved": true,
+      "source": "E4"
+    },
+    {
+      "id": "B08",
+      "period": "M1",
+      "scope": "batchF",
+      "component": "external_invoice",
+      "kind": "CASH",
+      "amount": 50000,
+      "verified": true,
+      "causal": false,
+      "approved": true,
+      "source": "E5"
+    },
+    {
+      "id": "B09",
+      "period": "M1",
+      "scope": "batchA",
+      "component": "external_invoice",
+      "kind": "CASH",
+      "amount": 100000,
+      "verified": true,
+      "causal": true,
+      "approved": true,
+      "source": "E6"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "eligible": 200,
+      "used": 80,
+      "reviewed": 80,
+      "errors": 0,
+      "exposure": 0
+    },
+    {
+      "week": 2,
+      "eligible": 200,
+      "used": 100,
+      "reviewed": 95,
+      "errors": 1,
+      "exposure": 0
+    },
+    {
+      "week": 3,
+      "eligible": 0,
+      "used": 0,
+      "reviewed": 0,
+      "errors": 0,
+      "exposure": 0
+    },
+    {
+      "week": 4,
+      "eligible": 200,
+      "used": 140,
+      "reviewed": 140,
+      "errors": 0,
+      "exposure": 1
+    }
+  ],
+  "cfg": {
+    "eligible": 800,
+    "horizon": 24,
+    "I": 2300000,
+    "F": 180000,
+    "v": 150,
+    "reviewPercent": 25,
+    "reviewCLP": 500,
+    "annualPct": 15,
+    "unitGross": 1600,
+    "minutesBaseline": 12,
+    "minutesNew": 7,
+    "reviewMinutes": 3,
+    "tdabc": 200
+  },
+  "scenarios": [
+    {
+      "id": "base",
+      "adoption": 60,
+      "realization": 100,
+      "delay": 0,
+      "annual": 15
+    },
+    {
+      "id": "partial",
+      "adoption": 60,
+      "realization": 50,
+      "delay": 0,
+      "annual": 15
+    },
+    {
+      "id": "delay",
+      "adoption": 60,
+      "realization": 100,
+      "delay": 3,
+      "annual": 15
+    },
+    {
+      "id": "adverse",
+      "adoption": 30,
+      "realization": 50,
+      "delay": 3,
+      "annual": 20
+    },
+    {
+      "id": "optimistic",
+      "adoption": 80,
+      "realization": 100,
+      "delay": 0,
+      "annual": 10
+    },
+    {
+      "id": "zero",
+      "adoption": 60,
+      "realization": 0,
+      "delay": 0,
+      "annual": 15
+    }
+  ]
+}
