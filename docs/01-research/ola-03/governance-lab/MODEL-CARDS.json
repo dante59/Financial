@@ -1,0 +1,73 @@
+{
+  "id": "FOI-GOV-CARDS-001",
+  "version": "1.0",
+  "scope": "Research only. Model cards inspired by Mitchell et al. and datasheets by Gebru et al.; no certification or deployment.",
+  "cards": [
+    {
+      "id": "MC-01",
+      "system": "R07-B calibrated rule",
+      "source": "XEP-RESEARCH-020 + ml-lab",
+      "data": "D6 temporal synthetic 7560, repeated debtors, no real credit data",
+      "intended": "Advisory priority review only",
+      "excluded": "PD approval, credit rejection, disbursement, IFRS ECL, real borrower assessment",
+      "evaluation": {
+        "validationBrier": 0.05689,
+        "testAUC": 0.76265,
+        "testBrier": 0.05044,
+        "driftBrier": 0.16595,
+        "driftPSI": 0.55518,
+        "reviewed": 172,
+        "testN": 900
+      },
+      "limits": "No out-of-group validation, real calibration, causal uplift; drift severe; FPR segment disparity documented R07-B",
+      "monitoring": "Mature cohorts, calibration, drift, fairness, capacity; HOLD_REVIEW candidate from fixture",
+      "status": "NOT_APPROVED"
+    },
+    {
+      "id": "MC-02",
+      "system": "R07-D smallNN",
+      "source": "decision-lab V1.0/V1.1",
+      "data": "D6 1440 24 months, 4 synthetic features",
+      "intended": "Educational nonlinear predictor comparison",
+      "excluded": "Production scoring, general DL superiority, financial decision",
+      "evaluation": {
+        "validationBrier": 0.103964,
+        "testBrier": 0.159234,
+        "testAUC": 0.747778
+      },
+      "limits": "One seed, small cohort, no provider framework, no calibration or external validation",
+      "monitoring": "Independent temporal/out-of-group evaluation, uncertainty and calibration before pilot",
+      "status": "NOT_APPROVED"
+    },
+    {
+      "id": "MC-03",
+      "system": "RAG / LLM copilot candidate",
+      "source": "R07-C recovered report, R07-D L3, R08 mock controls",
+      "data": "Synthetic docs only; R07-C original not recovered",
+      "intended": "Read-only retrieval, evidence-bound draft, abstention",
+      "excluded": "Monetary calculation by LLM, autonomous side effects, access to real client data",
+      "evaluation": {
+        "r07cReportedQA": "12/13",
+        "r07cReportedAbstention": "2/6",
+        "r07dGateAbstention": "11/11",
+        "r07dGateCoverage": 0.35,
+        "r07dMissedKnown": "2/9"
+      },
+      "limits": "No actual LLM/embedding/vector database/MCP; R07D registered phrase fixture, no general entailment; original hashes not verified",
+      "monitoring": "Cross-tenant and unauthorized effect zero tolerance; grounding precision/coverage, source freshness, token cost; independent tests",
+      "status": "NOT_APPROVED"
+    },
+    {
+      "id": "DS-01",
+      "system": "FOI-GOV-LAB-001 fixture datasheet",
+      "source": "governance-lab/FIXTURES.json",
+      "data": "8 synthetic document records, test identities/claims, no personal data, monetary illustrative scenario",
+      "intended": "Deterministic control regressions, not training or representative data",
+      "excluded": "Estimating real risk, compliance certificate, benchmarking vendors",
+      "evaluation": "V1.0+V1.1 QA; data lineage from code and SHA manifest",
+      "limits": "Synthetic IDs, no authentic tokens or DB, no real threats exercised, no empirical frequency estimates",
+      "monitoring": "Version changes require regression and independent review",
+      "status": "RESEARCH_ONLY"
+    }
+  ]
+}
