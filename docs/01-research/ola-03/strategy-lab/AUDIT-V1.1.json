@@ -1,0 +1,1120 @@
+{
+  "version": "1.1",
+  "readback": {
+    "fixtures": true,
+    "results": true,
+    "qa": true
+  },
+  "defects": [
+    {
+      "id": "STR-DEF-01",
+      "original": "V1 conflict counted initial claim despite contradictory evidence",
+      "corrected": "quarantine all same scope-period-component conflicting verified claims; fixture total 90,000 CLP; cross-component/partial cohort overlap still needs real ledger reconciliation"
+    },
+    {
+      "id": "STR-DEF-02",
+      "original": "V1 weekly tracking did not validate counts or missing critical telemetry",
+      "corrected": "critical precedence and invalid/missing telemetry holds; no approval"
+    }
+  ],
+  "optima": [
+    {
+      "mode": "rice",
+      "cap": {
+        "ANALYSIS": 1,
+        "ASSURANCE": 1,
+        "wip": 2
+      },
+      "overrun": 0,
+      "heuristicWeeks": 10,
+      "optimalWeeks": 10,
+      "statesVisited": 25,
+      "witness": [
+        {
+          "week": 1,
+          "starts": [
+            "T01",
+            "T02"
+          ],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 2,
+          "starts": [],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 3,
+          "starts": [
+            "T03"
+          ],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 4,
+          "starts": [],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 5,
+          "starts": [
+            "T04"
+          ],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 6,
+          "starts": [],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 7,
+          "starts": [
+            "T05"
+          ],
+          "active": [
+            "T04",
+            "T05"
+          ]
+        },
+        {
+          "week": 8,
+          "starts": [
+            "T06"
+          ],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 9,
+          "starts": [],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 10,
+          "starts": [
+            "T07"
+          ],
+          "active": [
+            "T07"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "wsjf",
+      "cap": {
+        "ANALYSIS": 1,
+        "ASSURANCE": 1,
+        "wip": 2
+      },
+      "overrun": 0,
+      "heuristicWeeks": 10,
+      "optimalWeeks": 10,
+      "statesVisited": 25,
+      "witness": [
+        {
+          "week": 1,
+          "starts": [
+            "T01",
+            "T02"
+          ],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 2,
+          "starts": [],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 3,
+          "starts": [
+            "T03"
+          ],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 4,
+          "starts": [],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 5,
+          "starts": [
+            "T04"
+          ],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 6,
+          "starts": [],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 7,
+          "starts": [
+            "T05"
+          ],
+          "active": [
+            "T04",
+            "T05"
+          ]
+        },
+        {
+          "week": 8,
+          "starts": [
+            "T06"
+          ],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 9,
+          "starts": [],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 10,
+          "starts": [
+            "T07"
+          ],
+          "active": [
+            "T07"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "rice",
+      "cap": {
+        "ANALYSIS": 2,
+        "ASSURANCE": 1,
+        "wip": 3
+      },
+      "overrun": 0,
+      "heuristicWeeks": 8,
+      "optimalWeeks": 8,
+      "statesVisited": 27,
+      "witness": [
+        {
+          "week": 1,
+          "starts": [
+            "T01",
+            "T02"
+          ],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 2,
+          "starts": [],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 3,
+          "starts": [
+            "T03",
+            "T04"
+          ],
+          "active": [
+            "T03",
+            "T04"
+          ]
+        },
+        {
+          "week": 4,
+          "starts": [],
+          "active": [
+            "T03",
+            "T04"
+          ]
+        },
+        {
+          "week": 5,
+          "starts": [
+            "T05"
+          ],
+          "active": [
+            "T04",
+            "T05"
+          ]
+        },
+        {
+          "week": 6,
+          "starts": [
+            "T06"
+          ],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 7,
+          "starts": [],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 8,
+          "starts": [
+            "T07"
+          ],
+          "active": [
+            "T07"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "rice",
+      "cap": {
+        "ANALYSIS": 1,
+        "ASSURANCE": 1,
+        "wip": 2
+      },
+      "overrun": 2,
+      "heuristicWeeks": 12,
+      "optimalWeeks": 12,
+      "statesVisited": 31,
+      "witness": [
+        {
+          "week": 1,
+          "starts": [
+            "T01",
+            "T02"
+          ],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 2,
+          "starts": [],
+          "active": [
+            "T01",
+            "T02"
+          ]
+        },
+        {
+          "week": 3,
+          "starts": [
+            "T03"
+          ],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 4,
+          "starts": [],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 5,
+          "starts": [
+            "T04"
+          ],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 6,
+          "starts": [],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 7,
+          "starts": [],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 8,
+          "starts": [],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 9,
+          "starts": [
+            "T05"
+          ],
+          "active": [
+            "T04",
+            "T05"
+          ]
+        },
+        {
+          "week": 10,
+          "starts": [
+            "T06"
+          ],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 11,
+          "starts": [],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 12,
+          "starts": [
+            "T07"
+          ],
+          "active": [
+            "T07"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "rice",
+      "cap": {
+        "ANALYSIS": 1,
+        "ASSURANCE": 1,
+        "wip": 1
+      },
+      "overrun": 0,
+      "heuristicWeeks": 13,
+      "optimalWeeks": 13,
+      "statesVisited": 24,
+      "witness": [
+        {
+          "week": 1,
+          "starts": [
+            "T01"
+          ],
+          "active": [
+            "T01"
+          ]
+        },
+        {
+          "week": 2,
+          "starts": [],
+          "active": [
+            "T01"
+          ]
+        },
+        {
+          "week": 3,
+          "starts": [
+            "T02"
+          ],
+          "active": [
+            "T02"
+          ]
+        },
+        {
+          "week": 4,
+          "starts": [],
+          "active": [
+            "T02"
+          ]
+        },
+        {
+          "week": 5,
+          "starts": [
+            "T03"
+          ],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 6,
+          "starts": [],
+          "active": [
+            "T03"
+          ]
+        },
+        {
+          "week": 7,
+          "starts": [
+            "T04"
+          ],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 8,
+          "starts": [],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 9,
+          "starts": [],
+          "active": [
+            "T04"
+          ]
+        },
+        {
+          "week": 10,
+          "starts": [
+            "T05"
+          ],
+          "active": [
+            "T05"
+          ]
+        },
+        {
+          "week": 11,
+          "starts": [
+            "T06"
+          ],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 12,
+          "starts": [],
+          "active": [
+            "T06"
+          ]
+        },
+        {
+          "week": 13,
+          "starts": [
+            "T07"
+          ],
+          "active": [
+            "T07"
+          ]
+        }
+      ]
+    }
+  ],
+  "benefit": {
+    "rows": [
+      {
+        "id": "B01",
+        "status": "HOLD_CONFLICT_ALL"
+      },
+      {
+        "id": "B02",
+        "status": "HOLD_CONFLICT_ALL"
+      },
+      {
+        "id": "B03",
+        "status": "NON_CASH_SEPARATE"
+      },
+      {
+        "id": "B04",
+        "status": "NON_CASH_SEPARATE"
+      },
+      {
+        "id": "B05",
+        "status": "NON_CASH_SEPARATE"
+      },
+      {
+        "id": "B06",
+        "status": "HOLD_EVIDENCE"
+      },
+      {
+        "id": "B07",
+        "status": "FIXTURE_VERIFIED_CASH"
+      },
+      {
+        "id": "B08",
+        "status": "HOLD_EVIDENCE"
+      },
+      {
+        "id": "B09",
+        "status": "HOLD_CONFLICT_ALL"
+      }
+    ],
+    "totalCLP": 90000
+  },
+  "weekly": [
+    {
+      "week": 1,
+      "decision": "TRACK_ONLY",
+      "adoption": 0.4,
+      "reviewCoverage": 1
+    },
+    {
+      "week": 2,
+      "decision": "HOLD_REVIEW",
+      "adoption": 0.5,
+      "reviewCoverage": 0.95
+    },
+    {
+      "week": 3,
+      "decision": "N/D",
+      "adoption": null,
+      "reviewCoverage": null
+    },
+    {
+      "week": 4,
+      "decision": "BLOCK_CRITICAL",
+      "adoption": null,
+      "reviewCoverage": null
+    }
+  ],
+  "financial": [
+    {
+      "id": "base",
+      "npv": 6722385.46,
+      "breakEvenGross": 902.452,
+      "breakEvenRealization": 0.564033,
+      "pvVolume": 9637.1655,
+      "cost": 9689000,
+      "gross": 17856000
+    },
+    {
+      "id": "partial",
+      "npv": -987346.94,
+      "breakEvenGross": 902.452,
+      "breakEvenRealization": 0.564033,
+      "pvVolume": 9637.1655,
+      "cost": 9689000,
+      "gross": 8928000
+    },
+    {
+      "id": "delay",
+      "npv": 4874358.49,
+      "breakEvenGross": 1008.6259,
+      "breakEvenRealization": 0.630391,
+      "pvVolume": 8242.4282,
+      "cost": 9293000,
+      "gross": 15552000
+    },
+    {
+      "id": "adverse",
+      "npv": -3832959.9,
+      "breakEvenGross": 1777.0422,
+      "breakEvenRealization": 1.110651,
+      "pvVolume": 3923.024,
+      "cost": 7956500,
+      "gross": 3888000
+    },
+    {
+      "id": "optimistic",
+      "npv": 11609426.51,
+      "breakEvenGross": 737.1264,
+      "breakEvenRealization": 0.460704,
+      "pvVolume": 13454.3764,
+      "cost": 10712000,
+      "gross": 23808000
+    },
+    {
+      "id": "zero",
+      "npv": -8697079.34,
+      "breakEvenGross": 902.452,
+      "breakEvenRealization": 0.564033,
+      "pvVolume": 9637.1655,
+      "cost": 9689000,
+      "gross": 0
+    }
+  ],
+  "sensitivity": [
+    {
+      "realization": 0,
+      "npv": -8697079.34
+    },
+    {
+      "realization": 0.25,
+      "npv": -4842213.14
+    },
+    {
+      "realization": 0.5,
+      "npv": -987346.94
+    },
+    {
+      "realization": 0.75,
+      "npv": 2867519.26
+    },
+    {
+      "realization": 1,
+      "npv": 6722385.46
+    }
+  ],
+  "delayCostNPV": 1848026.97,
+  "qa": {
+    "total": 67,
+    "pass": 67,
+    "checks": [
+      {
+        "id": "READBACK_fixtures",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "READBACK_results",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "READBACK_qa",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_FEASIBLE_0",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_OPTIMAL_THIS_FIXTURE_0",
+        "actual": 10,
+        "expected": 10,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_FEASIBLE_1",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_OPTIMAL_THIS_FIXTURE_1",
+        "actual": 10,
+        "expected": 10,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_FEASIBLE_2",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_OPTIMAL_THIS_FIXTURE_2",
+        "actual": 8,
+        "expected": 8,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_FEASIBLE_3",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_OPTIMAL_THIS_FIXTURE_3",
+        "actual": 12,
+        "expected": 12,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_FEASIBLE_4",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "SCHEDULE_OPTIMAL_THIS_FIXTURE_4",
+        "actual": 13,
+        "expected": 13,
+        "pass": true
+      },
+      {
+        "id": "OBSERVED_V1_PROVISIONAL_COUNT",
+        "actual": 210000,
+        "expected": 210000,
+        "pass": true
+      },
+      {
+        "id": "CONFLICT_QUARANTINE",
+        "actual": [
+          "B01",
+          "B02",
+          "B09"
+        ],
+        "expected": [
+          "B01",
+          "B02",
+          "B09"
+        ],
+        "pass": true
+      },
+      {
+        "id": "CORRECTED_BENEFIT",
+        "actual": 90000,
+        "expected": 90000,
+        "pass": true
+      },
+      {
+        "id": "ORDER_INDEPENDENT_TOTAL",
+        "actual": 90000,
+        "expected": 90000,
+        "pass": true
+      },
+      {
+        "id": "INVALID_AMOUNT",
+        "actual": "HOLD_EVIDENCE",
+        "expected": "HOLD_EVIDENCE",
+        "pass": true
+      },
+      {
+        "id": "NEGATIVE_CORRECTION_RETAINED",
+        "actual": -10000,
+        "expected": -10000,
+        "pass": true
+      },
+      {
+        "id": "CRITICAL_WITH_BAD_DENOM",
+        "actual": "BLOCK_CRITICAL",
+        "expected": "BLOCK_CRITICAL",
+        "pass": true
+      },
+      {
+        "id": "MISSING_CRITICAL_TELEMETRY",
+        "actual": "HOLD_TELEMETRY",
+        "expected": "HOLD_TELEMETRY",
+        "pass": true
+      },
+      {
+        "id": "BAD_NUMERATOR",
+        "actual": "HOLD_TELEMETRY",
+        "expected": "HOLD_TELEMETRY",
+        "pass": true
+      },
+      {
+        "id": "NEGATIVE_COUNT",
+        "actual": "HOLD_TELEMETRY",
+        "expected": "HOLD_TELEMETRY",
+        "pass": true
+      },
+      {
+        "id": "ERROR_HOLD",
+        "actual": "HOLD_REVIEW",
+        "expected": "HOLD_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "ZERO_DENOM",
+        "actual": {
+          "decision": "N/D",
+          "adoption": null,
+          "reviewCoverage": null
+        },
+        "expected": {
+          "decision": "N/D",
+          "adoption": null,
+          "reviewCoverage": null
+        },
+        "pass": true
+      },
+      {
+        "id": "VALID_WEEK",
+        "actual": {
+          "decision": "TRACK_ONLY",
+          "adoption": 0.4,
+          "reviewCoverage": 1
+        },
+        "expected": {
+          "decision": "TRACK_ONLY",
+          "adoption": 0.4,
+          "reviewCoverage": 1
+        },
+        "pass": true
+      },
+      {
+        "id": "NPV_base",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "COST_base",
+        "actual": 9689000,
+        "expected": 9689000,
+        "pass": true
+      },
+      {
+        "id": "GROSS_base",
+        "actual": 17856000,
+        "expected": 17856000,
+        "pass": true
+      },
+      {
+        "id": "ROI_base",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "BREAK_EVEN_base",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "FLOWS_base",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "NPV_partial",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "COST_partial",
+        "actual": 9689000,
+        "expected": 9689000,
+        "pass": true
+      },
+      {
+        "id": "GROSS_partial",
+        "actual": 8928000,
+        "expected": 8928000,
+        "pass": true
+      },
+      {
+        "id": "ROI_partial",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "BREAK_EVEN_partial",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "FLOWS_partial",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "NPV_delay",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "COST_delay",
+        "actual": 9293000,
+        "expected": 9293000,
+        "pass": true
+      },
+      {
+        "id": "GROSS_delay",
+        "actual": 15552000,
+        "expected": 15552000,
+        "pass": true
+      },
+      {
+        "id": "ROI_delay",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "BREAK_EVEN_delay",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "FLOWS_delay",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "NPV_adverse",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "COST_adverse",
+        "actual": 7956500,
+        "expected": 7956500,
+        "pass": true
+      },
+      {
+        "id": "GROSS_adverse",
+        "actual": 3888000,
+        "expected": 3888000,
+        "pass": true
+      },
+      {
+        "id": "ROI_adverse",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "BREAK_EVEN_adverse",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "FLOWS_adverse",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "NPV_optimistic",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "COST_optimistic",
+        "actual": 10712000,
+        "expected": 10712000,
+        "pass": true
+      },
+      {
+        "id": "GROSS_optimistic",
+        "actual": 23808000,
+        "expected": 23808000,
+        "pass": true
+      },
+      {
+        "id": "ROI_optimistic",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "BREAK_EVEN_optimistic",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "FLOWS_optimistic",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "NPV_zero",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "COST_zero",
+        "actual": 9689000,
+        "expected": 9689000,
+        "pass": true
+      },
+      {
+        "id": "GROSS_zero",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "id": "ROI_zero",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "BREAK_EVEN_zero",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "FLOWS_zero",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "ZERO_BENEFIT_NEGATIVE",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "DELAY_LOSS_POSITIVE",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "NO_MVP",
+        "actual": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "id": "GATE_BLOCK",
+        "actual": "BLOCK",
+        "expected": "BLOCK",
+        "pass": true
+      },
+      {
+        "id": "AUDIT_REPEAT",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ]
+  }
+}
