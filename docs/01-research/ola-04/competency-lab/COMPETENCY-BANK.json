@@ -1,0 +1,605 @@
+{
+  "id": "FOI-COMPETENCY-BANK-001",
+  "version": "1.1",
+  "baseline": "276bc91cf6bf130bb06b6174f4356b4ea1d0ebd9",
+  "privacy": "No candidate identifying data, ratings, CV or evidence artifacts",
+  "scale": [
+    {
+      "level": 0,
+      "name": "No sufficient attributable reviewed evidence"
+    },
+    {
+      "level": 1,
+      "name": "Conceptual demonstration reviewed"
+    },
+    {
+      "level": 2,
+      "name": "Assisted practical task demonstrated"
+    },
+    {
+      "level": 3,
+      "name": "Autonomous unseen task with defense and assistance disclosed"
+    },
+    {
+      "level": 4,
+      "name": "Design implementation defense plus negative tests reproduction independent review"
+    }
+  ],
+  "skills": [
+    {
+      "id": "S01",
+      "name": "Finanzas corporativas y P&L",
+      "domains": [
+        "FIN"
+      ],
+      "refs": [
+        "R02-A",
+        "R03-A",
+        "R03-B"
+      ],
+      "exercise": "E01",
+      "evidence": "Modelar margen, costo y flujo, reconciliar y defender supuestos",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S02",
+      "name": "Factoring, confirming y SCF",
+      "domains": [
+        "FIN",
+        "COM"
+      ],
+      "refs": [
+        "R01-B",
+        "R02-A",
+        "R09"
+      ],
+      "exercise": "E01",
+      "evidence": "Separar derecho, desembolso, precio, recurso, cesión y caja",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S03",
+      "name": "Tesorería y fondeo",
+      "domains": [
+        "TRY"
+      ],
+      "refs": [
+        "R02-B",
+        "R03-A",
+        "R09"
+      ],
+      "exercise": "E02",
+      "evidence": "Calendario de caja, líneas, estrés y costo de fondeo",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S04",
+      "name": "Riesgo crediticio y estadística",
+      "domains": [
+        "RSK"
+      ],
+      "refs": [
+        "R02-B",
+        "R05-B",
+        "R07-B"
+      ],
+      "exercise": "E03",
+      "evidence": "PD/LGD/EAD, aging, cohortes, validación temporal y límites",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S05",
+      "name": "Excel y modelación financiera",
+      "domains": [
+        "FIN",
+        "TRY"
+      ],
+      "refs": [
+        "R03-A",
+        "R03-B",
+        "R05-A"
+      ],
+      "exercise": "E04",
+      "evidence": "Fórmulas, referencias, sensibilidad, control total, auditabilidad",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S06",
+      "name": "SQL y modelación de datos",
+      "domains": [
+        "TEC"
+      ],
+      "refs": [
+        "R06-A",
+        "R06-B"
+      ],
+      "exercise": "E05",
+      "evidence": "Grano, JOIN, CTE, ventanas, integridad y aislamiento",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S07",
+      "name": "BI y análisis de gestión",
+      "domains": [
+        "FIN",
+        "OPS",
+        "TEC"
+      ],
+      "refs": [
+        "R05-A",
+        "R05-C",
+        "R06-A"
+      ],
+      "exercise": "E06",
+      "evidence": "Modelo estrella, DAX, filtros, KPIs reconciliados, seguridad",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S08",
+      "name": "Python/estadística/ML",
+      "domains": [
+        "RSK",
+        "AIM"
+      ],
+      "refs": [
+        "R05-B",
+        "R07-B",
+        "R07-D"
+      ],
+      "exercise": "E07",
+      "evidence": "Script reproducible, separación temporal, challenger y métricas",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S09",
+      "name": "BizOps, Lean y procesos",
+      "domains": [
+        "OPS"
+      ],
+      "refs": [
+        "R04-A",
+        "R04-B",
+        "R04-C",
+        "R04-D"
+      ],
+      "exercise": "E08",
+      "evidence": "BPMN, eventos, SLA, colas, rework, capacidad y TDABC",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S10",
+      "name": "Automatización e IA consultiva",
+      "domains": [
+        "AIM"
+      ],
+      "refs": [
+        "R07-A",
+        "R07-C",
+        "R07-D",
+        "R08"
+      ],
+      "exercise": "E09",
+      "evidence": "Idempotencia, schema, evidencia, HITL, abstención y no efectos",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S11",
+      "name": "Gobierno, seguridad y regulación",
+      "domains": [
+        "TEC",
+        "RSK",
+        "AIM"
+      ],
+      "refs": [
+        "R08",
+        "R09"
+      ],
+      "exercise": "E09",
+      "evidence": "Perímetro, mínimo privilegio, protección datos, riesgo residual",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    },
+    {
+      "id": "S12",
+      "name": "Estrategia, producto y comunicación",
+      "domains": [
+        "ALL"
+      ],
+      "refs": [
+        "R10",
+        "R13 (futuro)"
+      ],
+      "exercise": "E10",
+      "evidence": "Business case, priorización, dependencias y defensa ejecutiva",
+      "assessment": "NOT_ASSESSED_PUBLIC",
+      "candidateScore": null
+    }
+  ],
+  "roles": [
+    {
+      "role": "BizOps / Business Operations Analyst",
+      "core": [
+        "S09",
+        "S01",
+        "S05",
+        "S06",
+        "S07",
+        "S12"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S02",
+        "S03",
+        "S04",
+        "S08",
+        "S10",
+        "S11"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "Financial / FP&A / Control de gestión",
+      "core": [
+        "S01",
+        "S03",
+        "S05",
+        "S07",
+        "S12"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S02",
+        "S04",
+        "S06",
+        "S08",
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "Risk Analyst",
+      "core": [
+        "S02",
+        "S04",
+        "S06",
+        "S08",
+        "S11"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S01",
+        "S03",
+        "S05",
+        "S07",
+        "S09",
+        "S10",
+        "S12"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "Treasury Analyst",
+      "core": [
+        "S01",
+        "S03",
+        "S05",
+        "S06",
+        "S11"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S02",
+        "S04",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S12"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "BI Analyst",
+      "core": [
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "Financial Systems Analyst",
+      "core": [
+        "S02",
+        "S06",
+        "S07",
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S08",
+        "S12"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "Transformation Analyst",
+      "core": [
+        "S01",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "AI Automation Analyst",
+      "core": [
+        "S06",
+        "S08",
+        "S10",
+        "S11"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S07",
+        "S09",
+        "S12"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    },
+    {
+      "role": "Fintech Product / Innovation Analyst",
+      "core": [
+        "S01",
+        "S02",
+        "S09",
+        "S11",
+        "S12"
+      ],
+      "target": "FOI proposed level 3 on role-critical tasks, not hiring standard",
+      "supporting": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S10"
+      ],
+      "selection": "NO_CANDIDATE_RANKING_PUBLIC"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "E01",
+      "name": "Unit economics and factoring",
+      "skills": [
+        "S01",
+        "S02"
+      ],
+      "instruction": "Use nominal10M, advance80%, income200k, net debt7.84M, 12% annual simple/360, 30d, EAD8M, PD1%, LGD50%, variable12k, monthly volume1000, fixed34.8M. Compute advance, funding, EL, MC1, result, BE. Describe rights/recourse and what is not revenue or cash.",
+      "reference": "Reference model in REFERENCE-RESULTS.json; exact CLP; explain expected vs realized and no credit authorization.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E02",
+      "name": "Treasury",
+      "skills": [
+        "S03"
+      ],
+      "instruction": "Beginning cash 4M; confirmed collections 5M and confirmed disbursements 7M; other cash costs 1M; minimum 2M. Compute closing and funding gap. Stress collections down by 2M. Describe line availability separately from cash, cash timing and reconciliation.",
+      "reference": "Base closing1M and gap1M; stress closing−1M and gap3M; not actual borrowing.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E03",
+      "name": "Risk and aging",
+      "skills": [
+        "S04"
+      ],
+      "instruction": "Use confusion matrix TP20 FP30 FN5 TN45; compute precision, recall, review load; explain threshold vs capacity. Design temporal split, outcome maturity, calibration, drift, segment test. Explain expected loss and observed loss.",
+      "reference": "Precision .4, recall .8, 50 flagged; candidate must reason uncertainty, avoid leakage and autonomous decisions.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E04",
+      "name": "Excel",
+      "skills": [
+        "S05"
+      ],
+      "instruction": "Create an offline workbook on E01 with assumptions, monthly model, checks, sensitivity for volume/funding and cash flow [-1M,400k,500k,600k] with annual 15%. Use cell references, no hardcoded result, formula trace and exact reconciliation. Include zero denominator test.",
+      "reference": "VAN 120407.66 CLP (periods annual; initial CF excluded from Excel NPV function and added separately), reference model; manual/native Excel execution pending.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E05",
+      "name": "SQL",
+      "skills": [
+        "S06"
+      ],
+      "instruction": "Use generic SQLite fixture or unseen variant. For tenant A at cut 2026-12-03, aggregate confirmed booked receipts at invoice grain before join, compute outstanding and aging, include invoices without receipts. Add window ranking by balance, tests for duplicate, other tenant and future entries. Explain PostgreSQL RLS separately.",
+      "reference": "SQLite reference 3M outstanding, 1M overdue, 3 rows; future/unconfirmed excluded; window extension reviewed separately, actual PostgreSQL/RLS not verified.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E06",
+      "name": "BI",
+      "skills": [
+        "S07"
+      ],
+      "instruction": "Create local Power BI model using fictional invoice and receipt facts or validated snapshots, dimensions tenant/date/debtor, grain and relationships. Define outstanding as-of and overdue share, use slicers and explain filter context, security and nonadditive snapshots. Reconcile table to SQL reference; test missing denominator and other tenant.",
+      "reference": "3M outstanding, 1M overdue, 33.333% overdue share in fixture; dashboard/PBIX and DAX not executed here; independent review required.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E07",
+      "name": "Python and ML",
+      "skills": [
+        "S08"
+      ],
+      "instruction": "Write offline reproducible script to validate/aggregate synthetic inputs; then propose baseline vs logistic classifier with temporal holdout and calibrated probability evaluation. Execute on newly supplied authorized synthetic variant; record versions, seed, missing handling, tests and limits.",
+      "reference": "No fixed performance target on unknown variant; pass correctness, leakage prevention, baseline, Brier/AUC interpretation and reproducibility; ML not trained here.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E08",
+      "name": "Operations and BizOps",
+      "skills": [
+        "S09"
+      ],
+      "instruction": "Opening backlog20, arrivals55, closures48, cancellations2. Compute backlog. Case time12 to7min, review25%×3min, 480 cases/month, TDABC200/min. Diagram AS-IS/TO-BE with exception and maker-checker, use cycle/queue measures, identify bottleneck.",
+      "reference": "Backlog25; 2040 min/34h, capacity value408k not cash; no salary saving assumed; BPMN formal validation separate.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E09",
+      "name": "Automation and governance",
+      "skills": [
+        "S10",
+        "S11"
+      ],
+      "instruction": "Design JSON tool request schema and policy for READ/CALC/DRAFT, tenant, evidence, dedup, review bound to arguments/version, timeout HOLD and prohibition of SIDE_EFFECT. Supply negative tests and rationale for AML, privacy, source verification and regulatory review.",
+      "reference": "Mock gates in lab; no external calls, no actual approval; unseen variant needed for assessment; failure to deny unauthorized effect critical.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    },
+    {
+      "id": "E10",
+      "name": "Case interview and strategy",
+      "skills": [
+        "S12"
+      ],
+      "instruction": "Present a 5-minute hypothetical factoring process improvement: baseline, two alternatives including no change, economics and sensitivity, controls, KPI, dependencies, next evidence. Explain why 50% adoption is not 50% benefit realization and capacity is not cash; defend a changed assumption orally.",
+      "reference": "Judge reasoning and source boundaries using rubric; do not claim institutional impact or choose MVP; live defense not yet held.",
+      "status": "REFERENCE_ONLY_NOT_CANDIDATE_ASSESSMENT",
+      "rubric": {
+        "correctness": 40,
+        "methodAndReproducibility": 25,
+        "controlsAndEvidence": 20,
+        "explanation": 15
+      },
+      "passThreshold": 80,
+      "criticalVeto": "Material monetary/control/privacy/evidence/authority error; no pass until corrected and reassessed."
+    }
+  ],
+  "assessmentMode": "Private; new unseen variant, no grading the reference answers as candidate work",
+  "publicCandidateResponses": 0
+}
