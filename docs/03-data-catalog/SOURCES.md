@@ -432,3 +432,17 @@ No dictamen de aplicabilidad, tasas reales, permisos, datos personales, registro
 | DATA-382 | HM Treasury. (s. f.). Magenta Book: Central Government guidance on evaluation (HTML). | https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html ; https://www.gov.uk/government/publications/the-magenta-book/magenta-book-annex-a-analytical-methods-for-use-within-an-evaluation-html | D2/D4 | Contrafactual, evaluación teoría y métodos; no causalidad demostrada. |
 | DATA-383 | UK Government. (s. f.). The Government Efficiency Framework. | https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2 | D2/D4 | Benefits management, caja/no monetarios, evidencia y revisión. |
 Consulta de páginas HTML/resúmenes, no nueva evidencia institucional D1/D3, no entrevistas, no datos reales. D6 supuestos de portafolio, escenarios y KR; D5 resultados; D7 adopción, costos, beneficio, recursos y validación real.
+
+## R11 — competencias y pruebas profesionales (consulta 2026-12-03)
+| ID | Fuente | URL | Naturaleza | Uso y límites |
+|---|---|---|---|---|
+| DATA-384 | SFIA Foundation. (2024, octubre). SFIA 9: Levels of responsibility. | https://sfia-online.org/en/sfia-9/responsibilities ; https://sfia-online.org/en/the-sfia-framework | D4 | Autonomía, responsabilidad, complejidad; no equivalencia escala FOI ni acreditación. |
+| DATA-385 | National Center for O*NET Development. (2026). Management Analysts, 13-1111.00. | https://www.onetonline.org/link/summary/13-1111.00 | D2/D4 | Funciones de análisis y mejora; referencia EE.UU. no contratación Chile. |
+| DATA-386 | National Center for O*NET Development. (2026). Financial and Investment Analysts, 13-2051.00. | https://www.onetonline.org/link/details/13-2051.00 | D2/D4 | Análisis financiero y comunicación; perfil parcial. |
+| DATA-387 | National Center for O*NET Development. (2026). Business Intelligence Analysts, 15-2051.01. | https://www.onetonline.org/link/summary/15-2051.01 | D2/D4 | BI, consulta y reportes. |
+| DATA-388 | National Center for O*NET Development. (2026). Financial Risk Specialists, 13-2054.00. | https://www.onetonline.org/link/summary/13-2054.00 | D2/D4 | Riesgo de crédito/mercado; perfil parcial. |
+| DATA-389 | Microsoft. (2026). Study guide for Exam PL-300: Microsoft Power BI Data Analyst; skills as of April 20, 2026. | https://learn.microsoft.com/credentials/certifications/resources/study-guides/pl-300 | D4/proveedor | Preparar/modelar/visualizar/gestionar/seguridad; no certificación. |
+| DATA-390 | Microsoft. (s. f.). Exam MO-211: Microsoft Excel Expert (Microsoft 365 Apps). | https://learn.microsoft.com/en-us/credentials/certifications/exams/mo-211/ | D4/proveedor | Fórmulas y hojas, no examen realizado. |
+| DATA-391 | PostgreSQL Global Development Group. (s. f.). PostgreSQL 19 documentation: Window functions. | https://www.postgresql.org/docs/current/tutorial-window.html | D4 | Ventanas; runtime de referencia SQLite, no PostgreSQL/RLS. |
+| DATA-392 | Scikit-learn developers. (s. f.). Cross-validation: evaluating estimator performance, 1.9.1 observada. | https://scikit-learn.org/stable/modules/cross_validation.html | D4 | Generalización y holdout; no entrenamiento personal comprobado. |
+Fuentes personales y evaluación individual excluidas del catálogo público. Ejercicios D6, respuestas de referencia D5, evidencia individual D7 hasta verificación; no datos reales nuevos D1/D3 ni certificaciones.
