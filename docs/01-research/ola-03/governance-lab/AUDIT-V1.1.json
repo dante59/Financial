@@ -1,0 +1,288 @@
+{
+  "version": "1.1",
+  "status": "CORRECTIVE_FIXTURE_ONLY",
+  "readback": {
+    "sourceRef": "a1c29299ff5e6dded9d2fbe9095ff035d166d9bf",
+    "fixturesEqual": true,
+    "resultsEqual": true,
+    "qaEqual": true
+  },
+  "defects": [
+    {
+      "id": "GOV-DEF-01",
+      "original": "critical event can be masked by insufficient cohort",
+      "v1Observed": "HOLD_INSUFFICIENT",
+      "v11": "DISABLE",
+      "production": "OPEN; no real telemetry"
+    },
+    {
+      "id": "GOV-DEF-02",
+      "original": "V1 retrieval tested post-supplied-ranking output filter, not actual pre-ranking scorer isolation",
+      "v11": "explicit local filter before scorer; no real vector DB",
+      "production": "OPEN"
+    },
+    {
+      "id": "GOV-DEF-03",
+      "original": "V1 log projection did not bind supplied tenant to identity; V1 HITL used flag not atomically consumed",
+      "v11": "fixture identity binding and one-use local ledger",
+      "production": "OPEN; persistence/transactions required"
+    }
+  ],
+  "economic": [
+    {
+      "after": 20,
+      "realization": 100,
+      "npv": 24366191.72,
+      "matches": true
+    },
+    {
+      "after": 50,
+      "realization": 100,
+      "npv": -4545304.79,
+      "matches": true
+    },
+    {
+      "after": 70,
+      "realization": 100,
+      "npv": -23819635.79,
+      "matches": true
+    },
+    {
+      "after": 20,
+      "realization": 25,
+      "npv": 2682569.34,
+      "matches": true
+    },
+    {
+      "after": 20,
+      "realization": 0,
+      "npv": -4545304.79,
+      "matches": true
+    }
+  ],
+  "breakEvenReductionBps": 4.716433,
+  "qa": {
+    "total": 33,
+    "pass": 33,
+    "checks": [
+      {
+        "id": "READBACK_fixturesEqual",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "READBACK_resultsEqual",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "READBACK_qaEqual",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "ACCESS_INDEPENDENT_576",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "id": "ACCESS_MATRIX_ROWS",
+        "actual": 576,
+        "expected": 576,
+        "pass": true
+      },
+      {
+        "id": "ACCESS_COUNTS",
+        "actual": 52,
+        "expected": 52,
+        "pass": true
+      },
+      {
+        "id": "OBSERVED_V1_CRITICAL_PRIORITY_DEFECT",
+        "actual": "HOLD_INSUFFICIENT",
+        "expected": "HOLD_INSUFFICIENT",
+        "pass": true
+      },
+      {
+        "id": "V11_CRITICAL_OVERRIDE",
+        "actual": "DISABLE",
+        "expected": "DISABLE",
+        "pass": true
+      },
+      {
+        "id": "MONITOR_low n effect",
+        "actual": "DISABLE",
+        "expected": "DISABLE",
+        "pass": true
+      },
+      {
+        "id": "MONITOR_unknown telemetry",
+        "actual": "HOLD_TELEMETRY",
+        "expected": "HOLD_TELEMETRY",
+        "pass": true
+      },
+      {
+        "id": "MONITOR_negative telemetry",
+        "actual": "HOLD_TELEMETRY",
+        "expected": "HOLD_TELEMETRY",
+        "pass": true
+      },
+      {
+        "id": "MONITOR_NaN Brier",
+        "actual": "HOLD_INSUFFICIENT",
+        "expected": "HOLD_INSUFFICIENT",
+        "pass": true
+      },
+      {
+        "id": "MONITOR_negative PSI",
+        "actual": "HOLD_INSUFFICIENT",
+        "expected": "HOLD_INSUFFICIENT",
+        "pass": true
+      },
+      {
+        "id": "MONITOR_drift",
+        "actual": "HOLD_REVIEW",
+        "expected": "HOLD_REVIEW",
+        "pass": true
+      },
+      {
+        "id": "MONITOR_healthy",
+        "actual": "MONITOR",
+        "expected": "MONITOR",
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_VISITS_A",
+        "actual": [
+          "PUB",
+          "A1"
+        ],
+        "expected": [
+          "PUB",
+          "A1"
+        ],
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_VISITS_B",
+        "actual": [
+          "PUB",
+          "B1"
+        ],
+        "expected": [
+          "PUB",
+          "B1"
+        ],
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_REVOKED",
+        "actual": [],
+        "expected": [],
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_EXPIRED",
+        "actual": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_FUTURE",
+        "actual": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_QUARANTINE",
+        "actual": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_PURPOSE",
+        "actual": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "id": "PRE_RANK_TOP_A",
+        "actual": "A1",
+        "expected": "A1",
+        "pass": true
+      },
+      {
+        "id": "AUDIT_TENANT_MISMATCH",
+        "actual": null,
+        "expected": null,
+        "pass": true
+      },
+      {
+        "id": "AUDIT_SPOOFED_ACTOR",
+        "actual": null,
+        "expected": null,
+        "pass": true
+      },
+      {
+        "id": "AUDIT_TRUSTED_PROJECTION",
+        "actual": {
+          "actor": "AGENT-B",
+          "tenant": "B",
+          "outcome": "DENY"
+        },
+        "expected": {
+          "actor": "AGENT-B",
+          "tenant": "B",
+          "outcome": "DENY"
+        },
+        "pass": true
+      },
+      {
+        "id": "ONE_USE_MUTATED",
+        "actual": "HOLD",
+        "expected": "HOLD",
+        "pass": true
+      },
+      {
+        "id": "ONE_USE_REVOKED_REVIEWER",
+        "actual": "HOLD",
+        "expected": "HOLD",
+        "pass": true
+      },
+      {
+        "id": "ONE_USE_FIRST",
+        "actual": "RELEASE_INTERNAL_DRAFT_ONLY",
+        "expected": "RELEASE_INTERNAL_DRAFT_ONLY",
+        "pass": true
+      },
+      {
+        "id": "ONE_USE_REPLAY",
+        "actual": "HOLD",
+        "expected": "HOLD",
+        "pass": true
+      },
+      {
+        "id": "FIN_INDEPENDENT_5",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "FIN_ROI_RECOMPUTE",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "AUDIT_REPEAT_EXACT",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ]
+  }
+}
