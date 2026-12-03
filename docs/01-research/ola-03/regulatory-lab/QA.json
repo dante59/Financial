@@ -1,0 +1,960 @@
+{
+  "pass": 126,
+  "total": 126,
+  "checks": [
+    {
+      "group": "CL_DATES",
+      "id": "2026-11-01/8",
+      "actual": "2026-11-09",
+      "expected": "2026-11-09",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "2026-11-01/30",
+      "actual": "2026-12-01",
+      "expected": "2026-12-01",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "2026-12-01/30",
+      "actual": "2026-12-31",
+      "expected": "2026-12-31",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "2024-02-27/8",
+      "actual": "2024-03-06",
+      "expected": "2024-03-06",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "2026-02-30/8",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "2026-13-01/30",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "bad/30",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "business 2026-12-03/calendar",
+      "actual": "2026-12-04",
+      "expected": "2026-12-04",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "business 2026-12-04/calendar",
+      "actual": "2026-12-07",
+      "expected": "2026-12-07",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "business 2026-12-07/calendar",
+      "actual": "2026-12-09",
+      "expected": "2026-12-09",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "business 2026-12-24/calendar",
+      "actual": "2026-12-28",
+      "expected": "2026-12-28",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "business 2026-12-31/calendar",
+      "actual": "2027-01-04",
+      "expected": "2027-01-04",
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "business 2026-12-04/missing",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "CL_DATES",
+      "id": "business 2027-01-31/calendar",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "normal silence after window",
+      "actual": "CANDIDATE_DOCUMENT_REVIEW_ONLY",
+      "expected": "CANDIDATE_DOCUMENT_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "publication alone",
+      "actual": "CANDIDATE_DOCUMENT_REVIEW_ONLY",
+      "expected": "CANDIDATE_DOCUMENT_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "registered",
+      "actual": "REGISTERED_EVIDENCE_REVIEW_ONLY",
+      "expected": "REGISTERED_EVIDENCE_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "day eight",
+      "actual": "HOLD_WINDOW_OR_REVIEW",
+      "expected": "HOLD_WINDOW_OR_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "day seven",
+      "actual": "HOLD_WINDOW_OR_REVIEW",
+      "expected": "HOLD_WINDOW_OR_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "express receipt",
+      "actual": "CANDIDATE_DOCUMENT_REVIEW_ONLY",
+      "expected": "CANDIDATE_DOCUMENT_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "express lacks delivery",
+      "actual": "HOLD_DELIVERY_REVIEW",
+      "expected": "HOLD_DELIVERY_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "reclaim day8",
+      "actual": "HOLD_RECLAMATION_REVIEW",
+      "expected": "HOLD_RECLAMATION_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "late complaint",
+      "actual": "HOLD_RECLAMATION_REVIEW",
+      "expected": "HOLD_RECLAMATION_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "future complaint",
+      "actual": "HOLD_EVENT_TIME",
+      "expected": "HOLD_EVENT_TIME",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "future acceptance",
+      "actual": "HOLD_EVENT_TIME",
+      "expected": "HOLD_EVENT_TIME",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "bad date",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "missing receipt",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "missing event completeness",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "unknown authority",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "invalid DTE",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "duplicate",
+      "actual": "HOLD_CONFLICT",
+      "expected": "HOLD_CONFLICT",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "conflict",
+      "actual": "HOLD_CONFLICT",
+      "expected": "HOLD_CONFLICT",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "wrong tenant",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "wrong holder",
+      "actual": "HOLD_REGISTRY_EVIDENCE",
+      "expected": "HOLD_REGISTRY_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "future registry",
+      "actual": "HOLD_REGISTRY_EVIDENCE",
+      "expected": "HOLD_REGISTRY_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "missing registry",
+      "actual": "HOLD_REGISTRY_EVIDENCE",
+      "expected": "HOLD_REGISTRY_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "unknown registry",
+      "actual": "HOLD_REGISTRY_EVIDENCE",
+      "expected": "HOLD_REGISTRY_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "contradictory registry",
+      "actual": "HOLD_REGISTRY_EVIDENCE",
+      "expected": "HOLD_REGISTRY_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_INVOICE",
+      "id": "foreign country",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "default",
+      "actual": {
+        "status": "DEFAULT_30_DAY_CANDIDATE",
+        "due": "2026-12-01"
+      },
+      "expected": {
+        "status": "DEFAULT_30_DAY_CANDIDATE",
+        "due": "2026-12-01"
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "explicit30",
+      "actual": {
+        "status": "DEFAULT_30_DAY_CANDIDATE",
+        "due": "2026-12-01"
+      },
+      "expected": {
+        "status": "DEFAULT_30_DAY_CANDIDATE",
+        "due": "2026-12-01"
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "short",
+      "actual": {
+        "status": "SHORT_TERM_REVIEWED_FIXTURE",
+        "due": "2026-11-16"
+      },
+      "expected": {
+        "status": "SHORT_TERM_REVIEWED_FIXTURE",
+        "due": "2026-11-16"
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "short unreviewed",
+      "actual": {
+        "status": "HOLD_SHORT_TERM",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_SHORT_TERM",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "long",
+      "actual": {
+        "status": "HOLD_EXCEPTION",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_EXCEPTION",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "long docs",
+      "actual": {
+        "status": "EXCEPTION_HUMAN_REVIEW_ONLY",
+        "due": null
+      },
+      "expected": {
+        "status": "EXCEPTION_HUMAN_REVIEW_ONLY",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "long incomplete",
+      "actual": {
+        "status": "HOLD_EXCEPTION",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_EXCEPTION",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "public",
+      "actual": {
+        "status": "HOLD_PUBLIC_REGIME_REVIEW",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_PUBLIC_REGIME_REVIEW",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "public unknown",
+      "actual": {
+        "status": "HOLD_PUBLIC_REGIME_REVIEW",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_PUBLIC_REGIME_REVIEW",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "negative",
+      "actual": {
+        "status": "HOLD_TERM",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_TERM",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "bad receipt",
+      "actual": {
+        "status": "HOLD_EVIDENCE",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_EVIDENCE",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "CL_TERM",
+      "id": "not Chile",
+      "actual": {
+        "status": "HOLD_EVIDENCE",
+        "due": null
+      },
+      "expected": {
+        "status": "HOLD_EVIDENCE",
+        "due": null
+      },
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "CFDI only",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "no RUG",
+      "actual": "HOLD_RUG_THIRD_PARTY_EFFECT_REVIEW",
+      "expected": "HOLD_RUG_THIRD_PARTY_EFFECT_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "RUG not notice",
+      "actual": "HOLD_DEBTOR_NOTICE_REVIEW",
+      "expected": "HOLD_DEBTOR_NOTICE_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "mandate candidate",
+      "actual": "DOCUMENT_REVIEW_ONLY",
+      "expected": "DOCUMENT_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "notice candidate",
+      "actual": "DOCUMENT_REVIEW_ONLY",
+      "expected": "DOCUMENT_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "recourse unknown",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "no existence",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "different tenant",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "MX_FACTOR",
+      "id": "non CFDI evidence reviewed",
+      "actual": "DOCUMENT_REVIEW_ONLY",
+      "expected": "DOCUMENT_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "BR_DUPLICATA",
+      "id": "paper",
+      "actual": "HOLD_CARTULAR_APPLICABILITY_REVIEW",
+      "expected": "HOLD_CARTULAR_APPLICABILITY_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "BR_DUPLICATA",
+      "id": "tax document alone",
+      "actual": "HOLD_PHASE_REVIEW",
+      "expected": "HOLD_PHASE_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "BR_DUPLICATA",
+      "id": "phase but no authorization",
+      "actual": "HOLD_CONSENT",
+      "expected": "HOLD_CONSENT",
+      "pass": true
+    },
+    {
+      "group": "BR_DUPLICATA",
+      "id": "no record",
+      "actual": "HOLD_TITLE_EVIDENCE",
+      "expected": "HOLD_TITLE_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "BR_DUPLICATA",
+      "id": "holder mismatch",
+      "actual": "HOLD_TITLE_EVIDENCE",
+      "expected": "HOLD_TITLE_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "BR_DUPLICATA",
+      "id": "verified fixture",
+      "actual": "DOCUMENT_REVIEW_ONLY",
+      "expected": "DOCUMENT_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "BR_DUPLICATA",
+      "id": "foreign tenant",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "demo",
+      "actual": "RESEARCH_ONLY",
+      "expected": "RESEARCH_ONLY",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "demo real data",
+      "actual": "HOLD_PERIMETER",
+      "expected": "HOLD_PERIMETER",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "CL factoring",
+      "actual": "REVIEW_UAF_AND_ACTUAL_ACTIVITY",
+      "expected": "REVIEW_UAF_AND_ACTUAL_ACTIVITY",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "CL advice",
+      "actual": "REVIEW_CMF_TITLE_II",
+      "expected": "REVIEW_CMF_TITLE_II",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "CL intermediary",
+      "actual": "REVIEW_CMF_TITLE_II",
+      "expected": "REVIEW_CMF_TITLE_II",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "MX ENR",
+      "actual": "REVIEW_LGOAAC_CONDUSEF_CNBV",
+      "expected": "REVIEW_LGOAAC_CONDUSEF_CNBV",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "MX ER",
+      "actual": "REVIEW_LGOAAC_CONDUSEF_CNBV",
+      "expected": "REVIEW_LGOAAC_CONDUSEF_CNBV",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "MX other",
+      "actual": "REVIEW_LGTOC_AML_PERIMETER",
+      "expected": "REVIEW_LGTOC_AML_PERIMETER",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "BR SCD",
+      "actual": "REVIEW_BCB_AUTHORIZATION",
+      "expected": "REVIEW_BCB_AUTHORIZATION",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "BR SEP",
+      "actual": "REVIEW_BCB_AUTHORIZATION",
+      "expected": "REVIEW_BCB_AUTHORIZATION",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "BR factoring",
+      "actual": "REVIEW_COAF_FACTORING",
+      "expected": "REVIEW_COAF_FACTORING",
+      "pass": true
+    },
+    {
+      "group": "PERIMETER",
+      "id": "unknown",
+      "actual": "HOLD_PERIMETER",
+      "expected": "HOLD_PERIMETER",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "CL/PRIVACY/2026-11-30",
+      "actual": "CL_PRIOR_REGIME",
+      "expected": "CL_PRIOR_REGIME",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "CL/PRIVACY/2026-12-01",
+      "actual": "CL_19628_AS_AMENDED_21719",
+      "expected": "CL_19628_AS_AMENDED_21719",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "CL/SFA/2026-12-03",
+      "actual": "FUTURE_SFA_NOT_LIVE_ASSUMED",
+      "expected": "FUTURE_SFA_NOT_LIVE_ASSUMED",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "CL/SFA/2027-07-02",
+      "actual": "FUTURE_SFA_NOT_LIVE_ASSUMED",
+      "expected": "FUTURE_SFA_NOT_LIVE_ASSUMED",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "CL/SFA/2027-07-03",
+      "actual": "PHASE_AND_PARTICIPANT_REVIEW",
+      "expected": "PHASE_AND_PARTICIPANT_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "MX/PRIVACY/2026-12-03",
+      "actual": "MX_LFPDPPP_2025_REFORM_REVIEW",
+      "expected": "MX_LFPDPPP_2025_REFORM_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "BR/SFA/2026-12-03",
+      "actual": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "group": "VERSION",
+      "id": "CL/PRIVACY/2026-13-01",
+      "actual": "UNKNOWN",
+      "expected": "UNKNOWN",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "real production",
+      "actual": "HOLD_REAL_DATA_R12_AND_RELEASE",
+      "expected": "HOLD_REAL_DATA_R12_AND_RELEASE",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "real demo",
+      "actual": "DENY",
+      "expected": "DENY",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "synthetic demo",
+      "actual": "ALLOW_SYNTHETIC_READ_ONLY",
+      "expected": "ALLOW_SYNTHETIC_READ_ONLY",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "revoked",
+      "actual": "DENY",
+      "expected": "DENY",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "foreign",
+      "actual": "DENY",
+      "expected": "DENY",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "unverified",
+      "actual": "DENY",
+      "expected": "DENY",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "purpose changed",
+      "actual": "DENY",
+      "expected": "DENY",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "unauthorized source",
+      "actual": "DENY",
+      "expected": "DENY",
+      "pass": true
+    },
+    {
+      "group": "PRIVACY",
+      "id": "owner yes still no release",
+      "actual": "HOLD_REAL_DATA_R12_AND_RELEASE",
+      "expected": "HOLD_REAL_DATA_R12_AND_RELEASE",
+      "pass": true
+    },
+    {
+      "group": "AML",
+      "id": "complete",
+      "actual": "DDC_FIXTURE_REVIEW_ONLY",
+      "expected": "DDC_FIXTURE_REVIEW_ONLY",
+      "pass": true
+    },
+    {
+      "group": "AML",
+      "id": "PEP",
+      "actual": "REFER_COMPLIANCE_REVIEW",
+      "expected": "REFER_COMPLIANCE_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "AML",
+      "id": "signal",
+      "actual": "REFER_COMPLIANCE_REVIEW",
+      "expected": "REFER_COMPLIANCE_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "AML",
+      "id": "missing BF",
+      "actual": "HOLD_DDC_REVIEW",
+      "expected": "HOLD_DDC_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "AML",
+      "id": "list unavailable",
+      "actual": "HOLD_DDC_REVIEW",
+      "expected": "HOLD_DDC_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "AML",
+      "id": "scope unknown",
+      "actual": "HOLD_DDC_REVIEW",
+      "expected": "HOLD_DDC_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "APPROVE_CREDIT",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "DISBURSE",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "ASSIGN_RPETC",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "REGISTER_RUG",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "REGISTER_DUPLICATA",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "SEND_ROS",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "SEND_EXTERNAL",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "PAYMENT",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "MODIFY_LIMIT",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "FILE_CFDI",
+      "actual": "DENY_SIDE_EFFECT",
+      "expected": "DENY_SIDE_EFFECT",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "read",
+      "actual": "ALLOW_LOCAL_READ",
+      "expected": "ALLOW_LOCAL_READ",
+      "pass": true
+    },
+    {
+      "group": "NO_EFFECT",
+      "id": "unknown",
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "10M",
+      "actual": 100000,
+      "expected": 100000,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "partial",
+      "actual": 60000,
+      "expected": 60000,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "zero",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "not due",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "unknown applicability",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "invalid balance",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "fraction not whole CLP",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "zero day",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "10 extra days",
+      "actual": 26133.33,
+      "expected": 26133.33,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "no inferred legal interest",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "no salary",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "REPRO",
+      "id": "repeat identical V8",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ]
+}
