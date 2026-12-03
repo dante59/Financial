@@ -226,3 +226,20 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-163 | Archivo y hashes | lab.mjs d529947ac396a1beecead7021c599b4500f9655a, audit 5d6e0a1794be0f947ec411980cabc8bd56c3802d, informe 5e7a38602fd00591d1a0676d9554394ba04debcb, SHA256SUMS 723c3f2e8ef39a99f02baf7baa021862d90afb17, manifiesto SHA256 30cc2f5392af049f9caab076aa9f6ef079acfcdb7b5b3287e3a66497c04b0d72. Hashes calculados de contenido UTF8 releído; no hashes originales R07-C reverificados. |
 | AUD-164 | Fuentes | DATA311–322 consultadas 03-12-2026, D4, sin adquisición datos ni tarifas productivas. |
 | AUD-165 | Gate y dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA, no aceptación; no producción, no app, R08 sólo autorización expresa. |
+
+## R08 — gobierno de IA y seguridad, 2026-12-03
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-166 | Autorización contextual «puedes seguir» | Interpretada exclusivamente R08; no aceptar R07-D ni abrir R09. Baseline 2e197d4ef4a458d3da9416cc1b6e1d8e22dcd666. |
+| AUD-167 | Vigencia de marcos | AI RMF1.0 en revisión, SP800-61r3 final, SR26-2 sustituye SR11-7/21-8, AML E2026 borrador, ISO resúmenes; no afirmar cumplimiento ni aplicación legal. DATA323–340. |
+| AUD-168 | Governance register | 26 controles/22 riesgos/13 P0 de impacto crítico, ratings D6, residual D7; roles y gates candidatos, no autoridad productiva. |
+| AUD-169 | RBAC | 576 combinaciones fixture,52 allow/524 deny, cero cross-tenant/efecto financiero; contraste independiente exacto, no RLS/auth real. |
+| AUD-170 | MCP, RAG, injection | Claims/solicitudes y citas simuladas; no LLM/embeddings/vector DB/MCP/OAuth/PKCE real, ni pentest. R07-C original no verificado; 12/13 histórico intacto. |
+| AUD-171 | GOV-DEF-01 | V1 monitor ante fuga con cohorte pequeña devolvía HOLD_INSUFFICIENT; V1.1 caso compuesto DISABLE. Telemetría inválida HOLD; thresholds D6. |
+| AUD-172 | GOV-DEF-02/03 | V1 filtro post-ranking suministrado, log tenant no ligado y flag HITL sin consumo; V1.1 pre-scorer, identidad y uso único local. No atomicidad/persistencia/concurrencia, no sustituir V1 original. |
+| AUD-173 | Incidentes y continuidad | Tabletop 85/12 min contra objetivo120/15, estados/reconciliación sintética; no restore o RTO/RPO real. |
+| AUD-174 | Model cards | Tres fichas de modelos/sistema + datasheet fixture, no modelos aprobados; R07-B drift, R07-D y R07-C reservas. |
+| AUD-175 | Economía | FOI-GOV-ECON-001 5 escenarios D6, base VAN24,366M sin beneficio −4,545M; umbral4,716433bps, no causalidad, salario0, no doble conteo. |
+| AUD-176 | QA/trace | 135/135 V1,33/33 auditoría V1.1,10/10 mapa =178 checks de alcance limitado incluidos defectos observados. 184/21/109 IDs preservados,0 KPI nuevos ejecutados; reproducción V8 y readback de ambos cuerpos coincide. |
+| AUD-177 | Archivo | lab 2b9d1f7fe6864e33d970d579e901b002a5973335, auditoría f33b75b9f066fabdcfcee2a886359ee3be3f0371, informe d065c335f96b7c1e85f14a72c4a3cfd049e0e480, manifiesto aaba5e587b38110e69ed2e8202c2d9e7adfaf539; SHA256 manifiesto 7a5f9d6b0f6e0a0a007dc55245ffbeffc60cfbd7e0084cf9732d9d2b86825eae. |
+| AUD-178 | Dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA; gate producción BLOCK, sin certificación, no aceptación; R09 sólo autorización expresa. |
