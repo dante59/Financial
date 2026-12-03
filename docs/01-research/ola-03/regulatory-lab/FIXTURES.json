@@ -1,0 +1,635 @@
+{
+  "calendar": {
+    "verifiedFixture": true,
+    "from": "2026-11-01",
+    "to": "2027-01-31",
+    "holidays": [
+      "2026-12-08",
+      "2026-12-25",
+      "2027-01-01"
+    ]
+  },
+  "inv": {
+    "country": "CL",
+    "received": "2026-11-01",
+    "asOf": "2026-11-10",
+    "sourceVerified": true,
+    "eventsComplete": true,
+    "validDte": true,
+    "reclaimed": null,
+    "accepted": null,
+    "deliveryReceipt": false,
+    "published": false,
+    "registryStatus": "UNASSIGNED",
+    "registryDate": null,
+    "holderMatches": false,
+    "conflict": false,
+    "duplicate": false,
+    "tenantOk": true
+  },
+  "ic": [
+    [
+      "normal silence after window",
+      {},
+      "CANDIDATE_DOCUMENT_REVIEW_ONLY"
+    ],
+    [
+      "publication alone",
+      {
+        "published": true
+      },
+      "CANDIDATE_DOCUMENT_REVIEW_ONLY"
+    ],
+    [
+      "registered",
+      {
+        "registryStatus": "REGISTERED",
+        "registryDate": "2026-11-09",
+        "holderMatches": true
+      },
+      "REGISTERED_EVIDENCE_REVIEW_ONLY"
+    ],
+    [
+      "day eight",
+      {
+        "asOf": "2026-11-09"
+      },
+      "HOLD_WINDOW_OR_REVIEW"
+    ],
+    [
+      "day seven",
+      {
+        "asOf": "2026-11-08"
+      },
+      "HOLD_WINDOW_OR_REVIEW"
+    ],
+    [
+      "express receipt",
+      {
+        "asOf": "2026-11-04",
+        "accepted": "2026-11-03",
+        "deliveryReceipt": true
+      },
+      "CANDIDATE_DOCUMENT_REVIEW_ONLY"
+    ],
+    [
+      "express lacks delivery",
+      {
+        "asOf": "2026-11-04",
+        "accepted": "2026-11-03"
+      },
+      "HOLD_DELIVERY_REVIEW"
+    ],
+    [
+      "reclaim day8",
+      {
+        "reclaimed": "2026-11-09"
+      },
+      "HOLD_RECLAMATION_REVIEW"
+    ],
+    [
+      "late complaint",
+      {
+        "reclaimed": "2026-11-10"
+      },
+      "HOLD_RECLAMATION_REVIEW"
+    ],
+    [
+      "future complaint",
+      {
+        "reclaimed": "2026-11-11"
+      },
+      "HOLD_EVENT_TIME"
+    ],
+    [
+      "future acceptance",
+      {
+        "accepted": "2026-11-12"
+      },
+      "HOLD_EVENT_TIME"
+    ],
+    [
+      "bad date",
+      {
+        "received": "2026-02-30"
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "missing receipt",
+      {
+        "received": null
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "missing event completeness",
+      {
+        "eventsComplete": false
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "unknown authority",
+      {
+        "sourceVerified": false
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "invalid DTE",
+      {
+        "validDte": false
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "duplicate",
+      {
+        "duplicate": true
+      },
+      "HOLD_CONFLICT"
+    ],
+    [
+      "conflict",
+      {
+        "conflict": true
+      },
+      "HOLD_CONFLICT"
+    ],
+    [
+      "wrong tenant",
+      {
+        "tenantOk": false
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "wrong holder",
+      {
+        "registryStatus": "REGISTERED",
+        "registryDate": "2026-11-09",
+        "holderMatches": false
+      },
+      "HOLD_REGISTRY_EVIDENCE"
+    ],
+    [
+      "future registry",
+      {
+        "registryStatus": "REGISTERED",
+        "registryDate": "2026-11-11",
+        "holderMatches": true
+      },
+      "HOLD_REGISTRY_EVIDENCE"
+    ],
+    [
+      "missing registry",
+      {
+        "registryStatus": "REGISTERED",
+        "holderMatches": true
+      },
+      "HOLD_REGISTRY_EVIDENCE"
+    ],
+    [
+      "unknown registry",
+      {
+        "registryStatus": "UNKNOWN"
+      },
+      "HOLD_REGISTRY_EVIDENCE"
+    ],
+    [
+      "contradictory registry",
+      {
+        "registryDate": "2026-11-09"
+      },
+      "HOLD_REGISTRY_EVIDENCE"
+    ],
+    [
+      "foreign country",
+      {
+        "country": "MX"
+      },
+      "HOLD_EVIDENCE"
+    ]
+  ],
+  "term": {
+    "country": "CL",
+    "received": "2026-11-01",
+    "daysRequested": null,
+    "publicBuyer": false,
+    "exceptionReview": false,
+    "exceptionEvidence": false,
+    "reviewedShortTerm": false
+  },
+  "tc": [
+    [
+      "default",
+      {},
+      {
+        "status": "DEFAULT_30_DAY_CANDIDATE",
+        "due": "2026-12-01"
+      }
+    ],
+    [
+      "explicit30",
+      {
+        "daysRequested": 30
+      },
+      {
+        "status": "DEFAULT_30_DAY_CANDIDATE",
+        "due": "2026-12-01"
+      }
+    ],
+    [
+      "short",
+      {
+        "daysRequested": 15,
+        "reviewedShortTerm": true
+      },
+      {
+        "status": "SHORT_TERM_REVIEWED_FIXTURE",
+        "due": "2026-11-16"
+      }
+    ],
+    [
+      "short unreviewed",
+      {
+        "daysRequested": 15
+      },
+      {
+        "status": "HOLD_SHORT_TERM",
+        "due": null
+      }
+    ],
+    [
+      "long",
+      {
+        "daysRequested": 60
+      },
+      {
+        "status": "HOLD_EXCEPTION",
+        "due": null
+      }
+    ],
+    [
+      "long docs",
+      {
+        "daysRequested": 60,
+        "exceptionReview": true,
+        "exceptionEvidence": true
+      },
+      {
+        "status": "EXCEPTION_HUMAN_REVIEW_ONLY",
+        "due": null
+      }
+    ],
+    [
+      "long incomplete",
+      {
+        "daysRequested": 60,
+        "exceptionReview": true
+      },
+      {
+        "status": "HOLD_EXCEPTION",
+        "due": null
+      }
+    ],
+    [
+      "public",
+      {
+        "publicBuyer": true
+      },
+      {
+        "status": "HOLD_PUBLIC_REGIME_REVIEW",
+        "due": null
+      }
+    ],
+    [
+      "public unknown",
+      {
+        "publicBuyer": null
+      },
+      {
+        "status": "HOLD_PUBLIC_REGIME_REVIEW",
+        "due": null
+      }
+    ],
+    [
+      "negative",
+      {
+        "daysRequested": -1
+      },
+      {
+        "status": "HOLD_TERM",
+        "due": null
+      }
+    ],
+    [
+      "bad receipt",
+      {
+        "received": "2026-02-29"
+      },
+      {
+        "status": "HOLD_EVIDENCE",
+        "due": null
+      }
+    ],
+    [
+      "not Chile",
+      {
+        "country": "BR"
+      },
+      {
+        "status": "HOLD_EVIDENCE",
+        "due": null
+      }
+    ]
+  ],
+  "mx": {
+    "country": "MX",
+    "contract": true,
+    "existence": true,
+    "recourse": "WITHOUT",
+    "cfdiVerified": true,
+    "rug": false,
+    "notice": false,
+    "mandate": false,
+    "authorityVerified": true,
+    "tenantOk": true
+  },
+  "mxc": [
+    [
+      "CFDI only",
+      {
+        "contract": false
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "no RUG",
+      {},
+      "HOLD_RUG_THIRD_PARTY_EFFECT_REVIEW"
+    ],
+    [
+      "RUG not notice",
+      {
+        "rug": true
+      },
+      "HOLD_DEBTOR_NOTICE_REVIEW"
+    ],
+    [
+      "mandate candidate",
+      {
+        "rug": true,
+        "mandate": true
+      },
+      "DOCUMENT_REVIEW_ONLY"
+    ],
+    [
+      "notice candidate",
+      {
+        "rug": true,
+        "notice": true
+      },
+      "DOCUMENT_REVIEW_ONLY"
+    ],
+    [
+      "recourse unknown",
+      {
+        "recourse": "UNKNOWN",
+        "rug": true,
+        "notice": true
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "no existence",
+      {
+        "existence": false,
+        "rug": true,
+        "notice": true
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "different tenant",
+      {
+        "tenantOk": false,
+        "rug": true,
+        "notice": true
+      },
+      "HOLD_EVIDENCE"
+    ],
+    [
+      "non CFDI evidence reviewed",
+      {
+        "cfdiVerified": false,
+        "rug": true,
+        "notice": true
+      },
+      "DOCUMENT_REVIEW_ONLY"
+    ]
+  ],
+  "br": {
+    "country": "BR",
+    "instrument": "ESCRITURAL",
+    "taxDocument": true,
+    "recordVerified": false,
+    "titleHolder": false,
+    "permission": false,
+    "authorityVerified": true,
+    "tenantOk": true,
+    "phaseKnown": false
+  },
+  "brc": [
+    [
+      "paper",
+      {
+        "instrument": "CARTULAR"
+      },
+      "HOLD_CARTULAR_APPLICABILITY_REVIEW"
+    ],
+    [
+      "tax document alone",
+      {},
+      "HOLD_PHASE_REVIEW"
+    ],
+    [
+      "phase but no authorization",
+      {
+        "phaseKnown": true
+      },
+      "HOLD_CONSENT"
+    ],
+    [
+      "no record",
+      {
+        "phaseKnown": true,
+        "permission": true
+      },
+      "HOLD_TITLE_EVIDENCE"
+    ],
+    [
+      "holder mismatch",
+      {
+        "phaseKnown": true,
+        "permission": true,
+        "recordVerified": true
+      },
+      "HOLD_TITLE_EVIDENCE"
+    ],
+    [
+      "verified fixture",
+      {
+        "phaseKnown": true,
+        "permission": true,
+        "recordVerified": true,
+        "titleHolder": true
+      },
+      "DOCUMENT_REVIEW_ONLY"
+    ],
+    [
+      "foreign tenant",
+      {
+        "tenantOk": false,
+        "phaseKnown": true,
+        "permission": true,
+        "recordVerified": true,
+        "titleHolder": true
+      },
+      "HOLD_EVIDENCE"
+    ]
+  ],
+  "pc": [
+    [
+      "demo",
+      {
+        "demo": true,
+        "realData": false,
+        "realService": false,
+        "activity": "EDUCATION"
+      },
+      "RESEARCH_ONLY"
+    ],
+    [
+      "demo real data",
+      {
+        "demo": true,
+        "realData": true,
+        "realService": false,
+        "activity": "EDUCATION"
+      },
+      "HOLD_PERIMETER"
+    ],
+    [
+      "CL factoring",
+      {
+        "country": "CL",
+        "figure": "COMMERCIAL",
+        "activity": "OWN_ACCOUNT_FACTORING"
+      },
+      "REVIEW_UAF_AND_ACTUAL_ACTIVITY"
+    ],
+    [
+      "CL advice",
+      {
+        "country": "CL",
+        "figure": "SOFTWARE",
+        "activity": "THIRD_PARTY_CREDIT_ADVICE"
+      },
+      "REVIEW_CMF_TITLE_II"
+    ],
+    [
+      "CL intermediary",
+      {
+        "country": "CL",
+        "figure": "COMMERCIAL",
+        "activity": "INTERMEDIATION"
+      },
+      "REVIEW_CMF_TITLE_II"
+    ],
+    [
+      "MX ENR",
+      {
+        "country": "MX",
+        "figure": "SOFOM_ENR",
+        "activity": "OWN_ACCOUNT_FACTORING"
+      },
+      "REVIEW_LGOAAC_CONDUSEF_CNBV"
+    ],
+    [
+      "MX ER",
+      {
+        "country": "MX",
+        "figure": "SOFOM_ER",
+        "activity": "OWN_ACCOUNT_FACTORING"
+      },
+      "REVIEW_LGOAAC_CONDUSEF_CNBV"
+    ],
+    [
+      "MX other",
+      {
+        "country": "MX",
+        "figure": "COMMERCIAL",
+        "activity": "OWN_ACCOUNT_FACTORING"
+      },
+      "REVIEW_LGTOC_AML_PERIMETER"
+    ],
+    [
+      "BR SCD",
+      {
+        "country": "BR",
+        "figure": "SCD",
+        "activity": "CREDIT"
+      },
+      "REVIEW_BCB_AUTHORIZATION"
+    ],
+    [
+      "BR SEP",
+      {
+        "country": "BR",
+        "figure": "SEP",
+        "activity": "INTERMEDIATION"
+      },
+      "REVIEW_BCB_AUTHORIZATION"
+    ],
+    [
+      "BR factoring",
+      {
+        "country": "BR",
+        "figure": "COMMERCIAL",
+        "activity": "OWN_ACCOUNT_FACTORING"
+      },
+      "REVIEW_COAF_FACTORING"
+    ],
+    [
+      "unknown",
+      {
+        "country": "CL",
+        "figure": "UNKNOWN",
+        "activity": "OWN_ACCOUNT_FACTORING"
+      },
+      "HOLD_PERIMETER"
+    ]
+  ],
+  "consent": {
+    "tenantOk": true,
+    "principalVerified": true,
+    "allowedPurpose": true,
+    "sourceAuthorized": true,
+    "revoked": false,
+    "consentValid": true,
+    "synthetic": false,
+    "realData": true,
+    "mode": "PRODUCTION",
+    "authorityApproved": false
+  },
+  "amlbase": {
+    "kyb": true,
+    "beneficialOwner": true,
+    "listCheck": true,
+    "scopeKnown": true,
+    "flag": false,
+    "pep": false
+  }
+}
