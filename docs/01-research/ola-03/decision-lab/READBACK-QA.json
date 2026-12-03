@@ -1,0 +1,23 @@
+{
+  "id": "FOI-R07D-READBACK-QA-001",
+  "ref": "db99a17e3ffd9b8181584f96b487ff10ace0fae8",
+  "verification": {
+    "executed": true,
+    "reason": null,
+    "fixturesEqual": true,
+    "resultsEqual": true,
+    "qaEqual": true,
+    "auditEqual": true
+  },
+  "environment": "V8 isolated code execution; no Node CLI, network or production services",
+  "readableFiles": 7,
+  "sourceBlobShas": {
+    "lab.mjs": "deb658a473683b7d4a5a89d1bef29fb2938b852a",
+    "FIXTURES.json": "5e17b1b9fa9caa33176e6237aff734b2eadcc149",
+    "RESULTS.json": "85dd5c0c490bc0b231196ee2d2fa9fc775b3eb3f",
+    "QA.json": "b01f3b0b08b7144bf6a435dc628d8f7a575fd562",
+    "audit-v1.1.mjs": "2137305dfb5a1bfaf6893e00570e53d63d8fdbbe",
+    "AUDIT-V1.1.json": "d8fe13c505f78d767bcdb0984a50fde5bd042d8b",
+    "TRACE-MAP.json": "474040774e027820b2f161ff4150a053a0b93aac"
+  }
+}
