@@ -339,3 +339,20 @@ D4 literatura/documentación y condiciones proveedor observadas; no datos empres
 | DATA-308 | SII. (s. f.). *Cesión de facturas y formatos electrónicos*. | https://www.sii.cl/destacados/factura_electronica/cesion_facturas.html ; https://www.sii.cl/factura_electronica/form_ele.htm | D2 | Publicación no inscripción; API no ejecutada. |
 | DATA-309 | SII. (2026-11-12, fecha reportada). *Avances en factoring electrónico y nueva API del Registro de Cesiones*. | https://www.sii.cl/noticias/2026/121126noti02aav.htm | D2 | R12 auditar disponibilidad/acceso; no datos descargados. |
 | DATA-310 | OpenAI. (s. f.). *Integrations and observability*. | https://developers.openai.com/api/docs/guides/agents/integrations-observability | D4/proveedor | Trazas, métricas ausentes N/D. |
+
+## R07-D — fuentes metodológicas consultadas 2026-12-03
+| ID | Fuente | URL | Naturaleza | Uso y límites |
+|---|---|---|---|---|
+| DATA-311 | Grinsztajn, L., Oyallon, E., & Varoquaux, G. (2022). *Why do tree-based models still outperform deep learning on tabular data?* | https://arxiv.org/abs/2207.08815 | D4 | 45 datasets; no equivalencia factoring. |
+| DATA-312 | Sculley, D., et al. (2015). *Hidden technical debt in machine learning systems*. | https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/ | D4 | Mantenimiento, dependencias y datos. |
+| DATA-313 | Scikit-learn developers. (s. f.). *TimeSeriesSplit*, v1.9.1 observada. | https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit | D4 | Separación temporal, no librería ejecutada. |
+| DATA-314 | Scikit-learn developers. (s. f.). *Probability calibration*, v1.9.1 observada. | https://scikit-learn.org/stable/modules/calibration.html | D4 | Evaluación de probabilidades; no calibración nueva R07-D. |
+| DATA-315 | Lewis, P., et al. (2020). *Retrieval-augmented generation for knowledge-intensive NLP tasks*. | https://arxiv.org/abs/2005.11401 | D4 | Retrieval + generación; fuente también R07-C. |
+| DATA-316 | Kamath, A., Jia, R., & Liang, P. (2020). *Selective question answering under domain shift*. | https://aclanthology.org/2020.acl-main.503/ | D4 | Abstención, confianza y cobertura. |
+| DATA-317 | Anthropic. (2024, diciembre 19). *Building effective agents*. | https://www.anthropic.com/research/building-effective-agents | D4/proveedor | Complejidad incremental; no benchmark FOI. |
+| DATA-318 | UiPath. (s. f.). *About selectors*. | https://docs.uipath.com/activities/other/latest/ui-automation/about-selectors | D4/proveedor | Fragilidad UI, sin robot ejecutado. |
+| DATA-319 | UiPath. (s. f.). *Troubleshooting selectors*. | https://docs.uipath.com/activities/other/latest/ui-automation/troubleshooting-selectors | D4/proveedor | Cambios UI y controles. |
+| DATA-320 | Soria Parra, D., & Maliska, D. (2026, julio 28). *The 2026-07-28 specification*. | https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/blog/content/posts/2026-07-28-spec-ga/index.md | D4 | MCP protocolo, no SDK ejecutado. |
+| DATA-321 | OWASP. (2026). *LLM03:2026 Excessive Agency*. | https://genai.owasp.org/llm2026/llm032026-excessive-agency/ | D4 | Alcance de privilegios; R08 no iniciado. |
+| DATA-322 | UK Government. (2024). *Use of Multi-Criteria Decision Analysis in options appraisal of economic cases*. | https://www.gov.uk/government/publications/green-book-supplementary-guidance-multi-criteria-decision-analysis/use-of-multi-criteria-decision-analysis-in-options-appraisal-of-economic-cases | D4 oficial/metodología | Pesos, sensibilidad; preferencias FOI no validadas. |
+Sin nuevas fuentes D1/D3 operacionales, tarifas o dictamen normativo. Fixtures D6 y resultados D5 en decision-lab, datos reales D7.
