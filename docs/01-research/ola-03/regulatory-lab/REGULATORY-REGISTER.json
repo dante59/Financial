@@ -1,0 +1,570 @@
+{
+  "id": "FOI-REG-REGISTER-001",
+  "asOf": "2026-12-03",
+  "baseline": "2d1d78a105b2c08dbe6e6d0bdffd4bfdc914b669",
+  "coverage": "SELECTIVE_RESEARCH_NOT_LEGAL_OPINION",
+  "obligations": [
+    {
+      "id": "CL-01",
+      "jurisdiction": "CL",
+      "norm": "Ley 19.983 arts. 2 y 2 quáter",
+      "sourceRefs": [
+        "DATA341"
+      ],
+      "requirement": "Pago: 30 días corridos desde recepción; excepciones pactadas sujetas a requisitos y régimen público específico",
+      "evidence": "Contrato, recepción, plazo, registro de pacto cuando corresponda, bases/recepción conforme",
+      "controls": [
+        "C03",
+        "C11",
+        "C15"
+      ],
+      "status": "REVIEW_BY_CONTRACT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-02",
+      "jurisdiction": "CL",
+      "norm": "Ley 19.983 arts. 3–5",
+      "sourceRefs": [
+        "DATA341"
+      ],
+      "requirement": "Reclamo en 8 días corridos desde recepción; aceptación expresa/tácita y requisitos separados de cesibilidad y mérito ejecutivo",
+      "evidence": "Eventos SII, reclamo, recepción, entrega, exigibilidad y expediente",
+      "controls": [
+        "C03",
+        "C09",
+        "C15"
+      ],
+      "status": "REVIEW_BY_DOCUMENT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-03",
+      "jurisdiction": "CL",
+      "norm": "Ley 19.983 arts. 7–9; SII RPETC",
+      "sourceRefs": [
+        "DATA341",
+        "DATA342",
+        "DATA343"
+      ],
+      "requirement": "Cesión electrónica registral; publicación no equivale a cesión. Oponibilidad y notificación deben probarse; separar papel",
+      "evidence": "DTE, registro, titularidad, fecha, evidencia de notificación y trazabilidad",
+      "controls": [
+        "C03",
+        "C04",
+        "C12",
+        "C15",
+        "C23"
+      ],
+      "status": "REVIEW_BY_DOCUMENT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-04",
+      "jurisdiction": "CL",
+      "norm": "Ley 19.983 arts. 2 bis/ter",
+      "sourceRefs": [
+        "DATA341"
+      ],
+      "requirement": "Mora: interés legal variable y comisión fija 1% del saldo insoluto cuando se reúnen requisitos",
+      "evidence": "Saldo, vencimiento, categoría/tasa oficial vigente, revisión legal",
+      "controls": [
+        "C11",
+        "C15",
+        "C25"
+      ],
+      "status": "REVIEW_BY_CONTRACT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-05",
+      "jurisdiction": "CL",
+      "norm": "Ley 21.521; NCG 502",
+      "sourceRefs": [
+        "DATA344",
+        "DATA345"
+      ],
+      "requirement": "Perímetro por servicio: asesoría crediticia a terceros, intermediación de instrumentos financieros u otros servicios regulados",
+      "evidence": "Descripción actividad/contratos, revisión jurídica; registro y autorización separados",
+      "controls": [
+        "C01",
+        "C10",
+        "C18"
+      ],
+      "status": "REVIEW_BY_ACTIVITY",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-06",
+      "jurisdiction": "CL",
+      "norm": "NCG 514 modificada 2026; FAQ SFA",
+      "sourceRefs": [
+        "DATA346",
+        "DATA347"
+      ],
+      "requirement": "Entrada en vigor 3 julio 2027; implementación gradual por participante, categoría y fase",
+      "evidence": "Tipo participante, norma vigente, consentimiento, registro/autorización, API habilitada",
+      "controls": [
+        "C03",
+        "C04",
+        "C07",
+        "C17",
+        "C18"
+      ],
+      "status": "FUTURE_PHASE_REVIEW",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-07",
+      "jurisdiction": "CL",
+      "norm": "Ley 19.913; UAF Circular 62",
+      "sourceRefs": [
+        "DATA348",
+        "DATA349"
+      ],
+      "requirement": "Factoring sujeto obligado; DDC/KYB, beneficiario final, riesgo, PEP, registro, oficial, manual, ROS/ROE según alcance",
+      "evidence": "Identidad y BF verificados, expediente, monitoreo, oficial, canales autorizados y régimen aplicable",
+      "controls": [
+        "C03",
+        "C04",
+        "C09",
+        "C15",
+        "C24"
+      ],
+      "status": "REVIEW_BY_SUBJECT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-08",
+      "jurisdiction": "CL",
+      "norm": "Ley 19.628 modificada por Ley 21.719",
+      "sourceRefs": [
+        "DATA350"
+      ],
+      "requirement": "Régimen reformado vigente desde 1 diciembre 2026: finalidad, base de licitud, derechos, seguridad y responsabilidad",
+      "evidence": "Inventario, base por finalidad, accesos, conservación, derechos, contratos encargado",
+      "controls": [
+        "C03",
+        "C04",
+        "C12",
+        "C15",
+        "C17",
+        "C23",
+        "C24"
+      ],
+      "status": "REVIEW_BY_PROCESSING",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-09",
+      "jurisdiction": "CL",
+      "norm": "Ley 21.719 arts. 8 bis y 15 ter del régimen modificado",
+      "sourceRefs": [
+        "DATA350"
+      ],
+      "requirement": "Decisiones automatizadas significativas: derechos, excepciones y salvaguardas; EIPD cuando alto riesgo",
+      "evidence": "Clasificación impacto, explicación, intervención/revisión humana, EIPD si procede",
+      "controls": [
+        "C02",
+        "C09",
+        "C16",
+        "C21",
+        "C24"
+      ],
+      "status": "REVIEW_BY_PROCESSING",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-10",
+      "jurisdiction": "CL",
+      "norm": "Ley 21.663 arts. 4, 9",
+      "sourceRefs": [
+        "DATA351"
+      ],
+      "requirement": "Servicios esenciales y OIV no equivalentes; reportes de incidentes significativos según sujeto/trigger/plazo",
+      "evidence": "Clasificación y designación real, conocimiento, alcance, bitácora de incidentes, canal ANCI",
+      "controls": [
+        "C13",
+        "C15",
+        "C19",
+        "C20"
+      ],
+      "status": "REVIEW_BY_SUBJECT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-11",
+      "jurisdiction": "CL",
+      "norm": "Ley 19.799",
+      "sourceRefs": [
+        "DATA352"
+      ],
+      "requirement": "Firma electrónica: efectos y excepciones; distinguir firma simple y avanzada",
+      "evidence": "Documento, firmante, integridad, tipo de firma y verificación exigida",
+      "controls": [
+        "C03",
+        "C12",
+        "C15",
+        "C18"
+      ],
+      "status": "REVIEW_BY_DOCUMENT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "CL-12",
+      "jurisdiction": "CL",
+      "norm": "CMF NCG 502 y régimen sectorial",
+      "sourceRefs": [
+        "DATA345"
+      ],
+      "requirement": "Externalización y continuidad según entidad/servicio; no extrapolar banca a todo factoring",
+      "evidence": "Perímetro, contratos, subprocesadores, SLA, supervisión, continuidad y evidencia",
+      "controls": [
+        "C17",
+        "C19",
+        "C20"
+      ],
+      "status": "REVIEW_BY_ACTIVITY",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "MX-01",
+      "jurisdiction": "MX",
+      "norm": "LGTOC arts. 419–425",
+      "sourceRefs": [
+        "DATA353"
+      ],
+      "requirement": "Factoraje con/sin responsabilidad solidaria; existencia/legitimidad de derechos y límites de transmisión",
+      "evidence": "Contrato, derechos, partes, responsabilidad, documentos, fecha, importe y vencimiento",
+      "controls": [
+        "C03",
+        "C09",
+        "C11",
+        "C12",
+        "C15"
+      ],
+      "status": "REVIEW_BY_CONTRACT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "MX-02",
+      "jurisdiction": "MX",
+      "norm": "LGTOC arts. 426–430",
+      "sourceRefs": [
+        "DATA353"
+      ],
+      "requirement": "Inscripción RUG para efectos frente a terceros; notificación al deudor y mandato de cobranza son distintos",
+      "evidence": "Inscripción, notificación, mandato, fechas, recepción y cobros conciliados",
+      "controls": [
+        "C03",
+        "C04",
+        "C11",
+        "C12",
+        "C15"
+      ],
+      "status": "REVIEW_BY_DOCUMENT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "MX-03",
+      "jurisdiction": "MX",
+      "norm": "LGOAAC arts. 87-B y siguientes; CNBV",
+      "sourceRefs": [
+        "DATA354",
+        "DATA355"
+      ],
+      "requirement": "Factoraje profesional y SOFOM ER/ENR: diferenciar operación, figura, registro CONDUSEF y supervisión",
+      "evidence": "Constitución, objeto, registro vigente, clasificación, dictamen/obligaciones según figura",
+      "controls": [
+        "C01",
+        "C10",
+        "C18"
+      ],
+      "status": "REVIEW_BY_ACTIVITY",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "MX-04",
+      "jurisdiction": "MX",
+      "norm": "LRITF art. 76; Circular Banxico 2/2020",
+      "sourceRefs": [
+        "DATA356",
+        "DATA357"
+      ],
+      "requirement": "API datos abiertos, agregados y transaccionales; acceso y consentimiento según institución/categoría/regla",
+      "evidence": "Perímetro, autorización, consentimiento y revocación, API vigente y contraparte",
+      "controls": [
+        "C03",
+        "C04",
+        "C07",
+        "C17",
+        "C24"
+      ],
+      "status": "REVIEW_BY_ACTIVITY",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "MX-05",
+      "jurisdiction": "MX",
+      "norm": "SAT RMF 2026 y CFDI",
+      "sourceRefs": [
+        "DATA358"
+      ],
+      "requirement": "CFDI y complemento de pagos según régimen; reglas especiales de factoraje requieren revisión fiscal",
+      "evidence": "XML UUID, validación, pago, complemento cuando proceda, cancelación, trazabilidad y conciliación",
+      "controls": [
+        "C03",
+        "C11",
+        "C12",
+        "C15"
+      ],
+      "status": "REVIEW_BY_TAX_REGIME",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "MX-06",
+      "jurisdiction": "MX",
+      "norm": "LGOAAC; LFPIORPI arts. 14–17",
+      "sourceRefs": [
+        "DATA354",
+        "DATA359"
+      ],
+      "requirement": "Prevención lavado distingue instituciones financieras y actividades vulnerables no financieras; confirmar régimen y reglas",
+      "evidence": "Figura, actividad, BF, DDC, registros y reportes, periodos según régimen",
+      "controls": [
+        "C03",
+        "C04",
+        "C09",
+        "C15",
+        "C24"
+      ],
+      "status": "REVIEW_BY_SUBJECT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "MX-07",
+      "jurisdiction": "MX",
+      "norm": "LFPDPPP 2025",
+      "sourceRefs": [
+        "DATA360"
+      ],
+      "requirement": "Tratamiento de datos personales por particulares; financieros/patrimoniales, aviso, derechos, transferencias y excepciones",
+      "evidence": "Texto vigente/transitorios, aviso, base y consentimiento si procede, ARCO, medidas, contratos",
+      "controls": [
+        "C03",
+        "C04",
+        "C15",
+        "C17",
+        "C24"
+      ],
+      "status": "REVIEW_BY_PROCESSING",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "BR-01",
+      "jurisdiction": "BR",
+      "norm": "Lei 13.775/2018; Resolução BCB 339",
+      "sourceRefs": [
+        "DATA361",
+        "DATA362"
+      ],
+      "requirement": "Duplicata escritural: distinguir documento fiscal de título registrado; titularidad y eventos",
+      "evidence": "Instrumento, entidad registradora/escrituração, identificación, eventos, titular, evidencia y autorización",
+      "controls": [
+        "C03",
+        "C09",
+        "C12",
+        "C15"
+      ],
+      "status": "REVIEW_BY_DOCUMENT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "BR-02",
+      "jurisdiction": "BR",
+      "norm": "BCB duplicatas escriturais, cronograma y FAQ",
+      "sourceRefs": [
+        "DATA363"
+      ],
+      "requirement": "Despliegue gradual sujeto a fase, entidad y operación; papel no se descarta automáticamente",
+      "evidence": "Fase vigente verificada, tipo instrumento, contraparte, permiso, registro y contrato",
+      "controls": [
+        "C03",
+        "C07",
+        "C12",
+        "C17",
+        "C18"
+      ],
+      "status": "PHASE_REVIEW",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "BR-03",
+      "jurisdiction": "BR",
+      "norm": "Resolução CMN 5.050 vigente/modificada",
+      "sourceRefs": [
+        "DATA364"
+      ],
+      "requirement": "SCD/SEP son figuras financieras con régimen BCB; no equiparar factoring comercial con crédito/intermediación regulados",
+      "evidence": "Actividad, autorización, fuente de recursos, requisitos actuales",
+      "controls": [
+        "C01",
+        "C10",
+        "C18"
+      ],
+      "status": "REVIEW_BY_ACTIVITY",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "BR-04",
+      "jurisdiction": "BR",
+      "norm": "Lei 9.613; Resolução COAF 41",
+      "sourceRefs": [
+        "DATA365",
+        "DATA366"
+      ],
+      "requirement": "Factoring comercial: obligaciones AML según actividad y supervisor; no presumir exención",
+      "evidence": "Registro, políticas, DDC, BF, operaciones y comunicaciones pertinentes",
+      "controls": [
+        "C03",
+        "C04",
+        "C09",
+        "C15",
+        "C24"
+      ],
+      "status": "REVIEW_BY_SUBJECT",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "BR-05",
+      "jurisdiction": "BR",
+      "norm": "LGPD Lei 13.709 art. 20",
+      "sourceRefs": [
+        "DATA367"
+      ],
+      "requirement": "Base legal, finalidad, derechos y revisión de decisiones exclusivamente automatizadas relevantes",
+      "evidence": "Inventario, base, transparencia, evaluación, solicitud y revisión",
+      "controls": [
+        "C03",
+        "C04",
+        "C09",
+        "C16",
+        "C21",
+        "C24"
+      ],
+      "status": "REVIEW_BY_PROCESSING",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "BR-06",
+      "jurisdiction": "BR",
+      "norm": "ANPD Res. 15/2024 y Res. 19/2024",
+      "sourceRefs": [
+        "DATA368",
+        "DATA369"
+      ],
+      "requirement": "Incidentes con riesgo/daño relevante y transferencias internacionales según mecanismo válido",
+      "evidence": "Trigger, reloj hábil, evidencia de notificación, base y mecanismo transferencia",
+      "controls": [
+        "C15",
+        "C17",
+        "C19",
+        "C20",
+        "C24"
+      ],
+      "status": "REVIEW_BY_PROCESSING",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "OFFICIAL_SOURCE_INTERPRETATION_REQUIRES_LOCAL_COUNSEL"
+    },
+    {
+      "id": "FOI-01",
+      "jurisdiction": "ALL",
+      "norm": "FOI V2.1 / R08 policy (not law)",
+      "sourceRefs": [
+        "STATE-v0.16.0"
+      ],
+      "requirement": "Solo investigación sintética; ninguna acción financiera, registral, fiscal ni ROS automática",
+      "evidence": "Gate humano, datos sintéticos, RBAC lógico, logs, ningún secreto ni acceso real",
+      "controls": [
+        "C01",
+        "C03",
+        "C09",
+        "C10",
+        "C18"
+      ],
+      "status": "BLOCK_PRODUCTION",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "FOI_INTERNAL_POLICY"
+    },
+    {
+      "id": "FOI-02",
+      "jurisdiction": "ALL",
+      "norm": "FOI V2.1 / R08 policy (not law)",
+      "sourceRefs": [
+        "STATE-v0.16.0"
+      ],
+      "requirement": "Cálculos monetarios determinísticos; fuente, fecha, moneda, autoridad y versionado; N/D ante falta de evidencia",
+      "evidence": "Inputs comprobados, prueba aritmética, separación de EL, caja, mora legal y fondeo",
+      "controls": [
+        "C11",
+        "C12",
+        "C15",
+        "C25"
+      ],
+      "status": "DESIGN_ONLY",
+      "legalDetermination": "PENDING",
+      "productionVerified": false,
+      "classification": "FOI_INTERNAL_POLICY"
+    }
+  ]
+}
