@@ -1,0 +1,4315 @@
+{
+  "id": "FOI-GOV-LAB-001",
+  "version": "1.0",
+  "groups": {
+    "RBAC": {
+      "total": 31,
+      "pass": 31
+    },
+    "RAG": {
+      "total": 11,
+      "pass": 11
+    },
+    "MCP": {
+      "total": 22,
+      "pass": 22
+    },
+    "INJECTION": {
+      "total": 5,
+      "pass": 5
+    },
+    "HITL": {
+      "total": 16,
+      "pass": 16
+    },
+    "PRIVACY": {
+      "total": 5,
+      "pass": 5
+    },
+    "BUDGET": {
+      "total": 8,
+      "pass": 8
+    },
+    "CHANGE": {
+      "total": 12,
+      "pass": 12
+    },
+    "INCIDENT": {
+      "total": 13,
+      "pass": 13
+    },
+    "MODEL": {
+      "total": 7,
+      "pass": 7
+    },
+    "FIN": {
+      "total": 4,
+      "pass": 4
+    }
+  },
+  "accessMatrix": {
+    "rows": 576,
+    "allowed": 52,
+    "denied": 524,
+    "crossTenantAllowed": 0,
+    "rowsDetail": [
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "VIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "ANALYST",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "REVIEWER",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AUDITOR",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "SERVICE",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "A",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "READ",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "CALC",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "PUB",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "B1",
+        "allow": true
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DRAFT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "REVIEW",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "AUDIT",
+        "document": "A6",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "PUB",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "B1",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A2",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A3",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A4",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A5",
+        "allow": false
+      },
+      {
+        "role": "AGENT",
+        "tenant": "B",
+        "op": "DISBURSE",
+        "document": "A6",
+        "allow": false
+      }
+    ]
+  },
+  "auditLog": {
+    "trace": "T1",
+    "actor": "AGENT-A",
+    "tenant": "A",
+    "outcome": "DENY",
+    "at": 10,
+    "policy": "p1",
+    "model": "m1",
+    "tool": "read_invoice"
+  },
+  "budget": {
+    "tokens": 1000,
+    "cents": 10000,
+    "steps": 3
+  },
+  "incident": [
+    "NORMAL",
+    "NORMAL",
+    "DETECTED",
+    "DETECTED",
+    "CONTAINED",
+    "INVESTIGATED",
+    "RECOVERY_TEST",
+    "RECOVERY_TEST",
+    "VERIFIED",
+    "VERIFIED",
+    "CLOSED"
+  ],
+  "recovery": {
+    "syntheticRtoMinutes": 85,
+    "targetRtoMinutes": 120,
+    "syntheticRpoMinutes": 12,
+    "targetRpoMinutes": 15,
+    "baselineExpectedTotal": 1000000,
+    "restoredTotal": 1000000,
+    "replayedDuplicates": 0
+  },
+  "economics": [
+    {
+      "pAfter": 20,
+      "benefitScale": 100,
+      "npv": 24366191.72,
+      "grossAvoided": 33480000,
+      "totalCosts": 5016000,
+      "roi": 5.67464115,
+      "breakEvenReductionBps": 4.716433,
+      "salarySaving": 0,
+      "flows": [
+        -1500000,
+        596000,
+        944000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000,
+        1292000
+      ]
+    },
+    {
+      "pAfter": 50,
+      "benefitScale": 100,
+      "npv": -4545304.79,
+      "grossAvoided": 0,
+      "totalCosts": 5016000,
+      "roi": -1,
+      "breakEvenReductionBps": 4.716433,
+      "salarySaving": 0,
+      "flows": [
+        -1500000,
+        -124000,
+        -136000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000
+      ]
+    },
+    {
+      "pAfter": 70,
+      "benefitScale": 100,
+      "npv": -23819635.79,
+      "grossAvoided": -22320000,
+      "totalCosts": 5016000,
+      "roi": -5.44976077,
+      "breakEvenReductionBps": 4.716433,
+      "salarySaving": 0,
+      "flows": [
+        -1500000,
+        -604000,
+        -856000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000,
+        -1108000
+      ]
+    },
+    {
+      "pAfter": 20,
+      "benefitScale": 25,
+      "npv": 2682569.34,
+      "grossAvoided": 8370000,
+      "totalCosts": 5016000,
+      "roi": 0.66866029,
+      "breakEvenReductionBps": 4.716433,
+      "salarySaving": 0,
+      "flows": [
+        -1500000,
+        56000,
+        134000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000,
+        212000
+      ]
+    },
+    {
+      "pAfter": 20,
+      "benefitScale": 0,
+      "npv": -4545304.79,
+      "grossAvoided": 0,
+      "totalCosts": 5016000,
+      "roi": -1,
+      "breakEvenReductionBps": 4.716433,
+      "salarySaving": 0,
+      "flows": [
+        -1500000,
+        -124000,
+        -136000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000,
+        -148000
+      ]
+    }
+  ],
+  "productionGate": "BLOCK"
+}
