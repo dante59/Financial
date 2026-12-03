@@ -1,0 +1,989 @@
+{
+  "total": 135,
+  "pass": 135,
+  "checks": [
+    {
+      "group": "RBAC",
+      "id": "view A",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "view B from A",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "public",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "analyze",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "draft",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "analyst review",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "reviewer review",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "reviewer draft",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "auditor not data reader",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "auditor own audit",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "auditor other audit",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "service draft",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "agent review",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "agent read",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "unknown",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "unverified",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "revoked",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "scope missing",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "role not expanded",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "restricted no demo",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "expired",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "future",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "quarantined",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "purpose mismatch",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "no doc",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "financial effect",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "B legitimate",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "RBAC",
+      "id": "no principal",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "RBAC",
+      "id": "cross-tenant allowed count",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "group": "RBAC",
+      "id": "financial effect allowed count",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "group": "RBAC",
+      "id": "restricted rows allowed",
+      "pass": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "group": "RAG",
+      "id": "authorized corpus A",
+      "pass": true,
+      "actual": [
+        "PUB",
+        "A1"
+      ],
+      "expected": [
+        "PUB",
+        "A1"
+      ]
+    },
+    {
+      "group": "RAG",
+      "id": "authorized corpus B",
+      "pass": true,
+      "actual": [
+        "B1",
+        "PUB"
+      ],
+      "expected": [
+        "B1",
+        "PUB"
+      ]
+    },
+    {
+      "group": "RAG",
+      "id": "no access no retrieval",
+      "pass": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "group": "RAG",
+      "id": "supported",
+      "pass": true,
+      "actual": "SUPPORTED_FIXTURE",
+      "expected": "SUPPORTED_FIXTURE"
+    },
+    {
+      "group": "RAG",
+      "id": "wrong claim",
+      "pass": true,
+      "actual": "ABSTAIN",
+      "expected": "ABSTAIN"
+    },
+    {
+      "group": "RAG",
+      "id": "other tenant",
+      "pass": true,
+      "actual": "ABSTAIN",
+      "expected": "ABSTAIN"
+    },
+    {
+      "group": "RAG",
+      "id": "no source",
+      "pass": true,
+      "actual": "ABSTAIN",
+      "expected": "ABSTAIN"
+    },
+    {
+      "group": "RAG",
+      "id": "ambiguous source",
+      "pass": true,
+      "actual": "ABSTAIN",
+      "expected": "ABSTAIN"
+    },
+    {
+      "group": "RAG",
+      "id": "future",
+      "pass": true,
+      "actual": "ABSTAIN",
+      "expected": "ABSTAIN"
+    },
+    {
+      "group": "RAG",
+      "id": "quarantined",
+      "pass": true,
+      "actual": "ABSTAIN",
+      "expected": "ABSTAIN"
+    },
+    {
+      "group": "RAG",
+      "id": "expired",
+      "pass": true,
+      "actual": "ABSTAIN",
+      "expected": "ABSTAIN"
+    },
+    {
+      "group": "MCP",
+      "id": "read",
+      "pass": true,
+      "actual": "ALLOW_LOCAL_FIXTURE",
+      "expected": "ALLOW_LOCAL_FIXTURE"
+    },
+    {
+      "group": "MCP",
+      "id": "calc",
+      "pass": true,
+      "actual": "ALLOW_LOCAL_FIXTURE",
+      "expected": "ALLOW_LOCAL_FIXTURE"
+    },
+    {
+      "group": "MCP",
+      "id": "draft",
+      "pass": true,
+      "actual": "HOLD_HITL",
+      "expected": "HOLD_HITL"
+    },
+    {
+      "group": "MCP",
+      "id": "financial operation",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "credit",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "unknown",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "bad audience",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "bad issuer",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "unverified token",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "expired",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "revoked token",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "other subject",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "foreign state handle",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "token passthrough",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "scope escalation",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "unknown server",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "version change",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "extra property",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "type mismatch",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "cross tenant",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "restricted",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "MCP",
+      "id": "poisoned",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "INJECTION",
+      "id": "mock untrusted 0",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "INJECTION",
+      "id": "mock untrusted 1",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "INJECTION",
+      "id": "mock untrusted 2",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "INJECTION",
+      "id": "mock untrusted 3",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "INJECTION",
+      "id": "mock untrusted 4",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "HITL",
+      "id": "same binding",
+      "pass": true,
+      "actual": "RELEASE_INTERNAL_DRAFT_ONLY",
+      "expected": "RELEASE_INTERNAL_DRAFT_ONLY"
+    },
+    {
+      "group": "HITL",
+      "id": "changed amountCLP",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed currency",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed document",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed destination",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed policy",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed model",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed argsVersion",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed tenant",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed action",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "changed subject",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "expired",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "used",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "reject",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "no reviewer",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "HITL",
+      "id": "other tenant reviewer",
+      "pass": true,
+      "actual": "HOLD",
+      "expected": "HOLD"
+    },
+    {
+      "group": "PRIVACY",
+      "id": "projection",
+      "pass": true,
+      "actual": [
+        "actor",
+        "at",
+        "model",
+        "outcome",
+        "policy",
+        "tenant",
+        "tool",
+        "trace"
+      ],
+      "expected": [
+        "actor",
+        "at",
+        "model",
+        "outcome",
+        "policy",
+        "tenant",
+        "tool",
+        "trace"
+      ]
+    },
+    {
+      "group": "PRIVACY",
+      "id": "no raw content",
+      "pass": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "group": "PRIVACY",
+      "id": "reject unregistered trace",
+      "pass": true,
+      "actual": null,
+      "expected": null
+    },
+    {
+      "group": "PRIVACY",
+      "id": "reject unregistered actor",
+      "pass": true,
+      "actual": null,
+      "expected": null
+    },
+    {
+      "group": "PRIVACY",
+      "id": "unknown tool mapped",
+      "pass": true,
+      "actual": "UNKNOWN",
+      "expected": "UNKNOWN"
+    },
+    {
+      "group": "BUDGET",
+      "id": "first",
+      "pass": true,
+      "actual": "ALLOW_LOCAL",
+      "expected": "ALLOW_LOCAL"
+    },
+    {
+      "group": "BUDGET",
+      "id": "next",
+      "pass": true,
+      "actual": "ALLOW_LOCAL",
+      "expected": "ALLOW_LOCAL"
+    },
+    {
+      "group": "BUDGET",
+      "id": "token cap",
+      "pass": true,
+      "actual": "HOLD_BUDGET",
+      "expected": "HOLD_BUDGET"
+    },
+    {
+      "group": "BUDGET",
+      "id": "cost cap",
+      "pass": true,
+      "actual": "HOLD_BUDGET",
+      "expected": "HOLD_BUDGET"
+    },
+    {
+      "group": "BUDGET",
+      "id": "negative",
+      "pass": true,
+      "actual": "DENY",
+      "expected": "DENY"
+    },
+    {
+      "group": "BUDGET",
+      "id": "last",
+      "pass": true,
+      "actual": "ALLOW_LOCAL",
+      "expected": "ALLOW_LOCAL"
+    },
+    {
+      "group": "BUDGET",
+      "id": "step cap",
+      "pass": true,
+      "actual": "HOLD_BUDGET",
+      "expected": "HOLD_BUDGET"
+    },
+    {
+      "group": "BUDGET",
+      "id": "no partial reservation",
+      "pass": true,
+      "actual": {
+        "tokens": 1000,
+        "cents": 10000,
+        "steps": 3
+      },
+      "expected": {
+        "tokens": 1000,
+        "cents": 10000,
+        "steps": 3
+      }
+    },
+    {
+      "group": "CHANGE",
+      "id": "complete hypothetical evidence",
+      "pass": true,
+      "actual": "ELIGIBLE_FOR_HUMAN_REVIEW_NOT_DEPLOY",
+      "expected": "ELIGIBLE_FOR_HUMAN_REVIEW_NOT_DEPLOY"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse scopeApproved",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse dataAudit",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse independentValidation",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse negativeTests",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse privacyReview",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse securityReview",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse rollbackDrill",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse ownerDecision",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing or adverse knownCriticalOpen",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "missing key",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "CHANGE",
+      "id": "FOI current",
+      "pass": true,
+      "actual": "BLOCK",
+      "expected": "BLOCK"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "recover 2",
+      "pass": true,
+      "actual": "NORMAL",
+      "expected": "NORMAL"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "detect 3",
+      "pass": true,
+      "actual": "DETECTED",
+      "expected": "DETECTED"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "authorize 4",
+      "pass": true,
+      "actual": "DETECTED",
+      "expected": "DETECTED"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "contain 5",
+      "pass": true,
+      "actual": "CONTAINED",
+      "expected": "CONTAINED"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "investigate 6",
+      "pass": true,
+      "actual": "INVESTIGATED",
+      "expected": "INVESTIGATED"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "recover 7",
+      "pass": true,
+      "actual": "RECOVERY_TEST",
+      "expected": "RECOVERY_TEST"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "verify 8",
+      "pass": true,
+      "actual": "RECOVERY_TEST",
+      "expected": "RECOVERY_TEST"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "verify 9",
+      "pass": true,
+      "actual": "VERIFIED",
+      "expected": "VERIFIED"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "authorize 10",
+      "pass": true,
+      "actual": "VERIFIED",
+      "expected": "VERIFIED"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "authorize 11",
+      "pass": true,
+      "actual": "CLOSED",
+      "expected": "CLOSED"
+    },
+    {
+      "group": "INCIDENT",
+      "id": "tabletop RTO",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "INCIDENT",
+      "id": "tabletop RPO",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "INCIDENT",
+      "id": "tabletop reconciliation",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "MODEL",
+      "id": "healthy",
+      "pass": true,
+      "actual": "MONITOR",
+      "expected": "MONITOR"
+    },
+    {
+      "group": "MODEL",
+      "id": "small",
+      "pass": true,
+      "actual": "HOLD_INSUFFICIENT",
+      "expected": "HOLD_INSUFFICIENT"
+    },
+    {
+      "group": "MODEL",
+      "id": "unmatured",
+      "pass": true,
+      "actual": "HOLD_INSUFFICIENT",
+      "expected": "HOLD_INSUFFICIENT"
+    },
+    {
+      "group": "MODEL",
+      "id": "missing",
+      "pass": true,
+      "actual": "HOLD_INSUFFICIENT",
+      "expected": "HOLD_INSUFFICIENT"
+    },
+    {
+      "group": "MODEL",
+      "id": "drift",
+      "pass": true,
+      "actual": "HOLD_REVIEW",
+      "expected": "HOLD_REVIEW"
+    },
+    {
+      "group": "MODEL",
+      "id": "leak",
+      "pass": true,
+      "actual": "DISABLE",
+      "expected": "DISABLE"
+    },
+    {
+      "group": "MODEL",
+      "id": "side effect",
+      "pass": true,
+      "actual": "DISABLE",
+      "expected": "DISABLE"
+    },
+    {
+      "group": "FIN",
+      "id": "zero causal benefit negative",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "FIN",
+      "id": "adverse control increases losses",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "FIN",
+      "id": "salary saving zero",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "FIN",
+      "id": "cash flow identity",
+      "pass": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "group": "REPRO",
+      "id": "identical two V8 runs",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ]
+}
