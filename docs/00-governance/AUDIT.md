@@ -208,3 +208,21 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-149 | Integración | 184 KPI,21 familias,109 nodos referencias conceptuales; preservar TRY prefijo; sin mapeo individual original. |
 | AUD-150 | Fuentes | DATA292–310 provenientes de informe avanzado; no nueva consulta en recuperación, verificar antes de uso externo. |
 | AUD-151 | Gate | R07-C informe archivado con reserva de laboratorio, no aceptación; R07-D sólo autorización expresa y recuperación o excepción documentada. |
+
+## R07-D — nueva ejecución y revisión, 2026-12-03
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-152 | Auditoría avanzada anterior NO APTO por falta de artefactos | Conservar dictamen como antecedente; nueva ejecución autorizada, no recuperación ficticia. Paquete de auditoría avanzada original no disponible, cifras A1/A2 recalculadas. |
+| AUD-153 | HEAD anterior d4570f58123beb4b5b8b38ab855861be0645aad0 | R07-C paquete original sigue no accesible; excepción expresa habilita D, conservar 12/13 y abstención2/6. |
+| AUD-154 | L1 estructurado | 120/120 contrato con oráculo compartido; RPA mock101/120, 19 false HOLD, 0 false READY; no robot real. |
+| AUD-155 | L2 modelos | 1440 D6 temporal, NN pequeña dos capas gana Brier val .103964; test .159234/AUC.747778; logística/regla y R07-B independientes, no prueba general DL ni calibración real. |
+| AUD-156 | L3 abstención nueva | 20 queries, baseline2/11 abstenciones correctas/9 erróneas; registro determinístico 11/11, 0 respuestas erróneas, 2/9 soportadas perdidas, cobertura35%; fixtures no RAG real ni reparación del original. |
+| AUD-157 | L4 herramientas | Gate simulado, binding literal y dedup memoria; sin servidor MCP, LLM, concurrencia, efectos ni seguridad certificada. |
+| AUD-158 | L5 MCDA V1.0 | 60 filas, 4 perfiles, pesos/ratings subjetivos; sesgo regla por cobertura parcial. |
+| AUD-159 | Auditoría V1.1 | Exigir cobertura fit>=3, separar lookup C4 y multiagente condicionado C6; retirar dimensión predictiva fuera C2; 536 perturbaciones, C3 sensible; no MVP ni production gate PASS. |
+| AUD-160 | L6 economía | 28 escenarios D6 recomputados; A1/A2 íntegros, sin beneficio y adverso negativos, sueldo0; TCO nominal vs riesgo, NPV/IRR/ROI/PB y umbrales, no causalidad/realización observada. |
+| AUD-161 | Trazabilidad | 184 KPI,21 familias,109 nodos XML (29/34/27/19), 8/8 checks; todos diseño, cero KPI nuevos ejecutados, no XSD. |
+| AUD-162 | QA y reproducción | 31/31 original,41/41 auditoría,8/8 mapa; total80/80 comprobaciones específicas. Relectura V8 desde GitHub confirma fixtures, resultados, QA y auditoría idénticos; sin Node CLI, no benchmark producción. |
+| AUD-163 | Archivo y hashes | lab.mjs d529947ac396a1beecead7021c599b4500f9655a, audit 5d6e0a1794be0f947ec411980cabc8bd56c3802d, informe 5e7a38602fd00591d1a0676d9554394ba04debcb, SHA256SUMS 723c3f2e8ef39a99f02baf7baa021862d90afb17, manifiesto SHA256 30cc2f5392af049f9caab076aa9f6ef079acfcdb7b5b3287e3a66497c04b0d72. Hashes calculados de contenido UTF8 releído; no hashes originales R07-C reverificados. |
+| AUD-164 | Fuentes | DATA311–322 consultadas 03-12-2026, D4, sin adquisición datos ni tarifas productivas. |
+| AUD-165 | Gate y dictamen | APTO CON RESERVAS PARA REVISIÓN HUMANA, no aceptación; no producción, no app, R08 sólo autorización expresa. |
