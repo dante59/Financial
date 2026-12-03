@@ -1,0 +1,1927 @@
+{
+  "version": "1.1",
+  "method": "independent recomputation + case completeness sensitivity; non-predictive criterion removed and renormalized outside C2; ordinal scores subjective",
+  "financial": {
+    "baseline": [
+      {
+        "id": "A1",
+        "npv": 6865138.68
+      },
+      {
+        "id": "A2",
+        "npv": 6418861.37
+      }
+    ],
+    "cases": [
+      {
+        "tech": "RULE_SQL",
+        "scenario": "adverse",
+        "recomputedNpv": -4568985.73,
+        "requiredSteadyCases": 1429,
+        "requiredAdoptionOf800": 1.785473,
+        "breakEvenBenefit": 1590.3151,
+        "capacityMinutesSteady": 816,
+        "unitExternalReview": 100,
+        "unitExpectedError": 200,
+        "unitNet": 200,
+        "PVVolume": 4613.668564,
+        "PVFixed": 5491719.45
+      },
+      {
+        "tech": "RULE_SQL",
+        "scenario": "base",
+        "recomputedNpv": 8792571.78,
+        "requiredSteadyCases": 189,
+        "requiredAdoptionOf800": 0.235056,
+        "breakEvenBenefit": 887.6392,
+        "capacityMinutesSteady": 1632,
+        "unitExternalReview": 100,
+        "unitExpectedError": 100,
+        "unitNet": 1500,
+        "PVVolume": 9637.165501,
+        "PVFixed": 5663176.48
+      },
+      {
+        "tech": "RULE_SQL",
+        "scenario": "optimistic",
+        "recomputedNpv": 19710401.58,
+        "requiredSteadyCases": 147,
+        "requiredAdoptionOf800": 0.183166,
+        "breakEvenBenefit": 735.0193,
+        "capacityMinutesSteady": 2176,
+        "unitExternalReview": 100,
+        "unitExpectedError": 100,
+        "unitNet": 1900,
+        "PVVolume": 13454.376374,
+        "PVFixed": 5852913.53
+      },
+      {
+        "tech": "RULE_SQL",
+        "scenario": "zeroBenefit",
+        "recomputedNpv": -8554326.13,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 887.6392,
+        "capacityMinutesSteady": 1632,
+        "unitExternalReview": 100,
+        "unitExpectedError": 100,
+        "unitNet": -300,
+        "PVVolume": 9637.165501,
+        "PVFixed": 5663176.48
+      },
+      {
+        "tech": "RPA",
+        "scenario": "adverse",
+        "recomputedNpv": -10071456.65,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 2782.9606,
+        "capacityMinutesSteady": 984,
+        "unitExternalReview": 150,
+        "unitExpectedError": 700,
+        "unitNet": -430,
+        "PVVolume": 4613.668564,
+        "PVFixed": 8087579.17
+      },
+      {
+        "tech": "RPA",
+        "scenario": "base",
+        "recomputedNpv": 2448860.65,
+        "requiredSteadyCases": 372,
+        "requiredAdoptionOf800": 0.463872,
+        "breakEvenBenefit": 1545.8941,
+        "capacityMinutesSteady": 1968,
+        "unitExternalReview": 150,
+        "unitExpectedError": 350,
+        "unitNet": 1120,
+        "PVVolume": 9637.165501,
+        "PVFixed": 8344764.71
+      },
+      {
+        "tech": "RPA",
+        "scenario": "optimistic",
+        "recomputedNpv": 11821281.79,
+        "requiredSteadyCases": 271,
+        "requiredAdoptionOf800": 0.337569,
+        "breakEvenBenefit": 1321.3802,
+        "capacityMinutesSteady": 2624,
+        "unitExternalReview": 150,
+        "unitExpectedError": 350,
+        "unitNet": 1520,
+        "PVVolume": 13454.376374,
+        "PVFixed": 8629370.3
+      },
+      {
+        "tech": "RPA",
+        "scenario": "zeroBenefit",
+        "recomputedNpv": -14898037.26,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 1545.8941,
+        "capacityMinutesSteady": 1968,
+        "unitExternalReview": 150,
+        "unitExpectedError": 350,
+        "unitNet": -680,
+        "PVVolume": 9637.165501,
+        "PVFixed": 8344764.71
+      },
+      {
+        "tech": "LLM",
+        "scenario": "adverse",
+        "recomputedNpv": -11062901.97,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 2997.8536,
+        "capacityMinutesSteady": 1296,
+        "unitExternalReview": 200,
+        "unitExpectedError": 600,
+        "unitNet": -450,
+        "PVVolume": 4613.668564,
+        "PVFixed": 8986751.11
+      },
+      {
+        "tech": "LLM",
+        "scenario": "base",
+        "recomputedNpv": 857941.41,
+        "requiredSteadyCases": 440,
+        "requiredAdoptionOf800": 0.549129,
+        "breakEvenBenefit": 1710.9758,
+        "capacityMinutesSteady": 2592,
+        "unitExternalReview": 200,
+        "unitExpectedError": 300,
+        "unitNet": 1050,
+        "PVVolume": 9637.165501,
+        "PVFixed": 9261082.36
+      },
+      {
+        "tech": "LLM",
+        "scenario": "optimistic",
+        "recomputedNpv": 9944184.09,
+        "requiredSteadyCases": 314,
+        "requiredAdoptionOf800": 0.392218,
+        "breakEvenBenefit": 1460.8959,
+        "capacityMinutesSteady": 3456,
+        "unitExternalReview": 200,
+        "unitExpectedError": 300,
+        "unitNet": 1450,
+        "PVVolume": 13454.376374,
+        "PVFixed": 9564661.66
+      },
+      {
+        "tech": "LLM",
+        "scenario": "zeroBenefit",
+        "recomputedNpv": -16488956.49,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 1710.9758,
+        "capacityMinutesSteady": 2592,
+        "unitExternalReview": 200,
+        "unitExpectedError": 300,
+        "unitNet": -750,
+        "PVVolume": 9637.165501,
+        "PVFixed": 9261082.36
+      },
+      {
+        "tech": "RAG",
+        "scenario": "adverse",
+        "recomputedNpv": -12682881.18,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 3348.9797,
+        "capacityMinutesSteady": 1344,
+        "unitExternalReview": 175,
+        "unitExpectedError": 400,
+        "unitNet": -325,
+        "PVVolume": 4613.668564,
+        "PVFixed": 11183438.89
+      },
+      {
+        "tech": "RAG",
+        "scenario": "base",
+        "recomputedNpv": -1166400.04,
+        "requiredSteadyCases": 535,
+        "requiredAdoptionOf800": 0.667552,
+        "breakEvenBenefit": 1921.0314,
+        "capacityMinutesSteady": 2688,
+        "unitExternalReview": 175,
+        "unitExpectedError": 200,
+        "unitNet": 1075,
+        "PVVolume": 9637.165501,
+        "PVFixed": 11526352.95
+      },
+      {
+        "tech": "RAG",
+        "scenario": "optimistic",
+        "recomputedNpv": 7939378.08,
+        "requiredSteadyCases": 384,
+        "requiredAdoptionOf800": 0.479948,
+        "breakEvenBenefit": 1609.9037,
+        "capacityMinutesSteady": 3584,
+        "unitExternalReview": 175,
+        "unitExpectedError": 200,
+        "unitNet": 1475,
+        "PVVolume": 13454.376374,
+        "PVFixed": 11905827.07
+      },
+      {
+        "tech": "RAG",
+        "scenario": "zeroBenefit",
+        "recomputedNpv": -18513297.94,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 1921.0314,
+        "capacityMinutesSteady": 2688,
+        "unitExternalReview": 175,
+        "unitExpectedError": 200,
+        "unitNet": -725,
+        "PVVolume": 9637.165501,
+        "PVFixed": 11526352.95
+      },
+      {
+        "tech": "HYBRID",
+        "scenario": "adverse",
+        "recomputedNpv": -13058077.33,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 3430.3024,
+        "capacityMinutesSteady": 1680,
+        "unitExternalReview": 125,
+        "unitExpectedError": 200,
+        "unitNet": -125,
+        "PVVolume": 4613.668564,
+        "PVFixed": 12481368.75
+      },
+      {
+        "tech": "HYBRID",
+        "scenario": "base",
+        "recomputedNpv": -1543477.61,
+        "requiredSteadyCases": 546,
+        "requiredAdoptionOf800": 0.681783,
+        "breakEvenBenefit": 1960.1589,
+        "capacityMinutesSteady": 3360,
+        "unitExternalReview": 125,
+        "unitExpectedError": 100,
+        "unitNet": 1175,
+        "PVVolume": 9637.165501,
+        "PVFixed": 12867147.07
+      },
+      {
+        "tech": "HYBRID",
+        "scenario": "optimistic",
+        "recomputedNpv": 7896587.34,
+        "requiredSteadyCases": 402,
+        "requiredAdoptionOf800": 0.501884,
+        "breakEvenBenefit": 1613.0841,
+        "capacityMinutesSteady": 4480,
+        "unitExternalReview": 125,
+        "unitExpectedError": 100,
+        "unitNet": 1575,
+        "PVVolume": 13454.376374,
+        "PVFixed": 13294055.45
+      },
+      {
+        "tech": "HYBRID",
+        "scenario": "zeroBenefit",
+        "recomputedNpv": -18890375.51,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 1960.1589,
+        "capacityMinutesSteady": 3360,
+        "unitExternalReview": 125,
+        "unitExpectedError": 100,
+        "unitNet": -625,
+        "PVVolume": 9637.165501,
+        "PVFixed": 12867147.07
+      },
+      {
+        "tech": "AGENT",
+        "scenario": "adverse",
+        "recomputedNpv": -21694706.48,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 5302.2681,
+        "capacityMinutesSteady": 1440,
+        "unitExternalReview": 200,
+        "unitExpectedError": 600,
+        "unitNet": -850,
+        "PVVolume": 4613.668564,
+        "PVFixed": 17773088.2
+      },
+      {
+        "tech": "AGENT",
+        "scenario": "base",
+        "recomputedNpv": -12066165.97,
+        "requiredSteadyCases": 1405,
+        "requiredAdoptionOf800": 1.755734,
+        "breakEvenBenefit": 3052.0451,
+        "capacityMinutesSteady": 2880,
+        "unitExternalReview": 200,
+        "unitExpectedError": 300,
+        "unitNet": 650,
+        "PVVolume": 9637.165501,
+        "PVFixed": 18330323.55
+      },
+      {
+        "tech": "AGENT",
+        "scenario": "optimistic",
+        "recomputedNpv": -4819873.8,
+        "requiredSteadyCases": 859,
+        "requiredAdoptionOf800": 1.072944,
+        "breakEvenBenefit": 2558.2384,
+        "capacityMinutesSteady": 3840,
+        "unitExternalReview": 200,
+        "unitExpectedError": 300,
+        "unitNet": 1050,
+        "PVVolume": 13454.376374,
+        "PVFixed": 18946968.99
+      },
+      {
+        "tech": "AGENT",
+        "scenario": "zeroBenefit",
+        "recomputedNpv": -29413063.87,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 3052.0451,
+        "capacityMinutesSteady": 2880,
+        "unitExternalReview": 200,
+        "unitExpectedError": 300,
+        "unitNet": -1150,
+        "PVVolume": 9637.165501,
+        "PVFixed": 18330323.55
+      },
+      {
+        "tech": "MULTIAGENT",
+        "scenario": "adverse",
+        "recomputedNpv": -31498582.07,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 7427.2312,
+        "capacityMinutesSteady": 1272,
+        "unitExternalReview": 225,
+        "unitExpectedError": 900,
+        "unitNet": -1525,
+        "PVVolume": 4613.668564,
+        "PVFixed": 24462737.51
+      },
+      {
+        "tech": "MULTIAGENT",
+        "scenario": "base",
+        "recomputedNpv": -24029648.45,
+        "requiredSteadyCases": 10055,
+        "requiredAdoptionOf800": 12.568489,
+        "breakEvenBenefit": 4293.4353,
+        "capacityMinutesSteady": 2544,
+        "unitExternalReview": 225,
+        "unitExpectedError": 450,
+        "unitNet": 125,
+        "PVVolume": 9637.165501,
+        "PVFixed": 25234294.14
+      },
+      {
+        "tech": "MULTIAGENT",
+        "scenario": "optimistic",
+        "recomputedNpv": -19024563.31,
+        "requiredSteadyCases": 2364,
+        "requiredAdoptionOf800": 2.954675,
+        "breakEvenBenefit": 3614.0056,
+        "capacityMinutesSteady": 3392,
+        "unitExternalReview": 225,
+        "unitExpectedError": 450,
+        "unitNet": 525,
+        "PVVolume": 13454.376374,
+        "PVFixed": 26088110.91
+      },
+      {
+        "tech": "MULTIAGENT",
+        "scenario": "zeroBenefit",
+        "recomputedNpv": -41376546.36,
+        "requiredSteadyCases": null,
+        "requiredAdoptionOf800": null,
+        "breakEvenBenefit": 4293.4353,
+        "capacityMinutesSteady": 2544,
+        "unitExternalReview": 225,
+        "unitExpectedError": 450,
+        "unitNet": -1675,
+        "PVVolume": 9637.165501,
+        "PVFixed": 25234294.14
+      }
+    ],
+    "switches": [
+      {
+        "tech": "RPA",
+        "additionalBenefitPerAdoptedCaseToEqualRule": 658.25,
+        "comparisonConditionalOnEquivalentOutcomes": true
+      },
+      {
+        "tech": "LLM",
+        "additionalBenefitPerAdoptedCaseToEqualRule": 823.34,
+        "comparisonConditionalOnEquivalentOutcomes": true
+      },
+      {
+        "tech": "RAG",
+        "additionalBenefitPerAdoptedCaseToEqualRule": 1033.39,
+        "comparisonConditionalOnEquivalentOutcomes": true
+      },
+      {
+        "tech": "HYBRID",
+        "additionalBenefitPerAdoptedCaseToEqualRule": 1072.52,
+        "comparisonConditionalOnEquivalentOutcomes": true
+      },
+      {
+        "tech": "AGENT",
+        "additionalBenefitPerAdoptedCaseToEqualRule": 2164.41,
+        "comparisonConditionalOnEquivalentOutcomes": true
+      },
+      {
+        "tech": "MULTIAGENT",
+        "additionalBenefitPerAdoptedCaseToEqualRule": 3405.8,
+        "comparisonConditionalOnEquivalentOutcomes": true
+      }
+    ],
+    "realized": [
+      {
+        "tech": "RULE_SQL",
+        "realizationFraction": 0,
+        "npv": -8554326.12
+      },
+      {
+        "tech": "RULE_SQL",
+        "realizationFraction": 0.25,
+        "npv": -4217601.65
+      },
+      {
+        "tech": "RULE_SQL",
+        "realizationFraction": 0.5,
+        "npv": 119122.83
+      },
+      {
+        "tech": "RULE_SQL",
+        "realizationFraction": 0.75,
+        "npv": 4455847.3
+      },
+      {
+        "tech": "RULE_SQL",
+        "realizationFraction": 1,
+        "npv": 8792571.78
+      },
+      {
+        "tech": "RPA",
+        "realizationFraction": 0,
+        "npv": -14898037.25
+      },
+      {
+        "tech": "RPA",
+        "realizationFraction": 0.25,
+        "npv": -10561312.78
+      },
+      {
+        "tech": "RPA",
+        "realizationFraction": 0.5,
+        "npv": -6224588.3
+      },
+      {
+        "tech": "RPA",
+        "realizationFraction": 0.75,
+        "npv": -1887863.83
+      },
+      {
+        "tech": "RPA",
+        "realizationFraction": 1,
+        "npv": 2448860.65
+      },
+      {
+        "tech": "LLM",
+        "realizationFraction": 0,
+        "npv": -16488956.49
+      },
+      {
+        "tech": "LLM",
+        "realizationFraction": 0.25,
+        "npv": -12152232.02
+      },
+      {
+        "tech": "LLM",
+        "realizationFraction": 0.5,
+        "npv": -7815507.54
+      },
+      {
+        "tech": "LLM",
+        "realizationFraction": 0.75,
+        "npv": -3478783.07
+      },
+      {
+        "tech": "LLM",
+        "realizationFraction": 1,
+        "npv": 857941.41
+      },
+      {
+        "tech": "RAG",
+        "realizationFraction": 0,
+        "npv": -18513297.94
+      },
+      {
+        "tech": "RAG",
+        "realizationFraction": 0.25,
+        "npv": -14176573.47
+      },
+      {
+        "tech": "RAG",
+        "realizationFraction": 0.5,
+        "npv": -9839848.99
+      },
+      {
+        "tech": "RAG",
+        "realizationFraction": 0.75,
+        "npv": -5503124.52
+      },
+      {
+        "tech": "RAG",
+        "realizationFraction": 1,
+        "npv": -1166400.04
+      },
+      {
+        "tech": "HYBRID",
+        "realizationFraction": 0,
+        "npv": -18890375.51
+      },
+      {
+        "tech": "HYBRID",
+        "realizationFraction": 0.25,
+        "npv": -14553651.04
+      },
+      {
+        "tech": "HYBRID",
+        "realizationFraction": 0.5,
+        "npv": -10216926.56
+      },
+      {
+        "tech": "HYBRID",
+        "realizationFraction": 0.75,
+        "npv": -5880202.09
+      },
+      {
+        "tech": "HYBRID",
+        "realizationFraction": 1,
+        "npv": -1543477.61
+      },
+      {
+        "tech": "AGENT",
+        "realizationFraction": 0,
+        "npv": -29413063.87
+      },
+      {
+        "tech": "AGENT",
+        "realizationFraction": 0.25,
+        "npv": -25076339.4
+      },
+      {
+        "tech": "AGENT",
+        "realizationFraction": 0.5,
+        "npv": -20739614.92
+      },
+      {
+        "tech": "AGENT",
+        "realizationFraction": 0.75,
+        "npv": -16402890.45
+      },
+      {
+        "tech": "AGENT",
+        "realizationFraction": 1,
+        "npv": -12066165.97
+      },
+      {
+        "tech": "MULTIAGENT",
+        "realizationFraction": 0,
+        "npv": -41376546.35
+      },
+      {
+        "tech": "MULTIAGENT",
+        "realizationFraction": 0.25,
+        "npv": -37039821.88
+      },
+      {
+        "tech": "MULTIAGENT",
+        "realizationFraction": 0.5,
+        "npv": -32703097.4
+      },
+      {
+        "tech": "MULTIAGENT",
+        "realizationFraction": 0.75,
+        "npv": -28366372.93
+      },
+      {
+        "tech": "MULTIAGENT",
+        "realizationFraction": 1,
+        "npv": -24029648.45
+      }
+    ]
+  },
+  "mcda": [
+    {
+      "case": "C1",
+      "name": "Validacion expediente estructurado",
+      "rows": [
+        {
+          "technology": "RULE_SQL",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 100,
+            "risk": 100,
+            "budget": 100,
+            "quality": 100
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "RPA",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 63.6842,
+            "risk": 63.6842,
+            "budget": 61.7188,
+            "quality": 65.625
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "ML",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 60.2632,
+            "risk": 63.1579,
+            "budget": 61.4583,
+            "quality": 55.1136
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "DL",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 36.3158,
+            "risk": 39.4737,
+            "budget": 33.8542,
+            "quality": 35.7955
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "LLM",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 43.1579,
+            "risk": 40,
+            "budget": 45.0521,
+            "quality": 43.4659
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "RAG",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 50.5263,
+            "risk": 54.2105,
+            "budget": 49.2188,
+            "quality": 46.875
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "AGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 31.5789,
+            "risk": 33.6842,
+            "budget": 29.4271,
+            "quality": 31.25
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "MULTIAGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 20.7895,
+            "risk": 24.7368,
+            "budget": 15.3646,
+            "quality": 23.5795
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "MCP",
+          "status": "ENABLER_NOT_ALTERNATIVE",
+          "scores": null,
+          "taskFit": null
+        },
+        {
+          "technology": "HYBRID",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 71.5789,
+            "risk": 74.4737,
+            "budget": 65.625,
+            "quality": 78.6932
+          },
+          "taskFit": 4
+        }
+      ],
+      "rankings": {
+        "base": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 71.5789
+          },
+          {
+            "technology": "RPA",
+            "score": 63.6842
+          }
+        ],
+        "risk": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 74.4737
+          },
+          {
+            "technology": "RPA",
+            "score": 63.6842
+          }
+        ],
+        "budget": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 65.625
+          },
+          {
+            "technology": "RPA",
+            "score": 61.7188
+          }
+        ],
+        "quality": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 78.6932
+          },
+          {
+            "technology": "RPA",
+            "score": 65.625
+          }
+        ]
+      },
+      "weightPerturbations": {
+        "runs": 88,
+        "topCounts": {
+          "RULE_SQL": 88
+        },
+        "ties": 0
+      },
+      "production": "NOT_VALIDATED"
+    },
+    {
+      "case": "C2",
+      "name": "Priorizar revision mora consultiva",
+      "rows": [
+        {
+          "technology": "RULE_SQL",
+          "status": "BASELINE_OR_PARTIAL_COVERAGE_ONLY",
+          "scores": {
+            "base": 87.5,
+            "risk": 90,
+            "budget": 89,
+            "quality": 79
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "RPA",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 45.5,
+            "risk": 49.25,
+            "budget": 45.75,
+            "quality": 35.25
+          },
+          "taskFit": 0
+        },
+        {
+          "technology": "ML",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 77.25,
+            "risk": 76.25,
+            "budget": 76.5,
+            "quality": 83
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "DL",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 54.5,
+            "risk": 53.75,
+            "budget": 50,
+            "quality": 66
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "LLM",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 37.25,
+            "risk": 35.5,
+            "budget": 39.75,
+            "quality": 33.75
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "RAG",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 49.25,
+            "risk": 52.75,
+            "budget": 48.25,
+            "quality": 44.25
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "AGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 31.25,
+            "risk": 33.25,
+            "budget": 29.25,
+            "quality": 30.5
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "MULTIAGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 21,
+            "risk": 24.75,
+            "budget": 15.75,
+            "quality": 23.75
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "MCP",
+          "status": "ENABLER_NOT_ALTERNATIVE",
+          "scores": null,
+          "taskFit": null
+        },
+        {
+          "technology": "HYBRID",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 73,
+            "risk": 75.75,
+            "budget": 67,
+            "quality": 81.25
+          },
+          "taskFit": 4
+        }
+      ],
+      "rankings": {
+        "base": [
+          {
+            "technology": "ML",
+            "score": 77.25
+          },
+          {
+            "technology": "HYBRID",
+            "score": 73
+          },
+          {
+            "technology": "DL",
+            "score": 54.5
+          }
+        ],
+        "risk": [
+          {
+            "technology": "ML",
+            "score": 76.25
+          },
+          {
+            "technology": "HYBRID",
+            "score": 75.75
+          },
+          {
+            "technology": "DL",
+            "score": 53.75
+          }
+        ],
+        "budget": [
+          {
+            "technology": "ML",
+            "score": 76.5
+          },
+          {
+            "technology": "HYBRID",
+            "score": 67
+          },
+          {
+            "technology": "DL",
+            "score": 50
+          }
+        ],
+        "quality": [
+          {
+            "technology": "ML",
+            "score": 83
+          },
+          {
+            "technology": "HYBRID",
+            "score": 81.25
+          },
+          {
+            "technology": "DL",
+            "score": 66
+          }
+        ]
+      },
+      "weightPerturbations": {
+        "runs": 96,
+        "topCounts": {
+          "ML": 95,
+          "HYBRID": 2
+        },
+        "ties": 1
+      },
+      "production": "NOT_VALIDATED"
+    },
+    {
+      "case": "C3",
+      "name": "Clasificacion y extraccion documental heterogenea",
+      "rows": [
+        {
+          "technology": "RULE_SQL",
+          "status": "BASELINE_OR_PARTIAL_COVERAGE_ONLY",
+          "scores": {
+            "base": 84.2105,
+            "risk": 88.1579,
+            "budget": 85.9375,
+            "quality": 74.4318
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "RPA",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 53.1579,
+            "risk": 55.7895,
+            "budget": 52.3438,
+            "quality": 48.5795
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "ML",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 70.7895,
+            "risk": 71.0526,
+            "budget": 70.8333,
+            "quality": 72.1591
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "DL",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 46.8421,
+            "risk": 47.3684,
+            "budget": 43.2292,
+            "quality": 52.8409
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "LLM",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 53.6842,
+            "risk": 47.8947,
+            "budget": 54.4271,
+            "quality": 60.5114
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "RAG",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 61.0526,
+            "risk": 62.1053,
+            "budget": 58.5938,
+            "quality": 63.9205
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "AGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 36.8421,
+            "risk": 37.6316,
+            "budget": 34.1146,
+            "quality": 39.7727
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "MULTIAGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 26.0526,
+            "risk": 28.6842,
+            "budget": 20.0521,
+            "quality": 32.1023
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "MCP",
+          "status": "ENABLER_NOT_ALTERNATIVE",
+          "scores": null,
+          "taskFit": null
+        },
+        {
+          "technology": "HYBRID",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 71.5789,
+            "risk": 74.4737,
+            "budget": 65.625,
+            "quality": 78.6932
+          },
+          "taskFit": 4
+        }
+      ],
+      "rankings": {
+        "base": [
+          {
+            "technology": "HYBRID",
+            "score": 71.5789
+          },
+          {
+            "technology": "ML",
+            "score": 70.7895
+          },
+          {
+            "technology": "RAG",
+            "score": 61.0526
+          },
+          {
+            "technology": "LLM",
+            "score": 53.6842
+          },
+          {
+            "technology": "DL",
+            "score": 46.8421
+          }
+        ],
+        "risk": [
+          {
+            "technology": "HYBRID",
+            "score": 74.4737
+          },
+          {
+            "technology": "ML",
+            "score": 71.0526
+          },
+          {
+            "technology": "RAG",
+            "score": 62.1053
+          },
+          {
+            "technology": "LLM",
+            "score": 47.8947
+          },
+          {
+            "technology": "DL",
+            "score": 47.3684
+          }
+        ],
+        "budget": [
+          {
+            "technology": "ML",
+            "score": 70.8333
+          },
+          {
+            "technology": "HYBRID",
+            "score": 65.625
+          },
+          {
+            "technology": "RAG",
+            "score": 58.5938
+          },
+          {
+            "technology": "LLM",
+            "score": 54.4271
+          },
+          {
+            "technology": "DL",
+            "score": 43.2292
+          }
+        ],
+        "quality": [
+          {
+            "technology": "HYBRID",
+            "score": 78.6932
+          },
+          {
+            "technology": "ML",
+            "score": 72.1591
+          },
+          {
+            "technology": "RAG",
+            "score": 63.9205
+          },
+          {
+            "technology": "LLM",
+            "score": 60.5114
+          },
+          {
+            "technology": "DL",
+            "score": 52.8409
+          }
+        ]
+      },
+      "weightPerturbations": {
+        "runs": 88,
+        "topCounts": {
+          "ML": 24,
+          "HYBRID": 65
+        },
+        "ties": 1
+      },
+      "production": "NOT_VALIDATED"
+    },
+    {
+      "case": "C4",
+      "name": "Consulta politica autorizada y vigente",
+      "rows": [
+        {
+          "technology": "RULE_SQL",
+          "status": "BOUNDED_STRUCTURED_LOOKUP_ONLY",
+          "scores": {
+            "base": 94.7368,
+            "risk": 96.0526,
+            "budget": 95.3125,
+            "quality": 91.4773
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "RPA",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 53.1579,
+            "risk": 55.7895,
+            "budget": 52.3438,
+            "quality": 48.5795
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "ML",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 60.2632,
+            "risk": 63.1579,
+            "budget": 61.4583,
+            "quality": 55.1136
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "DL",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 36.3158,
+            "risk": 39.4737,
+            "budget": 33.8542,
+            "quality": 35.7955
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "LLM",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 37.8947,
+            "risk": 36.0526,
+            "budget": 40.3646,
+            "quality": 34.9432
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "RAG",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 66.3158,
+            "risk": 66.0526,
+            "budget": 63.2813,
+            "quality": 72.4432
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "AGENT",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 42.1053,
+            "risk": 41.5789,
+            "budget": 38.8021,
+            "quality": 48.2955
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "MULTIAGENT",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 31.3158,
+            "risk": 32.6316,
+            "budget": 24.7396,
+            "quality": 40.625
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "MCP",
+          "status": "ENABLER_NOT_ALTERNATIVE",
+          "scores": null,
+          "taskFit": null
+        },
+        {
+          "technology": "HYBRID",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 71.5789,
+            "risk": 74.4737,
+            "budget": 65.625,
+            "quality": 78.6932
+          },
+          "taskFit": 4
+        }
+      ],
+      "rankings": {
+        "base": [
+          {
+            "technology": "HYBRID",
+            "score": 71.5789
+          },
+          {
+            "technology": "RAG",
+            "score": 66.3158
+          },
+          {
+            "technology": "AGENT",
+            "score": 42.1053
+          },
+          {
+            "technology": "MULTIAGENT",
+            "score": 31.3158
+          }
+        ],
+        "risk": [
+          {
+            "technology": "HYBRID",
+            "score": 74.4737
+          },
+          {
+            "technology": "RAG",
+            "score": 66.0526
+          },
+          {
+            "technology": "AGENT",
+            "score": 41.5789
+          },
+          {
+            "technology": "MULTIAGENT",
+            "score": 32.6316
+          }
+        ],
+        "budget": [
+          {
+            "technology": "HYBRID",
+            "score": 65.625
+          },
+          {
+            "technology": "RAG",
+            "score": 63.2813
+          },
+          {
+            "technology": "AGENT",
+            "score": 38.8021
+          },
+          {
+            "technology": "MULTIAGENT",
+            "score": 24.7396
+          }
+        ],
+        "quality": [
+          {
+            "technology": "HYBRID",
+            "score": 78.6932
+          },
+          {
+            "technology": "RAG",
+            "score": 72.4432
+          },
+          {
+            "technology": "AGENT",
+            "score": 48.2955
+          },
+          {
+            "technology": "MULTIAGENT",
+            "score": 40.625
+          }
+        ]
+      },
+      "weightPerturbations": {
+        "runs": 88,
+        "topCounts": {
+          "HYBRID": 88
+        },
+        "ties": 0
+      },
+      "production": "NOT_VALIDATED"
+    },
+    {
+      "case": "C5",
+      "name": "Conciliacion monetaria y control de excepciones",
+      "rows": [
+        {
+          "technology": "RULE_SQL",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 100,
+            "risk": 100,
+            "budget": 100,
+            "quality": 100
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "RPA",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 58.4211,
+            "risk": 59.7368,
+            "budget": 57.0313,
+            "quality": 57.1023
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "ML",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 65.5263,
+            "risk": 67.1053,
+            "budget": 66.1458,
+            "quality": 63.6364
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "DL",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 36.3158,
+            "risk": 39.4737,
+            "budget": 33.8542,
+            "quality": 35.7955
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "LLM",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 37.8947,
+            "risk": 36.0526,
+            "budget": 40.3646,
+            "quality": 34.9432
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "RAG",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 50.5263,
+            "risk": 54.2105,
+            "budget": 49.2188,
+            "quality": 46.875
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "AGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 31.5789,
+            "risk": 33.6842,
+            "budget": 29.4271,
+            "quality": 31.25
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "MULTIAGENT",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 20.7895,
+            "risk": 24.7368,
+            "budget": 15.3646,
+            "quality": 23.5795
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "MCP",
+          "status": "ENABLER_NOT_ALTERNATIVE",
+          "scores": null,
+          "taskFit": null
+        },
+        {
+          "technology": "HYBRID",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 71.5789,
+            "risk": 74.4737,
+            "budget": 65.625,
+            "quality": 78.6932
+          },
+          "taskFit": 4
+        }
+      ],
+      "rankings": {
+        "base": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 71.5789
+          }
+        ],
+        "risk": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 74.4737
+          }
+        ],
+        "budget": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 65.625
+          }
+        ],
+        "quality": [
+          {
+            "technology": "RULE_SQL",
+            "score": 100
+          },
+          {
+            "technology": "HYBRID",
+            "score": 78.6932
+          }
+        ]
+      },
+      "weightPerturbations": {
+        "runs": 88,
+        "topCounts": {
+          "RULE_SQL": 88
+        },
+        "ties": 0
+      },
+      "production": "NOT_VALIDATED"
+    },
+    {
+      "case": "C6",
+      "name": "Preparar expediente de excepcion multi fuente",
+      "rows": [
+        {
+          "technology": "RULE_SQL",
+          "status": "BASELINE_OR_PARTIAL_COVERAGE_ONLY",
+          "scores": {
+            "base": 89.4737,
+            "risk": 92.1053,
+            "budget": 90.625,
+            "quality": 82.9545
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "RPA",
+          "status": "BASELINE_OR_PARTIAL_COVERAGE_ONLY",
+          "scores": {
+            "base": 58.4211,
+            "risk": 59.7368,
+            "budget": 57.0313,
+            "quality": 57.1023
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "ML",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 60.2632,
+            "risk": 63.1579,
+            "budget": 61.4583,
+            "quality": 55.1136
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "DL",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 36.3158,
+            "risk": 39.4737,
+            "budget": 33.8542,
+            "quality": 35.7955
+          },
+          "taskFit": 1
+        },
+        {
+          "technology": "LLM",
+          "status": "VETO_TASK_MISMATCH_OR_CONTROL",
+          "scores": {
+            "base": 43.1579,
+            "risk": 40,
+            "budget": 45.0521,
+            "quality": 43.4659
+          },
+          "taskFit": 2
+        },
+        {
+          "technology": "RAG",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 61.0526,
+            "risk": 62.1053,
+            "budget": 58.5938,
+            "quality": 63.9205
+          },
+          "taskFit": 3
+        },
+        {
+          "technology": "AGENT",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 47.3684,
+            "risk": 45.5263,
+            "budget": 43.4896,
+            "quality": 56.8182
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "MULTIAGENT",
+          "status": "CONDITIONAL_INCREMENTAL_VALUE_NOT_ESTABLISHED",
+          "scores": {
+            "base": 36.5789,
+            "risk": 36.5789,
+            "budget": 29.4271,
+            "quality": 49.1477
+          },
+          "taskFit": 4
+        },
+        {
+          "technology": "MCP",
+          "status": "ENABLER_NOT_ALTERNATIVE",
+          "scores": null,
+          "taskFit": null
+        },
+        {
+          "technology": "HYBRID",
+          "status": "DESIGN_CANDIDATE_NO_PRODUCTION",
+          "scores": {
+            "base": 71.5789,
+            "risk": 74.4737,
+            "budget": 65.625,
+            "quality": 78.6932
+          },
+          "taskFit": 4
+        }
+      ],
+      "rankings": {
+        "base": [
+          {
+            "technology": "HYBRID",
+            "score": 71.5789
+          },
+          {
+            "technology": "RAG",
+            "score": 61.0526
+          },
+          {
+            "technology": "AGENT",
+            "score": 47.3684
+          }
+        ],
+        "risk": [
+          {
+            "technology": "HYBRID",
+            "score": 74.4737
+          },
+          {
+            "technology": "RAG",
+            "score": 62.1053
+          },
+          {
+            "technology": "AGENT",
+            "score": 45.5263
+          }
+        ],
+        "budget": [
+          {
+            "technology": "HYBRID",
+            "score": 65.625
+          },
+          {
+            "technology": "RAG",
+            "score": 58.5938
+          },
+          {
+            "technology": "AGENT",
+            "score": 43.4896
+          }
+        ],
+        "quality": [
+          {
+            "technology": "HYBRID",
+            "score": 78.6932
+          },
+          {
+            "technology": "RAG",
+            "score": 63.9205
+          },
+          {
+            "technology": "AGENT",
+            "score": 56.8182
+          }
+        ]
+      },
+      "weightPerturbations": {
+        "runs": 88,
+        "topCounts": {
+          "HYBRID": 88
+        },
+        "ties": 0
+      },
+      "production": "NOT_VALIDATED"
+    }
+  ],
+  "qa": {
+    "total": 41,
+    "pass": 41,
+    "checks": [
+      {
+        "id": "FIN_RULE_SQL_adverse",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RULE_SQL_base",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RULE_SQL_optimistic",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RULE_SQL_zeroBenefit",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RPA_adverse",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RPA_base",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RPA_optimistic",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RPA_zeroBenefit",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_LLM_adverse",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_LLM_base",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_LLM_optimistic",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_LLM_zeroBenefit",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RAG_adverse",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RAG_base",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RAG_optimistic",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_RAG_zeroBenefit",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_HYBRID_adverse",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_HYBRID_base",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_HYBRID_optimistic",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_HYBRID_zeroBenefit",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_AGENT_adverse",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_AGENT_base",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_AGENT_optimistic",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_AGENT_zeroBenefit",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_MULTIAGENT_adverse",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_MULTIAGENT_base",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_MULTIAGENT_optimistic",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "FIN_MULTIAGENT_zeroBenefit",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "CANONICAL_A1",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "CANONICAL_A2",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "REALIZATION_ZERO_NEGATIVE",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "SWITCH_ALL_POSITIVE",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_VETO_C1",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_VETO_C2",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_VETO_C3",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_VETO_C4",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_VETO_C5",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_VETO_C6",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_CASES",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "MCDA_MCP",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "id": "AUDIT_REPEAT_EXACT",
+        "pass": true
+      }
+    ]
+  }
+}
