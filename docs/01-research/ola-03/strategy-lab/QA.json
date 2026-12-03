@@ -1,0 +1,398 @@
+{
+  "total": 54,
+  "pass": 54,
+  "checks": [
+    {
+      "group": "PRIORITY",
+      "id": "I08 high raw RICE",
+      "actual": 4800,
+      "expected": 4800,
+      "pass": true
+    },
+    {
+      "group": "PRIORITY",
+      "id": "no prohibited in candidate ranking",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "group": "PRIORITY",
+      "id": "missing data gate",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "group": "PRIORITY",
+      "id": "missing evidence gate",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "group": "PRIORITY",
+      "id": "mandatory first in priority list",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "PRIORITY",
+      "id": "sensitivity combinations",
+      "actual": 9,
+      "expected": 9,
+      "pass": true
+    },
+    {
+      "group": "PRIORITY",
+      "id": "sensitivity changes winner",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "complete 0",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "dependencies 0",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "caps 0",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "conserve work 0",
+      "actual": 13,
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "complete 1",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "dependencies 1",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "caps 1",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "conserve work 1",
+      "actual": 13,
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "complete 2",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "dependencies 2",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "caps 2",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "conserve work 2",
+      "actual": 13,
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "complete 3",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "dependencies 3",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "caps 3",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "conserve work 3",
+      "actual": 15,
+      "expected": 15,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "complete 4",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "dependencies 4",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "caps 4",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "conserve work 4",
+      "actual": 13,
+      "expected": 13,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "serial lower WIP does not beat baseline",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW",
+      "id": "overrun not shorter",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FLOW_METRICS",
+      "id": "WIP",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "group": "FLOW_METRICS",
+      "id": "throughput",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "group": "FLOW_METRICS",
+      "id": "cycle time",
+      "actual": [
+        2,
+        4,
+        2
+      ],
+      "expected": [
+        2,
+        4,
+        2
+      ],
+      "pass": true
+    },
+    {
+      "group": "FLOW_METRICS",
+      "id": "age unfinished",
+      "actual": [
+        1,
+        0
+      ],
+      "expected": [
+        1,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "group": "FLOW_METRICS",
+      "id": "conservation",
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    {
+      "group": "BENEFITS",
+      "id": "duplicate",
+      "actual": "DUPLICATE",
+      "expected": "DUPLICATE",
+      "pass": true
+    },
+    {
+      "group": "BENEFITS",
+      "id": "capacity separate",
+      "actual": "NON_CASH_SEPARATE",
+      "expected": "NON_CASH_SEPARATE",
+      "pass": true
+    },
+    {
+      "group": "BENEFITS",
+      "id": "principal excluded",
+      "actual": "NON_CASH_SEPARATE",
+      "expected": "NON_CASH_SEPARATE",
+      "pass": true
+    },
+    {
+      "group": "BENEFITS",
+      "id": "missing evidence",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "BENEFITS",
+      "id": "causality missing",
+      "actual": "HOLD_EVIDENCE",
+      "expected": "HOLD_EVIDENCE",
+      "pass": true
+    },
+    {
+      "group": "BENEFITS",
+      "id": "conflicting claim",
+      "actual": "CONFLICT",
+      "expected": "CONFLICT",
+      "pass": true
+    },
+    {
+      "group": "BENEFITS",
+      "id": "provisional total v1",
+      "actual": 210000,
+      "expected": 210000,
+      "pass": true
+    },
+    {
+      "group": "OKR",
+      "id": "week1 adoption",
+      "actual": 0.4,
+      "expected": 0.4,
+      "pass": true
+    },
+    {
+      "group": "OKR",
+      "id": "no eligible",
+      "actual": null,
+      "expected": null,
+      "pass": true
+    },
+    {
+      "group": "OKR",
+      "id": "review coverage",
+      "actual": 0.95,
+      "expected": 0.95,
+      "pass": true
+    },
+    {
+      "group": "OKR",
+      "id": "missing review holds",
+      "actual": "HOLD_REVIEW",
+      "expected": "HOLD_REVIEW",
+      "pass": true
+    },
+    {
+      "group": "OKR",
+      "id": "critical overrides adoption",
+      "actual": "BLOCK_CRITICAL",
+      "expected": "BLOCK_CRITICAL",
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "6 scenarios",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "zero benefit negative",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "delay reduces VAN",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "cash identity",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "salary zero",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "discounted PB not earlier",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "FIN",
+      "id": "IRR roots",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "group": "REPRO",
+      "id": "repeat",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ]
+}
