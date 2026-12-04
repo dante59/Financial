@@ -1,6 +1,6 @@
 {
-  "id": "FOI-OLA05-DISPATCH-001",
-  "version": "1.0",
+  "id": "FOI-OLA05-DISPATCH-002",
+  "version": "1.1",
   "baseline": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
   "decision": "https://github.com/dante59/Financial/issues/1#issuecomment-7415938881",
   "gate": "G51_IN_PREPARATION",
@@ -11,8 +11,10 @@
       "issue": 1,
       "branch": "draft/ola5-pe-00-g50",
       "path": "docs/05-engineering/PE-00-G50-LAUNCH.md",
-      "queue": "COORDINATION_ACTIVE",
-      "execution": "PE-00 coordination only"
+      "queue": "ACTIVE",
+      "execution": "COORDINATION_ACTIVE",
+      "pr": 10,
+      "headSha": "7ce7aab0b614d30c0b9920fb41319dfb4949b3fd"
     },
     {
       "id": "PE-01",
@@ -24,8 +26,12 @@
       "task": "JTBD, alcance, PRD, historias y aceptación; no fórmula ni código",
       "deliver": "PRD candidato, matriz requisitos/criterios y guion demo",
       "deps": [],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "EXTERNAL_RETURN_PENDING",
+      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "evidence": "https://github.com/dante59/Financial/issues/2#issuecomment-7416170129",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-01",
@@ -36,8 +42,14 @@
       "path": "docs/05-engineering/workstreams/PE-01/SA-PE-01/T0.md",
       "task": "Hipótesis de BizOps, finanzas, auditoría; personas ficticias, sin contacto ni afirmar validación",
       "deps": [],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 11,
+      "headSha": "ba27110735766f10b4275a851494bde2893200db",
+      "evidence": "https://github.com/dante59/Financial/pull/11",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-02",
@@ -48,8 +60,14 @@
       "path": "docs/05-engineering/workstreams/PE-01/SA-PE-02/T0.md",
       "task": "M01/M02/M03, in/out, historias, dependencias y criterios testables",
       "deps": [],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 12,
+      "headSha": "c65250899df66831dae6681ac21f55c28141df0d",
+      "evidence": "https://github.com/dante59/Financial/pull/12",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-03",
@@ -60,8 +78,12 @@
       "path": "docs/05-engineering/workstreams/PE-01/SA-PE-03/T0.md",
       "task": "Recorrido, evidencia requerida, priorización y matriz de aceptación",
       "deps": [],
-      "queue": "NEXT_AFTER_INITIAL_INPUTS",
-      "execution": "NOT_VERIFIED"
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "executor": "/root/sa_pe_03",
+      "source": "dispatch_002"
     },
     {
       "id": "PE-02",
@@ -75,8 +97,14 @@
       "deps": [
         "PE-01"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 14,
+      "headSha": "be30fdaf027044c95d262f1f44c655d7c597d5c1",
+      "evidence": "https://github.com/dante59/Financial/pull/14",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-04",
@@ -89,8 +117,14 @@
       "deps": [
         "PE-01"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 13,
+      "headSha": "75110404fa2418f134d0a1042132b81e9f52c6eb",
+      "evidence": "https://github.com/dante59/Financial/pull/13",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-05",
@@ -103,8 +137,12 @@
       "deps": [
         "PE-01"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "EXTERNAL_RETURN_PENDING",
+      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "evidence": "https://github.com/dante59/Financial/issues/3#issuecomment-7416226776",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-06",
@@ -117,8 +155,12 @@
       "deps": [
         "PE-01"
       ],
-      "queue": "NEXT_AFTER_INITIAL_INPUTS",
-      "execution": "NOT_VERIFIED"
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "executor": "/root/sa_pe_06",
+      "source": "dispatch_002"
     },
     {
       "id": "PE-03",
@@ -133,8 +175,14 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 18,
+      "headSha": "a61c51ba77eb9b237eb1f3a7de1ac885851253af",
+      "evidence": "https://github.com/dante59/Financial/pull/18",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-07",
@@ -148,8 +196,14 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 17,
+      "headSha": "dd2d6efc40bf20dd22d2b6786afdd4c8523f932f",
+      "evidence": "https://github.com/dante59/Financial/pull/17",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-08",
@@ -163,8 +217,12 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "EXTERNAL_RETURN_PENDING",
+      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "evidence": "https://github.com/dante59/Financial/issues/4#issuecomment-7416320167",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-09",
@@ -178,8 +236,12 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "NEXT_AFTER_INITIAL_INPUTS",
-      "execution": "NOT_VERIFIED"
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "executor": "/root/sa_pe_09",
+      "source": "dispatch_002"
     },
     {
       "id": "PE-04",
@@ -194,8 +256,11 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-10",
@@ -209,8 +274,11 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-11",
@@ -224,8 +292,11 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-12",
@@ -239,8 +310,11 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "PE-05",
@@ -256,8 +330,11 @@
         "PE-02",
         "PE-03"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-13",
@@ -272,8 +349,11 @@
         "PE-02",
         "PE-03"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-14",
@@ -288,8 +368,11 @@
         "PE-02",
         "PE-03"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-15",
@@ -304,8 +387,11 @@
         "PE-02",
         "PE-03"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "PE-06",
@@ -321,8 +407,11 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-16",
@@ -337,8 +426,11 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-17",
@@ -353,8 +445,11 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-18",
@@ -369,8 +464,11 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "PE-07",
@@ -389,8 +487,14 @@
         "PE-05",
         "PE-06"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 15,
+      "headSha": "236a27d7126f8169fd86ae9d1ebf14af8a51a9d2",
+      "evidence": "https://github.com/dante59/Financial/pull/15",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-19",
@@ -408,8 +512,14 @@
         "PE-05",
         "PE-06"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "pr": 16,
+      "headSha": "efe09dd6c4f6ad296bf9148ad3ea41e0e50d2618",
+      "evidence": "https://github.com/dante59/Financial/pull/16",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-20",
@@ -427,8 +537,12 @@
         "PE-05",
         "PE-06"
       ],
-      "queue": "READY_MANUAL_ACTIVATION",
-      "execution": "NOT_VERIFIED"
+      "queue": "EXTERNAL_RETURN_PENDING",
+      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "evidence": "https://github.com/dante59/Financial/issues/8#issuecomment-7416341304",
+      "source": "external_initial_wave"
     },
     {
       "id": "SA-PE-21",
@@ -446,8 +560,11 @@
         "PE-05",
         "PE-06"
       ],
-      "queue": "NEXT_AFTER_INITIAL_INPUTS",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "PE-08",
@@ -464,8 +581,11 @@
         "PE-06",
         "PE-07"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-22",
@@ -481,8 +601,11 @@
         "PE-06",
         "PE-07"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-23",
@@ -498,8 +621,11 @@
         "PE-06",
         "PE-07"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     },
     {
       "id": "SA-PE-24",
@@ -515,9 +641,15 @@
         "PE-06",
         "PE-07"
       ],
-      "queue": "WAITING_DEPENDENCIES",
-      "execution": "NOT_VERIFIED"
+      "queue": "READY_CONDITIONAL_DOCUMENTARY",
+      "execution": "QUEUED_NOT_STARTED",
+      "acceptance": "NOT_ACCEPTED",
+      "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
+      "source": "dispatch_002"
     }
   ],
-  "rule": "Issue comments and PR DRAFT are evidence; queue authorization is not execution. Do not freeze contracts until dependencies are reviewed; do not modify main."
+  "rule": "Queue authorization is not execution. Evidence is exact PR/SHA and readback. Missing inputs block dependent conclusions/freeze, not independent documentation. No main/merge/code/Figma/infra. Owner alone accepts.",
+  "dispatchAuthorization": "https://github.com/dante59/Financial/issues/1#issuecomment-7417696416",
+  "observedAt": "2026-12-04 16:40:45 UTC",
+  "executionModel": "PE-00 session subagents; at most 3 concurrent specialist executors plus PE-00; existing external claims retained"
 }

@@ -1,4 +1,7 @@
 # FOI-OLA05-DISPATCH-001 — coordinación G50/G51
+
+> Continuidad: el mecanismo de despacho y la cola de abajo son el registro histórico DISPATCH-001. La [delegación DISPATCH-002](https://github.com/dante59/Financial/issues/1#issuecomment-7417696416) habilita subagentes de la sesión PE-00 y trabajo documental condicionado para la segunda tanda. Consultar [control y prompts vigentes](PE-00-CONTROL-002.md) y DISPATCH-REGISTER.json; las restricciones de G50 permanecen.
+
 2026-12-04 · PE-00 · [decisión autorizada](https://github.com/dante59/Financial/issues/1#issuecomment-7415938881) · baseline main `187fcc4ea6dc274d2a9870cc0c02aff51816befd`.
 
 G50 OWNER_ACCEPTED: M01 Exceptions to Margin sin ampliación, D6 y reservas reconocidas. R13 histórico no aceptado retrospectivamente. G51 IN_PREPARATION; G52–G55 y OLA6 BLOCKED. Sólo ingeniería documental en ramas aisladas, PR DRAFT, sin merge/main/código/Figma escritura/Codex/infraestructura. No datos privados, contactos, efectos financieros. Mantener veto de producción y todas las reservas. Este PR no reemplaza main hasta aceptación separada.

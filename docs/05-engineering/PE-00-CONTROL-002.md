@@ -1,0 +1,252 @@
+# FOI-OLA05-CONTROL-002 — ejecución documental de la segunda tanda
+
+2026-12-04 · PE-00 · BASE_SHA `187fcc4ea6dc274d2a9870cc0c02aff51816befd` · G51 IN_PREPARATION.
+
+## Mandato vigente
+
+[Instrucción del propietario registrada](https://github.com/dante59/Financial/issues/1#issuecomment-7417696416) y [decisión G50](https://github.com/dante59/Financial/issues/1#issuecomment-7415938881). PE-00 activa subagentes de la sesión, administra dependencias, revisa retornos, registra evidencia en GitHub y prepara una recomendación concreta antes de la decisión del propietario. Se conservan los 33 contratos permanentes; no se crean otros MVP ni facultades de aceptación.
+
+La segunda tanda cubre 20 roles pendientes: SA-PE-03/06/09/21; PE-04/05/06/08 y sus 12 especialistas. Al corte de apertura hay ocho borradores previos verificables (#11–18), cuatro CLAIM externos pendientes (PE-01, SA-PE-05/08/20), tres especialistas de esta sesión lanzados (03/06/09) y 17 tareas en cola. El registro JSON adjunto es un snapshot y debe confrontarse con comentarios posteriores.
+
+## Control operativo
+
+- Concurrencia real de esta sesión: PE-00 y hasta tres ejecutores especializados. La cola autoriza documentación; sólo un inicio efectivo permite marcar RUNNING. Sólo archivo/PR/SHA/readback permite DRAFT_READY.
+- Respetar CLAIM externos. Releer issue y branch antes de escribir, y detener colisión de propiedad. No recrear ramas/PR existentes ni editar rutas de otros roles.
+- Dependencias tienen dos estados: insumo candidato disponible por SHA, y contrato revisado/aceptado. Un candidato permite análisis condicionado; no levanta la congelación bloqueada.
+- GitHub conserva prompts, asignaciones, retornos y revisión. Un comentario no despierta por sí mismo un chat externo. Esta sesión sí puede crear/seguir sus subagentes; no se afirma un ejecutor permanente en segundo plano.
+- Cada PE sintetiza a sus tres SA con referencias exactas y registro de faltantes. QA emite revisión independiente y no aprueba su propio trabajo.
+- Si un insumo cambia, el consumidor compara el delta y registra la nueva revisión; no supone compatibilidad por título ni por número de PR.
+- Estados: QUEUED_NOT_STARTED; SESSION_AGENT_STARTED/CLAIMED; DRAFT_READY_VERIFIED; REVIEW_REQUESTED; BLOCKED para conclusión específica; CONFLICT si propiedad/baseline incompatible. ACCEPTED pertenece al propietario.
+
+## Prompt común obligatorio
+
+Aplicar este bloque junto con el encargo individual siguiente, rellenando únicamente ID, issue, rama y ruta del registro.
+
+> FOI PRODUCT ENGINEERING — FOI-OLA05-DISPATCH-002. Actúa en el contrato permanente de AGENT_ID indicado. Repositorio canónico: https://github.com/dante59/Financial. Ejecuta ahora la unidad documental autorizada. Lee HEAD real, AGENTS.md, STATE última sección, FOI V2.1, AGENT-REGISTER.json, FOI-OLA05-PLAN.md, LAUNCH.md, issue maestro #1 y issue de área. La decisión 7417696416 habilita los subagentes y la segunda tanda; la decisión 7415938881 limita el trabajo a ingeniería documental M01/D6. Reutiliza investigación pertinente OLA1–4 y lee los insumos desde SHA exacto de sus PR; no repitas investigaciones ni conviertas entrega en aceptación. Comprueba CLAIM, rama y PR existentes antes de escribir. Publica CLAIM y el documento íntegro exclusivamente en tu rama/ruta, abre PR DRAFT hacia main y verifica readback y diff. Entrega contrato candidato, fuentes, alcance in/out, dependencias, matriz de criterios, QA documental/futuro, riesgos y próximo gate. Marca los tests futuros NOT_RUN. Si falta insumo, desarrolla lo independiente y bloquea sólo la conclusión dependiente/freeze; no inventes. No tocar main/otras rutas, merge, código/SQL/workflows ejecutables, Figma escritura, Codex, infraestructura, servicios, contactos, datos privados ni operaciones financieras. No autoaceptar R13 ni gates. G51 IN_PREPARATION; G52–G55/OLA6 bloqueados. Retorna en issue y a PE-00: AGENT_ID | STATUS | BASE_SHA | HEAD_SHA | PR | PATH | INPUT_PR_SHA | QA | BLOCKERS | NEXT. Propón soluciones concretas y conserva reservas. No pedir al propietario transportar resultados. No lanzar procesos adicionales sin coordinación de PE-00.
+
+## Encargos individuales y prompts específicos
+
+Los insumos numerados de la primera tanda se fijan en el ledger al final; los nuevos se recuperan por issue/rama y SHA real. “Cuando publique” es faltante explícito, no evidencia disponible.
+
+### SA-PE-03 — Matriz de aceptación y demo
+
+- Superior: PE-01; issue [#2](https://github.com/dante59/Financial/issues/2).
+- Rama exclusiva: `draft/ola5-sa-pe-03-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-01/SA-PE-03/T0.md`.
+- Insumos a verificar: SA01 #11; SA02 #12; PE01 cuando publique; PE02 #14; PE07 #15.
+- Prompt específico: Construye una matriz J01–08/AC-J01–09 y SA02-R01–14 → prioridad → paso de demo en V1/V2/V3 → evidencia → resultado esperado/criterio de veto. Diferencia aceptación documental G51 de pruebas futuras y aceptación de producto. Propón recorrido positivo y negativo; identifica cualquier requisito sin observable verificable.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-06 — Escenarios, conciliación y exposición
+
+- Superior: PE-02; issue [#3](https://github.com/dante59/Financial/issues/3).
+- Rama exclusiva: `draft/ola5-sa-pe-06-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-02/SA-PE-06/T0.md`.
+- Insumos a verificar: SA04 #13; PE02 #14; PE07 #15; SA19 #16; SA05 cuando publique.
+- Prompt específico: Especifica VAN/ROI/payback y flujos por período, escenarios D6 separados, supuestos de costo/beneficio y exposición sin pagos. Contrasta fronteras de redondeo por versión contra baseline y R13. Mantén TEC20 canónico y diagnóstico bruto/partidas separados, y devengo sin política como N/D. Ofrece alternativas precisas para discrepancias.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-09 — PostgreSQL y RLS documental
+
+- Superior: PE-03; issue [#4](https://github.com/dante59/Financial/issues/4).
+- Rama exclusiva: `draft/ola5-sa-pe-09-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-03/SA-PE-09/T0.md`.
+- Insumos a verificar: SA07 #17; PE03 #18; PE02 #14; PE07 #15; SA08/SA20 cuando publiquen.
+- Prompt específico: Diseña claves/granos/restricciones, publicación versionada, migraciones conceptuales, permisos y políticas RLS; traza tenant/escenario, acceso directo, vistas, cachés y exportación. Diseña pruebas dos contextos, dos sesiones y concurrencia/idempotencia con resultados esperados; todas NOT_RUN. No SQL ejecutable, DB ni sustitución de PG por SQLite.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-10 — Arquitectura de información y navegación
+
+- Superior: PE-04; issue [#5](https://github.com/dante59/Financial/issues/5).
+- Rama exclusiva: `draft/ola5-sa-pe-10-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-04/SA-PE-10/T0.md`.
+- Insumos a verificar: SA01 #11; SA02 #12; PE02 #14; SA03/SA06 y PE01 cuando disponibles.
+- Prompt específico: Define tres vistas M01 y recorridos por arquetipo, jerarquía de información, filtros y contexto conservado, entrada/salida/volver, lectura de evidencia y estados loading/vacío/N-D/error/obsoleto/acceso denegado. Wireframes descriptivos en Markdown, sin Figma. Distingue backlog/cierres/tasa, esperado/devengo/caja y conciliación neta/bruta.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-11 — Componentes y lenguaje visual
+
+- Superior: PE-04; issue [#5](https://github.com/dante59/Financial/issues/5).
+- Rama exclusiva: `draft/ola5-sa-pe-11-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-04/SA-PE-11/T0.md`.
+- Insumos a verificar: SA10; SA03; SA01 #11; SA02 #12; PE02 #14.
+- Prompt específico: Propón tokens semánticos candidatos y catálogo de componentes para tres vistas: tablas financieras, filtros, KPIs con unidad/contexto, series/escenarios, evidencia, N/D y error. Define estados y responsabilidades por componente, comportamiento responsive y principios de legibilidad. No copiar marcas ni generar Figma/código; no dar contraste por probado sin medición.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-12 — Accesibilidad y pruebas de tareas
+
+- Superior: PE-04; issue [#5](https://github.com/dante59/Financial/issues/5).
+- Rama exclusiva: `draft/ola5-sa-pe-12-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-04/SA-PE-12/T0.md`.
+- Insumos a verificar: SA10/SA11; SA03; SA02 #12; PE07 #15.
+- Prompt específico: Especifica criterios de teclado/foco/etiquetas/errores/lectura de tablas y gráficos, movimiento y estados para tres vistas; mapea a WCAG vigente consultando sólo fuente primaria necesaria. Diseña tareas, precondiciones, observable, evidencia y criterio de cierre. No afirmar conformidad ni prueba ejecutada, no abrir prototipo Figma.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### PE-04 — Síntesis UX/UI
+
+- Superior: PE-00; issue [#5](https://github.com/dante59/Financial/issues/5).
+- Rama exclusiva: `draft/ola5-pe-04-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-04/T0-SYNTHESIS.md`.
+- Insumos a verificar: SA10/11/12; PE01 pendiente o publicado; PE02 #14; SA03/SA06.
+- Prompt específico: Consume SA10/11/12 por SHA exacto; sintetiza IA, flujos/wireframes documentales, componentes/estados y criterios accesibles. Resuelve contradicciones con producto/dominio, registra faltantes. Propón un contrato UX de tres vistas y decisión Figma futura separada; no aceptar ni implementar.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-13 — Arquitectura y ADR candidatas
+
+- Superior: PE-05; issue [#6](https://github.com/dante59/Financial/issues/6).
+- Rama exclusiva: `draft/ola5-sa-pe-13-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-05/SA-PE-13/T0.md`.
+- Insumos a verificar: PE02 #14; PE03 #18; SA09; PE07 #15; PE01 cuando publique.
+- Prompt específico: Define límites de frontend, API, motor determinístico y PostgreSQL preservando GitHub+Cloudflare+Supabase. Compara alternativas y escribe ADR candidatas con decisión recomendada, tradeoffs, riesgos, dependencias/versiones y condición de aprobación. Verifica documentación primaria sólo para características/límites/precios actuales que realmente cites; costos no medidos quedan D7. No contratar/provisionar/implementar.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-14 — API y autorización
+
+- Superior: PE-05; issue [#6](https://github.com/dante59/Financial/issues/6).
+- Rama exclusiva: `draft/ola5-sa-pe-14-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-05/SA-PE-14/T0.md`.
+- Insumos a verificar: PE02 #14; PE03 #18; SA09; SA13; PE07 #15; SA20 cuando publique.
+- Prompt específico: Define superficie READ/CALC/DRAFT D6, objetos/campos conceptuales, contexto/versiones, autorización previa a recuperación, errores no reveladores, idempotencia y concurrencia, caché/export y validez de resultados. Ninguna ruta de efecto financiero. Tablas de contrato en Markdown; no endpoint ni OpenAPI ejecutable. Señala decisiones de identidad pendientes.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-15 — Motor determinístico
+
+- Superior: PE-05; issue [#6](https://github.com/dante59/Financial/issues/6).
+- Rama exclusiva: `draft/ola5-sa-pe-15-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-05/SA-PE-15/T0.md`.
+- Insumos a verificar: SA04 #13; PE02 #14; SA06; SA19 #16; SA14; SA05 cuando publique.
+- Prompt específico: Diseña interfaces/políticas de cálculo monetario y operacional, límites y versiones, dependencia de oráculos y contratos de errores/N-D. Conserva PL/TDABC/A1/A2/R13 como particiones separadas; documenta redondeo y residuo por fórmula, inmutabilidad y desacople de UI. Ninguna implementación; no copiar el futuro motor como oráculo QA.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### PE-05 — Síntesis de arquitectura/backend
+
+- Superior: PE-00; issue [#6](https://github.com/dante59/Financial/issues/6).
+- Rama exclusiva: `draft/ola5-pe-05-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-05/T0-SYNTHESIS.md`.
+- Insumos a verificar: SA13/14/15; PE03 #18; SA09; PE04; PE01; PE02 #14.
+- Prompt específico: Consume SA13/14/15 y PE03/SA09 por SHA. Consolida ADRs candidatas, interfaces READ/CALC/DRAFT, autorización y motor sin elegir por cuenta propia políticas de dominio; reconcilia con UX/producto. Expone qué se propone en G51 y qué pertenece a G52. Sin contratos congelados/código ni infraestructura.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-16 — Fundación frontend documental
+
+- Superior: PE-06; issue [#7](https://github.com/dante59/Financial/issues/7).
+- Rama exclusiva: `draft/ola5-sa-pe-16-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-06/SA-PE-16/T0.md`.
+- Insumos a verificar: PE04; PE05; SA14/SA15; SA03; PE01 cuando publique.
+- Prompt específico: Especifica organización de vistas/navegación/estado y límites de componentes, manejo de contexto/versiones/cancelación y accesibilidad. Evalúa stack candidato sólo al nivel necesario para el ADR; no instalar bibliotecas ni crear código. Mantén dinero como contrato de dominio, sin recalcularlo de manera divergente en UI.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-17 — Control tower y detalle
+
+- Superior: PE-06; issue [#7](https://github.com/dante59/Financial/issues/7).
+- Rama exclusiva: `draft/ola5-sa-pe-17-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-06/SA-PE-17/T0.md`.
+- Insumos a verificar: PE04; PE05; SA10/11; SA14; PE03 #18; PE02 #14.
+- Prompt específico: Mapea V1/V2 a datos/contratos/evidencia y componentes, estados de filtros/paginación/as-of, eventos/excepciones y conciliación por partida. Evita suma de snapshots/monedas y resultados antiguos. Establece pruebas de UI futuras y criterios por requisito; sin construir pantallas.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-18 — Simulador y exportación
+
+- Superior: PE-06; issue [#7](https://github.com/dante59/Financial/issues/7).
+- Rama exclusiva: `draft/ola5-sa-pe-18-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-06/SA-PE-18/T0.md`.
+- Insumos a verificar: SA06; SA14/15; PE04/05; SA19 #16; SA20 cuando publique.
+- Prompt específico: Define V3: edición de supuestos autorizados, inmutabilidad del baseline, validación, cálculo por versión y rechazo de resultados obsoletos; compara escenarios sin sumarlos. Especifica exportación sintética mínima con autorización y contexto, inyección de fórmulas y campos faltantes, errores y pruebas futuras. No ejecutar export ni escribir código.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### PE-06 — Síntesis frontend
+
+- Superior: PE-00; issue [#7](https://github.com/dante59/Financial/issues/7).
+- Rama exclusiva: `draft/ola5-pe-06-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-06/T0-SYNTHESIS.md`.
+- Insumos a verificar: SA16/17/18; PE04; PE05; SA03; PE01.
+- Prompt específico: Consume SA16/17/18, UX y API por SHA. Consolida plan de componentes/integración V1/V2/V3, contratos de estados/contexto/export, dependencias y criterios testables. Mantén decisiones de stack sujetas ADR y diseño sin ejecución. No simular que existen app ni tests.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-21 — Cobertura y QA de integración independiente
+
+- Superior: PE-07; issue [#8](https://github.com/dante59/Financial/issues/8).
+- Rama exclusiva: `draft/ola5-sa-pe-21-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-07/SA-PE-21/T0.md`.
+- Insumos a verificar: SA03; SA19 #16; PE07 #15; PE01..06; SA20 cuando publique.
+- Prompt específico: Construye matriz requisitos→KPI/grano→fuente D6→contrato API→vista→test futuro, con esperado independiente y evidencia exigida. Revisa gaps PE07, ausencia vs N/D y cobertura semántica, no sólo cantidades. Distingue NOT_RUN/BLOCKED de PASS; registra hallazgos por exact SHA y condición de cierre, sin corregir documentos ajenos.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-22 — DevEx y CI documental
+
+- Superior: PE-08; issue [#9](https://github.com/dante59/Financial/issues/9).
+- Rama exclusiva: `draft/ola5-sa-pe-22-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-08/SA-PE-22/T0.md`.
+- Insumos a verificar: PE03 #18; PE05; PE06; PE07 #15; registro de PE00.
+- Prompt específico: Propón convención de branches/worktrees/ownership, manifiesto reproducible/versiones, plan de CI y protección de secretos, sin archivos de workflow ejecutables ni activar jobs. Define matriz de verificaciones por gate, artefacto requerido y resultado NOT_RUN, y política para commits concurrentes.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-23 — Integración y release documental
+
+- Superior: PE-08; issue [#9](https://github.com/dante59/Financial/issues/9).
+- Rama exclusiva: `draft/ola5-sa-pe-23-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-08/SA-PE-23/T0.md`.
+- Insumos a verificar: PE03 #18; PE05/PE06; PE07 #15; SA21/22; PRs de especialistas.
+- Prompt específico: Construye inventario real PR/SHA/ruta, compatibilidad de contratos y orden propuesto de integración de entregas que el propietario acepte; cada hueco tiene dueño/evidencia de cierre. Define futuro RC local y checklist; no merge, cherry-pick ni afirmar build/QA ejecutado. No incorporar PR no aceptados a main.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### SA-PE-24 — Operación futura, sólo plan
+
+- Superior: PE-08; issue [#9](https://github.com/dante59/Financial/issues/9).
+- Rama exclusiva: `draft/ola5-sa-pe-24-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-08/SA-PE-24/T0.md`.
+- Insumos a verificar: SA13; PE05; SA22; PE07 #15; plan G55/OLA6.
+- Prompt específico: Documenta requisitos posteriores de observabilidad, presupuesto/límites, backups/restore/rollback y respuesta a incidentes, indicando para cada uno fase, responsable, evidencia real necesaria y permiso. Verifica fuentes primarias sólo cuando cites producto/precio actual. Ninguna cuenta/infra/configuración/deploy; OLA6 sigue bloqueada.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+### PE-08 — Síntesis DevEx/integración
+
+- Superior: PE-00; issue [#9](https://github.com/dante59/Financial/issues/9).
+- Rama exclusiva: `draft/ola5-pe-08-t0`.
+- Ruta exclusiva: `docs/05-engineering/workstreams/PE-08/T0-SYNTHESIS.md`.
+- Insumos a verificar: SA22/23/24; PE03 #18; PE05/PE06; PE07 #15; SA21.
+- Prompt específico: Consume SA22/23/24 por SHA y contratos PE03/05/06/07. Presenta plan Git/CI, compatibilidad, readiness y lista de bloqueos/decisiones, sin integración efectiva ni publicación. Diferencia aceptación documental, G52 local, G55 readiness y permiso OLA6 separado.
+- Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
+
+## Handoffs de la primera tanda
+
+| Responsable | Evidencia al corte | Encargo de coordinación |
+|---|---|---|
+| PE-01 | CLAIM #2/7416170129 | Completar síntesis PRD consumiendo SA01/02 y nueva SA03; reconciliar J/AC/R; publicar retorno o bloqueo concreto. |
+| SA-PE-05 | CLAIM #3/7416226776 | Publicar contrato SLA/estados/calendario/reapertura y contadores/tasas; PE02 y SA06 lo requieren. |
+| SA-PE-08 | CLAIM #4/7416320167 | Publicar contrato fixture D6 con identidades, particiones y controles; consumir SA07 #17 y SA09 al retornar. |
+| SA-PE-20 | CLAIM #8/7416341304 | Publicar amenaza/control/autoridad pre-retrieval y export; consumir candidatos PG/API cuando existan. |
+| PE-02 | PR #14 | Reconciliar SA04/05/06 y QA: devengo, redondeo/residuales, throughput y neto/bruto. |
+| PE-03 | PR #18 | Reconciliar SA07 #17 y SA08/09 por SHA; no dejar “pendiente” un retorno ya leído sin actualizar explicación. |
+| PE-07 | PR #15 | Releer SA19 #16, SA20/21 y síntesis PE01–06; emitir dictamen nuevo por SHA sin autoaceptación. |
+
+## Riesgos de integración y criterio para recomendar G51
+
+| ID | Hallazgo documental | Responsable | Recomendación PE-00 y evidencia para cierre |
+|---|---|---|---|
+| CTRL-01 | FIN03/06 devengados sin política/fixture; F03 no seleccionada | PE01/02/03, QA07 | Conservar KPI canónico y N/D explicable hasta evidencia de reconocimiento; no equiparar ingreso contractual a devengado. Determinar soporte mínimo sin crear módulo contable. |
+| CTRL-02 | Redondeo por componente vs posting/display y versiones R13 | PE02/SA04/SA06/SA15; SA19 | Especificar fronteras, signo/empates/residuo por formula_version y ejemplos; preservar históricos. No elegir regla global por inferencia. |
+| CTRL-03 | Neto cero puede ocultar diferencias por partida | PE02/03/04/05/06; QA07 | Mantener TEC20 canónico y detalle bruto/partidas como evidencia separada. No declarar conciliado por neto solo. |
+| CTRL-04 | Conteo de cierres vs OPS03 casos/día, reaperturas/SLA | PE01/02/SA05 | Contrato de grano, cohorte, calendario y denominador; mostrar conteo y tasa por separado. |
+| CTRL-05 | 32/11/30 es traza conceptual | Todos; SA21 | Revisar cada requisito y hueco semántico, no inferir implementación/cálculo por cantidad de IDs. |
+| CTRL-06 | Identidad, RLS, caché y export no probados | PE03/05/06; SA20/21 | Contratos fail-closed y pruebas negativas diseñadas; ejecución real después de permiso G52. Veto de producción permanece. |
+| CTRL-07 | Retornos/síntesis pendientes y documentos con snapshots distintos | PE00 y superiores | Ledger exacto PR/SHA; reconciliar deltas y dictamen independiente. No pedir freeze con faltantes materiales. |
+
+G51 requiere PRD/JTBD/historias/AC, fórmulas/granos, flujos UX, contrato D6/traza y amenazas P0 coherentes, revisión independiente y decisión explícita del propietario. Esta unidad prepara evidencia; no autoriza programación ni integración a main. Recomendación al corte: continuar y resolver discrepancias documentales; no solicitar aceptación prematura. G52 requiere sus contratos técnicos y autorización separada de programación local. G55 no equivale a autorización de OLA6.
+
+Reservas vigentes: OLA1 originales/DATA001–049; R07-C original/12 de 13; R11 práctica privada; R12 adquisición/licencias/BPI/ChileCompra; PostgreSQL/RLS/CDC/concurrencia y BPMN/OCEL/PM4Py formal; seguridad/restore/proveedores; revisión jurídica; demanda/causalidad/beneficio D7. Reconocidas, no resueltas. No se ejecutan investigaciones ni laboratorios de nuevo.
+
+## Ledger inicial de borradores leídos
+
+| Rol | PR | SHA |
+|---|---|---|
+| SA-PE-01 | [#11](https://github.com/dante59/Financial/pull/11) | `ba27110735766f10b4275a851494bde2893200db` |
+| SA-PE-02 | [#12](https://github.com/dante59/Financial/pull/12) | `c65250899df66831dae6681ac21f55c28141df0d` |
+| PE-02 | [#14](https://github.com/dante59/Financial/pull/14) | `be30fdaf027044c95d262f1f44c655d7c597d5c1` |
+| SA-PE-04 | [#13](https://github.com/dante59/Financial/pull/13) | `75110404fa2418f134d0a1042132b81e9f52c6eb` |
+| PE-03 | [#18](https://github.com/dante59/Financial/pull/18) | `a61c51ba77eb9b237eb1f3a7de1ac885851253af` |
+| SA-PE-07 | [#17](https://github.com/dante59/Financial/pull/17) | `dd2d6efc40bf20dd22d2b6786afdd4c8523f932f` |
+| PE-07 | [#15](https://github.com/dante59/Financial/pull/15) | `236a27d7126f8169fd86ae9d1ebf14af8a51a9d2` |
+| SA-PE-19 | [#16](https://github.com/dante59/Financial/pull/16) | `efe09dd6c4f6ad296bf9148ad3ea41e0e50d2618` |
+
+El estado final de ejecución se registrará en este mismo PR y en el issue maestro tras comprobar los retornos; esta apertura no afirma que la cola completa haya trabajado.
