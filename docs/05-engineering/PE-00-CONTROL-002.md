@@ -208,7 +208,45 @@ Los insumos numerados de la primera tanda se fijan en el ledger al final; los nu
 - Prompt específico: Consume SA22/23/24 por SHA y contratos PE03/05/06/07. Presenta plan Git/CI, compatibilidad, readiness y lista de bloqueos/decisiones, sin integración efectiva ni publicación. Diferencia aceptación documental, G52 local, G55 readiness y permiso OLA6 separado.
 - Cierre de unidad: PR DRAFT de esa única ruta, fuentes y dependencias por SHA, criterios observables, riesgos/decisiones y readback; no aceptación de gate.
 
-## Handoffs de la primera tanda
+## Relevo controlado de dependencias sin retorno
+
+Después del corte inicial se comprobó de nuevo la ausencia de ramas/PR de PE-01 y SA-PE-05/08/20. Bajo el mandato de coordinación, PE-00 registró [CTRL-HANDOFF-001](https://github.com/dante59/Financial/issues/1#issuecomment-7417954850) y lo notificó en #2/#3/#4/#8. Se preservan los CLAIM iniciales como historia y se asigna la siguiente escritura a un ejecutor de esta sesión con CLAIM CONTINUATION. La ausencia de PR no prueba inactividad del chat externo; el relevo exige releer antes de crear, consumir cualquier retorno sobrevenido y detener una colisión. No sobrescribir ni eliminar trabajo. El permiso sigue siendo únicamente documental.
+
+Los cuatro encargos siguientes completan dependencias del primer grupo; no son roles nuevos ni repetición de investigaciones.
+
+### PE-01 — Síntesis de producto y propuesta G51
+
+- Superior: PE-00; issue [#2](https://github.com/dante59/Financial/issues/2).
+- Rama: `draft/ola5-pe-01-t0`; ruta: `docs/05-engineering/workstreams/PE-01/T0-SYNTHESIS.md`.
+- Insumos: SA01 #11; SA02 #12; SA03 #19; PE02 #14; SA06 #20; UX #22/#24; ADR #23; SA05/08/20 cuando retornen.
+- Prompt específico, junto al común: Continúa el contrato del superior de Producto con los tres retornos SA01/02/03, sin editar sus archivos. Define PRD candidato de M01, alcance in/out, arquetipos/JTBD, 14 requisitos y aceptación trazable, estados N/D, demo y decisiones concretas. Separa severidad de riesgo de prioridad de entrega; conserva IDs históricos. Revisa DRAFT efímero, tres vistas, export acotada y objetivo de accesibilidad con UX/arquitectura; no aceptar por cuenta propia ni asumir validación externa.
+- Condición de relevo: CLAIM CONTINUATION con enlace a CTRL-HANDOFF-001; comprobar ausencia de entrega antes de crear y respetar SHA/lease si hay cambios. PR DRAFT y readback; nunca ACCEPTED por el ejecutor.
+
+### SA-PE-05 — SLA, estados y excepciones — continuación
+
+- Superior: PE-02; issue [#3](https://github.com/dante59/Financial/issues/3).
+- Rama: `draft/ola5-sa-pe-05-t0`; ruta: `docs/05-engineering/workstreams/PE-02/SA-PE-05/T0.md`.
+- Insumos: PE02 #14; SA06 #20; PE07 #15; SA19 #16; SA03 #19.
+- Prompt específico, junto al común: Recupera R04–R06 y especifica grano caso/evento, estados concurrentes y proyecciones, precedencias, reapertura vs llegada nueva, deduplicación, minutos activos/espera, reloj/calendario y cohortes maduras. Separa conteo de cierres y OPS03 casos/día. Define política D6 de exigibilidad OPS33 y cuándo N/D; ningún 5/9 inferido de un join ni 100% por neto cero. Propón ejemplos y tests futuros, sin ejecutar código ni BPMN.
+- Condición de relevo: CLAIM CONTINUATION con enlace a CTRL-HANDOFF-001; comprobar ausencia de entrega antes de crear y respetar SHA/lease si hay cambios. PR DRAFT y readback; nunca ACCEPTED por el ejecutor.
+
+### SA-PE-08 — Contrato D6, lineage y calidad — continuación
+
+- Superior: PE-03; issue [#4](https://github.com/dante59/Financial/issues/4).
+- Rama: `draft/ola5-sa-pe-08-t0`; ruta: `docs/05-engineering/workstreams/PE-03/SA-PE-08/T0.md`.
+- Insumos: SA07 #17; PE03 #18; SA09 #21; SA06 #20; PE02 #14; SA05 al retornar.
+- Prompt específico, junto al común: Especifica manifiesto y fixture integrado mínimo como propuesta D6 con identidades/puentes/contextos, controles y particiones. Mantén PL/TDABC, R13/A1/A2 y laboratorios de conciliación independientes. Documenta registros candidatos, reglas de publicación/cuarentena y casos negativos; no inventes hashes ni archivos existentes. Sólo Markdown, sin seed, CSV, generador ni SQL ejecutable.
+- Condición de relevo: CLAIM CONTINUATION con enlace a CTRL-HANDOFF-001; comprobar ausencia de entrega antes de crear y respetar SHA/lease si hay cambios. PR DRAFT y readback; nunca ACCEPTED por el ejecutor.
+
+### SA-PE-20 — Amenazas y autoridad — continuación independiente
+
+- Superior: PE-07; issue [#8](https://github.com/dante59/Financial/issues/8).
+- Rama: `draft/ola5-sa-pe-20-t0`; ruta: `docs/05-engineering/workstreams/PE-07/SA-PE-20/T0.md`.
+- Insumos: PE07 #15; SA09 #21; ADR13 #23; SA03 #19; UX #22; A11y #24; SA14 cuando retorne.
+- Prompt específico, junto al común: Entrega matriz amenaza→control→límite de confianza→prueba negativa→evidencia; principal vigente, tenant/escenario/objeto, revocación, acceso directo Data API, caché/export/log/errores y ausencia de efectos. Revisa críticamente ADR13 y propone reglas concretas de sesión/autoridad; no aceptar arquitectura ni certificar seguridad. Mantén veto P0 y controles/test NOT_RUN.
+- Condición de relevo: CLAIM CONTINUATION con enlace a CTRL-HANDOFF-001; comprobar ausencia de entrega antes de crear y respetar SHA/lease si hay cambios. PR DRAFT y readback; nunca ACCEPTED por el ejecutor.
+
+## Handoffs al corte de apertura
 
 | Responsable | Evidencia al corte | Encargo de coordinación |
 |---|---|---|
@@ -250,3 +288,18 @@ Reservas vigentes: OLA1 originales/DATA001–049; R07-C original/12 de 13; R11 p
 | SA-PE-19 | [#16](https://github.com/dante59/Financial/pull/16) | `efe09dd6c4f6ad296bf9148ad3ea41e0e50d2618` |
 
 El estado final de ejecución se registrará en este mismo PR y en el issue maestro tras comprobar los retornos; esta apertura no afirma que la cola completa haya trabajado.
+
+## Corte de ejecución intermedio — 2026-12-04 16:56:23 UTC
+
+14 roles subordinados tienen documento DRAFT verificado (ocho previos y seis de esta sesión); SA-PE-05/08/20 ejecutan continuación controlada; PE-01 queda en cola de continuación; otros 14 contratos están en cola documental. Estas cantidades describen este corte, no la aceptación de entregas. PE-00 es el rol 33 de coordinación. Ver DISPATCH-REGISTER.json y comentarios posteriores para cambios.
+
+| Retorno de esta sesión | PR | HEAD_SHA |
+|---|---|---|
+| SA-PE-03 | [#19](https://github.com/dante59/Financial/pull/19) | `8b02693eed1d31c5c7cc15110c4adb5d7ba5dadd` |
+| SA-PE-06 | [#20](https://github.com/dante59/Financial/pull/20) | `38d897bf6080a0b34659697c6f49373ffa114040` |
+| SA-PE-09 | [#21](https://github.com/dante59/Financial/pull/21) | `4b57cf24e9d6701b44b812a624340ec7fd505853` |
+| SA-PE-10 | [#22](https://github.com/dante59/Financial/pull/22) | `9ede3f5c4dffb4664430015805dfcd050c30b64d` |
+| SA-PE-12 | [#24](https://github.com/dante59/Financial/pull/24) | `1995c205155420a1b1faede323c1f89b09288d53` |
+| SA-PE-13 | [#23](https://github.com/dante59/Financial/pull/23) | `c6ecc9b7228673d36d306c4b4104eaad1c21fad5` |
+
+Control adicional solicitado a SA05: distinguir cierres de episodios de solicitudes únicas cuando hay reapertura; explicitar expected para OPS03 y backlog y reconciliar SA02-R01/AC03-01 con PE01/PE02. No redefinir KPI silenciosamente. Los controles de identidad/revocación y exposición de Data API siguen bajo revisión independiente SA20. G51 permanece IN_PREPARATION; ningún test de aplicación ejecutado, main sin cambios ni merge.

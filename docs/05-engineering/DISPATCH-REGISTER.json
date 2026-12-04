@@ -1,6 +1,6 @@
 {
   "id": "FOI-OLA05-DISPATCH-002",
-  "version": "1.1",
+  "version": "1.2",
   "baseline": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
   "decision": "https://github.com/dante59/Financial/issues/1#issuecomment-7415938881",
   "gate": "G51_IN_PREPARATION",
@@ -14,7 +14,12 @@
       "queue": "ACTIVE",
       "execution": "COORDINATION_ACTIVE",
       "pr": 10,
-      "headSha": "7ce7aab0b614d30c0b9920fb41319dfb4949b3fd"
+      "headReference": "Resolve the containing commit or current PR #10; no self-referential SHA in this file.",
+      "paths": [
+        "docs/05-engineering/PE-00-G50-LAUNCH.md",
+        "docs/05-engineering/PE-00-CONTROL-002.md",
+        "docs/05-engineering/DISPATCH-REGISTER.json"
+      ]
     },
     {
       "id": "PE-01",
@@ -26,12 +31,13 @@
       "task": "JTBD, alcance, PRD, historias y aceptación; no fórmula ni código",
       "deliver": "PRD candidato, matriz requisitos/criterios y guion demo",
       "deps": [],
-      "queue": "EXTERNAL_RETURN_PENDING",
-      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "queue": "CONTINUATION_QUEUED",
+      "execution": "CONTINUATION_NOT_STARTED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "evidence": "https://github.com/dante59/Financial/issues/2#issuecomment-7416170129",
-      "source": "external_initial_wave"
+      "source": "CTRL-HANDOFF-001",
+      "handoff": "https://github.com/dante59/Financial/issues/1#issuecomment-7417954850"
     },
     {
       "id": "SA-PE-01",
@@ -78,12 +84,15 @@
       "path": "docs/05-engineering/workstreams/PE-01/SA-PE-03/T0.md",
       "task": "Recorrido, evidencia requerida, priorización y matriz de aceptación",
       "deps": [],
-      "queue": "ACTIVE",
-      "execution": "SESSION_AGENT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "executor": "/root/sa_pe_03",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "pr": 19,
+      "headSha": "8b02693eed1d31c5c7cc15110c4adb5d7ba5dadd",
+      "evidence": "https://github.com/dante59/Financial/pull/19"
     },
     {
       "id": "PE-02",
@@ -137,12 +146,14 @@
       "deps": [
         "PE-01"
       ],
-      "queue": "EXTERNAL_RETURN_PENDING",
-      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "evidence": "https://github.com/dante59/Financial/issues/3#issuecomment-7416226776",
-      "source": "external_initial_wave"
+      "source": "CTRL-HANDOFF-001",
+      "handoff": "https://github.com/dante59/Financial/issues/1#issuecomment-7417954850",
+      "executor": "/root/sa_pe_05"
     },
     {
       "id": "SA-PE-06",
@@ -155,12 +166,15 @@
       "deps": [
         "PE-01"
       ],
-      "queue": "ACTIVE",
-      "execution": "SESSION_AGENT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "executor": "/root/sa_pe_06",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "pr": 20,
+      "headSha": "38d897bf6080a0b34659697c6f49373ffa114040",
+      "evidence": "https://github.com/dante59/Financial/pull/20"
     },
     {
       "id": "PE-03",
@@ -217,12 +231,14 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "EXTERNAL_RETURN_PENDING",
-      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "evidence": "https://github.com/dante59/Financial/issues/4#issuecomment-7416320167",
-      "source": "external_initial_wave"
+      "source": "CTRL-HANDOFF-001",
+      "handoff": "https://github.com/dante59/Financial/issues/1#issuecomment-7417954850",
+      "executor": "/root/sa_pe_08"
     },
     {
       "id": "SA-PE-09",
@@ -236,12 +252,15 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "ACTIVE",
-      "execution": "SESSION_AGENT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "executor": "/root/sa_pe_09",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "pr": 21,
+      "headSha": "4b57cf24e9d6701b44b812a624340ec7fd505853",
+      "evidence": "https://github.com/dante59/Financial/pull/21"
     },
     {
       "id": "PE-04",
@@ -274,11 +293,15 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_10",
+      "pr": 22,
+      "headSha": "9ede3f5c4dffb4664430015805dfcd050c30b64d",
+      "evidence": "https://github.com/dante59/Financial/pull/22"
     },
     {
       "id": "SA-PE-11",
@@ -310,11 +333,15 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_12",
+      "pr": 24,
+      "headSha": "1995c205155420a1b1faede323c1f89b09288d53",
+      "evidence": "https://github.com/dante59/Financial/pull/24"
     },
     {
       "id": "PE-05",
@@ -349,11 +376,15 @@
         "PE-02",
         "PE-03"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_13",
+      "pr": 23,
+      "headSha": "c6ecc9b7228673d36d306c4b4104eaad1c21fad5",
+      "evidence": "https://github.com/dante59/Financial/pull/23"
     },
     {
       "id": "SA-PE-14",
@@ -537,12 +568,14 @@
         "PE-05",
         "PE-06"
       ],
-      "queue": "EXTERNAL_RETURN_PENDING",
-      "execution": "CLAIM_VERIFIED_NO_DELIVERY",
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "evidence": "https://github.com/dante59/Financial/issues/8#issuecomment-7416341304",
-      "source": "external_initial_wave"
+      "source": "CTRL-HANDOFF-001",
+      "handoff": "https://github.com/dante59/Financial/issues/1#issuecomment-7417954850",
+      "executor": "/root/sa_pe_20"
     },
     {
       "id": "SA-PE-21",
@@ -650,6 +683,7 @@
   ],
   "rule": "Queue authorization is not execution. Evidence is exact PR/SHA and readback. Missing inputs block dependent conclusions/freeze, not independent documentation. No main/merge/code/Figma/infra. Owner alone accepts.",
   "dispatchAuthorization": "https://github.com/dante59/Financial/issues/1#issuecomment-7417696416",
-  "observedAt": "2026-12-04 16:40:45 UTC",
-  "executionModel": "PE-00 session subagents; at most 3 concurrent specialist executors plus PE-00; existing external claims retained"
+  "observedAt": "2026-12-04 16:56:23 UTC",
+  "executionModel": "PE-00 session subagents; at most 3 concurrent specialist executors plus PE-00; existing external claims retained",
+  "handoffRecord": "https://github.com/dante59/Financial/issues/1#issuecomment-7417954850"
 }
