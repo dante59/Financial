@@ -1,0 +1,523 @@
+{
+  "id": "FOI-OLA05-DISPATCH-001",
+  "version": "1.0",
+  "baseline": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "decision": "https://github.com/dante59/Financial/issues/1#issuecomment-7415938881",
+  "gate": "G51_IN_PREPARATION",
+  "scope": "M01 D6 documentation only",
+  "roles": [
+    {
+      "id": "PE-00",
+      "issue": 1,
+      "branch": "draft/ola5-pe-00-g50",
+      "path": "docs/05-engineering/PE-00-G50-LAUNCH.md",
+      "queue": "COORDINATION_ACTIVE",
+      "execution": "PE-00 coordination only"
+    },
+    {
+      "id": "PE-01",
+      "title": "Product & Discovery",
+      "parent": "PE-00",
+      "issue": 2,
+      "branch": "draft/ola5-pe-01-t0",
+      "path": "docs/05-engineering/workstreams/PE-01/T0-SYNTHESIS.md",
+      "task": "JTBD, alcance, PRD, historias y aceptación; no fórmula ni código",
+      "deliver": "PRD candidato, matriz requisitos/criterios y guion demo",
+      "deps": [],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-01",
+      "title": "Usuarios y JTBD",
+      "parent": "PE-01",
+      "issue": 2,
+      "branch": "draft/ola5-sa-pe-01-t0",
+      "path": "docs/05-engineering/workstreams/PE-01/SA-PE-01/T0.md",
+      "task": "Hipótesis de BizOps, finanzas, auditoría; personas ficticias, sin contacto ni afirmar validación",
+      "deps": [],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-02",
+      "title": "Alcance y requisitos",
+      "parent": "PE-01",
+      "issue": 2,
+      "branch": "draft/ola5-sa-pe-02-t0",
+      "path": "docs/05-engineering/workstreams/PE-01/SA-PE-02/T0.md",
+      "task": "M01/M02/M03, in/out, historias, dependencias y criterios testables",
+      "deps": [],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-03",
+      "title": "Aceptación y demo",
+      "parent": "PE-01",
+      "issue": 2,
+      "branch": "draft/ola5-sa-pe-03-t0",
+      "path": "docs/05-engineering/workstreams/PE-01/SA-PE-03/T0.md",
+      "task": "Recorrido, evidencia requerida, priorización y matriz de aceptación",
+      "deps": [],
+      "queue": "NEXT_AFTER_INITIAL_INPUTS",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "PE-02",
+      "title": "Financial & Operations Domain",
+      "parent": "PE-00",
+      "issue": 3,
+      "branch": "draft/ola5-pe-02-t0",
+      "path": "docs/05-engineering/workstreams/PE-02/T0-SYNTHESIS.md",
+      "task": "Semántica financiera/operacional, reglas y oráculos; no UI ni motor ejecutable antes de gate",
+      "deliver": "Contratos de cálculo, KPI y excepciones, casos de referencia",
+      "deps": [
+        "PE-01"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-04",
+      "title": "Unit economics y costos",
+      "parent": "PE-02",
+      "issue": 3,
+      "branch": "draft/ola5-sa-pe-04-t0",
+      "path": "docs/05-engineering/workstreams/PE-02/SA-PE-04/T0.md",
+      "task": "MC1, MC2, TDABC, P&L esperado, redondeo y separación caja/devengo",
+      "deps": [
+        "PE-01"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-05",
+      "title": "SLA y excepciones",
+      "parent": "PE-02",
+      "issue": 3,
+      "branch": "draft/ola5-sa-pe-05-t0",
+      "path": "docs/05-engineering/workstreams/PE-02/SA-PE-05/T0.md",
+      "task": "Granos, estados, precedencias, rework, calendario, deduplicación; cuatro BPMN referencia",
+      "deps": [
+        "PE-01"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-06",
+      "title": "Escenarios y conciliación",
+      "parent": "PE-02",
+      "issue": 3,
+      "branch": "draft/ola5-sa-pe-06-t0",
+      "path": "docs/05-engineering/workstreams/PE-02/SA-PE-06/T0.md",
+      "task": "VAN/ROI/payback, reconciliación, exposición, supuestos y oráculos D6; no pagos",
+      "deps": [
+        "PE-01"
+      ],
+      "queue": "NEXT_AFTER_INITIAL_INPUTS",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "PE-03",
+      "title": "Data & PostgreSQL",
+      "parent": "PE-00",
+      "issue": 4,
+      "branch": "draft/ola5-pe-03-t0",
+      "path": "docs/05-engineering/workstreams/PE-03/T0-SYNTHESIS.md",
+      "task": "Modelo conceptual/lógico, fixture D6, calidad, migraciones futuras; no provisionar DB",
+      "deliver": "ER y diccionario/granos, contratos de dataset y pruebas SQL",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-07",
+      "title": "Modelo relacional y dimensional",
+      "parent": "PE-03",
+      "issue": 4,
+      "branch": "draft/ola5-sa-pe-07-t0",
+      "path": "docs/05-engineering/workstreams/PE-03/SA-PE-07/T0.md",
+      "task": "21 familias/48 entidades, selección 11 familias, claves tenant/escenario y grano",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-08",
+      "title": "Synthetic Data & Data Quality",
+      "parent": "PE-03",
+      "issue": 4,
+      "branch": "draft/ola5-sa-pe-08-t0",
+      "path": "docs/05-engineering/workstreams/PE-03/SA-PE-08/T0.md",
+      "task": "Dataset D6 coherente, identidad de caso/derecho/movimiento, lineage y pruebas; no microdatos",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-09",
+      "title": "PostgreSQL y RLS",
+      "parent": "PE-03",
+      "issue": 4,
+      "branch": "draft/ola5-sa-pe-09-t0",
+      "path": "docs/05-engineering/workstreams/PE-03/SA-PE-09/T0.md",
+      "task": "DDL/migraciones y RLS como diseño, pruebas dos sesiones/concurrencia después de gate; sin Supabase remoto",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "NEXT_AFTER_INITIAL_INPUTS",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "PE-04",
+      "title": "UX/UI & Design System",
+      "parent": "PE-00",
+      "issue": 5,
+      "branch": "draft/ola5-pe-04-t0",
+      "path": "docs/05-engineering/workstreams/PE-04/T0-SYNTHESIS.md",
+      "task": "Arquitectura de información y experiencia; Figma en lectura si existe; ningún nuevo archivo ni edición antes de autorización",
+      "deliver": "Flujos y wireframes documentales, sistema visual candidato, especificación accesible",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-10",
+      "title": "IA y navegación",
+      "parent": "PE-04",
+      "issue": 5,
+      "branch": "draft/ola5-sa-pe-10-t0",
+      "path": "docs/05-engineering/workstreams/PE-04/SA-PE-10/T0.md",
+      "task": "Resumen, detalle de caso, simulación; estados vacíos/error/N/D y jerarquía",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-11",
+      "title": "Diseño visual y componentes",
+      "parent": "PE-04",
+      "issue": 5,
+      "branch": "draft/ola5-sa-pe-11-t0",
+      "path": "docs/05-engineering/workstreams/PE-04/SA-PE-11/T0.md",
+      "task": "Tokens y componentes candidatos, tablas, gráficas y estados de evidencia; sin copiar marcas",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-12",
+      "title": "Prototipado y accesibilidad",
+      "parent": "PE-04",
+      "issue": 5,
+      "branch": "draft/ola5-sa-pe-12-t0",
+      "path": "docs/05-engineering/workstreams/PE-04/SA-PE-12/T0.md",
+      "task": "Criterios WCAG, lectura por teclado y pruebas de tareas; prototipo sólo tras gate Figma",
+      "deps": [
+        "PE-01",
+        "PE-02"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "PE-05",
+      "title": "Architecture & Backend",
+      "parent": "PE-00",
+      "issue": 6,
+      "branch": "draft/ola5-pe-05-t0",
+      "path": "docs/05-engineering/workstreams/PE-05/T0-SYNTHESIS.md",
+      "task": "ADR, límites de servicios, contratos API y cálculo; arquitectura candidata Cloudflare/Supabase; no infraestructura",
+      "deliver": "ADR, OpenAPI candidata y contrato motor determinístico",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-13",
+      "title": "Arquitectura y decisiones",
+      "parent": "PE-05",
+      "issue": 6,
+      "branch": "draft/ola5-sa-pe-13-t0",
+      "path": "docs/05-engineering/workstreams/PE-05/SA-PE-13/T0.md",
+      "task": "Evaluar Workers/static assets/API, Supabase acceso/RLS, costos y límites vigentes al diseñar; no planes contratados",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-14",
+      "title": "API y autorización",
+      "parent": "PE-05",
+      "issue": 6,
+      "branch": "draft/ola5-sa-pe-14-t0",
+      "path": "docs/05-engineering/workstreams/PE-05/SA-PE-14/T0.md",
+      "task": "READ/CALC/DRAFT sintético, contrato de errores/idempotencia, tenant, permisos y validación; sin SIDE_EFFECT",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-15",
+      "title": "Motor y servicios",
+      "parent": "PE-05",
+      "issue": 6,
+      "branch": "draft/ola5-sa-pe-15-t0",
+      "path": "docs/05-engineering/workstreams/PE-05/SA-PE-15/T0.md",
+      "task": "Interfaces de cálculo y reglas, integración de oráculos, sin dinero float, versionado; implementación sólo tras G52",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "PE-06",
+      "title": "Frontend Engineering",
+      "parent": "PE-00",
+      "issue": 7,
+      "branch": "draft/ola5-pe-06-t0",
+      "path": "docs/05-engineering/workstreams/PE-06/T0-SYNTHESIS.md",
+      "task": "Implementación UI después de PRD, UX y API congelados; primero inventario y plan",
+      "deliver": "Plan de componentes, integración de vistas y pruebas UI",
+      "deps": [
+        "PE-01",
+        "PE-04",
+        "PE-05"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-16",
+      "title": "Fundación frontend",
+      "parent": "PE-06",
+      "issue": 7,
+      "branch": "draft/ola5-sa-pe-16-t0",
+      "path": "docs/05-engineering/workstreams/PE-06/SA-PE-16/T0.md",
+      "task": "Stack candidato React/TS/Vite, estructura, navegación, estado y accesibilidad; no elegir librerías sin ADR",
+      "deps": [
+        "PE-01",
+        "PE-04",
+        "PE-05"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-17",
+      "title": "Control Tower y caso",
+      "parent": "PE-06",
+      "issue": 7,
+      "branch": "draft/ola5-sa-pe-17-t0",
+      "path": "docs/05-engineering/workstreams/PE-06/SA-PE-17/T0.md",
+      "task": "Indicadores, backlog, filtros, eventos y evidencia; no sumar snapshots/monedas",
+      "deps": [
+        "PE-01",
+        "PE-04",
+        "PE-05"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-18",
+      "title": "Simulador y exportación",
+      "parent": "PE-06",
+      "issue": 7,
+      "branch": "draft/ola5-sa-pe-18-t0",
+      "path": "docs/05-engineering/workstreams/PE-06/SA-PE-18/T0.md",
+      "task": "Escenarios determinísticos, mostrar supuestos/versión, exportaciones D6 aisladas; no datos reales",
+      "deps": [
+        "PE-01",
+        "PE-04",
+        "PE-05"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "PE-07",
+      "title": "Independent Assurance & Security",
+      "parent": "PE-00",
+      "issue": 8,
+      "branch": "draft/ola5-pe-07-t0",
+      "path": "docs/05-engineering/workstreams/PE-07/T0-SYNTHESIS.md",
+      "task": "Revisión independiente, privacidad, threat model, QA y veto; no aprobar el trabajo propio",
+      "deliver": "Test strategy, matriz riesgo/controles, dictamen QA independiente",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03",
+        "PE-04",
+        "PE-05",
+        "PE-06"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-19",
+      "title": "Financial QA",
+      "parent": "PE-07",
+      "issue": 8,
+      "branch": "draft/ola5-sa-pe-19-t0",
+      "path": "docs/05-engineering/workstreams/PE-07/SA-PE-19/T0.md",
+      "task": "Oráculos independientes, identities, tolerancias, metamórficas; contrasta PE-02/05",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03",
+        "PE-04",
+        "PE-05",
+        "PE-06"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-20",
+      "title": "Security & Privacy",
+      "parent": "PE-07",
+      "issue": 8,
+      "branch": "draft/ola5-sa-pe-20-t0",
+      "path": "docs/05-engineering/workstreams/PE-07/SA-PE-20/T0.md",
+      "task": "Threat model, autorización pre-retrieval, aislamiento, RLS/exports, secretos, no datos privados; veto P0",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03",
+        "PE-04",
+        "PE-05",
+        "PE-06"
+      ],
+      "queue": "READY_MANUAL_ACTIVATION",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-21",
+      "title": "Integration QA",
+      "parent": "PE-07",
+      "issue": 8,
+      "branch": "draft/ola5-sa-pe-21-t0",
+      "path": "docs/05-engineering/workstreams/PE-07/SA-PE-21/T0.md",
+      "task": "Cobertura requisito→test, unit/integration/E2E, a11y y regresión, evidencia y defectos",
+      "deps": [
+        "PE-01",
+        "PE-02",
+        "PE-03",
+        "PE-04",
+        "PE-05",
+        "PE-06"
+      ],
+      "queue": "NEXT_AFTER_INITIAL_INPUTS",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "PE-08",
+      "title": "DevEx, Integration & Release Readiness",
+      "parent": "PE-00",
+      "issue": 9,
+      "branch": "draft/ola5-pe-08-t0",
+      "path": "docs/05-engineering/workstreams/PE-08/T0-SYNTHESIS.md",
+      "task": "Integración, CI, reproducibilidad, release readiness; OLA6 fuera de alcance",
+      "deliver": "Plan Git/CI, checklist de integración, propuesta despliegue/rollback posterior",
+      "deps": [
+        "PE-03",
+        "PE-05",
+        "PE-06",
+        "PE-07"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-22",
+      "title": "DevEx y CI",
+      "parent": "PE-08",
+      "issue": 9,
+      "branch": "draft/ola5-sa-pe-22-t0",
+      "path": "docs/05-engineering/workstreams/PE-08/SA-PE-22/T0.md",
+      "task": "Worktrees/ramas, reproducibilidad, dependencias, CI aislada y no secretos; no activar infraestructura",
+      "deps": [
+        "PE-03",
+        "PE-05",
+        "PE-06",
+        "PE-07"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-23",
+      "title": "Integración y release",
+      "parent": "PE-08",
+      "issue": 9,
+      "branch": "draft/ola5-sa-pe-23-t0",
+      "path": "docs/05-engineering/workstreams/PE-08/SA-PE-23/T0.md",
+      "task": "Integrar sólo PR aceptados por autoridad, matrix compatibilidad y release candidate local",
+      "deps": [
+        "PE-03",
+        "PE-05",
+        "PE-06",
+        "PE-07"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    },
+    {
+      "id": "SA-PE-24",
+      "title": "Operación futura OLA6",
+      "parent": "PE-08",
+      "issue": 9,
+      "branch": "draft/ola5-sa-pe-24-t0",
+      "path": "docs/05-engineering/workstreams/PE-08/SA-PE-24/T0.md",
+      "task": "Costos/límites, observabilidad, backups/restore, rollback y publicación; sólo plan, no deploy",
+      "deps": [
+        "PE-03",
+        "PE-05",
+        "PE-06",
+        "PE-07"
+      ],
+      "queue": "WAITING_DEPENDENCIES",
+      "execution": "NOT_VERIFIED"
+    }
+  ],
+  "rule": "Issue comments and PR DRAFT are evidence; queue authorization is not execution. Do not freeze contracts until dependencies are reviewed; do not modify main."
+}
