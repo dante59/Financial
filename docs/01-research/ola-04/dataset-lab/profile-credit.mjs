@@ -1,0 +1,12 @@
+// Numeric CSV profile for UCI350 mirror; no raw output.
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+function profileCard(s){
+ const l=s.split(/\r?\n/).filter(x=>x.trim().length),parse=x=>x.split(",").map(v=>v.trim().replace(/^"|"$/g,"")),header=parse(l[0]),ids=new Set(),sameRow=new Set(),featuresWithTarget=new Set(),featureTargets=new Map(),conflicts=new Set(),counts={"0":0,"1":0},missing=Array(header.length).fill(0),invalid=Array(header.length).fill(0),outOfCode={educationOutsideDocumented1to4:0,marriageOutsideDocumented1to3:0,sexOutsideDocumented1to2:0},min=Array(header.length).fill(Infinity),max=Array(header.length).fill(-Infinity);let wrongWidth=0,duplicateId=0,duplicateFullRow=0,duplicateExcludingID=0,invalidTarget=0;
+ for(const row of l.slice(1)){const p=parse(row);if(p.length!==header.length){wrongWidth++;continue}for(let i=0;i<p.length;i++){if(p[i]===""||p[i]==="?"){missing[i]++;continue}let n=Number(p[i]);if(!Number.isSafeInteger(n)){invalid[i]++;continue}min[i]=Math.min(min[i],n);max[i]=Math.max(max[i],n)}
+ const y=p.at(-1);if(y==="0"||y==="1")counts[y]++;else invalidTarget++;if(ids.has(p[0]))duplicateId++;else ids.add(p[0]);const all=p.join(","),k=p.slice(1,-1).join(","),ky=k+","+y;if(sameRow.has(all))duplicateFullRow++;else sameRow.add(all);if(featuresWithTarget.has(ky))duplicateExcludingID++;else featuresWithTarget.add(ky);if(featureTargets.has(k)&&featureTargets.get(k)!==y)conflicts.add(k);else if(!featureTargets.has(k))featureTargets.set(k,y);
+ if(![1,2,3,4].includes(Number(p[3])))outOfCode.educationOutsideDocumented1to4++;if(![1,2,3].includes(Number(p[4])))outOfCode.marriageOutsideDocumented1to3++;if(![1,2].includes(Number(p[2])))outOfCode.sexOutsideDocumented1to2++;
+ }
+ return{rows:l.length-1,columns:header.length,header,idsUnique:ids.size,duplicateId,duplicateFullRow,duplicateExcludingID,conflictingFeatureGroups:conflicts.size,wrongWidth,invalidTarget,counts,missingCells:missing.reduce((a,b)=>a+b,0),invalidNumericCells:invalid.reduce((a,b)=>a+b,0),outOfCode,fields:header.map((name,i)=>({name,missing:missing[i],invalid:invalid[i],min:Number.isFinite(min[i])?min[i]:null,max:Number.isFinite(max[i])?max[i]:null}))}
+}
+const bytes=readFileSync(process.argv[2]);if(bytes.some(x=>x>127))throw Error('non-ASCII');console.log(JSON.stringify({bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex'),...profileCard(bytes.toString('ascii'))},null,2));
