@@ -1,0 +1,36 @@
+{
+  "scope": "Readback of archived profiler functions against exact pinned third-party files; same V8 execution, not independent source original or CLI",
+  "ref": "5c326b321974b3fff1ed9551c0db5abf730c8f96",
+  "checks": [
+    {
+      "source": "1year.arff",
+      "pass": true
+    },
+    {
+      "source": "2year.arff",
+      "pass": true
+    },
+    {
+      "source": "3year.arff",
+      "pass": true
+    },
+    {
+      "source": "4year.arff",
+      "pass": true
+    },
+    {
+      "source": "5year.arff",
+      "pass": true
+    },
+    {
+      "source": "UCI_Credit_Card.csv",
+      "pass": true
+    },
+    {
+      "source": "audit.mjs archived inputs",
+      "pass": true
+    }
+  ],
+  "total": 7,
+  "pass": 7
+}
