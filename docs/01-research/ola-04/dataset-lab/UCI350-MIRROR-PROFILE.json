@@ -1,0 +1,255 @@
+{
+  "id": "FOI-R12-UCI350-MIRROR-001",
+  "source": "Third-party CSV transformation of UCI 350; official XLS bytes and row equivalence not verified",
+  "mirrorRepo": "thomasXwang/UCI-Credit-card-defaults",
+  "mirrorCommit": "bd5bfe076cd2dbd57b84a52f62fbe56eca9e00b5",
+  "gitBlob": "f3823b03cfb881a958d78bdf2063c274752b881c",
+  "path": "UCI_Credit_Card.csv",
+  "bytes": 2862995,
+  "sha256": "a0f0ab49d6326671d6cd83be5c88dcf18007025fe9a53ecd699119c871176ca1",
+  "sourceDOI": "10.24432/C55S3H",
+  "license": "UCI original CC BY 4.0; verify conversion provenance before reuse",
+  "scope": "Aggregate inspection only. Pseudonymous historical consumer data; no raw data, demographic cross-tabulation or individual prediction published. No B2B inference.",
+  "rows": 30000,
+  "columns": 25,
+  "header": [
+    "ID",
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "default.payment.next.month"
+  ],
+  "idsUnique": 30000,
+  "duplicateId": 0,
+  "duplicateFullRow": 0,
+  "duplicateExcludingID": 35,
+  "conflictingFeatureGroups": 21,
+  "wrongWidth": 0,
+  "invalidTarget": 0,
+  "counts": {
+    "0": 23364,
+    "1": 6636
+  },
+  "missingCells": 0,
+  "invalidNumericCells": 0,
+  "outOfCode": {
+    "educationOutsideDocumented1to4": 345,
+    "marriageOutsideDocumented1to3": 54,
+    "sexOutsideDocumented1to2": 0
+  },
+  "fields": [
+    {
+      "name": "ID",
+      "missing": 0,
+      "invalid": 0,
+      "min": 1,
+      "max": 30000
+    },
+    {
+      "name": "LIMIT_BAL",
+      "missing": 0,
+      "invalid": 0,
+      "min": 10000,
+      "max": 1000000
+    },
+    {
+      "name": "SEX",
+      "missing": 0,
+      "invalid": 0,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "name": "EDUCATION",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 6
+    },
+    {
+      "name": "MARRIAGE",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 3
+    },
+    {
+      "name": "AGE",
+      "missing": 0,
+      "invalid": 0,
+      "min": 21,
+      "max": 79
+    },
+    {
+      "name": "PAY_0",
+      "missing": 0,
+      "invalid": 0,
+      "min": -2,
+      "max": 8
+    },
+    {
+      "name": "PAY_2",
+      "missing": 0,
+      "invalid": 0,
+      "min": -2,
+      "max": 8
+    },
+    {
+      "name": "PAY_3",
+      "missing": 0,
+      "invalid": 0,
+      "min": -2,
+      "max": 8
+    },
+    {
+      "name": "PAY_4",
+      "missing": 0,
+      "invalid": 0,
+      "min": -2,
+      "max": 8
+    },
+    {
+      "name": "PAY_5",
+      "missing": 0,
+      "invalid": 0,
+      "min": -2,
+      "max": 8
+    },
+    {
+      "name": "PAY_6",
+      "missing": 0,
+      "invalid": 0,
+      "min": -2,
+      "max": 8
+    },
+    {
+      "name": "BILL_AMT1",
+      "missing": 0,
+      "invalid": 0,
+      "min": -165580,
+      "max": 964511
+    },
+    {
+      "name": "BILL_AMT2",
+      "missing": 0,
+      "invalid": 0,
+      "min": -69777,
+      "max": 983931
+    },
+    {
+      "name": "BILL_AMT3",
+      "missing": 0,
+      "invalid": 0,
+      "min": -157264,
+      "max": 1664089
+    },
+    {
+      "name": "BILL_AMT4",
+      "missing": 0,
+      "invalid": 0,
+      "min": -170000,
+      "max": 891586
+    },
+    {
+      "name": "BILL_AMT5",
+      "missing": 0,
+      "invalid": 0,
+      "min": -81334,
+      "max": 927171
+    },
+    {
+      "name": "BILL_AMT6",
+      "missing": 0,
+      "invalid": 0,
+      "min": -339603,
+      "max": 961664
+    },
+    {
+      "name": "PAY_AMT1",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 873552
+    },
+    {
+      "name": "PAY_AMT2",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 1684259
+    },
+    {
+      "name": "PAY_AMT3",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 896040
+    },
+    {
+      "name": "PAY_AMT4",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 621000
+    },
+    {
+      "name": "PAY_AMT5",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 426529
+    },
+    {
+      "name": "PAY_AMT6",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 528666
+    },
+    {
+      "name": "default.payment.next.month",
+      "missing": 0,
+      "invalid": 0,
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "qa": {
+    "total": 12,
+    "pass": 12,
+    "checks": {
+      "size": true,
+      "blob": true,
+      "repeat": true,
+      "rows": true,
+      "columns": true,
+      "features": true,
+      "labels": true,
+      "ids": true,
+      "shape": true,
+      "missing": true,
+      "numeric": true,
+      "conservation": true
+    }
+  }
+}
