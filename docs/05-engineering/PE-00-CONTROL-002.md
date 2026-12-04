@@ -1,6 +1,133 @@
-# FOI-OLA05-CONTROL-002 — ejecución documental de la segunda tanda
+# FOI-OLA05-CONTROL-002 — orquestación y paquete de decisión G51
 
-2026-12-04 · PE-00 · BASE_SHA `187fcc4ea6dc274d2a9870cc0c02aff51816befd` · G51 IN_PREPARATION.
+2026-12-04 · PE-00 · BASE_SHA `187fcc4ea6dc274d2a9870cc0c02aff51816befd` · G51 IN_PREPARATION / READY_FOR_OWNER_DECISION.
+
+## Paquete vigente para decisión G51 — 2026-12-04T18:09:17Z
+
+**Estado: DOCUMENTARY_PACKAGE_READY_FOR_OWNER_DECISION.** Las ocho síntesis de área y las 24 entregas de especialistas están publicadas y verificadas: **32/32 roles subordinados con retorno**, más el control PE00 de este PR #10. G51 permanece IN_PREPARATION, sin aceptación ni freeze registrado. El dictamen independiente [PE07 final](https://github.com/dante59/Financial/blob/10c6a6697f9fb6dff75368a51625eeed071a9f93/docs/05-engineering/workstreams/PE-07/T0-SYNTHESIS.md) es **SUFICIENTE_DOCUMENTAL_PARA_DECISION_G51** y no identifica un P0/P1 documental material que impida presentar la decisión sobre los SHAs revisados.
+
+Esta sección y DISPATCH-REGISTER v1.5 constituyen el corte vigente. Los prompts, CLAIM y cortes posteriores en este archivo se preservan como historia; sus cifras o ausencias no describen el estado actual. La decisión G50 y la delegación DISPATCH-002 ya están registradas: no se solicita otra vez autorización de ingeniería documental.
+
+### C1. Ejecución, contrato permanente y alcance
+
+PE00 conserva su contrato de orquestación: coordinar autoridad/baseline/issues/gates, resolver dependencias y conflictos, revisar retornos, consolidar evidencia y recomendar; **la aceptación corresponde al propietario**. Se recuperaron las ocho entregas previas y las investigaciones OLA1–4. La sesión completó las 24 primeras entregas que faltaban, incluidas las cuatro continuaciones controladas, y reconcilió PE02/03/07 en sus PR existentes. SA19/20 se reactivaron para revisión independiente, SA21 evaluó cobertura final y SA23/PE08 consolidaron integración documental.
+
+La concurrencia real fue PE00 con hasta tres ejecutores subordinados, reasignados por unidad; 33 contratos lógicos no significan 33 procesos simultáneos. Los prompts publicados fueron ejecutados por subagentes de la sesión, con CLAIM/insumos/SHA/PR/readback/retorno en GitHub. Este mecanismo no constituye un servicio permanente ni despierta chats externos. Las dependencias de entrega que frenaban las síntesis ya tienen insumos; la aceptación y los contratos técnicos pendientes siguen separados.
+
+M01 permanece **Financial Operations Control Tower — Exceptions to Margin**, factoring Chile, tres vistas, 32 KPI candidatos/11 familias/30 nodos de referencia, 14 historias Must; D6 sintético versionado/D5 derivado, D2/D4 referencia y D7 desconocido. Las 30 referencias no equivalen a 30 nodos implementados. No se ampliaron MVP, fuentes privadas ni operaciones financieras.
+
+### C2. Ledger vigente de entregas
+
+Estado común **DRAFT_READY_VERIFIED / NOT_ACCEPTED**. Cada enlace de retorno fue releído en su issue y contiene el HEAD del propio rol. Las rutas y blobs completos figuran en DISPATCH-REGISTER.json. PE00 usa únicamente sus tres rutas autorizadas; su SHA de salida exacto se registra en el recibo final del issue #1, evitando autorreferencia.
+
+| Rol | PR DRAFT | HEAD_SHA | Evidencia del rol |
+|---|---|---|---|
+| PE-01 | [#28](https://github.com/dante59/Financial/pull/28) | `c9ed1788c33a2380c5b5e138da413b8d64af17ce` | [retorno](https://github.com/dante59/Financial/issues/2#issuecomment-7418483459) |
+| SA-PE-01 | [#11](https://github.com/dante59/Financial/pull/11) | `ba27110735766f10b4275a851494bde2893200db` | [retorno](https://github.com/dante59/Financial/issues/2#issuecomment-7416260956) |
+| SA-PE-02 | [#12](https://github.com/dante59/Financial/pull/12) | `c65250899df66831dae6681ac21f55c28141df0d` | [retorno](https://github.com/dante59/Financial/issues/2#issuecomment-7416263506) |
+| SA-PE-03 | [#19](https://github.com/dante59/Financial/pull/19) | `8b02693eed1d31c5c7cc15110c4adb5d7ba5dadd` | [retorno](https://github.com/dante59/Financial/issues/2#issuecomment-7417789406) |
+| PE-02 | [#14](https://github.com/dante59/Financial/pull/14) | `543f56ca3d5214436e39db636408c746151558c3` | [retorno](https://github.com/dante59/Financial/issues/3#issuecomment-7418756719) |
+| SA-PE-04 | [#13](https://github.com/dante59/Financial/pull/13) | `75110404fa2418f134d0a1042132b81e9f52c6eb` | [retorno](https://github.com/dante59/Financial/issues/3#issuecomment-7416263890) |
+| SA-PE-05 | [#25](https://github.com/dante59/Financial/pull/25) | `0c6e84350e9eadb0a86b7898de95fc441e8d9727` | [retorno](https://github.com/dante59/Financial/issues/3#issuecomment-7418220912) |
+| SA-PE-06 | [#20](https://github.com/dante59/Financial/pull/20) | `38d897bf6080a0b34659697c6f49373ffa114040` | [retorno](https://github.com/dante59/Financial/issues/3#issuecomment-7417826551) |
+| PE-03 | [#18](https://github.com/dante59/Financial/pull/18) | `b036587230f2849c8136b0749e102bf3559c11ee` | [retorno](https://github.com/dante59/Financial/issues/4#issuecomment-7418814912) |
+| SA-PE-07 | [#17](https://github.com/dante59/Financial/pull/17) | `dd2d6efc40bf20dd22d2b6786afdd4c8523f932f` | [retorno](https://github.com/dante59/Financial/issues/4#issuecomment-7416399767) |
+| SA-PE-08 | [#27](https://github.com/dante59/Financial/pull/27) | `fb417b48c9ebf3fb5231145c419905af300ee512` | [retorno](https://github.com/dante59/Financial/issues/4#issuecomment-7418393073) |
+| SA-PE-09 | [#21](https://github.com/dante59/Financial/pull/21) | `4b57cf24e9d6701b44b812a624340ec7fd505853` | [retorno](https://github.com/dante59/Financial/issues/4#issuecomment-7417839643) |
+| PE-04 | [#33](https://github.com/dante59/Financial/pull/33) | `959711844d7b8a24c20ac22acdd38eb014ea4bf4` | [retorno](https://github.com/dante59/Financial/issues/5#issuecomment-7419054638) |
+| SA-PE-10 | [#22](https://github.com/dante59/Financial/pull/22) | `9ede3f5c4dffb4664430015805dfcd050c30b64d` | [retorno](https://github.com/dante59/Financial/issues/5#issuecomment-7417940709) |
+| SA-PE-11 | [#30](https://github.com/dante59/Financial/pull/30) | `af544dbc7c40d13e8f2a95d19d6fa24370b40676` | [retorno](https://github.com/dante59/Financial/issues/5#issuecomment-7418864113) |
+| SA-PE-12 | [#24](https://github.com/dante59/Financial/pull/24) | `1995c205155420a1b1faede323c1f89b09288d53` | [retorno](https://github.com/dante59/Financial/issues/5#issuecomment-7418027795) |
+| PE-05 | [#34](https://github.com/dante59/Financial/pull/34) | `801aecd5c98b882d6c900bdb2eb008319999cb00` | [retorno](https://github.com/dante59/Financial/issues/6#issuecomment-7419230933) |
+| SA-PE-13 | [#23](https://github.com/dante59/Financial/pull/23) | `c6ecc9b7228673d36d306c4b4104eaad1c21fad5` | [retorno](https://github.com/dante59/Financial/issues/6#issuecomment-7418017519) |
+| SA-PE-14 | [#29](https://github.com/dante59/Financial/pull/29) | `9eb9099654031bceacf83d302a08360a1104d799` | [retorno](https://github.com/dante59/Financial/issues/6#issuecomment-7418706542) |
+| SA-PE-15 | [#31](https://github.com/dante59/Financial/pull/31) | `3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa` | [retorno](https://github.com/dante59/Financial/issues/6#issuecomment-7419247346) |
+| PE-06 | [#39](https://github.com/dante59/Financial/pull/39) | `30b17e2f5ecdca9fd8d8d8d1adaf99874f224020` | [retorno](https://github.com/dante59/Financial/issues/7#issuecomment-7419678764) |
+| SA-PE-16 | [#35](https://github.com/dante59/Financial/pull/35) | `466095380bb067c5333bedaadef3e27684707697` | [retorno](https://github.com/dante59/Financial/issues/7#issuecomment-7419243653) |
+| SA-PE-17 | [#36](https://github.com/dante59/Financial/pull/36) | `3c8451a46eebd5ed123873276a403c0cb9c5c0f9` | [retorno](https://github.com/dante59/Financial/issues/7#issuecomment-7419383376) |
+| SA-PE-18 | [#37](https://github.com/dante59/Financial/pull/37) | `db9820768c3fc36e4eab241b35f94610b572eaae` | [retorno](https://github.com/dante59/Financial/issues/7#issuecomment-7419522995) |
+| PE-07 | [#15](https://github.com/dante59/Financial/pull/15) | `10c6a6697f9fb6dff75368a51625eeed071a9f93` | [retorno](https://github.com/dante59/Financial/issues/8#issuecomment-7419950495) |
+| SA-PE-19 | [#16](https://github.com/dante59/Financial/pull/16) | `2bdc658a1c43a77405c6e576544c6d3064a32142` | [retorno](https://github.com/dante59/Financial/issues/8#issuecomment-7419323237) |
+| SA-PE-20 | [#26](https://github.com/dante59/Financial/pull/26) | `cf07086210e9b76d088159343c4922bba18fd3a2` | [retorno](https://github.com/dante59/Financial/issues/8#issuecomment-7419423995) |
+| SA-PE-21 | [#40](https://github.com/dante59/Financial/pull/40) | `ee658bb9ac67e7f67b3434ebd1f68497e538ca1b` | [retorno](https://github.com/dante59/Financial/issues/8#issuecomment-7419715730) |
+| PE-08 | [#42](https://github.com/dante59/Financial/pull/42) | `34b21fdee6c038f5aaa43b3b0a7c3e9adb30ed72` | [retorno](https://github.com/dante59/Financial/issues/9#issuecomment-7419867848) |
+| SA-PE-22 | [#32](https://github.com/dante59/Financial/pull/32) | `9be3b3268d1daa637284702ba60e30d90877d352` | [retorno](https://github.com/dante59/Financial/issues/9#issuecomment-7418967227) |
+| SA-PE-23 | [#41](https://github.com/dante59/Financial/pull/41) | `daa34bee7546f4e2bc24df039f2a76f9fa98ecc6` | [retorno](https://github.com/dante59/Financial/issues/9#issuecomment-7419759582) |
+| SA-PE-24 | [#38](https://github.com/dante59/Financial/pull/38) | `46100a48a010dbea65ee1975efe58ef1b1e6d144` | [retorno](https://github.com/dante59/Financial/issues/9#issuecomment-7419528661) |
+
+### C3. Revisión independiente y cambios que importan
+
+- **PE07 [PR #15](https://github.com/dante59/Financial/pull/15), HEAD `10c6a6697f9fb6dff75368a51625eeed071a9f93`:** leyó PE01–06, SA19/20/21 y complementos finales, incluido PE08. Reconciliación QA-GAP-01..07 y [retorno final](https://github.com/dante59/Financial/issues/8#issuecomment-7419950495). Recomienda presentar G51; todas las pruebas runtime siguen NOT_RUN.
+- **Finanzas, SA19 [PR #16](https://github.com/dante59/Financial/pull/16), `2bdc658a1c43a77405c6e576544c6d3064a32142`:** REV19-02 CLOSED_DOCUMENTARY. SA15 corrigió el origen en `3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa`; PE05 incorpora la misma regla. Tras reversos parciales, el reverso final cancela sólo el remanente por hoja. Ejemplo documental: original [6,4], parcial −[2,1], remanente [4,3], final −[4,3]; no se vuelve a negar el original completo. SA19 leyó los SHAs y cerró el hallazgo; ENG15-Q12 NOT_RUN.
+- **Seguridad, SA20 [PR #26](https://github.com/dante59/Financial/pull/26), `cf07086210e9b76d088159343c4922bba18fd3a2`, §12 vigente:** B01/B02 RESUELTO_DOC_G51 bajo la vía única Worker→PostgreSQL mínima y fuentes/escritores de autoridad definidos. REV20 exige lectura autoritativa final nueva y conserva carrera residual y bytes ya entregados. No es prueba de eficacia.
+- **SEC20-B04 permanece OPEN_G52 / LIMIT14:** deadline 10 s y lease 12 s no prueban cese. No se readmite por mero vencimiento ni una liberación tardía puede liberar reserva ajena. Propiedad/generación/atomicidad/recuperación y admisión global previa al coste Auth deben concretarse y revisarse antes de habilitar garantías o ejecución dependientes.
+- **Cobertura, SA21 [PR #40](https://github.com/dante59/Financial/pull/40), `ee658bb9ac67e7f67b3434ebd1f68497e538ca1b`:** 14 cadenas requisito→KPI/grano/población→D6/H08→API/motor→UI/estado→prueba futura con expected, evidencia y dueño. Cobertura diseñada, sin sumar IDs como tests exitosos.
+- **Integración, PE08 [PR #42](https://github.com/dante59/Financial/pull/42), `34b21fdee6c038f5aaa43b3b0a7c3e9adb30ed72`:** síntesis de SA22/23/24, compatibilidad, ownership/lease, gates, CI futuro, presupuesto y recuperación. Su texto sobre PE07 pendiente corresponde al corte anterior; PE07 final leyó PE08 como complemento compatible. No hay dependencia circular ni RC/integración técnica ejecutada.
+
+La precedencia de versiones está explícita. SA13/Data API y los bloqueos iniciales de PE07 son historia; SA14→PE03→PE05→SA20§12 y PE07 final sustentan la propuesta vigente. Los padres que citaron SA15 anterior no se reescriben como si hubieran leído el SHA futuro: PE05 ya contenía la precisión, SA19§13 revisó el origen corregido y SA21/PE07 comprobaron compatibilidad. Una nueva modificación material reabre sólo conclusiones afectadas.
+
+### C4. Diez decisiones de producto recomendadas al propietario
+
+Fuente: [PE01](https://github.com/dante59/Financial/blob/c9ed1788c33a2380c5b5e138da413b8d64af17ce/docs/05-engineering/workstreams/PE-01/T0-SYNTHESIS.md) y [PE07 final §8](https://github.com/dante59/Financial/blob/10c6a6697f9fb6dff75368a51625eeed071a9f93/docs/05-engineering/workstreams/PE-07/T0-SYNTHESIS.md), con deltas de PE02–06. Estado **RECOMMENDED_PENDING_OWNER** para todas. La recomendación selecciona propuestas concretas y conserva el detalle técnico de G52.
+
+| ID | Propuesta integrada para G51 | Razón |
+|---|---|---|
+| PRD01-D01 | OPS03: cierres de servicio por día por episodio; solicitudes únicas como auxiliar; backlog con reentradas y salidas disjuntas. | Evita que una reapertura genere llegadas nuevas o un saldo incorrecto. |
+| PRD01-D02 | CAL05-400-v1, SLA05-P60-v1, RECON05-T1-v1 y Q05-400-v1 separada como políticas demostrativas D6. | Permite especificar plazos y cohortes sin atribuir reglas legales o empresariales. |
+| PRD01-D03 | FIN03/06 N/D sin política de reconocimiento ni asientos; margen esperado en su contrato separado. | Evita presentar ingreso/fondeo contractual como devengo observado. |
+| PRD01-D04 | TEC20 neta canónica con diferencias brutas/partidas/estado auxiliares; OPS33 con exigibilidad y cobertura o N/D. | Neto cero no demuestra conciliación completa ni puntualidad. |
+| PRD01-D05 | 14 historias Must para M01 completo; prioridad de entrega y severidad de defectos separadas. | Mantiene alcance trazable y evita excluir controles por una etiqueta P1 heredada. |
+| PRD01-D06 | Borrador DRAFT efímero, sin guardar, compartir, importar ni modificar baseline; recarga pierde borrador/sesión. | Acota persistencia y autoridad; debe comunicarse en UX y accesibilidad. |
+| PRD01-D07 | JSON EXP18 mínimo, integral, tipado, acotado, reconstruido/recalculado/revalidado por servidor; CSV no soportado en el alcance inicial. Schema/canonicalización/descriptor exactos quedan G52. | Produce evidencia con contexto sin añadir dumps o un nuevo canal de datos. |
+| PRD01-D08 | WCAG 2.2 AA como objetivo futuro del proceso completo, sin declarar conformidad. | Define criterios revisables para navegación, estados, autenticación y evidencia. |
+| PRD01-D09 | AUTH14/20+REV20: autoridad vigente por solicitud y recheck nuevo final; denegar decisiones posteriores al commit de revocación con límites para trabajo en curso y bytes entregados. Una vía de negocio propuesta Worker→PostgreSQL mínimo, sin fallback Data API; detalles técnicos/pins quedan G52. | Hace comprobable la promesa de acceso; evita afirmar revocación instantánea. |
+| PRD01-D10 | P08-CORE SPEC_ONLY/H08 separados; fórmulas/redondeos por versión, costo R13 mensual combinado y edición libre PAR15 acotada; sin seed/hash inventado ni beneficio causal inferido. Rangos/algoritmos técnicos finales quedan G52. | Une el recorrido de casos sin mezclar oráculos ni inferir beneficio causal real. |
+
+D02 comprende CAL05-400-v1 (400 minutos prácticos por día), SLA05-P60-v1 (60 minutos prácticos desde recepción), Q05-400-v1 (madurez de calidad desde primera evaluación, separada del SLA) y RECON05-T1-v1 (fin del primer día práctico estrictamente posterior a la fecha valor), con calendario D6/UTC explícito. No son reglas legales ni prácticas empresariales demostradas.
+
+D01 mantiene Bf=B0+A+R+Tentrada−C−X−Tsalida, cierres por episodio y solicitudes únicas auxiliares; reapertura no es primera recepción. D03 evita convertir margen esperado en ingreso reconocido. D04 impide declarar conciliación por neto cero si quedan partidas/diferencias o cobertura desconocida. D07 propone límites conjuntos de 1.000 registros y 1.048.576 bytes para todo el JSON UTF-8, sin exportación parcial; schema/canonicalización/descriptor exactos esperan G52. D09 no promete revocación instantánea ni recuperación de bytes descargados.
+
+### C5. Condiciones, dependencias y criterios de cierre por fase
+
+| Condición | Dueño | Estado | Cierre necesario |
+|---|---|---|---|
+| G52-LIMIT14 | PE-05 / PE-08 / SA-PE-24 | OPEN_G52 | Admisión global previa a Auth, reserva/lease, trabajo que sobrevive al vencimiento, liberación tardía y presupuesto verificable. |
+| G52-AUTH14-HOOK/ADAPTER | PE-03 / PE-05 / SA-PE-09 / SA-PE-14 | CONTRACT_AND_PINS_PENDING | Versiones y perfil Auth/PG, fuentes/escritores mínimos, orden y semántica de commit/rollback/refresh, sesión vigente y contexto/pooling. |
+| NUM15/ALLOC15/DISC15/PAR15 | PE-02 / PE-05 / SA-PE-15; revisión SA-PE-19 | TECHNICAL_RATIFICATION_PENDING | Precisión, fronteras, algoritmos, rangos y representación exacta; REV19-02 cerrado documentalmente, ejecución no realizada. |
+| CANONICALIZATION/EXP18 | PE-05 / PE-06 / SA-PE-18 | CONTRACT_DETAILS_PENDING | Esquema cerrado, bytes canónicos, digests y descriptor de integridad externo; materialización y pruebas posteriores. |
+| COMPATIBILITY/FIXTURE | PE-03 / PE-05 / PE-06 / PE-08 | PINS_AND_REAL_ARTIFACTS_PENDING | Versiones/lockfiles/entornos y fixture materializable; hoy SPEC_ONLY, hashes y builds no creados. |
+| RUNTIME_EVIDENCE | PE-07 con especialistas independientes | NOT_RUN_G53_G54 | Motor, PostgreSQL/RLS real, dos sesiones/concurrencia, seguridad, UI/accesibilidad, exportación y demo; ningún lab histórico sustituye evidencia. |
+| G55/OLA6 | PE-08 / propietario | BLOCKED_SEPARATE_AUTHORIZATION | Presupuesto/capacidad, retención, continuidad/restore/rollback y readiness reales; autorización expresa de infraestructura/publicación por separado. |
+
+G51 decide el contrato de producto con estas condiciones explícitas. No hace falta ejecutar código para demostrar suficiencia documental; tampoco basta un documento para acreditar eficacia. G52 requiere contratos y pins concretos y autorización local separada; G53–54 requieren evidencia real reproducible; G55 readiness no abre OLA6. Aceptar producto no autoriza merge, CI alojada, Figma, infraestructura o publicación.
+
+Criterios antes de solicitar G52: LIMIT14 con invariantes de reserva/recuperación/admisión y revisión SA20; AUTH/HOOK/ADAPTER/perfiles mínimos versionados; NUM/ALLOC/DISC/PAR con representación, fronteras, cotas y presupuesto revisados por SA19; schema/bytes/digests/descriptor EXP18 y componentes API/UI coherentes; matriz de compatibilidad, fixture materializable y plan probatorio. Los mecanismos no se seleccionan aquí por inferencia ni las versiones se inventan.
+
+### C6. Evidencia real y límites de la verificación
+
+PE00 verificó el inventario abierto completo: **33 PR DRAFT, 35 rutas exclusivas, cero superposiciones**, HEAD esperados y ramas/base correctos, 32 archivos de rol disponibles por SHA/blob y 32 retornos propios leídos. Cada rol distinto de PE00 cambia sólo su Markdown; PE00 cambia sólo PE-00-G50-LAUNCH.md, PE-00-CONTROL-002.md y DISPATCH-REGISTER.json. Se validó la forma de los SHA fijados en los 32 documentos (42 pins de commit distintos, sin malformados). Este chequeo de forma no sustituye la lectura ni demuestra que todo enlace externo exista.
+
+El corte de metadata parte de PE00 `4026f9b2955acf8be12395ff7b4d2736a2993dc8` y main `187fcc4ea6dc274d2a9870cc0c02aff51816befd`. La publicación de este paquete sólo avanzará la rama PE00 mediante commit normal y expected_sha, sin force. El recibo final #1 añadirá SHA, blobs, readback íntegro, diff de tres rutas y main posterior; no se intenta escribir el SHA de un commit dentro de sí mismo.
+
+Comprobación documental previa PE00: 20 identidades enteras de CORE propuesto coincidieron (fuente SA08 `fb417b48c9ebf3fb5231145c419905af300ee512`). Esto sólo coteja las tablas del documento. CORE es SPEC_ONLY/NOT_MATERIALIZED; seed/bytes/hash real NOT_CREATED. No se ejecutaron aplicación, laboratorios, SQL/PG/RLS, UI/a11y, CI/build, exportación, carga, backup/restore ni tests de seguridad. Todo observed runtime sigue NOT_RUN. Los oráculos históricos no equivalen a pruebas del futuro MVP.
+
+Los controles administrativos efectivos siguen parcialmente desconocidos: SA22 observó main protected=false y rulesets vacíos, con lectura administrativa limitada; no se modificó protección ni se infirió su enforcement completo. Los PR permanecen DRAFT y ningún entregable está aceptado/mergeado. No existe RC ni producto desplegado.
+
+### C7. Reservas históricas y decisión solicitada
+
+Se mantienen originales OLA1/DATA001–049; R07-C original/hashes/12 de 13; R11 práctica privada; R12 adquisición/equivalencia/licencias/BPI/ChileCompra; PG/RLS/CDC/concurrencia; BPMN/OCEL/PM4Py formal; seguridad/restore/proveedores; revisión jurídica; demanda/adopción/causalidad/costos/beneficio D7. G50 las reconoce como condiciones de trabajo, sin resolverlas. **R13 no se acepta retrospectivamente; veto de producción intacto.**
+
+**Recomendación PE00:** aceptar G51 con PRD01-D01..10 integradas y las condiciones de C5. Es posible decidir el producto porque las contradicciones documentales materiales se han conciliado y el dictamen independiente es suficiente. Es prematuro abrir programación G52 porque faltan mecanismos/pins concretos y su revisión, en especial LIMIT14.
+
+La siguiente decisión corresponde al propietario por FOI/PLAN y DISPATCH-002, no por falta de permiso documental. Puede aceptar el paquete, modificar decisiones identificadas por ID o diferir con motivo. No se registra ninguna de esas opciones como ocurrida.
+
+**Texto propuesto de decisión, aún NO aceptado:** «Apruebo G51 para M01 sobre el paquete PE00 identificado en el recibo final del issue #1 y el dictamen PE07 10c6a6697f9fb6dff75368a51625eeed071a9f93; acepto PRD01-D01..D10 integradas, con D6 y reservas históricas. Mantengo las condiciones G52 de C5 y los PR DRAFT. Esta decisión no autoriza código, merge/main, CI, Figma, infraestructura, OLA6 ni aceptación retrospectiva R13».
+
+Tras esa decisión, PE00 retomará la ingeniería documental ya autorizada para cerrar G52 con los dueños de C5 y revisión independiente; presentará un contrato técnico y alcance de programación local concretos antes de solicitar esa autorización separada. No se pide aprobar treinta y tres hilos por separado ni se convierte el acuerdo de agentes en aceptación.
+
+## Historial conservado de mandato, prompts y cortes
+
+Lo que sigue describe la apertura y progresión de la sesión. Su estado histórico no prevalece sobre C1–C7, DISPATCH-REGISTER v1.5, el dictamen final y comentarios posteriores del issue #1.
 
 ## Mandato vigente
 
