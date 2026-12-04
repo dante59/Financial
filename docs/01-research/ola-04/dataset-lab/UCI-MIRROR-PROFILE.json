@@ -1,0 +1,3856 @@
+{
+  "id": "FOI-R12-UCI-MIRROR-001",
+  "source": "Third-party mirror; official original byte equivalence NOT VERIFIED",
+  "mirrorRepo": "alexiavinci/Polish-Bankruptcy-Dataset",
+  "mirrorCommit": "599d980edfc548402faa98828a1a362350780ae1",
+  "originalDOI": "10.24432/C5F600",
+  "originalLicense": "CC BY 4.0 (UCI metadata; mirror provenance not verified)",
+  "profiledFiles": 5,
+  "rowsTotal": 43405,
+  "bytesTotal": 21319380,
+  "positiveTotalNotUniqueEntities": 2091,
+  "profiles": [
+    {
+      "path": "1year.arff",
+      "mirrorCommit": "599d980edfc548402faa98828a1a362350780ae1",
+      "gitBlob": "ca31f556d8f5c5e8fd2e1515f5971964f6e11397",
+      "bytes": 3432892,
+      "sha256": "978ce71a4809e964dda43d46a368c27a1a36df1e0b6345f215473ec9c3b12add",
+      "predictionHorizonYears": 5,
+      "officialReportedRows": 7027,
+      "officialReportedPositive": 271,
+      "relation": "@relation '1year-weka.filters.unsupervised.instance.SubsetByExpression-Enot ismissing(ATT20)'",
+      "columns": 65,
+      "features": 64,
+      "target": [
+        "class",
+        "{0,1}"
+      ],
+      "rows": 7027,
+      "counts": {
+        "0": 6756,
+        "1": 271
+      },
+      "positivePct": 3.856553,
+      "invalidWidth": 0,
+      "invalidLabel": 0,
+      "rowsMissing": 3833,
+      "rowsMissingByClass": {
+        "0": 3592,
+        "1": 241
+      },
+      "allMissingRows": 0,
+      "missingCells": 5835,
+      "missingCellsPct": 1.297451,
+      "duplicateExact": 82,
+      "duplicateCanonical": 82,
+      "duplicateFeatures": 82,
+      "conflictingFeatureGroups": 0,
+      "nonfiniteCells": 0,
+      "perFeature": [
+        {
+          "name": "Attr1",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 45,
+          "nonfinite": 0,
+          "min": -256.89,
+          "max": 94.28
+        },
+        {
+          "name": "Attr2",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 23,
+          "nonfinite": 0,
+          "min": -72.162,
+          "max": 441.5
+        },
+        {
+          "name": "Attr3",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 20,
+          "nonfinite": 0,
+          "min": -440.5,
+          "max": 1
+        },
+        {
+          "name": "Attr4",
+          "type": "numeric",
+          "missing": 30,
+          "missingPct": 0.426925,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 1017.8
+        },
+        {
+          "name": "Attr5",
+          "type": "numeric",
+          "missing": 8,
+          "missingPct": 0.113847,
+          "zeros": 19,
+          "nonfinite": 0,
+          "min": -2722100,
+          "max": 990900
+        },
+        {
+          "name": "Attr6",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 2675,
+          "nonfinite": 0,
+          "min": -397.89,
+          "max": 303.67
+        },
+        {
+          "name": "Attr7",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 4,
+          "nonfinite": 0,
+          "min": -189.56,
+          "max": 453.77
+        },
+        {
+          "name": "Attr8",
+          "type": "numeric",
+          "missing": 25,
+          "missingPct": 0.355771,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -141.41,
+          "max": 1452.2
+        },
+        {
+          "name": "Attr9",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.014231,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.000005,
+          "max": 3876.1
+        },
+        {
+          "name": "Attr10",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -440.55,
+          "max": 1099.5
+        },
+        {
+          "name": "Attr11",
+          "type": "numeric",
+          "missing": 39,
+          "missingPct": 0.555002,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -189.45,
+          "max": 453.78
+        },
+        {
+          "name": "Attr12",
+          "type": "numeric",
+          "missing": 30,
+          "missingPct": 0.426925,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -23.207,
+          "max": 331.46
+        },
+        {
+          "name": "Attr13",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -607.42,
+          "max": 13315
+        },
+        {
+          "name": "Attr14",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 4,
+          "nonfinite": 0,
+          "min": -189.56,
+          "max": 453.77
+        },
+        {
+          "name": "Attr15",
+          "type": "numeric",
+          "missing": 2,
+          "missingPct": 0.028462,
+          "zeros": 23,
+          "nonfinite": 0,
+          "min": -5611900,
+          "max": 3599100
+        },
+        {
+          "name": "Attr16",
+          "type": "numeric",
+          "missing": 25,
+          "missingPct": 0.355771,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -42.322,
+          "max": 405.33
+        },
+        {
+          "name": "Attr17",
+          "type": "numeric",
+          "missing": 25,
+          "missingPct": 0.355771,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -0.41292,
+          "max": 1529.9
+        },
+        {
+          "name": "Attr18",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 4,
+          "nonfinite": 0,
+          "min": -189.56,
+          "max": 453.77
+        },
+        {
+          "name": "Attr19",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 5,
+          "nonfinite": 0,
+          "min": -622.06,
+          "max": 2156.8
+        },
+        {
+          "name": "Attr20",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 135,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 7809200
+        },
+        {
+          "name": "Attr21",
+          "type": "numeric",
+          "missing": 1622,
+          "missingPct": 23.082396,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -1325,
+          "max": 27900
+        },
+        {
+          "name": "Attr22",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 608,
+          "nonfinite": 0,
+          "min": -216.8,
+          "max": 454.64
+        },
+        {
+          "name": "Attr23",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 46,
+          "nonfinite": 0,
+          "min": -634.59,
+          "max": 2156.8
+        },
+        {
+          "name": "Attr24",
+          "type": "numeric",
+          "missing": 124,
+          "missingPct": 1.764622,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -189.56,
+          "max": 831.66
+        },
+        {
+          "name": "Attr25",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -459.56,
+          "max": 1353.3
+        },
+        {
+          "name": "Attr26",
+          "type": "numeric",
+          "missing": 25,
+          "missingPct": 0.355771,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -21.793,
+          "max": 612.88
+        },
+        {
+          "name": "Attr27",
+          "type": "numeric",
+          "missing": 311,
+          "missingPct": 4.425786,
+          "zeros": 496,
+          "nonfinite": 0,
+          "min": -14790,
+          "max": 2040800
+        },
+        {
+          "name": "Attr28",
+          "type": "numeric",
+          "missing": 34,
+          "missingPct": 0.483848,
+          "zeros": 20,
+          "nonfinite": 0,
+          "min": -490.09,
+          "max": 1570
+        },
+        {
+          "name": "Attr29",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.17609,
+          "max": 9.3861
+        },
+        {
+          "name": "Attr30",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 22,
+          "nonfinite": 0,
+          "min": -149.07,
+          "max": 152860
+        },
+        {
+          "name": "Attr31",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -622.06,
+          "max": 2156.8
+        },
+        {
+          "name": "Attr32",
+          "type": "numeric",
+          "missing": 38,
+          "missingPct": 0.540771,
+          "zeros": 30,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 351630
+        },
+        {
+          "name": "Attr33",
+          "type": "numeric",
+          "missing": 30,
+          "missingPct": 0.426925,
+          "zeros": 29,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 884.2
+        },
+        {
+          "name": "Attr34",
+          "type": "numeric",
+          "missing": 25,
+          "missingPct": 0.355771,
+          "zeros": 29,
+          "nonfinite": 0,
+          "min": -280.26,
+          "max": 884.2
+        },
+        {
+          "name": "Attr35",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 24,
+          "nonfinite": 0,
+          "min": -169.47,
+          "max": 445.47
+        },
+        {
+          "name": "Attr36",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.000005,
+          "max": 3876.1
+        },
+        {
+          "name": "Attr37",
+          "type": "numeric",
+          "missing": 2740,
+          "missingPct": 38.992458,
+          "zeros": 4,
+          "nonfinite": 0,
+          "min": -525.52,
+          "max": 398920
+        },
+        {
+          "name": "Attr38",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -440.55,
+          "max": 1099.5
+        },
+        {
+          "name": "Attr39",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 25,
+          "nonfinite": 0,
+          "min": -701.63,
+          "max": 2156.5
+        },
+        {
+          "name": "Attr40",
+          "type": "numeric",
+          "missing": 30,
+          "missingPct": 0.426925,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -101.27,
+          "max": 1014.6
+        },
+        {
+          "name": "Attr41",
+          "type": "numeric",
+          "missing": 84,
+          "missingPct": 1.195389,
+          "zeros": 25,
+          "nonfinite": 0,
+          "min": -77.791,
+          "max": 813.14
+        },
+        {
+          "name": "Attr42",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 608,
+          "nonfinite": 0,
+          "min": -701.63,
+          "max": 2156.8
+        },
+        {
+          "name": "Attr43",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 30393000
+        },
+        {
+          "name": "Attr44",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 22,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 22584000
+        },
+        {
+          "name": "Attr45",
+          "type": "numeric",
+          "missing": 134,
+          "missingPct": 1.90693,
+          "zeros": 46,
+          "nonfinite": 0,
+          "min": -256230,
+          "max": 5986.8
+        },
+        {
+          "name": "Attr46",
+          "type": "numeric",
+          "missing": 31,
+          "missingPct": 0.441156,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -101.26,
+          "max": 1017.8
+        },
+        {
+          "name": "Attr47",
+          "type": "numeric",
+          "missing": 29,
+          "missingPct": 0.412694,
+          "zeros": 134,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 62233
+        },
+        {
+          "name": "Attr48",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 93,
+          "nonfinite": 0,
+          "min": -218.42,
+          "max": 405.59
+        },
+        {
+          "name": "Attr49",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 93,
+          "nonfinite": 0,
+          "min": -9001,
+          "max": 31.639
+        },
+        {
+          "name": "Attr50",
+          "type": "numeric",
+          "missing": 25,
+          "missingPct": 0.355771,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 261.5
+        },
+        {
+          "name": "Attr51",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.042692,
+          "zeros": 28,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 441.5
+        },
+        {
+          "name": "Attr52",
+          "type": "numeric",
+          "missing": 29,
+          "missingPct": 0.412694,
+          "zeros": 30,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 453.96
+        },
+        {
+          "name": "Attr53",
+          "type": "numeric",
+          "missing": 34,
+          "missingPct": 0.483848,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -130.47,
+          "max": 180440
+        },
+        {
+          "name": "Attr54",
+          "type": "numeric",
+          "missing": 34,
+          "missingPct": 0.483848,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -122.03,
+          "max": 180440
+        },
+        {
+          "name": "Attr55",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 21,
+          "nonfinite": 0,
+          "min": -800470,
+          "max": 4398400
+        },
+        {
+          "name": "Attr56",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1108300,
+          "max": 1
+        },
+        {
+          "name": "Attr57",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.014231,
+          "zeros": 85,
+          "nonfinite": 0,
+          "min": -315.37,
+          "max": 126.67
+        },
+        {
+          "name": "Attr58",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -0.004194,
+          "max": 1108300
+        },
+        {
+          "name": "Attr59",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.014231,
+          "zeros": 2743,
+          "nonfinite": 0,
+          "min": -327.97,
+          "max": 119.58
+        },
+        {
+          "name": "Attr60",
+          "type": "numeric",
+          "missing": 135,
+          "missingPct": 1.921161,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.000047,
+          "max": 2137800
+        },
+        {
+          "name": "Attr61",
+          "type": "numeric",
+          "missing": 22,
+          "missingPct": 0.313078,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.000016,
+          "max": 21110
+        },
+        {
+          "name": "Attr62",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 30,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 25016000
+        },
+        {
+          "name": "Attr63",
+          "type": "numeric",
+          "missing": 30,
+          "missingPct": 0.426925,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.000015,
+          "max": 1042.2
+        },
+        {
+          "name": "Attr64",
+          "type": "numeric",
+          "missing": 34,
+          "missingPct": 0.483848,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.00001,
+          "max": 294770
+        }
+      ],
+      "topMissing": [
+        {
+          "name": "Attr37",
+          "missing": 2740,
+          "pct": 38.992458
+        },
+        {
+          "name": "Attr21",
+          "missing": 1622,
+          "pct": 23.082396
+        },
+        {
+          "name": "Attr27",
+          "missing": 311,
+          "pct": 4.425786
+        },
+        {
+          "name": "Attr60",
+          "missing": 135,
+          "pct": 1.921161
+        },
+        {
+          "name": "Attr45",
+          "missing": 134,
+          "pct": 1.90693
+        }
+      ]
+    },
+    {
+      "path": "2year.arff",
+      "mirrorCommit": "599d980edfc548402faa98828a1a362350780ae1",
+      "gitBlob": "1aff8ef0bd975adc0e353dcae88a61bcba0edc3f",
+      "bytes": 4987459,
+      "sha256": "ec67460055735857b84a73d961193e2b7313147c1b93d900f08400e4071bdb7c",
+      "predictionHorizonYears": 4,
+      "officialReportedRows": 10173,
+      "officialReportedPositive": 400,
+      "relation": "@relation '1year-weka.filters.unsupervised.instance.SubsetByExpression-Enot ismissing(ATT20)'",
+      "columns": 65,
+      "features": 64,
+      "target": [
+        "class",
+        "{0,1}"
+      ],
+      "rows": 10173,
+      "counts": {
+        "0": 9773,
+        "1": 400
+      },
+      "positivePct": 3.931977,
+      "invalidWidth": 0,
+      "invalidLabel": 0,
+      "rowsMissing": 6085,
+      "rowsMissingByClass": {
+        "0": 5758,
+        "1": 327
+      },
+      "allMissingRows": 0,
+      "missingCells": 12157,
+      "missingCellsPct": 1.867228,
+      "duplicateExact": 90,
+      "duplicateCanonical": 90,
+      "duplicateFeatures": 90,
+      "conflictingFeatureGroups": 0,
+      "nonfiniteCells": 0,
+      "perFeature": [
+        {
+          "name": "Attr1",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 51,
+          "nonfinite": 0,
+          "min": -75.331,
+          "max": 7.3727
+        },
+        {
+          "name": "Attr2",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 18,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 480.96
+        },
+        {
+          "name": "Attr3",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -479.96,
+          "max": 5.5022
+        },
+        {
+          "name": "Attr4",
+          "type": "numeric",
+          "missing": 22,
+          "missingPct": 0.216259,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.0020792,
+          "max": 4881.6
+        },
+        {
+          "name": "Attr5",
+          "type": "numeric",
+          "missing": 24,
+          "missingPct": 0.235919,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -438250,
+          "max": 70686
+        },
+        {
+          "name": "Attr6",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 4455,
+          "nonfinite": 0,
+          "min": -508.41,
+          "max": 35.551
+        },
+        {
+          "name": "Attr7",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -75.331,
+          "max": 649.23
+        },
+        {
+          "name": "Attr8",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.176939,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1.5945,
+          "max": 18554
+        },
+        {
+          "name": "Attr9",
+          "type": "numeric",
+          "missing": 4,
+          "missingPct": 0.03932,
+          "zeros": 62,
+          "nonfinite": 0,
+          "min": -0.61259,
+          "max": 9742.3
+        },
+        {
+          "name": "Attr10",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -479.91,
+          "max": 74.434
+        },
+        {
+          "name": "Attr11",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 10,
+          "nonfinite": 0,
+          "min": -65.624,
+          "max": 681.54
+        },
+        {
+          "name": "Attr12",
+          "type": "numeric",
+          "missing": 22,
+          "missingPct": 0.216259,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -455.59,
+          "max": 1744.5
+        },
+        {
+          "name": "Attr13",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -1317.6,
+          "max": 9247.9
+        },
+        {
+          "name": "Attr14",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -75.331,
+          "max": 649.23
+        },
+        {
+          "name": "Attr15",
+          "type": "numeric",
+          "missing": 12,
+          "missingPct": 0.117959,
+          "zeros": 9,
+          "nonfinite": 0,
+          "min": -2132900,
+          "max": 1831700
+        },
+        {
+          "name": "Attr16",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.186769,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -214.67,
+          "max": 1744.5
+        },
+        {
+          "name": "Attr17",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.176939,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 18555
+        },
+        {
+          "name": "Attr18",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -75.331,
+          "max": 649.23
+        },
+        {
+          "name": "Attr19",
+          "type": "numeric",
+          "missing": 64,
+          "missingPct": 0.629116,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -1325.6,
+          "max": 9230.5
+        },
+        {
+          "name": "Attr20",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 494,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 70962
+        },
+        {
+          "name": "Attr21",
+          "type": "numeric",
+          "missing": 3164,
+          "missingPct": 31.101936,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 6964.2
+        },
+        {
+          "name": "Attr22",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 966,
+          "nonfinite": 0,
+          "min": -65.624,
+          "max": 681.54
+        },
+        {
+          "name": "Attr23",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 48,
+          "nonfinite": 0,
+          "min": -1325.6,
+          "max": 9230.5
+        },
+        {
+          "name": "Attr24",
+          "type": "numeric",
+          "missing": 225,
+          "missingPct": 2.211737,
+          "zeros": 18,
+          "nonfinite": 0,
+          "min": -75.331,
+          "max": 649.23
+        },
+        {
+          "name": "Attr25",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -500.93,
+          "max": 48.669
+        },
+        {
+          "name": "Attr26",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.186769,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -214.67,
+          "max": 1744.5
+        },
+        {
+          "name": "Attr27",
+          "type": "numeric",
+          "missing": 706,
+          "missingPct": 6.939939,
+          "zeros": 694,
+          "nonfinite": 0,
+          "min": -157160,
+          "max": 4208800
+        },
+        {
+          "name": "Attr28",
+          "type": "numeric",
+          "missing": 212,
+          "missingPct": 2.083948,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -3829.9,
+          "max": 10033
+        },
+        {
+          "name": "Attr29",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -0.88606,
+          "max": 9.4648
+        },
+        {
+          "name": "Attr30",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -380.55,
+          "max": 62048
+        },
+        {
+          "name": "Attr31",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -1325.6,
+          "max": 9244.3
+        },
+        {
+          "name": "Attr32",
+          "type": "numeric",
+          "missing": 87,
+          "missingPct": 0.855205,
+          "zeros": 19,
+          "nonfinite": 0,
+          "min": -164.78,
+          "max": 17364000
+        },
+        {
+          "name": "Attr33",
+          "type": "numeric",
+          "missing": 22,
+          "missingPct": 0.216259,
+          "zeros": 71,
+          "nonfinite": 0,
+          "min": -19.197,
+          "max": 21944
+        },
+        {
+          "name": "Attr34",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.176939,
+          "zeros": 70,
+          "nonfinite": 0,
+          "min": -309,
+          "max": 21944
+        },
+        {
+          "name": "Attr35",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 62,
+          "nonfinite": 0,
+          "min": -61.455,
+          "max": 626.92
+        },
+        {
+          "name": "Attr36",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 44,
+          "nonfinite": 0,
+          "min": -0.00085719,
+          "max": 9742.3
+        },
+        {
+          "name": "Attr37",
+          "type": "numeric",
+          "missing": 4518,
+          "missingPct": 44.411678,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -89.392,
+          "max": 72701
+        },
+        {
+          "name": "Attr38",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -479.91,
+          "max": 74.689
+        },
+        {
+          "name": "Attr39",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 57,
+          "nonfinite": 0,
+          "min": -1395.8,
+          "max": 21.386
+        },
+        {
+          "name": "Attr40",
+          "type": "numeric",
+          "missing": 22,
+          "missingPct": 0.216259,
+          "zeros": 6,
+          "nonfinite": 0,
+          "min": -12.545,
+          "max": 4849.3
+        },
+        {
+          "name": "Attr41",
+          "type": "numeric",
+          "missing": 197,
+          "missingPct": 1.936499,
+          "zeros": 15,
+          "nonfinite": 0,
+          "min": -1234.4,
+          "max": 990.08
+        },
+        {
+          "name": "Attr42",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 962,
+          "nonfinite": 0,
+          "min": -1395.8,
+          "max": 71.633
+        },
+        {
+          "name": "Attr43",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -48532,
+          "max": 1562300
+        },
+        {
+          "name": "Attr44",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 13,
+          "nonfinite": 0,
+          "min": -48532,
+          "max": 1562300
+        },
+        {
+          "name": "Attr45",
+          "type": "numeric",
+          "missing": 541,
+          "missingPct": 5.317999,
+          "zeros": 48,
+          "nonfinite": 0,
+          "min": -2686,
+          "max": 113820
+        },
+        {
+          "name": "Attr46",
+          "type": "numeric",
+          "missing": 22,
+          "missingPct": 0.216259,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -8.2429,
+          "max": 4881.6
+        },
+        {
+          "name": "Attr47",
+          "type": "numeric",
+          "missing": 74,
+          "missingPct": 0.727416,
+          "zeros": 532,
+          "nonfinite": 0,
+          "min": -96.11,
+          "max": 6084200
+        },
+        {
+          "name": "Attr48",
+          "type": "numeric",
+          "missing": 2,
+          "missingPct": 0.01966,
+          "zeros": 212,
+          "nonfinite": 0,
+          "min": -70.287,
+          "max": 623.85
+        },
+        {
+          "name": "Attr49",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 208,
+          "nonfinite": 0,
+          "min": -1403.8,
+          "max": 21.386
+        },
+        {
+          "name": "Attr50",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.176939,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.0020792,
+          "max": 18542
+        },
+        {
+          "name": "Attr51",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 22,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 480.96
+        },
+        {
+          "name": "Attr52",
+          "type": "numeric",
+          "missing": 74,
+          "missingPct": 0.727416,
+          "zeros": 19,
+          "nonfinite": 0,
+          "min": -0.45146,
+          "max": 47572
+        },
+        {
+          "name": "Attr53",
+          "type": "numeric",
+          "missing": 212,
+          "missingPct": 2.083948,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -3828.9,
+          "max": 86795
+        },
+        {
+          "name": "Attr54",
+          "type": "numeric",
+          "missing": 212,
+          "missingPct": 2.083948,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -3828.9,
+          "max": 87092
+        },
+        {
+          "name": "Attr55",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.00983,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -1805200,
+          "max": 3657400
+        },
+        {
+          "name": "Attr56",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -8534.6,
+          "max": 20.2
+        },
+        {
+          "name": "Attr57",
+          "type": "numeric",
+          "missing": 2,
+          "missingPct": 0.01966,
+          "zeros": 102,
+          "nonfinite": 0,
+          "min": -979.25,
+          "max": 147.19
+        },
+        {
+          "name": "Attr58",
+          "type": "numeric",
+          "missing": 39,
+          "missingPct": 0.383368,
+          "zeros": 13,
+          "nonfinite": 0,
+          "min": -4.5497,
+          "max": 59672
+        },
+        {
+          "name": "Attr59",
+          "type": "numeric",
+          "missing": 2,
+          "missingPct": 0.01966,
+          "zeros": 4518,
+          "nonfinite": 0,
+          "min": -189.58,
+          "max": 23853
+        },
+        {
+          "name": "Attr60",
+          "type": "numeric",
+          "missing": 543,
+          "missingPct": 5.337659,
+          "zeros": 14,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 639940
+        },
+        {
+          "name": "Attr61",
+          "type": "numeric",
+          "missing": 16,
+          "missingPct": 0.157279,
+          "zeros": 60,
+          "nonfinite": 0,
+          "min": -0.0075209,
+          "max": 26862
+        },
+        {
+          "name": "Attr62",
+          "type": "numeric",
+          "missing": 63,
+          "missingPct": 0.619286,
+          "zeros": 13,
+          "nonfinite": 0,
+          "min": -992.14,
+          "max": 4144800
+        },
+        {
+          "name": "Attr63",
+          "type": "numeric",
+          "missing": 22,
+          "missingPct": 0.216259,
+          "zeros": 55,
+          "nonfinite": 0,
+          "min": -0.36789,
+          "max": 23454
+        },
+        {
+          "name": "Attr64",
+          "type": "numeric",
+          "missing": 212,
+          "missingPct": 2.083948,
+          "zeros": 38,
+          "nonfinite": 0,
+          "min": -10677,
+          "max": 127680
+        }
+      ],
+      "topMissing": [
+        {
+          "name": "Attr37",
+          "missing": 4518,
+          "pct": 44.411678
+        },
+        {
+          "name": "Attr21",
+          "missing": 3164,
+          "pct": 31.101936
+        },
+        {
+          "name": "Attr27",
+          "missing": 706,
+          "pct": 6.939939
+        },
+        {
+          "name": "Attr60",
+          "missing": 543,
+          "pct": 5.337659
+        },
+        {
+          "name": "Attr45",
+          "missing": 541,
+          "pct": 5.317999
+        }
+      ]
+    },
+    {
+      "path": "3year.arff",
+      "mirrorCommit": "599d980edfc548402faa98828a1a362350780ae1",
+      "gitBlob": "f420013c9d31313cffbffb39a14f2181603da9fe",
+      "bytes": 5169674,
+      "sha256": "662617d2f90bfd17223595e50a0ac7007f9ee7915cfb519dee0422b31dd13ebc",
+      "predictionHorizonYears": 3,
+      "officialReportedRows": 10503,
+      "officialReportedPositive": 495,
+      "relation": "@relation '1year-weka.filters.unsupervised.instance.SubsetByExpression-Enot ismissing(ATT20)'",
+      "columns": 65,
+      "features": 64,
+      "target": [
+        "class",
+        "{0,1}"
+      ],
+      "rows": 10503,
+      "counts": {
+        "0": 10008,
+        "1": 495
+      },
+      "positivePct": 4.712939,
+      "invalidWidth": 0,
+      "invalidLabel": 0,
+      "rowsMissing": 5618,
+      "rowsMissingByClass": {
+        "0": 5230,
+        "1": 388
+      },
+      "allMissingRows": 0,
+      "missingCells": 9888,
+      "missingCellsPct": 1.471008,
+      "duplicateExact": 87,
+      "duplicateCanonical": 87,
+      "duplicateFeatures": 87,
+      "conflictingFeatureGroups": 0,
+      "nonfiniteCells": 0,
+      "perFeature": [
+        {
+          "name": "Attr1",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 62,
+          "nonfinite": 0,
+          "min": -17.692,
+          "max": 52.652
+        },
+        {
+          "name": "Attr2",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 14,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 480.73
+        },
+        {
+          "name": "Attr3",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -479.73,
+          "max": 17.708
+        },
+        {
+          "name": "Attr4",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.17138,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.0020802,
+          "max": 53433
+        },
+        {
+          "name": "Attr5",
+          "type": "numeric",
+          "missing": 25,
+          "missingPct": 0.238027,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -11903000,
+          "max": 685440
+        },
+        {
+          "name": "Attr6",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 4479,
+          "nonfinite": 0,
+          "min": -508.12,
+          "max": 45.533
+        },
+        {
+          "name": "Attr7",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -17.692,
+          "max": 52.652
+        },
+        {
+          "name": "Attr8",
+          "type": "numeric",
+          "missing": 14,
+          "missingPct": 0.133295,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -2.0818,
+          "max": 53432
+        },
+        {
+          "name": "Attr9",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.028563,
+          "zeros": 41,
+          "nonfinite": 0,
+          "min": -1.2157,
+          "max": 740.44
+        },
+        {
+          "name": "Attr10",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -479.73,
+          "max": 11.837
+        },
+        {
+          "name": "Attr11",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -17.692,
+          "max": 52.652
+        },
+        {
+          "name": "Attr12",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.17138,
+          "zeros": 4,
+          "nonfinite": 0,
+          "min": -1543.8,
+          "max": 8259.4
+        },
+        {
+          "name": "Attr13",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 6,
+          "nonfinite": 0,
+          "min": -631.71,
+          "max": 4972
+        },
+        {
+          "name": "Attr14",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -17.692,
+          "max": 52.652
+        },
+        {
+          "name": "Attr15",
+          "type": "numeric",
+          "missing": 8,
+          "missingPct": 0.076169,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -2321800,
+          "max": 10236000
+        },
+        {
+          "name": "Attr16",
+          "type": "numeric",
+          "missing": 14,
+          "missingPct": 0.133295,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -204.3,
+          "max": 8259.4
+        },
+        {
+          "name": "Attr17",
+          "type": "numeric",
+          "missing": 14,
+          "missingPct": 0.133295,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -0.043411,
+          "max": 53433
+        },
+        {
+          "name": "Attr18",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 11,
+          "nonfinite": 0,
+          "min": -17.692,
+          "max": 53.689
+        },
+        {
+          "name": "Attr19",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 9,
+          "nonfinite": 0,
+          "min": -771.65,
+          "max": 123.94
+        },
+        {
+          "name": "Attr20",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 557,
+          "nonfinite": 0,
+          "min": -0.0014386,
+          "max": 91600
+        },
+        {
+          "name": "Attr21",
+          "type": "numeric",
+          "missing": 807,
+          "missingPct": 7.683519,
+          "zeros": 9,
+          "nonfinite": 0,
+          "min": -1.1075,
+          "max": 29907
+        },
+        {
+          "name": "Attr22",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 985,
+          "nonfinite": 0,
+          "min": -17.692,
+          "max": 47.597
+        },
+        {
+          "name": "Attr23",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 60,
+          "nonfinite": 0,
+          "min": -771.65,
+          "max": 123.94
+        },
+        {
+          "name": "Attr24",
+          "type": "numeric",
+          "missing": 227,
+          "missingPct": 2.161287,
+          "zeros": 20,
+          "nonfinite": 0,
+          "min": -60.742,
+          "max": 179.92
+        },
+        {
+          "name": "Attr25",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 6,
+          "nonfinite": 0,
+          "min": -500.75,
+          "max": 8.8345
+        },
+        {
+          "name": "Attr26",
+          "type": "numeric",
+          "missing": 14,
+          "missingPct": 0.133295,
+          "zeros": 13,
+          "nonfinite": 0,
+          "min": -204.3,
+          "max": 8262.3
+        },
+        {
+          "name": "Attr27",
+          "type": "numeric",
+          "missing": 715,
+          "missingPct": 6.807579,
+          "zeros": 722,
+          "nonfinite": 0,
+          "min": -190130,
+          "max": 2723000
+        },
+        {
+          "name": "Attr28",
+          "type": "numeric",
+          "missing": 228,
+          "missingPct": 2.170808,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -690.4,
+          "max": 6233.3
+        },
+        {
+          "name": "Attr29",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -0.35853,
+          "max": 9.6199
+        },
+        {
+          "name": "Attr30",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -6351.7,
+          "max": 2940.5
+        },
+        {
+          "name": "Attr31",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 9,
+          "nonfinite": 0,
+          "min": -771.39,
+          "max": 60.43
+        },
+        {
+          "name": "Attr32",
+          "type": "numeric",
+          "missing": 101,
+          "missingPct": 0.96163,
+          "zeros": 17,
+          "nonfinite": 0,
+          "min": -9295.6,
+          "max": 6674200
+        },
+        {
+          "name": "Attr33",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.17138,
+          "zeros": 85,
+          "nonfinite": 0,
+          "min": -1.9219,
+          "max": 2787.9
+        },
+        {
+          "name": "Attr34",
+          "type": "numeric",
+          "missing": 14,
+          "missingPct": 0.133295,
+          "zeros": 85,
+          "nonfinite": 0,
+          "min": -1696,
+          "max": 6348.5
+        },
+        {
+          "name": "Attr35",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 52,
+          "nonfinite": 0,
+          "min": -17.073,
+          "max": 47.597
+        },
+        {
+          "name": "Attr36",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 28,
+          "nonfinite": 0,
+          "min": -0.000084465,
+          "max": 169.5
+        },
+        {
+          "name": "Attr37",
+          "type": "numeric",
+          "missing": 4736,
+          "missingPct": 45.091879,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -2.2009,
+          "max": 136090
+        },
+        {
+          "name": "Attr38",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -479.73,
+          "max": 13.656
+        },
+        {
+          "name": "Attr39",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 48,
+          "nonfinite": 0,
+          "min": -551.11,
+          "max": 293.15
+        },
+        {
+          "name": "Attr40",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.17138,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -7.0819,
+          "max": 2883
+        },
+        {
+          "name": "Attr41",
+          "type": "numeric",
+          "missing": 202,
+          "missingPct": 1.92326,
+          "zeros": 14,
+          "nonfinite": 0,
+          "min": -667.73,
+          "max": 288770
+        },
+        {
+          "name": "Attr42",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 983,
+          "nonfinite": 0,
+          "min": -765.8,
+          "max": 165.95
+        },
+        {
+          "name": "Attr43",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -25113,
+          "max": 254030
+        },
+        {
+          "name": "Attr44",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 16,
+          "nonfinite": 0,
+          "min": -25113,
+          "max": 254030
+        },
+        {
+          "name": "Attr45",
+          "type": "numeric",
+          "missing": 591,
+          "missingPct": 5.626964,
+          "zeros": 59,
+          "nonfinite": 0,
+          "min": -74385,
+          "max": 113280
+        },
+        {
+          "name": "Attr46",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.17138,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -6.4692,
+          "max": 53433
+        },
+        {
+          "name": "Attr47",
+          "type": "numeric",
+          "missing": 86,
+          "missingPct": 0.818814,
+          "zeros": 580,
+          "nonfinite": 0,
+          "min": -17.303,
+          "max": 2591100
+        },
+        {
+          "name": "Attr48",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 226,
+          "nonfinite": 0,
+          "min": -17.692,
+          "max": 47.597
+        },
+        {
+          "name": "Attr49",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 224,
+          "nonfinite": 0,
+          "min": -905.75,
+          "max": 178.89
+        },
+        {
+          "name": "Attr50",
+          "type": "numeric",
+          "missing": 14,
+          "missingPct": 0.133295,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.0020802,
+          "max": 53433
+        },
+        {
+          "name": "Attr51",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 18,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 480.73
+        },
+        {
+          "name": "Attr52",
+          "type": "numeric",
+          "missing": 86,
+          "missingPct": 0.818814,
+          "zeros": 18,
+          "nonfinite": 0,
+          "min": -25.467,
+          "max": 84827
+        },
+        {
+          "name": "Attr53",
+          "type": "numeric",
+          "missing": 228,
+          "missingPct": 2.170808,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -869.04,
+          "max": 6234.3
+        },
+        {
+          "name": "Attr54",
+          "type": "numeric",
+          "missing": 228,
+          "missingPct": 2.170808,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -706.49,
+          "max": 6234.3
+        },
+        {
+          "name": "Attr55",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -751380,
+          "max": 3380500
+        },
+        {
+          "name": "Attr56",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -5691.7,
+          "max": 293.15
+        },
+        {
+          "name": "Attr57",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 117,
+          "nonfinite": 0,
+          "min": -1667.3,
+          "max": 552.64
+        },
+        {
+          "name": "Attr58",
+          "type": "numeric",
+          "missing": 29,
+          "missingPct": 0.276112,
+          "zeros": 6,
+          "nonfinite": 0,
+          "min": -198.69,
+          "max": 18118
+        },
+        {
+          "name": "Attr59",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 4739,
+          "nonfinite": 0,
+          "min": -172.07,
+          "max": 7617.3
+        },
+        {
+          "name": "Attr60",
+          "type": "numeric",
+          "missing": 592,
+          "missingPct": 5.636485,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 3660200
+        },
+        {
+          "name": "Attr61",
+          "type": "numeric",
+          "missing": 17,
+          "missingPct": 0.161859,
+          "zeros": 42,
+          "nonfinite": 0,
+          "min": -6.5903,
+          "max": 4470.4
+        },
+        {
+          "name": "Attr62",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.409407,
+          "zeros": 15,
+          "nonfinite": 0,
+          "min": -2336500,
+          "max": 1073500
+        },
+        {
+          "name": "Attr63",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.17138,
+          "zeros": 41,
+          "nonfinite": 0,
+          "min": -0.00015622,
+          "max": 1974.5
+        },
+        {
+          "name": "Attr64",
+          "type": "numeric",
+          "missing": 228,
+          "missingPct": 2.170808,
+          "zeros": 30,
+          "nonfinite": 0,
+          "min": -0.0001023,
+          "max": 21499
+        }
+      ],
+      "topMissing": [
+        {
+          "name": "Attr37",
+          "missing": 4736,
+          "pct": 45.091879
+        },
+        {
+          "name": "Attr21",
+          "missing": 807,
+          "pct": 7.683519
+        },
+        {
+          "name": "Attr27",
+          "missing": 715,
+          "pct": 6.807579
+        },
+        {
+          "name": "Attr60",
+          "missing": 592,
+          "pct": 5.636485
+        },
+        {
+          "name": "Attr45",
+          "missing": 591,
+          "pct": 5.626964
+        }
+      ]
+    },
+    {
+      "path": "4year.arff",
+      "mirrorCommit": "599d980edfc548402faa98828a1a362350780ae1",
+      "gitBlob": "a5718d5077985ddc589d041110cc0b163e0480ec",
+      "bytes": 4829865,
+      "sha256": "ae11434f0823d6208142ac5a4e83b4f3d7bcf4e827b330a798fdd6590bd9f5cb",
+      "predictionHorizonYears": 2,
+      "officialReportedRows": 9792,
+      "officialReportedPositive": 515,
+      "relation": "@relation '1year-weka.filters.unsupervised.instance.SubsetByExpression-Enot ismissing(ATT20)'",
+      "columns": 65,
+      "features": 64,
+      "target": [
+        "class",
+        "{0,1}"
+      ],
+      "rows": 9792,
+      "counts": {
+        "0": 9277,
+        "1": 515
+      },
+      "positivePct": 5.259395,
+      "invalidWidth": 0,
+      "invalidLabel": 0,
+      "rowsMissing": 5023,
+      "rowsMissingByClass": {
+        "0": 4628,
+        "1": 395
+      },
+      "allMissingRows": 0,
+      "missingCells": 8776,
+      "missingCellsPct": 1.400378,
+      "duplicateExact": 82,
+      "duplicateCanonical": 82,
+      "duplicateFeatures": 82,
+      "conflictingFeatureGroups": 0,
+      "nonfiniteCells": 0,
+      "perFeature": [
+        {
+          "name": "Attr1",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 45,
+          "nonfinite": 0,
+          "min": -12.458,
+          "max": 20.482
+        },
+        {
+          "name": "Attr2",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 18,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 446.91
+        },
+        {
+          "name": "Attr3",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -445.91,
+          "max": 22.769
+        },
+        {
+          "name": "Attr4",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.439134,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -0.045319,
+          "max": 27146
+        },
+        {
+          "name": "Attr5",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 16,
+          "nonfinite": 0,
+          "min": -379460,
+          "max": 1034100
+        },
+        {
+          "name": "Attr6",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 4055,
+          "nonfinite": 0,
+          "min": -486.82,
+          "max": 322.2
+        },
+        {
+          "name": "Attr7",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -12.458,
+          "max": 38.618
+        },
+        {
+          "name": "Attr8",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.194036,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1.8482,
+          "max": 53209
+        },
+        {
+          "name": "Attr9",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 21,
+          "nonfinite": 0,
+          "min": -0.032371,
+          "max": 1704.8
+        },
+        {
+          "name": "Attr10",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -445.91,
+          "max": 12.602
+        },
+        {
+          "name": "Attr11",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -12.244,
+          "max": 38.618
+        },
+        {
+          "name": "Attr12",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.439134,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -6331.8,
+          "max": 3340.9
+        },
+        {
+          "name": "Attr13",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -1460.6,
+          "max": 2707.7
+        },
+        {
+          "name": "Attr14",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -12.458,
+          "max": 38.618
+        },
+        {
+          "name": "Attr15",
+          "type": "numeric",
+          "missing": 8,
+          "missingPct": 0.081699,
+          "zeros": 12,
+          "nonfinite": 0,
+          "min": -1567500,
+          "max": 8085500
+        },
+        {
+          "name": "Attr16",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.194036,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -6331.8,
+          "max": 4401.3
+        },
+        {
+          "name": "Attr17",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.194036,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.00085666,
+          "max": 53210
+        },
+        {
+          "name": "Attr18",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -12.458,
+          "max": 50.266
+        },
+        {
+          "name": "Attr19",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -1578.7,
+          "max": 1082.6
+        },
+        {
+          "name": "Attr20",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 599,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 26606
+        },
+        {
+          "name": "Attr21",
+          "type": "numeric",
+          "missing": 158,
+          "missingPct": 1.613562,
+          "zeros": 9,
+          "nonfinite": 0,
+          "min": -1.1463,
+          "max": 396.16
+        },
+        {
+          "name": "Attr22",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 892,
+          "nonfinite": 0,
+          "min": -12.244,
+          "max": 38.618
+        },
+        {
+          "name": "Attr23",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 45,
+          "nonfinite": 0,
+          "min": -1578.7,
+          "max": 879.86
+        },
+        {
+          "name": "Attr24",
+          "type": "numeric",
+          "missing": 211,
+          "missingPct": 2.15482,
+          "zeros": 16,
+          "nonfinite": 0,
+          "min": -314.37,
+          "max": 400.59
+        },
+        {
+          "name": "Attr25",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 6,
+          "nonfinite": 0,
+          "min": -466.34,
+          "max": 12.602
+        },
+        {
+          "name": "Attr26",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.194036,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -6331.8,
+          "max": 3594.6
+        },
+        {
+          "name": "Attr27",
+          "type": "numeric",
+          "missing": 641,
+          "missingPct": 6.54616,
+          "zeros": 668,
+          "nonfinite": 0,
+          "min": -259010,
+          "max": 2037300
+        },
+        {
+          "name": "Attr28",
+          "type": "numeric",
+          "missing": 231,
+          "missingPct": 2.359069,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -990.02,
+          "max": 11864
+        },
+        {
+          "name": "Attr29",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -0.44009,
+          "max": 9.6518
+        },
+        {
+          "name": "Attr30",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -4940,
+          "max": 29526
+        },
+        {
+          "name": "Attr31",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -1495.6,
+          "max": 1083.1
+        },
+        {
+          "name": "Attr32",
+          "type": "numeric",
+          "missing": 96,
+          "missingPct": 0.980392,
+          "zeros": 43,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 385590
+        },
+        {
+          "name": "Attr33",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.439134,
+          "zeros": 74,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 5534.1
+        },
+        {
+          "name": "Attr34",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.194036,
+          "zeros": 74,
+          "nonfinite": 0,
+          "min": -756.5,
+          "max": 4260.2
+        },
+        {
+          "name": "Attr35",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 53,
+          "nonfinite": 0,
+          "min": -9.0431,
+          "max": 38.618
+        },
+        {
+          "name": "Attr36",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 4,
+          "nonfinite": 0,
+          "min": -0.000014332,
+          "max": 1704.8
+        },
+        {
+          "name": "Attr37",
+          "type": "numeric",
+          "missing": 4442,
+          "missingPct": 45.363562,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -3.715,
+          "max": 24487
+        },
+        {
+          "name": "Attr38",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -445.91,
+          "max": 12.602
+        },
+        {
+          "name": "Attr39",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 51,
+          "nonfinite": 0,
+          "min": -7522,
+          "max": 112.02
+        },
+        {
+          "name": "Attr40",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.439134,
+          "zeros": 8,
+          "nonfinite": 0,
+          "min": -8.8333,
+          "max": 8007.1
+        },
+        {
+          "name": "Attr41",
+          "type": "numeric",
+          "missing": 187,
+          "missingPct": 1.909722,
+          "zeros": 19,
+          "nonfinite": 0,
+          "min": -1086.8,
+          "max": 3443.4
+        },
+        {
+          "name": "Attr42",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 892,
+          "nonfinite": 0,
+          "min": -719.8,
+          "max": 160.11
+        },
+        {
+          "name": "Attr43",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 27,
+          "nonfinite": 0,
+          "min": -115870,
+          "max": 3020000
+        },
+        {
+          "name": "Attr44",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 31,
+          "nonfinite": 0,
+          "min": -115870,
+          "max": 3020000
+        },
+        {
+          "name": "Attr45",
+          "type": "numeric",
+          "missing": 613,
+          "missingPct": 6.260212,
+          "zeros": 44,
+          "nonfinite": 0,
+          "min": -2834.9,
+          "max": 10337
+        },
+        {
+          "name": "Attr46",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.439134,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -6.6392,
+          "max": 27146
+        },
+        {
+          "name": "Attr47",
+          "type": "numeric",
+          "missing": 73,
+          "missingPct": 0.745507,
+          "zeros": 603,
+          "nonfinite": 0,
+          "min": -3.6307,
+          "max": 140990
+        },
+        {
+          "name": "Attr48",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 213,
+          "nonfinite": 0,
+          "min": -13.815,
+          "max": 33.535
+        },
+        {
+          "name": "Attr49",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 213,
+          "nonfinite": 0,
+          "min": -837.86,
+          "max": 107.68
+        },
+        {
+          "name": "Attr50",
+          "type": "numeric",
+          "missing": 19,
+          "missingPct": 0.194036,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -0.045239,
+          "max": 27146
+        },
+        {
+          "name": "Attr51",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 42,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 446.91
+        },
+        {
+          "name": "Attr52",
+          "type": "numeric",
+          "missing": 76,
+          "missingPct": 0.776144,
+          "zeros": 43,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 88433
+        },
+        {
+          "name": "Attr53",
+          "type": "numeric",
+          "missing": 231,
+          "missingPct": 2.359069,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1033.7,
+          "max": 4784.1
+        },
+        {
+          "name": "Attr54",
+          "type": "numeric",
+          "missing": 231,
+          "missingPct": 2.359069,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1033.7,
+          "max": 11678
+        },
+        {
+          "name": "Attr55",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -713220,
+          "max": 6123700
+        },
+        {
+          "name": "Attr56",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -7522.1,
+          "max": 112.02
+        },
+        {
+          "name": "Attr57",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 105,
+          "nonfinite": 0,
+          "min": -597.42,
+          "max": 226.76
+        },
+        {
+          "name": "Attr58",
+          "type": "numeric",
+          "missing": 16,
+          "missingPct": 0.163399,
+          "zeros": 9,
+          "nonfinite": 0,
+          "min": -30.892,
+          "max": 668.75
+        },
+        {
+          "name": "Attr59",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.010212,
+          "zeros": 4444,
+          "nonfinite": 0,
+          "min": -284.38,
+          "max": 1661
+        },
+        {
+          "name": "Attr60",
+          "type": "numeric",
+          "missing": 614,
+          "missingPct": 6.270425,
+          "zeros": 6,
+          "nonfinite": 0,
+          "min": 0,
+          "max": 251570
+        },
+        {
+          "name": "Attr61",
+          "type": "numeric",
+          "missing": 32,
+          "missingPct": 0.326797,
+          "zeros": 20,
+          "nonfinite": 0,
+          "min": -12.656,
+          "max": 108000
+        },
+        {
+          "name": "Attr62",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.214461,
+          "zeros": 42,
+          "nonfinite": 0,
+          "min": -14965,
+          "max": 10779000
+        },
+        {
+          "name": "Attr63",
+          "type": "numeric",
+          "missing": 43,
+          "missingPct": 0.439134,
+          "zeros": 21,
+          "nonfinite": 0,
+          "min": -0.02439,
+          "max": 5662.4
+        },
+        {
+          "name": "Attr64",
+          "type": "numeric",
+          "missing": 231,
+          "missingPct": 2.359069,
+          "zeros": 19,
+          "nonfinite": 0,
+          "min": -0.000014822,
+          "max": 21153
+        }
+      ],
+      "topMissing": [
+        {
+          "name": "Attr37",
+          "missing": 4442,
+          "pct": 45.363562
+        },
+        {
+          "name": "Attr27",
+          "missing": 641,
+          "pct": 6.54616
+        },
+        {
+          "name": "Attr60",
+          "missing": 614,
+          "pct": 6.270425
+        },
+        {
+          "name": "Attr45",
+          "missing": 613,
+          "pct": 6.260212
+        },
+        {
+          "name": "Attr28",
+          "missing": 231,
+          "pct": 2.359069
+        }
+      ]
+    },
+    {
+      "path": "5year.arff",
+      "mirrorCommit": "599d980edfc548402faa98828a1a362350780ae1",
+      "gitBlob": "bb27ebc7df045322c1538e89e58fc5cc59ec6f2f",
+      "bytes": 2899490,
+      "sha256": "cb3f6f250ac46bd8d18e9a222f489fe8ee3e396fcec18959f5a0ef8e8169b2fc",
+      "predictionHorizonYears": 1,
+      "officialReportedRows": 5910,
+      "officialReportedPositive": 410,
+      "relation": "@relation '5year-weka.filters.unsupervised.instance.SubsetByExpression-Enot ismissing(ATT20)'",
+      "columns": 65,
+      "features": 64,
+      "target": [
+        "class",
+        "{0,1}"
+      ],
+      "rows": 5910,
+      "counts": {
+        "0": 5500,
+        "1": 410
+      },
+      "positivePct": 6.937394,
+      "invalidWidth": 0,
+      "invalidLabel": 0,
+      "rowsMissing": 2879,
+      "rowsMissingByClass": {
+        "0": 2571,
+        "1": 308
+      },
+      "allMissingRows": 0,
+      "missingCells": 4666,
+      "missingCellsPct": 1.233608,
+      "duplicateExact": 60,
+      "duplicateCanonical": 60,
+      "duplicateFeatures": 60,
+      "conflictingFeatureGroups": 0,
+      "nonfiniteCells": 0,
+      "perFeature": [
+        {
+          "name": "Attr1",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 37,
+          "nonfinite": 0,
+          "min": -463.89,
+          "max": 87.459
+        },
+        {
+          "name": "Attr2",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 16,
+          "nonfinite": 0,
+          "min": -430.87,
+          "max": 72.416
+        },
+        {
+          "name": "Attr3",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -72.067,
+          "max": 28.336
+        },
+        {
+          "name": "Attr4",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.35533,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -0.40311,
+          "max": 6845.8
+        },
+        {
+          "name": "Attr5",
+          "type": "numeric",
+          "missing": 11,
+          "missingPct": 0.186125,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -1076400,
+          "max": 1250100
+        },
+        {
+          "name": "Attr6",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 2274,
+          "nonfinite": 0,
+          "min": -463.89,
+          "max": 543.25
+        },
+        {
+          "name": "Attr7",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 5,
+          "nonfinite": 0,
+          "min": -517.48,
+          "max": 5.53
+        },
+        {
+          "name": "Attr8",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.304569,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -3.7351,
+          "max": 6868.5
+        },
+        {
+          "name": "Attr9",
+          "type": "numeric",
+          "missing": 1,
+          "missingPct": 0.01692,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -3.496,
+          "max": 65.607
+        },
+        {
+          "name": "Attr10",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -71.444,
+          "max": 339.85
+        },
+        {
+          "name": "Attr11",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 5,
+          "nonfinite": 0,
+          "min": -463.89,
+          "max": 6.388
+        },
+        {
+          "name": "Attr12",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.35533,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -231.85,
+          "max": 2470.3
+        },
+        {
+          "name": "Attr13",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 6,
+          "nonfinite": 0,
+          "min": -310.34,
+          "max": 2340.2
+        },
+        {
+          "name": "Attr14",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 5,
+          "nonfinite": 0,
+          "min": -517.48,
+          "max": 5.53
+        },
+        {
+          "name": "Attr15",
+          "type": "numeric",
+          "missing": 6,
+          "missingPct": 0.101523,
+          "zeros": 12,
+          "nonfinite": 0,
+          "min": -9632400,
+          "max": 1341700
+        },
+        {
+          "name": "Attr16",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.304569,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -221.33,
+          "max": 2837.4
+        },
+        {
+          "name": "Attr17",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.304569,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -0.002321,
+          "max": 6869.5
+        },
+        {
+          "name": "Attr18",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 5,
+          "nonfinite": 0,
+          "min": -517.48,
+          "max": 55.125
+        },
+        {
+          "name": "Attr19",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -310.8,
+          "max": 77.244
+        },
+        {
+          "name": "Attr20",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 268,
+          "nonfinite": 0,
+          "min": -29.34,
+          "max": 9928.5
+        },
+        {
+          "name": "Attr21",
+          "type": "numeric",
+          "missing": 103,
+          "missingPct": 1.742809,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -135.15,
+          "max": 7661.5
+        },
+        {
+          "name": "Attr22",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 541,
+          "nonfinite": 0,
+          "min": -431.59,
+          "max": 15.541
+        },
+        {
+          "name": "Attr23",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 40,
+          "nonfinite": 0,
+          "min": -310.89,
+          "max": 77.244
+        },
+        {
+          "name": "Attr24",
+          "type": "numeric",
+          "missing": 135,
+          "missingPct": 2.284264,
+          "zeros": 15,
+          "nonfinite": 0,
+          "min": -463.89,
+          "max": 252.34
+        },
+        {
+          "name": "Attr25",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -71.444,
+          "max": 266.86
+        },
+        {
+          "name": "Attr26",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.304569,
+          "zeros": 5,
+          "nonfinite": 0,
+          "min": -221.33,
+          "max": 2689.1
+        },
+        {
+          "name": "Attr27",
+          "type": "numeric",
+          "missing": 391,
+          "missingPct": 6.615905,
+          "zeros": 390,
+          "nonfinite": 0,
+          "min": -158130,
+          "max": 565940
+        },
+        {
+          "name": "Attr28",
+          "type": "numeric",
+          "missing": 107,
+          "missingPct": 1.810491,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1089.7,
+          "max": 21701
+        },
+        {
+          "name": "Attr29",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.006359,
+          "max": 9.6983
+        },
+        {
+          "name": "Attr30",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 3,
+          "nonfinite": 0,
+          "min": -23.06,
+          "max": 1236.7
+        },
+        {
+          "name": "Attr31",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 7,
+          "nonfinite": 0,
+          "min": -310.8,
+          "max": 77.244
+        },
+        {
+          "name": "Attr32",
+          "type": "numeric",
+          "missing": 46,
+          "missingPct": 0.778342,
+          "zeros": 22,
+          "nonfinite": 0,
+          "min": -255.1,
+          "max": 4277200
+        },
+        {
+          "name": "Attr33",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.35533,
+          "zeros": 35,
+          "nonfinite": 0,
+          "min": -1.4334,
+          "max": 7590.5
+        },
+        {
+          "name": "Attr34",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.304569,
+          "zeros": 36,
+          "nonfinite": 0,
+          "min": -16.015,
+          "max": 7590.5
+        },
+        {
+          "name": "Attr35",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 27,
+          "nonfinite": 0,
+          "min": -431.59,
+          "max": 15.541
+        },
+        {
+          "name": "Attr36",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": 0.000191,
+          "max": 965.66
+        },
+        {
+          "name": "Attr37",
+          "type": "numeric",
+          "missing": 2548,
+          "missingPct": 43.113367,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -4.3258,
+          "max": 67922
+        },
+        {
+          "name": "Attr38",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -71.444,
+          "max": 467.77
+        },
+        {
+          "name": "Attr39",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 31,
+          "nonfinite": 0,
+          "min": -47.047,
+          "max": 2.9011
+        },
+        {
+          "name": "Attr40",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.35533,
+          "zeros": 4,
+          "nonfinite": 0,
+          "min": -9.0686,
+          "max": 4303.2
+        },
+        {
+          "name": "Attr41",
+          "type": "numeric",
+          "missing": 84,
+          "missingPct": 1.42132,
+          "zeros": 18,
+          "nonfinite": 0,
+          "min": -269.99,
+          "max": 5043.3
+        },
+        {
+          "name": "Attr42",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 542,
+          "nonfinite": 0,
+          "min": -143.52,
+          "max": 40.386
+        },
+        {
+          "name": "Attr43",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 10,
+          "nonfinite": 0,
+          "min": -3975.6,
+          "max": 40515
+        },
+        {
+          "name": "Attr44",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 15,
+          "nonfinite": 0,
+          "min": -3946.2,
+          "max": 40515
+        },
+        {
+          "name": "Attr45",
+          "type": "numeric",
+          "missing": 268,
+          "missingPct": 4.534687,
+          "zeros": 37,
+          "nonfinite": 0,
+          "min": -3037.3,
+          "max": 366030
+        },
+        {
+          "name": "Attr46",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.35533,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -9.049,
+          "max": 6845.8
+        },
+        {
+          "name": "Attr47",
+          "type": "numeric",
+          "missing": 35,
+          "missingPct": 0.592217,
+          "zeros": 265,
+          "nonfinite": 0,
+          "min": -18.658,
+          "max": 185610
+        },
+        {
+          "name": "Attr48",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 108,
+          "nonfinite": 0,
+          "min": -542.56,
+          "max": 15.541
+        },
+        {
+          "name": "Attr49",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 108,
+          "nonfinite": 0,
+          "min": -144.8,
+          "max": 16.866
+        },
+        {
+          "name": "Attr50",
+          "type": "numeric",
+          "missing": 18,
+          "missingPct": 0.304569,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -0.012175,
+          "max": 6845.8
+        },
+        {
+          "name": "Attr51",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 19,
+          "nonfinite": 0,
+          "min": -0.18661,
+          "max": 72.416
+        },
+        {
+          "name": "Attr52",
+          "type": "numeric",
+          "missing": 36,
+          "missingPct": 0.609137,
+          "zeros": 21,
+          "nonfinite": 0,
+          "min": -0.69764,
+          "max": 666.11
+        },
+        {
+          "name": "Attr53",
+          "type": "numeric",
+          "missing": 107,
+          "missingPct": 1.810491,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1088.7,
+          "max": 21702
+        },
+        {
+          "name": "Attr54",
+          "type": "numeric",
+          "missing": 107,
+          "missingPct": 1.810491,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1088.7,
+          "max": 21702
+        },
+        {
+          "name": "Attr55",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -1118500,
+          "max": 4212200
+        },
+        {
+          "name": "Attr56",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -46.788,
+          "max": 1.651
+        },
+        {
+          "name": "Attr57",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 96,
+          "nonfinite": 0,
+          "min": -1236.3,
+          "max": 87.981
+        },
+        {
+          "name": "Attr58",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 2,
+          "nonfinite": 0,
+          "min": -0.16439,
+          "max": 47.788
+        },
+        {
+          "name": "Attr59",
+          "type": "numeric",
+          "missing": 3,
+          "missingPct": 0.050761,
+          "zeros": 2547,
+          "nonfinite": 0,
+          "min": -184.98,
+          "max": 308.15
+        },
+        {
+          "name": "Attr60",
+          "type": "numeric",
+          "missing": 268,
+          "missingPct": 4.534687,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -12.44,
+          "max": 4818700
+        },
+        {
+          "name": "Attr61",
+          "type": "numeric",
+          "missing": 15,
+          "missingPct": 0.253807,
+          "zeros": 0,
+          "nonfinite": 0,
+          "min": -0.092493,
+          "max": 1308.5
+        },
+        {
+          "name": "Attr62",
+          "type": "numeric",
+          "missing": 0,
+          "missingPct": 0,
+          "zeros": 21,
+          "nonfinite": 0,
+          "min": -236.53,
+          "max": 451380
+        },
+        {
+          "name": "Attr63",
+          "type": "numeric",
+          "missing": 21,
+          "missingPct": 0.35533,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -1.5432,
+          "max": 7641.3
+        },
+        {
+          "name": "Attr64",
+          "type": "numeric",
+          "missing": 107,
+          "missingPct": 1.810491,
+          "zeros": 1,
+          "nonfinite": 0,
+          "min": -3.7265,
+          "max": 158180
+        }
+      ],
+      "topMissing": [
+        {
+          "name": "Attr37",
+          "missing": 2548,
+          "pct": 43.113367
+        },
+        {
+          "name": "Attr27",
+          "missing": 391,
+          "pct": 6.615905
+        },
+        {
+          "name": "Attr45",
+          "missing": 268,
+          "pct": 4.534687
+        },
+        {
+          "name": "Attr60",
+          "missing": 268,
+          "pct": 4.534687
+        },
+        {
+          "name": "Attr24",
+          "missing": 135,
+          "pct": 2.284264
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "total": 60,
+    "pass": 60,
+    "checks": [
+      {
+        "file": "1year.arff",
+        "id": "treeSize",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "treeBlob",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "repeat",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "columns",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "features",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "rowsMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "positiveMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "width",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "labels",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "nonfinite",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "counts",
+        "pass": true
+      },
+      {
+        "file": "1year.arff",
+        "id": "missingBound",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "treeSize",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "treeBlob",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "repeat",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "columns",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "features",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "rowsMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "positiveMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "width",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "labels",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "nonfinite",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "counts",
+        "pass": true
+      },
+      {
+        "file": "2year.arff",
+        "id": "missingBound",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "treeSize",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "treeBlob",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "repeat",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "columns",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "features",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "rowsMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "positiveMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "width",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "labels",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "nonfinite",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "counts",
+        "pass": true
+      },
+      {
+        "file": "3year.arff",
+        "id": "missingBound",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "treeSize",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "treeBlob",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "repeat",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "columns",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "features",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "rowsMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "positiveMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "width",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "labels",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "nonfinite",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "counts",
+        "pass": true
+      },
+      {
+        "file": "4year.arff",
+        "id": "missingBound",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "treeSize",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "treeBlob",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "repeat",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "columns",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "features",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "rowsMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "positiveMatchUCI",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "width",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "labels",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "nonfinite",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "counts",
+        "pass": true
+      },
+      {
+        "file": "5year.arff",
+        "id": "missingBound",
+        "pass": true
+      }
+    ]
+  },
+  "restriction": "No raw rows copied to FOI. Aggregate profile only; company identifiers and temporal/entity validation unavailable."
+}
