@@ -1,0 +1,42 @@
+[
+  {
+    "path": "1year.arff",
+    "primaryMirrorBlob": "ca31f556d8f5c5e8fd2e1515f5971964f6e11397",
+    "secondMirrorBlob": "ca31f556d8f5c5e8fd2e1515f5971964f6e11397",
+    "primaryMirrorBytes": 3432892,
+    "secondMirrorBytes": 3432892,
+    "identicalGitBlob": true
+  },
+  {
+    "path": "2year.arff",
+    "primaryMirrorBlob": "1aff8ef0bd975adc0e353dcae88a61bcba0edc3f",
+    "secondMirrorBlob": "1aff8ef0bd975adc0e353dcae88a61bcba0edc3f",
+    "primaryMirrorBytes": 4987459,
+    "secondMirrorBytes": 4987459,
+    "identicalGitBlob": true
+  },
+  {
+    "path": "3year.arff",
+    "primaryMirrorBlob": "f420013c9d31313cffbffb39a14f2181603da9fe",
+    "secondMirrorBlob": "f420013c9d31313cffbffb39a14f2181603da9fe",
+    "primaryMirrorBytes": 5169674,
+    "secondMirrorBytes": 5169674,
+    "identicalGitBlob": true
+  },
+  {
+    "path": "4year.arff",
+    "primaryMirrorBlob": "a5718d5077985ddc589d041110cc0b163e0480ec",
+    "secondMirrorBlob": "a5718d5077985ddc589d041110cc0b163e0480ec",
+    "primaryMirrorBytes": 4829865,
+    "secondMirrorBytes": 4829865,
+    "identicalGitBlob": true
+  },
+  {
+    "path": "5year.arff",
+    "primaryMirrorBlob": "bb27ebc7df045322c1538e89e58fc5cc59ec6f2f",
+    "secondMirrorBlob": "bb27ebc7df045322c1538e89e58fc5cc59ec6f2f",
+    "primaryMirrorBytes": 2899490,
+    "secondMirrorBytes": 2899490,
+    "identicalGitBlob": true
+  }
+]
