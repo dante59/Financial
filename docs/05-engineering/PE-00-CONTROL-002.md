@@ -303,3 +303,23 @@ El estado final de ejecución se registrará en este mismo PR y en el issue maes
 | SA-PE-13 | [#23](https://github.com/dante59/Financial/pull/23) | `c6ecc9b7228673d36d306c4b4104eaad1c21fad5` |
 
 Control adicional solicitado a SA05: distinguir cierres de episodios de solicitudes únicas cuando hay reapertura; explicitar expected para OPS03 y backlog y reconciliar SA02-R01/AC03-01 con PE01/PE02. No redefinir KPI silenciosamente. Los controles de identidad/revocación y exposición de Data API siguen bajo revisión independiente SA20. G51 permanece IN_PREPARATION; ningún test de aplicación ejecutado, main sin cambios ni merge.
+
+## Corte de conciliación — 2026-12-04 17:23 UTC
+
+19 de 32 roles subordinados tienen entregas DRAFT verificadas. Se conservan ocho entregas iniciales; PE02 y PE03 fueron actualizados en sus mismos PR, con historia y autoría preservadas. SA11/componentes y SA15/motor están en ejecución, y continúa la cola de síntesis UX/arquitectura, frontend, QA e integración. Es una fotografía operativa, no aceptación ni gate.
+
+| Retorno o conciliación nueva | PR | HEAD_SHA |
+|---|---|---|
+| SA-PE-05 | [#25](https://github.com/dante59/Financial/pull/25) | `0c6e84350e9eadb0a86b7898de95fc441e8d9727` |
+| SA-PE-20 | [#26](https://github.com/dante59/Financial/pull/26) | `ecfdbb88f29b381d01e27c0713517ca5be5cacd6` |
+| SA-PE-08 | [#27](https://github.com/dante59/Financial/pull/27) | `fb417b48c9ebf3fb5231145c419905af300ee512` |
+| PE-01 | [#28](https://github.com/dante59/Financial/pull/28) | `c9ed1788c33a2380c5b5e138da413b8d64af17ce` |
+| SA-PE-14 | [#29](https://github.com/dante59/Financial/pull/29) | `9eb9099654031bceacf83d302a08360a1104d799` |
+| PE-02 | [#14](https://github.com/dante59/Financial/pull/14) | `543f56ca3d5214436e39db636408c746151558c3` |
+| PE-03 | [#18](https://github.com/dante59/Financial/pull/18) | `b036587230f2849c8136b0749e102bf3559c11ee` |
+
+Producto propone PRD01-D01..10. Finanzas respalda OPS03 por episodio con solicitudes únicas auxiliares, políticas temporales D6 versionadas, FIN03/06 N/D, TEC20 neta con bruto/partidas auxiliares y particiones económicas separadas. Datos incorpora CORE08 SPEC_ONLY, manifiesto/lineage, ventanas y autoridad viva. SA14 propone revisar ADR13 a una sola vía Worker→PostgreSQL con rol mínimo, negocio Data API deshabilitado, admisión privada de sesiones y límites explícitos; PE05 debe consolidar y PE07 revisar. Las propuestas no cierran SEC20 ni G51 por sí mismas.
+
+PE00 contrastó 20 identidades aritméticas de las tablas propuestas CORE con enteros en memoria; todas coinciden, incluidos MC1 10.440, MC2 4.440, resultado −2.560 por dos puentes y balances de aplicación/capacidad. Es revisión documental del SHA SA08 indicado; no existe seed materializado ni hashes reales, y no se ejecutó aplicación, laboratorio, SQL, RLS o seguridad. PE03 comunica además su cotejo documental independiente.
+
+Recomendación operativa: terminar consumidores y revisión independiente antes de presentar el paquete G51. No falta autorización de ingeniería documental ni se solicita de nuevo G50. Los detalles técnicos no resueltos se asignan a G52 y las pruebas observadas a G53/G54; nunca se convierten en PASS con Markdown. main sigue en `187fcc4ea6dc274d2a9870cc0c02aff51816befd`; G51 IN_PREPARATION, G52–G55/OLA6 BLOCKED, R13 no aceptado retrospectivamente.
