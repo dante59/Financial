@@ -1,0 +1,46 @@
+{
+  "entity": "Eurocapital S.A. consolidated",
+  "source": "https://www.cmfchile.cl/institucional/mercados/entidad.php?aa=2025&auth=&control=svs&grupo=0&mercado=V&mm=12&orig=lista&pestania=3&row=AAAwy2ACTAAABywAAW&rut=96861280&rut_inc=&send=&tipo=C&tipo_norma=IFRS&tipoentidad=RVEMI&vig=VI",
+  "sourceDisplayedQuery": "2026-11-19 18:19",
+  "accessed": "2026-12-03",
+  "unit": "thousands CLP",
+  "periodBasis": "Full year for flows; year-end for stocks. Limited factual transcription of official HTML tables [210000] and [310000], not original XBRL/PDF.",
+  "rows": [
+    {
+      "year": 2024,
+      "cash": 6754193,
+      "currentAssets": 231860142,
+      "noncurrentAssets": 41841535,
+      "totalAssets": 273701677,
+      "currentLiabilities": 207114716,
+      "noncurrentLiabilities": 18522943,
+      "totalLiabilities": 225637659,
+      "equity": 48064018,
+      "revenue": 45969070,
+      "costOfSales": 20422803,
+      "grossProfit": 25546267,
+      "operatingProfit": 10250068,
+      "profitBeforeTax": 6413511,
+      "tax": 1171869,
+      "netProfit": 5241642
+    },
+    {
+      "year": 2025,
+      "cash": 6731727,
+      "currentAssets": 284177645,
+      "noncurrentAssets": 48333400,
+      "totalAssets": 332511045,
+      "currentLiabilities": 236650980,
+      "noncurrentLiabilities": 44810954,
+      "totalLiabilities": 281461934,
+      "equity": 51049111,
+      "revenue": 50796116,
+      "costOfSales": 21168187,
+      "grossProfit": 29627929,
+      "operatingProfit": 10810201,
+      "profitBeforeTax": 6683063,
+      "tax": 1168000,
+      "netProfit": 5515063
+    }
+  ]
+}
