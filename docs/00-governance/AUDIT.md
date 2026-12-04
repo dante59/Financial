@@ -286,3 +286,19 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-207 | Auditoría V1.1 | 14/14 tests de evidencia previa, atribución, critical unknown y asistencia; conservar V1.0. Total57 checks del instrumento, 0 respuestas personales evaluadas en laboratorio. Reejecución V8 y readback exactos. |
 | AUD-208 | Archivo | informe d849b527796a66182964a1adb994bb80e41ec5fa, auditoría 311c11b19299042140eeffaea5ea83aed700469c, manifest 4ef15aa40c9651df9e6eca7c1a1156eab399e008; SHA256 manifiesto 589840a4263254fd6a13b45dd61e46abc4b271285976493ea7d24505a2c8f4a7. |
 | AUD-209 | Dictamen | Metodología apta con reservas para revisión humana; evaluación individual preliminar, práctica/defensa pendientes, NO certificación ni aceptación. R12 solo autorización expresa; no app/MVP. |
+
+## R12 — adquisición y auditoría efectiva, 2026-12-03
+| ID | Observación | Acción |
+|---|---|---|
+| AUD-210 | Continuidad contextual «Sigue» | R12 exclusivamente, baseline 4fac7287ae057a32d5b99c2433f9c494069fa552; evaluación individual R11 pendiente, no aceptar ni abrir R13. |
+| AUD-211 | Original UCI inaccesible | Curl DNS, web binarios y transferencia fallaron; 5 ARFF y CSV externos recuperados completos por GitHub fijo. No declarar descarga original. Primer intento profiler const falló antes publicación y corregido. |
+| AUD-212 | Polish bankruptcy | 43.405 observaciones de cinco horizontes, 2.091 positivos, 64 features+class, 23.438 filas/41.322 celdas faltantes,401 repetidas normalizadas, 0 conflictos dentro de archivo. No entidades únicas, no juntar horizontes; falta fecha/ID y validación temporal/entidad. |
+| AUD-213 | Integridad copias | 21.319.380 bytes ARFF, 5/5 blobs/tamaños iguales segundo árbol; SHA256 de archivos observados, no prueba de identidad con UCI. Original CC BY4.0, preservar atribución y no raw. |
+| AUD-214 | UCI350 | CSV 30.000/25 campos, 6.636 positivos, 35 repeticiones sin ID incl label,21 grupos de features con etiquetas distintas, códigos educación345/matrimonio54 fuera documentados; 2.862.995 bytes, no equivalencia XLS. Privacidad/benchmark consumidor, no score. |
+| AUD-215 | BPI y OCEL | Catálogos 2017/2019/oferta/OCEL2, 4TU/Figshare bloqueados; no archivos/hashes/PM4Py, licencias reportadas por tercero no primarias. R04-C reserva vigente. |
+| AUD-216 | ChileCompra/BCCh/CMF API | Catálogo y condiciones, sin archivo 7z ni API/tickets/token. ChileCompra advierte montos/monedas, BDE expectativas no TPM real, registro y vintages; no redistribución de raw. |
+| AUD-217 | CMF extracto | Hechos anuales Eurocapital consolidado2024/25 miles CLP de HTML, 5 identidades por año, ingresos +10,5006%, utilidad +5,2163%; no XBRL/PDF/segmento/PD ni empresa FOI. PDF intermedio capturas fallidas, no utilizado para extracto. |
+| AUD-218 | Registro/mapa | 13 rutas con estado acceso/permiso/calidad; 184/21/109 referencias de diseño,0 KPI nuevos FOI medidos. Baseline financiero sin cambio, no nueva estimación causal o entrenamiento. |
+| AUD-219 | QA | 60 ARFF+12 CSV+28 auditoría+10 mapa=110/110 checks específicos; readback adicional 7/7 archivado (6 perfiles y audit, reejecución V8), total117/117. No Node CLI independiente, fuente primaria o certificación. |
+| AUD-220 | Archivo | informe cd4985152c1e6130663b982b2bc910a088c23b41, perfiles 1a55beb8d9d0a76217148f3701ae2313ef147c43 y bb0d6c52de0926ef31dd9598215c1cb4debf60d6, readback d96b15ad1e7408542d381f47424d71e96132ed6c, manifest 5089f2f2430770f52b612035b25127a27cda349a, SHA256 manifest 6fd19d4c579d7819075f71987a913c4035b28e74a3d6d27a9cbcca27e9d5ce5d. |
+| AUD-221 | Dictamen | PARCIAL AUDITADA / APTA CON RESERVAS PARA REVISIÓN HUMANA, no cierre pleno de adquisición, no aceptación; DATA393–406, R13 sólo autorización explícita con reservas. OLA5/6 bloqueadas. |
