@@ -1,0 +1,45 @@
+{
+  "id": "FOI-OLA05-GATES-001",
+  "version": "1.0-PROPOSED",
+  "gates": [
+    {
+      "id": "G50",
+      "name": "Aceptación alcance MVP y reservas",
+      "state": "OWNER_DECISION_PENDING",
+      "exit": "Propietario confirma M01 o cambio, alcance D6, reservas y autorización ingeniería documental; registrar decisión"
+    },
+    {
+      "id": "G51",
+      "name": "Product contract freeze",
+      "state": "BLOCKED",
+      "exit": "PRD/JTBD, historias/criterios, KPI y fórmula/grano, UX flujos, datos D6 y trace, amenazas P0; aprobación autoridad"
+    },
+    {
+      "id": "G52",
+      "name": "Engineering contract freeze",
+      "state": "BLOCKED",
+      "exit": "ADRs, ER/migraciones candidatas, API, contratos motor/UI, fixtures y tests, límites y dependencias versionados; autorización de programación local"
+    },
+    {
+      "id": "G53",
+      "name": "Vertical slice local",
+      "state": "BLOCKED",
+      "exit": "Seed D6→backend determinístico→UI lectura→evidencia; reproducible, sin infraestructura, QA financiero y seguridad"
+    },
+    {
+      "id": "G54",
+      "name": "MVP local y QA independiente",
+      "state": "BLOCKED",
+      "exit": "Tres vistas, criterios aprobados, tests unit/integration/E2E/financial/security, PG local real/RLS/concurrencia si factible, cero P0/P1 abiertos sin waiver del propietario"
+    },
+    {
+      "id": "G55",
+      "name": "Handoff OLA6",
+      "state": "BLOCKED",
+      "exit": "Release candidate local, documentación, budget/rollback/restore plan, riesgos y pruebas; autorización expresa separada para provisioning/deploy"
+    }
+  ],
+  "t0": "READ_ONLY_ELIGIBLE_NOT_DISPATCHED",
+  "ownerAcceptance": "PENDING",
+  "ola6": "BLOCKED"
+}

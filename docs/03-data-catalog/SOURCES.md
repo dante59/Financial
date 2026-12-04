@@ -465,3 +465,12 @@ Fuentes personales y evaluación individual excluidas del catálogo público. Ej
 | DATA-405 | Comisión para el Mercado Financiero / Eurocapital S.A. (2025). Estados financieros consolidados 12/2025, comparativo 12/2024, visualización oficial HTML [210000] y [310000]. | https://www.cmfchile.cl/institucional/mercados/entidad.php?aa=2025&auth=&control=svs&grupo=0&mercado=V&mm=12&orig=lista&pestania=3&row=AAAwy2ACTAAABywAAW&rut=96861280&rut_inc=&send=&tipo=C&tipo_norma=IFRS&tipoentidad=RVEMI&vig=VI | D2 corporativa externa/D5 ratios | Dos registros período y hechos seleccionados miles CLP; 10 identidades; PDF/XBRL originales no obtenidos, no generalizar al factoring. |
 | DATA-406 | CMF Bancos. (s. f.). Términos de uso API. | https://api.cmfchile.cl/api/terminos-de-uso.html | D2 | Clave/cuotas, fuente/enlace; no API ni series ejecutadas. |
 13 rutas DS01–DS13 en FOI-DATASET-REGISTER-001; dos colecciones externas de copias, seis archivos completos examinados, 73.405 observaciones/24.182.375 bytes, no sujetos únicos ni datos FOI, no microdatos redistribuidos; extracto factual CMF separado. UCI originales, BPI, ChileCompra, BDE/API y XBRL pendientes. No nueva evidencia Xepelin D1 ni datos privados; conservar DATA001–049 y referencias anteriores.
+
+## R13 — DATA407–410 (fuentes HTML verificadas 2026-12-04)
+| ID | Fuente | URL | Clase | Alcance |
+|---|---|---|---|---|
+| DATA-407 | IFC (s.f.). Global Supply Chain Finance Program | https://www.ifc.org/en/what-we-do/sector-expertise/trade-and-supply-chain-finance/global-supply-chain-finance | D4 | SCF/reverse factoring, no ROI FOI |
+| DATA-408 | OECD (2026). Financing SMEs and Entrepreneurs 2026: Chile | https://www.oecd.org/en/publications/financing-smes-and-entrepreneurs-2026_bb7fc5c4-en/chile_4d29e136-en.html | D4 | Contexto Chile, no usar stock sin escala validada |
+| DATA-409 | HM Treasury (2026). The Green Book | https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026 | D4 | Alternativas/BAU/sensibilidad; no conformidad FOI |
+| DATA-410 | HM Treasury/DESNZ (2024-06-24). Use of MCDA in options appraisal | https://www.gov.uk/government/publications/green-book-supplementary-guidance-use-of-multi-criteria-decision-analysis/use-of-multi-criteria-decision-analysis-in-options-appraisal-of-economic-cases | D4 | MCDA distinta de scoring simple, no sustituye CBA |
+No nuevos datos operacionales ni microdatos; R12 reservas intactas.

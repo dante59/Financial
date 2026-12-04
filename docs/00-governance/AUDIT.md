@@ -302,3 +302,17 @@ En las investigaciones previas se reportaron accesos 403 para informes Tanner/Eu
 | AUD-219 | QA | 60 ARFF+12 CSV+28 auditoría+10 mapa=110/110 checks específicos; readback adicional 7/7 archivado (6 perfiles y audit, reejecución V8), total117/117. No Node CLI independiente, fuente primaria o certificación. |
 | AUD-220 | Archivo | informe cd4985152c1e6130663b982b2bc910a088c23b41, perfiles 1a55beb8d9d0a76217148f3701ae2313ef147c43 y bb0d6c52de0926ef31dd9598215c1cb4debf60d6, readback d96b15ad1e7408542d381f47424d71e96132ed6c, manifest 5089f2f2430770f52b612035b25127a27cda349a, SHA256 manifest 6fd19d4c579d7819075f71987a913c4035b28e74a3d6d27a9cbcca27e9d5ce5d. |
 | AUD-221 | Dictamen | PARCIAL AUDITADA / APTA CON RESERVAS PARA REVISIÓN HUMANA, no cierre pleno de adquisición, no aceptación; DATA393–406, R13 sólo autorización explícita con reservas. OLA5/6 bloqueadas. |
+
+## R13 / transición — AUD222–231 (2026-12-04)
+| ID | Hallazgo | Estado |
+|---|---|---|
+| AUD-222 | Autorización contextual | R13 limitado, reservas R12; no aceptación |
+| AUD-223 | Oportunidades | 9 + M00, vetos independientes M04/M08/M09 |
+| AUD-224 | Puntuación | 9 criterios, 24 perfiles; M01 23/24, subjetivo no MCDA formal |
+| AUD-225 | Economía | 3×8 casos D6, VAN/ROI/payback/umbral, salario0, sin causalidad ni cotización |
+| AUD-226 | Baseline | A1/A2, MC1, PL, TDABC preservados |
+| AUD-227 | QA previo | 73/73 modelo +10/10 traza V8, 184/21/109/13, 32/11/30 candidatos, no nuevo KPI implementado |
+| AUD-228 | Relectura independiente | commit fc73870c69518865d9cdd6154f41960744532c0a, 6/6 SHA256, manifiesto d284b7a171939bdf6cc8993224c0885172ea3582c637cb67a70fe50c1603423d, recálculo 24/24 ranking y 24/24 económico, CLI no probado |
+| AUD-229 | Fuentes | IFC/OECD/HMT/MCDA HTML comprobadas 2026-12-04, no cifra OECD ni conformidad Green Book; DATA407–410 |
+| AUD-230 | Cierre | R13 apta con reservas, 28/28 presencia, 25/28 consolidación convencional, 0 aceptación expresa; M01 propuesta |
+| AUD-231 | Plan OLA5 | PE-00 + 8 PE +24 SA preparados; T0 lectura elegible, G50 pendiente; sin despacho, Figma escritura, app, provisión, operaciones o despliegue |

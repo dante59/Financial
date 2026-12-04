@@ -2,7 +2,7 @@
 
 Laboratorio independiente de investigación, ingeniería financiera, datos, operaciones e inteligencia artificial para factoring, confirming y financiamiento B2B. No está afiliado a ninguna de las instituciones investigadas.
 
-**Estado (2026-12-02): investigación, sin aplicación desplegada.** OLA 1: 8 unidades entregadas en conversación; archivo documental parcial (síntesis y reconstrucciones, no transcripciones completas), aceptación pendiente. OLA 2: R04-A a R04-D, R05-A/B/C y R06-A/B/C entregadas para revisión, 10/10; cierre documental con reservas BPI/PM4Py, BPMN/OCEL, PostgreSQL/RLS y servicios reales; OLA 3: R07-A entregada para revisión (1/7); R07-B pendiente de autorización. OLA 4: pendiente. OLA 5–6: desarrollo y publicación futuros.
+**Estado (2026-12-04): cierre documental OLA1–4 con reservas; sin aplicación desplegada.** 28/28 informes/fichas, 25/28 consolidación según convención histórica. R13 propone M01 Exceptions to Margin, aceptación del propietario pendiente. OLA5 plan y T0 lectura preparados; G50 pendiente. OLA6 bloqueada.
 
 ## Inicio de continuidad
 1. [Estado canónico](docs/00-governance/STATE.md)
@@ -33,3 +33,8 @@ Destino previsto: Cloudflare + Supabase PostgreSQL + GitHub. El MVP se elegirá 
 
 - [OLA 3](docs/01-research/ola-03/INDEX.md) — inicio controlado.
 - [FOI-AUTO-LAB-001](docs/01-research/ola-03/automation-lab/README.md) — reglas/HITL/idempotencia y ROI, 139 QA JS D6.
+
+- [OLA3 cierre](docs/01-research/ola-03/OLA03-CLOSE.md)
+- [OLA4 cierre](docs/01-research/ola-04/OLA04-CLOSE.md)
+- [OLA5 — plan y organización](docs/05-engineering/FOI-OLA05-PLAN.md)
+- [OLA5 — lanzamiento T0](docs/05-engineering/LAUNCH.md)
