@@ -323,3 +323,31 @@ Producto propone PRD01-D01..10. Finanzas respalda OPS03 por episodio con solicit
 PE00 contrastó 20 identidades aritméticas de las tablas propuestas CORE con enteros en memoria; todas coinciden, incluidos MC1 10.440, MC2 4.440, resultado −2.560 por dos puentes y balances de aplicación/capacidad. Es revisión documental del SHA SA08 indicado; no existe seed materializado ni hashes reales, y no se ejecutó aplicación, laboratorio, SQL, RLS o seguridad. PE03 comunica además su cotejo documental independiente.
 
 Recomendación operativa: terminar consumidores y revisión independiente antes de presentar el paquete G51. No falta autorización de ingeniería documental ni se solicita de nuevo G50. Los detalles técnicos no resueltos se asignan a G52 y las pruebas observadas a G53/G54; nunca se convierten en PASS con Markdown. main sigue en `187fcc4ea6dc274d2a9870cc0c02aff51816befd`; G51 IN_PREPARATION, G52–G55/OLA6 BLOCKED, R13 no aceptado retrospectivamente.
+
+## Corte de integración y QA especializada — 2026-12-04 17:52 UTC
+
+28/32 roles subordinados tienen primera entrega DRAFT verificada. PE06, SA21 y SA23 están activos; después se completan PE08 y el dictamen integrado de PE07. Se preservan las entregas iniciales, los CLAIM y las correcciones en los mismos PR. La existencia de entrega no es aceptación, implementación o congelación.
+
+| Fuente vigente nueva o revisada | PR | HEAD_SHA |
+|---|---|---|
+| SA-PE-11 | [#30](https://github.com/dante59/Financial/pull/30) | `af544dbc7c40d13e8f2a95d19d6fa24370b40676` |
+| SA-PE-15 | [#31](https://github.com/dante59/Financial/pull/31) | `3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa` |
+| SA-PE-16 | [#35](https://github.com/dante59/Financial/pull/35) | `466095380bb067c5333bedaadef3e27684707697` |
+| SA-PE-17 | [#36](https://github.com/dante59/Financial/pull/36) | `3c8451a46eebd5ed123873276a403c0cb9c5c0f9` |
+| SA-PE-18 | [#37](https://github.com/dante59/Financial/pull/37) | `db9820768c3fc36e4eab241b35f94610b572eaae` |
+| SA-PE-19 | [#16](https://github.com/dante59/Financial/pull/16) | `2bdc658a1c43a77405c6e576544c6d3064a32142` |
+| SA-PE-20 | [#26](https://github.com/dante59/Financial/pull/26) | `cf07086210e9b76d088159343c4922bba18fd3a2` |
+| SA-PE-22 | [#32](https://github.com/dante59/Financial/pull/32) | `9be3b3268d1daa637284702ba60e30d90877d352` |
+| SA-PE-24 | [#38](https://github.com/dante59/Financial/pull/38) | `46100a48a010dbea65ee1975efe58ef1b1e6d144` |
+| PE-04 | [#33](https://github.com/dante59/Financial/pull/33) | `959711844d7b8a24c20ac22acdd38eb014ea4bf4` |
+| PE-05 | [#34](https://github.com/dante59/Financial/pull/34) | `801aecd5c98b882d6c900bdb2eb008319999cb00` |
+
+**REV19-02: CLOSED_DOCUMENTARY.** SA19 identificó una precisión preventiva P1 en ALLOC15. SA15 corrigió el origen y ENG15-Q12; PE05 incorporó la misma regla. Tras parciales, el reverso final cancela sólo el remanente por hoja; parciales+final niegan exactamente el original. SA19 leyó los SHAs corregidos y registró [cierre independiente](https://github.com/dante59/Financial/issues/8#issuecomment-7419323237), preservando el hallazgo inicial. El criterio sigue NOT_RUN; ninguna operación o aplicación se ejecutó.
+
+**SA20 vigente (§12): SEC20-B01/B02 RESUELTO_DOC_G51**, suficientes para integrar el paquete bajo la vía única Worker→PG mínima, superficies de negocio cerradas y fuentes/escritores de autoridad definidos. No es PASS técnico ni aceptación del propietario. REV20 exige autoridad primaria y recheck final con snapshot nuevo, y conserva carrera residual/material entregado. **SEC20-B04 OPEN_G52:** G52-LIMIT14 debe resolver el trabajo que sobrevive al lease, liberación tardía de reservas y admisión global antes del coste Auth; no basta un timeout ni se inventa infraestructura para declarar cierre.
+
+SA16/17/18 ya fijan los tres recorridos de UI documental. PE05 concilió errores motor/API; SA18 retira comparaciones al editar y propone JSON mínimo integral con límites de bytes/registros y revalidación. SA22/24 preparan reproducibilidad, controles, presupuesto D7 y continuidad futura; ningún CI/backup/restore/servicio está ejecutado.
+
+Los snapshots anteriores conservan su valor histórico. SA15 posterior es compatible con la definición ya incorporada en PE05; SA19 §13 documenta la lectura del origen corregido. SA20 §12 sustituye su recomendación histórica sobre Data API. SA21/23 deben evaluar los deltas por SHA, sin retroatribuir lecturas ni considerar ausente una entrega posterior conocida.
+
+Próximo gate: G51 con revisión integrada PE07 y decisión explícita del propietario. G52 conserva contratos/pins/condiciones y autorización de programación local; pruebas G53/G54 NOT_RUN; G55/OLA6 separados. main sigue `187fcc4ea6dc274d2a9870cc0c02aff51816befd`. Reservas históricas, D7 y no aceptación retrospectiva de R13 se mantienen.

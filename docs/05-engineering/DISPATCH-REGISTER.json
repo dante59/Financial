@@ -1,6 +1,6 @@
 {
   "id": "FOI-OLA05-DISPATCH-002",
-  "version": "1.3",
+  "version": "1.4",
   "baseline": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
   "decision": "https://github.com/dante59/Financial/issues/1#issuecomment-7415938881",
   "gate": "G51_IN_PREPARATION",
@@ -294,11 +294,16 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/pe_04",
+      "pr": 33,
+      "headSha": "959711844d7b8a24c20ac22acdd38eb014ea4bf4",
+      "delivery": "DRAFT_READY_VERIFIED",
+      "evidence": "https://github.com/dante59/Financial/pull/33"
     },
     {
       "id": "SA-PE-10",
@@ -335,12 +340,16 @@
         "PE-01",
         "PE-02"
       ],
-      "queue": "ACTIVE",
-      "execution": "SESSION_AGENT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "source": "dispatch_002",
-      "executor": "/root/sa_pe_11"
+      "executor": "/root/sa_pe_11",
+      "pr": 30,
+      "headSha": "af544dbc7c40d13e8f2a95d19d6fa24370b40676",
+      "evidence": "https://github.com/dante59/Financial/pull/30",
+      "delivery": "DRAFT_READY_VERIFIED"
     },
     {
       "id": "SA-PE-12",
@@ -379,11 +388,16 @@
         "PE-02",
         "PE-03"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/pe_05",
+      "pr": 34,
+      "headSha": "801aecd5c98b882d6c900bdb2eb008319999cb00",
+      "delivery": "DRAFT_READY_VERIFIED",
+      "evidence": "https://github.com/dante59/Financial/pull/34"
     },
     {
       "id": "SA-PE-13",
@@ -445,12 +459,16 @@
         "PE-02",
         "PE-03"
       ],
-      "queue": "ACTIVE",
-      "execution": "SESSION_AGENT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "source": "dispatch_002",
-      "executor": "/root/sa_pe_15"
+      "executor": "/root/sa_pe_15",
+      "pr": 31,
+      "headSha": "3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa",
+      "delivery": "DRAFT_READY_VERIFIED",
+      "evidence": "https://github.com/dante59/Financial/pull/31"
     },
     {
       "id": "PE-06",
@@ -466,11 +484,12 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/pe_06"
     },
     {
       "id": "SA-PE-16",
@@ -485,11 +504,16 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_16",
+      "pr": 35,
+      "headSha": "466095380bb067c5333bedaadef3e27684707697",
+      "delivery": "DRAFT_READY_VERIFIED",
+      "evidence": "https://github.com/dante59/Financial/pull/35"
     },
     {
       "id": "SA-PE-17",
@@ -504,11 +528,16 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_17",
+      "pr": 36,
+      "headSha": "3c8451a46eebd5ed123873276a403c0cb9c5c0f9",
+      "evidence": "https://github.com/dante59/Financial/pull/36",
+      "delivery": "DRAFT_READY_VERIFIED"
     },
     {
       "id": "SA-PE-18",
@@ -523,11 +552,15 @@
         "PE-04",
         "PE-05"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "pr": 37,
+      "headSha": "db9820768c3fc36e4eab241b35f94610b572eaae",
+      "evidence": "https://github.com/dante59/Financial/pull/37",
+      "delivery": "DRAFT_READY_VERIFIED"
     },
     {
       "id": "PE-07",
@@ -546,15 +579,19 @@
         "PE-05",
         "PE-06"
       ],
-      "queue": "REVIEW_PENDING",
-      "execution": "DRAFT_READY_VERIFIED",
+      "queue": "WAIT_FINAL_INPUTS",
+      "execution": "FINAL_REVIEW_QUEUED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "pr": 15,
       "headSha": "236a27d7126f8169fd86ae9d1ebf14af8a51a9d2",
       "evidence": "https://github.com/dante59/Financial/pull/15",
       "source": "external_initial_wave",
-      "delivery": "DRAFT_READY_VERIFIED"
+      "delivery": "DRAFT_READY_VERIFIED",
+      "reviewInputsPending": [
+        "PE-06",
+        "SA-PE-21"
+      ]
     },
     {
       "id": "SA-PE-19",
@@ -577,10 +614,11 @@
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
       "pr": 16,
-      "headSha": "efe09dd6c4f6ad296bf9148ad3ea41e0e50d2618",
+      "headSha": "2bdc658a1c43a77405c6e576544c6d3064a32142",
       "evidence": "https://github.com/dante59/Financial/pull/16",
       "source": "external_initial_wave",
-      "delivery": "DRAFT_READY_VERIFIED"
+      "delivery": "DRAFT_READY_VERIFIED",
+      "executor": "/root/sa_pe_19_review"
     },
     {
       "id": "SA-PE-20",
@@ -607,7 +645,7 @@
       "handoff": "https://github.com/dante59/Financial/issues/1#issuecomment-7417954850",
       "executor": "/root/sa_pe_20",
       "pr": 26,
-      "headSha": "ecfdbb88f29b381d01e27c0713517ca5be5cacd6",
+      "headSha": "cf07086210e9b76d088159343c4922bba18fd3a2",
       "delivery": "DRAFT_READY_VERIFIED"
     },
     {
@@ -626,11 +664,12 @@
         "PE-05",
         "PE-06"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_21"
     },
     {
       "id": "PE-08",
@@ -667,11 +706,16 @@
         "PE-06",
         "PE-07"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_22",
+      "pr": 32,
+      "headSha": "9be3b3268d1daa637284702ba60e30d90877d352",
+      "delivery": "DRAFT_READY_VERIFIED",
+      "evidence": "https://github.com/dante59/Financial/pull/32"
     },
     {
       "id": "SA-PE-23",
@@ -687,11 +731,12 @@
         "PE-06",
         "PE-07"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "ACTIVE",
+      "execution": "SESSION_AGENT_STARTED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "executor": "/root/sa_pe_23"
     },
     {
       "id": "SA-PE-24",
@@ -707,16 +752,20 @@
         "PE-06",
         "PE-07"
       ],
-      "queue": "READY_CONDITIONAL_DOCUMENTARY",
-      "execution": "QUEUED_NOT_STARTED",
+      "queue": "REVIEW_PENDING",
+      "execution": "DRAFT_READY_VERIFIED",
       "acceptance": "NOT_ACCEPTED",
       "freeze": "BLOCKED_PENDING_CONTRACT_RECONCILIATION_AND_OWNER",
-      "source": "dispatch_002"
+      "source": "dispatch_002",
+      "pr": 38,
+      "headSha": "46100a48a010dbea65ee1975efe58ef1b1e6d144",
+      "evidence": "https://github.com/dante59/Financial/pull/38",
+      "delivery": "DRAFT_READY_VERIFIED"
     }
   ],
   "rule": "Queue authorization is not execution. Evidence is exact PR/SHA and readback. Missing inputs block dependent conclusions/freeze, not independent documentation. No main/merge/code/Figma/infra. Owner alone accepts.",
   "dispatchAuthorization": "https://github.com/dante59/Financial/issues/1#issuecomment-7417696416",
-  "observedAt": "2026-12-04T17:23:00Z",
+  "observedAt": "2026-12-04T17:52:17Z",
   "executionModel": "PE-00 session subagents; at most 3 concurrent specialist executors plus PE-00; initial external deliveries reused, controlled handoff recorded for four pending claims.",
   "handoffRecord": "https://github.com/dante59/Financial/issues/1#issuecomment-7417954850",
   "reconciliationAuthorization": "https://github.com/dante59/Financial/issues/1#issuecomment-7418331540",
@@ -730,7 +779,50 @@
   "counts": {
     "totalRoles": 33,
     "subordinateRoles": 32,
-    "documentaryDeliveries": 19,
-    "acceptances": 0
-  }
+    "documentaryDeliveries": 28,
+    "ownerAcceptedDeliverables": 0
+  },
+  "reviewStatus": {
+    "financial": {
+      "pr": 16,
+      "sha": "2bdc658a1c43a77405c6e576544c6d3064a32142",
+      "finding": "REV19-02 CLOSED_DOCUMENTARY",
+      "runtime": "NOT_RUN"
+    },
+    "security": {
+      "sourcePr": 26,
+      "sourceSha": "cf07086210e9b76d088159343c4922bba18fd3a2",
+      "returnComment": 7419423995,
+      "B01": "RESUELTO_DOC_G51",
+      "B02": "RESUELTO_DOC_G51",
+      "REV20": "SUFICIENTE_DOCUMENTAL_NOT_RUN",
+      "B04": "OPEN_G52",
+      "condition": "G52-LIMIT14: no lease-expiry-only readmission, late release cannot free newer reservation; global admission before costly Auth UNKNOWN",
+      "ownerGateAcceptance": "NOT_GRANTED",
+      "runtime": "NOT_RUN"
+    },
+    "coverage": "SA-PE-21 ACTIVE",
+    "integratedVerdict": "PE-07 PENDING_FINAL_INPUTS"
+  },
+  "correctiveLedger": [
+    {
+      "id": "REV19-02",
+      "severity": "P1_DOCUMENTARY_PREVENTIVE",
+      "state": "CLOSED_DOCUMENTARY",
+      "sourceRole": "SA-PE-15",
+      "sourcePr": 31,
+      "sourceSha": "82e3e112d9789d2ea1e6c95bab65eb9f18b6dc7e",
+      "reviewRole": "SA-PE-19",
+      "reviewPr": 16,
+      "reviewSha": "e4eb0c36967aed9b865e9f76baca78888b465f52",
+      "dispatchComment": 7419181032,
+      "closeCondition": "SA15 clarifies full reversal after partials consumes only remaining capacity; reviewer reads corrected SHA; PE05 aligned",
+      "fixedSha": "3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa",
+      "parentSha": "801aecd5c98b882d6c900bdb2eb008319999cb00",
+      "closureSha": "2bdc658a1c43a77405c6e576544c6d3064a32142",
+      "closureComment": 7419323237,
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "reviewAuthorization": "https://github.com/dante59/Financial/issues/1#issuecomment-7419001029"
 }
