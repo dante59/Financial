@@ -1,0 +1,1878 @@
+{
+  "baseline": "bd77f4037c72b64df3027d11cf80fbd82703b6a7",
+  "status": "Conceptual routing only; no semantic or implementation verification",
+  "kpis": [
+    {
+      "id": "FOI-KPI-FIN-01",
+      "name": "Volumen nominal financiado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-02",
+      "name": "Desembolsos confirmados",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-03",
+      "name": "Ingreso financiero devengado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-04",
+      "name": "Ingreso por operación",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-05",
+      "name": "Descuento contractual sobre nominal",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-06",
+      "name": "Costo de fondeo devengado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-07",
+      "name": "MC1 esperado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-08",
+      "name": "Margen MC1 sobre ingreso",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-09",
+      "name": "Costo variable externo unitario",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-10",
+      "name": "OPEX gerencial fijo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-11",
+      "name": "MC2 esperado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-12",
+      "name": "Resultado gerencial esperado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-13",
+      "name": "Punto de equilibrio operacional",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-14",
+      "name": "Margen de seguridad",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-15",
+      "name": "ROA del período",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-16",
+      "name": "ROE del período",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-17",
+      "name": "Cost to Serve atribuible",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-18",
+      "name": "Cost to Serve suministrado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-19",
+      "name": "Cost-to-income gerencial",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-20",
+      "name": "Desviación de gastos vs presupuesto",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-21",
+      "name": "Flujo neto incremental esperado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-22",
+      "name": "VAN",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-23",
+      "name": "TIR periódica",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-24",
+      "name": "ROI acumulado",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-25",
+      "name": "Payback simple",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-FIN-26",
+      "name": "Beneficio realizado validado",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-FIN-27",
+      "name": "TCO de iniciativa",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-01",
+      "name": "Prospectos únicos",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-02",
+      "name": "Tasa de calificación",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-03",
+      "name": "Completitud comercial",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-04",
+      "name": "Aprobación sobre decididas",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-05",
+      "name": "Cobertura de decisión",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-06",
+      "name": "Aceptación de ofertas",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-07",
+      "name": "Conversión aceptación a fondeo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-08",
+      "name": "Conversión lead a financiado",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-09",
+      "name": "Nuevos clientes financiados",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-10",
+      "name": "CAC",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-11",
+      "name": "LTV descontado",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-12",
+      "name": "LTV/CAC",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-13",
+      "name": "LTV neto de adquisición",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-14",
+      "name": "Recurrencia de clientes",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-15",
+      "name": "Retención por cohorte",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-16",
+      "name": "Churn de cohorte",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-17",
+      "name": "Ticket nominal medio",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-18",
+      "name": "Pipeline ponderado hipotético",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-19",
+      "name": "Expiración de ofertas",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-20",
+      "name": "Comisión variable hipotética",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-21",
+      "name": "Contribución comercial incremental neta",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-COM-22",
+      "name": "Participación de proveedores en confirming",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-01",
+      "name": "Llegadas nuevas",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-02",
+      "name": "Tasa de llegada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-03",
+      "name": "Throughput de cierres",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-04",
+      "name": "Backlog final",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-05",
+      "name": "WIP promedio temporal",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-06",
+      "name": "Cola promedio temporal",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-07",
+      "name": "Lead time medio",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-08",
+      "name": "Lead time P50",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-09",
+      "name": "Lead time P90",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-10",
+      "name": "Espera media",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-11",
+      "name": "SLA interno cumplido",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-12",
+      "name": "Backlog vencido",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-13",
+      "name": "Capacidad práctica",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-14",
+      "name": "Carga ofrecida",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-15",
+      "name": "Utilización ofrecida",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-16",
+      "name": "Utilización realizada",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-17",
+      "name": "Capacidad ociosa",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-18",
+      "name": "Tasa TDABC",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-19",
+      "name": "Costo capacidad consumida",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-20",
+      "name": "Costo capacidad no utilizada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-21",
+      "name": "Productividad por hora activa",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-22",
+      "name": "Productividad por hora suministrada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-23",
+      "name": "FPY",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-24",
+      "name": "Tasa de rework",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-25",
+      "name": "DPU",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-26",
+      "name": "DPMO",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-27",
+      "name": "COPQ",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-28",
+      "name": "COQ",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-29",
+      "name": "Exact trace fit",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-30",
+      "name": "Alertas críticas de precedencia",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-31",
+      "name": "Cobertura top k variantes",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-32",
+      "name": "Transiciones DFG totales",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-OPS-33",
+      "name": "Cumplimiento de conciliación",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-OPS-34",
+      "name": "Capacidad liberada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-01",
+      "name": "EAD gerencial agregada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-02",
+      "name": "PD observada por horizonte",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-03",
+      "name": "PD media ponderada por EAD",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-04",
+      "name": "LGD realizada neta",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-05",
+      "name": "EL gerencial unitaria",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-06",
+      "name": "EL cartera gerencial",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-07",
+      "name": "Tasa EL sobre EAD",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-08",
+      "name": "ECL contable reportada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-09",
+      "name": "ECL escenario ponderado ilustrativo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-10",
+      "name": "Cartera bruta vigente al corte",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-11",
+      "name": "DPD de derecho",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-12",
+      "name": "PAR30 gerencial",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-13",
+      "name": "PAR90 gerencial",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-14",
+      "name": "NPE conforme a definición aplicable",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-15",
+      "name": "Aging por tramo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-16",
+      "name": "Concentración mayor deudor",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-17",
+      "name": "HHI por grupo deudor",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-18",
+      "name": "Utilización de límite crediticio",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-19",
+      "name": "Vintage default acumulado",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-20",
+      "name": "Roll rate hacia mora superior",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-21",
+      "name": "Tasa de recuperación",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-22",
+      "name": "Tasa de cobranza exigible",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-23",
+      "name": "Pérdida crediticia neta realizada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-RSK-24",
+      "name": "Cobertura de cartera problemática",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-01",
+      "name": "Caja disponible",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-02",
+      "name": "Cobros efectivos",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-03",
+      "name": "Egresos efectivos",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-04",
+      "name": "Flujo neto de caja",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-05",
+      "name": "Caja final proyectada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-06",
+      "name": "Brecha máxima de liquidez",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-07",
+      "name": "Brecha contractual por descalce",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-08",
+      "name": "Deuda financiera vigente",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-09",
+      "name": "Costo anual ponderado de deuda simple",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-10",
+      "name": "Interés simple de fondeo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-11",
+      "name": "Deuda sobre patrimonio",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-12",
+      "name": "Utilización de líneas de fondeo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-13",
+      "name": "Headroom comprometido utilizable",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-14",
+      "name": "Concentración de fondeador principal",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-15",
+      "name": "Gap de vencimiento bucket",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-16",
+      "name": "Duración media ponderada de vencimiento",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-17",
+      "name": "Cobertura interna 30 días",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-18",
+      "name": "LCR de referencia bancaria",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-19",
+      "name": "NSFR de referencia bancaria",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-20",
+      "name": "Error absoluto de forecast caja",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TRY-21",
+      "name": "Costo de extensión del fondeo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-01",
+      "name": "Disponibilidad SLI por solicitudes",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-02",
+      "name": "Tasa de errores técnicos",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-03",
+      "name": "Latencia P95 exitosa",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-04",
+      "name": "SLI de latencia",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-05",
+      "name": "Tráfico por segundo",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-06",
+      "name": "Saturación de recurso",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-07",
+      "name": "Error budget permitido",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-08",
+      "name": "Error budget consumido",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-09",
+      "name": "Deployment frequency",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-10",
+      "name": "Change lead time mediano",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-11",
+      "name": "Change fail rate",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-12",
+      "name": "Failed deployment recovery time",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-13",
+      "name": "Deployment rework rate",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-14",
+      "name": "Completitud de campos requeridos",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-TEC-15",
+      "name": "Tasa de duplicados técnicos",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-TEC-16",
+      "name": "Tasa de cuarentena",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-TEC-17",
+      "name": "Integridad referencial",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-TEC-18",
+      "name": "Freshness P95",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-19",
+      "name": "Éxito de pipelines",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-20",
+      "name": "Diferencia absoluta de conciliación",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-TEC-21",
+      "name": "Cobertura de trazabilidad de controles",
+      "route": "candidate"
+    },
+    {
+      "id": "FOI-KPI-TEC-22",
+      "name": "Incidentes críticos confirmados",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-TEC-23",
+      "name": "Cobertura de pruebas de restauración",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-01",
+      "name": "Adopción de automatización",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-02",
+      "name": "Straight-through técnico seguro",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-03",
+      "name": "Tasa de excepción de automatización",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-04",
+      "name": "Accuracy clasificación",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-05",
+      "name": "Precision positiva",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-06",
+      "name": "Recall o sensibilidad",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-07",
+      "name": "Especificidad",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-08",
+      "name": "F1 binario",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-09",
+      "name": "False positive rate",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-10",
+      "name": "False negative rate",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-11",
+      "name": "ROC AUC binario",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-12",
+      "name": "Brier score binario",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-13",
+      "name": "Error de calibración por banda",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-14",
+      "name": "MAE de forecasting",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-15",
+      "name": "WAPE de forecasting",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-16",
+      "name": "PSI de scores",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-17",
+      "name": "Exactitud de extracción documental",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-18",
+      "name": "Error monetario crítico de extracción",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-19",
+      "name": "Validez de salida estructurada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-20",
+      "name": "Exactitud financiera de respuesta",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-21",
+      "name": "Groundedness por afirmación",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-22",
+      "name": "Tasa de respuesta con confabulación material",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-23",
+      "name": "Recall@k de retrieval",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-24",
+      "name": "Cobertura revisión humana obligatoria",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-25",
+      "name": "Tasa de corrección humana",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-26",
+      "name": "Abstención apropiada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-27",
+      "name": "Éxito de pruebas adversariales",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-28",
+      "name": "Acciones no autorizadas confirmadas",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-29",
+      "name": "Costo IA total atribuible",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-30",
+      "name": "Costo por tarea válida completada",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-31",
+      "name": "Latencia extremo a extremo P95",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-32",
+      "name": "Pérdida operacional esperada incremental IA",
+      "route": "defer"
+    },
+    {
+      "id": "FOI-KPI-AIM-33",
+      "name": "Tasa de éxito de tarea",
+      "route": "defer"
+    }
+  ],
+  "families": [
+    {
+      "id": "F01",
+      "name": "Originación y margen esperado",
+      "route": "candidate"
+    },
+    {
+      "id": "F02",
+      "name": "Movimientos monetarios",
+      "route": "candidate"
+    },
+    {
+      "id": "F03",
+      "name": "Registro contable",
+      "route": "defer"
+    },
+    {
+      "id": "F04",
+      "name": "Costos/capacidad",
+      "route": "candidate"
+    },
+    {
+      "id": "F05",
+      "name": "Resultados financieros y escenarios",
+      "route": "candidate"
+    },
+    {
+      "id": "F06",
+      "name": "Innovación",
+      "route": "candidate"
+    },
+    {
+      "id": "F07",
+      "name": "Comercial/cohortes",
+      "route": "defer"
+    },
+    {
+      "id": "F08",
+      "name": "Decisiones y ofertas",
+      "route": "candidate"
+    },
+    {
+      "id": "F09",
+      "name": "Pipeline, programa y elegibilidad",
+      "route": "defer"
+    },
+    {
+      "id": "F10",
+      "name": "Proceso y eventos",
+      "route": "candidate"
+    },
+    {
+      "id": "F11",
+      "name": "Cola y backlog",
+      "route": "candidate"
+    },
+    {
+      "id": "F12",
+      "name": "Calidad y controles",
+      "route": "candidate"
+    },
+    {
+      "id": "F13",
+      "name": "Exposición y riesgo al corte",
+      "route": "defer"
+    },
+    {
+      "id": "F14",
+      "name": "Default, vintage y cobranza",
+      "route": "defer"
+    },
+    {
+      "id": "F15",
+      "name": "Aplicaciones y conciliación",
+      "route": "candidate"
+    },
+    {
+      "id": "F16",
+      "name": "Caja, deuda y límites al corte",
+      "route": "defer"
+    },
+    {
+      "id": "F17",
+      "name": "Calendario y pronósticos",
+      "route": "defer"
+    },
+    {
+      "id": "F18",
+      "name": "Telemetría y entregas",
+      "route": "defer"
+    },
+    {
+      "id": "F19",
+      "name": "Calidad y auditoría de datos",
+      "route": "candidate"
+    },
+    {
+      "id": "F20",
+      "name": "Automatización e IA",
+      "route": "defer"
+    },
+    {
+      "id": "F21",
+      "name": "Evaluación IA/ML",
+      "route": "defer"
+    }
+  ],
+  "nodes": [
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_s",
+      "kind": "startEvent",
+      "name": "Solicitud recibida",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_a",
+      "kind": "userTask",
+      "name": "Registrar oportunidad y expediente",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_b",
+      "kind": "userTask",
+      "name": "Revisar integridad manual",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_g1",
+      "kind": "exclusiveGateway",
+      "name": "¿Completo?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_ret",
+      "kind": "userTask",
+      "name": "Solicitar antecedentes",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_ep",
+      "kind": "endEvent",
+      "name": "Suspendido; reingreso versionado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_c",
+      "kind": "userTask",
+      "name": "DDC y controles aplicables",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_d",
+      "kind": "userTask",
+      "name": "Comprobar factura y elegibilidad",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_g2",
+      "kind": "exclusiveGateway",
+      "name": "¿Controles conformes?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_ex",
+      "kind": "endEvent",
+      "name": "Bloqueado para revisión",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_r",
+      "kind": "userTask",
+      "name": "Evaluar crédito y límites",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_g3",
+      "kind": "exclusiveGateway",
+      "name": "¿Aprobado?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_er",
+      "kind": "endEvent",
+      "name": "Rechazado / escalado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_o",
+      "kind": "userTask",
+      "name": "Emitir oferta autorizada",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_w",
+      "kind": "userTask",
+      "name": "Registrar respuesta o plazo",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_g4",
+      "kind": "exclusiveGateway",
+      "name": "¿Aceptación vigente?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_eo",
+      "kind": "endEvent",
+      "name": "Oferta declinada o expirada",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_f",
+      "kind": "userTask",
+      "name": "Formalizar y verificar cesión",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_g5",
+      "kind": "exclusiveGateway",
+      "name": "¿Derecho confirmado?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_ec",
+      "kind": "endEvent",
+      "name": "Cesión no conforme; bloqueado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_t",
+      "kind": "userTask",
+      "name": "Comprobar fondos y preparar instrucción",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_v",
+      "kind": "userTask",
+      "name": "Revisión independiente",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_g6",
+      "kind": "exclusiveGateway",
+      "name": "¿Autorización válida?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_eb",
+      "kind": "endEvent",
+      "name": "Retenido sin desembolso",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_p",
+      "kind": "userTask",
+      "name": "Registrar confirmación de pago simulado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_g7",
+      "kind": "exclusiveGateway",
+      "name": "¿Confirmado y conciliable?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_eu",
+      "kind": "endEvent",
+      "name": "Pendiente de conciliación; no reintentar",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_cl",
+      "kind": "userTask",
+      "name": "Conciliar y activar cartera",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-001",
+      "node": "Node_ef",
+      "kind": "endEvent",
+      "name": "Financiado y conciliado",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_s",
+      "kind": "startEvent",
+      "name": "Solicitud recibida",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_a",
+      "kind": "userTask",
+      "name": "Capturar caso único y preclasificar",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_b",
+      "kind": "serviceTask",
+      "name": "Asistir validación de completitud",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_g1",
+      "kind": "exclusiveGateway",
+      "name": "¿Expediente completo?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_ret",
+      "kind": "userTask",
+      "name": "Pedir corrección con motivo",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_ep",
+      "kind": "endEvent",
+      "name": "Suspendido; nueva versión",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_split",
+      "kind": "parallelGateway",
+      "name": "Verificaciones compatibles",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_doc",
+      "kind": "userTask",
+      "name": "Revisar factura y duplicidad",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_kyb",
+      "kind": "userTask",
+      "name": "DDC y controles aplicables",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_join",
+      "kind": "parallelGateway",
+      "name": "Esperar ambas revisiones",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_g2",
+      "kind": "exclusiveGateway",
+      "name": "¿Ambas conformes?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_ex",
+      "kind": "endEvent",
+      "name": "Bloqueado; excepción controlada",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_r",
+      "kind": "userTask",
+      "name": "Evaluar riesgo y reservar límite autorizado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_g3",
+      "kind": "exclusiveGateway",
+      "name": "¿Decisión favorable?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_er",
+      "kind": "endEvent",
+      "name": "Rechazado o escalado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_o",
+      "kind": "userTask",
+      "name": "Emitir oferta versionada",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_wait",
+      "kind": "eventBasedGateway",
+      "name": "Esperar respuesta o vencimiento",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_msg",
+      "kind": "intermediateCatchEvent",
+      "name": "Respuesta",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_timer",
+      "kind": "intermediateCatchEvent",
+      "name": "Plazo vencido",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_eo",
+      "kind": "endEvent",
+      "name": "Oferta expirada; liberar reserva",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_g4",
+      "kind": "exclusiveGateway",
+      "name": "¿Aceptada y vigente?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_ed",
+      "kind": "endEvent",
+      "name": "Declinada / inválida; liberar",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_f",
+      "kind": "userTask",
+      "name": "Formalizar, verificar cesión y versión",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_g5",
+      "kind": "exclusiveGateway",
+      "name": "¿Derecho y datos válidos?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_ec",
+      "kind": "endEvent",
+      "name": "Bloqueo documental",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_t",
+      "kind": "userTask",
+      "name": "Revalidar límite, fondos e instrucción única",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_v",
+      "kind": "userTask",
+      "name": "Checker independiente verifica evidencia",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_g6",
+      "kind": "exclusiveGateway",
+      "name": "¿Autorizado ahora?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_eb",
+      "kind": "endEvent",
+      "name": "Retenido; no desembolsar",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_p",
+      "kind": "userTask",
+      "name": "Registrar confirmación de pago simulado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_g7",
+      "kind": "exclusiveGateway",
+      "name": "¿Confirmación inequívoca?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_eu",
+      "kind": "endEvent",
+      "name": "Pendiente; conciliar antes de reintento",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_cl",
+      "kind": "userTask",
+      "name": "Conciliar, contabilizar y activar cartera",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-002",
+      "node": "Node_ef",
+      "kind": "endEvent",
+      "name": "Financiado y conciliado",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_s",
+      "kind": "startEvent",
+      "name": "Solicitud de programa",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_a",
+      "kind": "userTask",
+      "name": "Definir programa y condiciones",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_k",
+      "kind": "userTask",
+      "name": "DDC comprador y beneficiarios aplicables",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_r",
+      "kind": "userTask",
+      "name": "Evaluar comprador y límite de programa",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_g1",
+      "kind": "exclusiveGateway",
+      "name": "¿Programa aprobado?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_e1",
+      "kind": "endEvent",
+      "name": "Programa no autorizado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_b",
+      "kind": "userTask",
+      "name": "Registrar factura aprobada por comprador",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_c",
+      "kind": "userTask",
+      "name": "Verificar obligación, unicidad y vencimiento",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_d",
+      "kind": "userTask",
+      "name": "DDC proveedor según régimen aplicable",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_g2",
+      "kind": "exclusiveGateway",
+      "name": "¿Controles conformes?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_e2",
+      "kind": "endEvent",
+      "name": "Caso bloqueado",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_o",
+      "kind": "userTask",
+      "name": "Ofrecer anticipo voluntario",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_w",
+      "kind": "userTask",
+      "name": "Registrar respuesta del proveedor",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_g3",
+      "kind": "exclusiveGateway",
+      "name": "¿Anticipo aceptado vigente?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_e3",
+      "kind": "endEvent",
+      "name": "No anticipado; pago según contrato",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_f",
+      "kind": "userTask",
+      "name": "Formalizar derecho y comprobar evidencia",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_g4",
+      "kind": "exclusiveGateway",
+      "name": "¿Derecho confirmado?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_e4",
+      "kind": "endEvent",
+      "name": "Bloqueado",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_t",
+      "kind": "userTask",
+      "name": "Revalidar límite comprador y liquidez",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_v",
+      "kind": "userTask",
+      "name": "Revisar instrucción independientemente",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_g5",
+      "kind": "exclusiveGateway",
+      "name": "¿Autorización válida?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_e5",
+      "kind": "endEvent",
+      "name": "Retenido",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_p",
+      "kind": "userTask",
+      "name": "Registrar confirmación de anticipo simulado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_g6",
+      "kind": "exclusiveGateway",
+      "name": "¿Confirmado?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_e6",
+      "kind": "endEvent",
+      "name": "Estado incierto; conciliar",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_c2",
+      "kind": "userTask",
+      "name": "Conciliar anticipo y activar vencimiento",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-003",
+      "node": "Node_end",
+      "kind": "endEvent",
+      "name": "Anticipo conciliado; comprador adeuda",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_s",
+      "kind": "startEvent",
+      "name": "Revisión de cartera",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_a",
+      "kind": "userTask",
+      "name": "Verificar saldo, vencimiento y controversia",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_b",
+      "kind": "userTask",
+      "name": "Registrar movimiento bancario observado",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_g1",
+      "kind": "exclusiveGateway",
+      "name": "¿Movimiento válido y atribuible?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_c",
+      "kind": "userTask",
+      "name": "Investigar duplicado / no identificado",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_e1",
+      "kind": "endEvent",
+      "name": "Partida pendiente; no aplicar",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_g2",
+      "kind": "exclusiveGateway",
+      "name": "¿Pago observado?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_d",
+      "kind": "userTask",
+      "name": "Gestionar vencimiento o mora",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_r",
+      "kind": "userTask",
+      "name": "Evaluar disputa, recurso y deterioro",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_e2",
+      "kind": "endEvent",
+      "name": "Seguimiento; exposición abierta",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_m",
+      "kind": "userTask",
+      "name": "Aplicar importe según evidencia contractual",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_g3",
+      "kind": "exclusiveGateway",
+      "name": "¿Saldo cero sin discrepancia?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_p",
+      "kind": "userTask",
+      "name": "Actualizar saldo y seguimiento",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_e3",
+      "kind": "endEvent",
+      "name": "Parcial / disputa; sigue abierto",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_f",
+      "kind": "userTask",
+      "name": "Conciliar banco, auxiliar y contabilidad",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_g4",
+      "kind": "exclusiveGateway",
+      "name": "¿Conciliado?",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_e4",
+      "kind": "endEvent",
+      "name": "Diferencia pendiente",
+      "route": "candidate"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_z",
+      "kind": "userTask",
+      "name": "Cerrar exposición autorizada",
+      "route": "defer"
+    },
+    {
+      "model": "FOI-BPMN-004",
+      "node": "Node_end",
+      "kind": "endEvent",
+      "name": "Liquidado y conciliado",
+      "route": "candidate"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "DS01",
+      "name": "UCI Polish Companies Bankruptcy",
+      "state": "CONDITIONAL_RESEARCH_ONLY",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS02",
+      "name": "UCI Default of Credit Card Clients",
+      "state": "CONDITIONAL_RESEARCH_ONLY",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS03",
+      "name": "BPI Challenge 2017",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS04",
+      "name": "BPI Challenge 2019",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS05",
+      "name": "BPI 2017 offer log subset",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS06",
+      "name": "BPI OCEL 2.0 conversion",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS07",
+      "name": "ChileCompra bulk downloads / OCDS",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS08",
+      "name": "ChileCompra API Mercado Público",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS09",
+      "name": "Banco Central Chile BDE / EEE F089.TPM.TAS.2026.M",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS10",
+      "name": "CMF Eurocapital consolidated 2024/2025",
+      "state": "REFERENCE_ONLY",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS11",
+      "name": "CMF Bancos API / banking statistics",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS12",
+      "name": "FOI synthetic fixtures and PL-MASTER",
+      "state": "RESEARCH_ONLY",
+      "route": "no external microdata required; preserve R12"
+    },
+    {
+      "id": "DS13",
+      "name": "Actual factoring/confirming loan, assignment and collection logs",
+      "state": "BLOCK",
+      "route": "no external microdata required; preserve R12"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "model": 73,
+  "passed": 73,
+  "trace": 10,
+  "tracePassed": 10,
+  "repeatIdentical": true,
+  "scope": "isolated V8, no Node CLI or app/PG/RLS/prod"
+}

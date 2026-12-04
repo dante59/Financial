@@ -1,0 +1,2 @@
+# FOI-MVP-LAB-001
+Research only, D6 assumptions/D5 results. `node lab.mjs` reproduces archived model (Node CLI not executed here; pure function executed twice in V8). 73/73 isolated model checks and 10/10 conceptual routing checks; 184 KPI/21 families/109 nodes/13 R12 routes, candidate selection 32/11/30. No new KPI measured. Subjective screening, not formal MCDA; no causal or real cost validation. No application, production, security, PG or service tests. See ../XEP-RESEARCH-028.md.

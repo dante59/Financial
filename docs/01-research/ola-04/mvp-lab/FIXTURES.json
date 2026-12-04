@@ -1,0 +1,318 @@
+{
+  "id": "FOI-MVP-LAB-001",
+  "version": "1.0",
+  "baseline": "bd77f4037c72b64df3027d11cf80fbd82703b6a7",
+  "classification": "D6 assumptions, D5 results",
+  "criteria": [
+    "valor",
+    "evidencia",
+    "datos",
+    "bajo costo",
+    "riesgo controlable",
+    "retorno hipotético",
+    "simplicidad",
+    "transferibilidad",
+    "demo"
+  ],
+  "weights": [
+    18,
+    13,
+    15,
+    9,
+    13,
+    9,
+    7,
+    8,
+    8
+  ],
+  "options": [
+    {
+      "id": "M01",
+      "name": "Control tower de excepciones a margen",
+      "ratings": [
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5
+      ],
+      "gate": "ELIGIBLE",
+      "evidence": "D6 eventos, MC1, TDABC, reglas/reconciliación"
+    },
+    {
+      "id": "M02",
+      "name": "P&L gerencial y simulador ROI",
+      "ratings": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4
+      ],
+      "gate": "ELIGIBLE",
+      "evidence": "PL/TDABC/ROI D6; beneficio no observado"
+    },
+    {
+      "id": "M03",
+      "name": "SLA, backlog y capacidad",
+      "ratings": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        3,
+        5,
+        5,
+        4
+      ],
+      "gate": "ELIGIBLE",
+      "evidence": "Colas/eventos D6; calendario explícito"
+    },
+    {
+      "id": "M04",
+      "name": "Process mining formal",
+      "ratings": [
+        4,
+        3,
+        2,
+        3,
+        4,
+        3,
+        2,
+        4,
+        4
+      ],
+      "gate": "BLOCKED",
+      "evidence": "BPI originales/licencias/PM4Py pendientes; DFG simple D6 permitido"
+    },
+    {
+      "id": "M05",
+      "name": "Cartera y cobranza descriptiva",
+      "ratings": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        5
+      ],
+      "gate": "ELIGIBLE",
+      "evidence": "Aging/HHI/EL D6; no decisión de cobranza"
+    },
+    {
+      "id": "M06",
+      "name": "Tesorería y estrés de fondeo",
+      "ratings": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4
+      ],
+      "gate": "ELIGIBLE",
+      "evidence": "Stress D6; no API ni banca"
+    },
+    {
+      "id": "M07",
+      "name": "Validación documental por reglas",
+      "ratings": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4
+      ],
+      "gate": "ELIGIBLE",
+      "evidence": "Plantillas D6; no DTE/OCR/cesión real"
+    },
+    {
+      "id": "M08",
+      "name": "Scoring ML de mora B2B",
+      "ratings": [
+        5,
+        3,
+        1,
+        2,
+        1,
+        3,
+        2,
+        4,
+        4
+      ],
+      "gate": "BLOCKED",
+      "evidence": "UCI no representativa; sin temporal/entidad ni autorización"
+    },
+    {
+      "id": "M09",
+      "name": "Copiloto LLM/RAG y agentes",
+      "ratings": [
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        5
+      ],
+      "gate": "BLOCKED",
+      "evidence": "R07-C original y abstención pendientes; sin LLM/MCP real"
+    },
+    {
+      "id": "M00",
+      "name": "No construir",
+      "ratings": [
+        1,
+        5,
+        5,
+        5,
+        5,
+        1,
+        5,
+        2,
+        1
+      ],
+      "gate": "BASELINE",
+      "evidence": "Incremental cero; conservar investigación"
+    }
+  ],
+  "econ": [
+    {
+      "id": "M01",
+      "N": 480,
+      "I": 2400000,
+      "F": 180000,
+      "s": 1000,
+      "v": 100,
+      "p": 0.001,
+      "L": 100000
+    },
+    {
+      "id": "M02",
+      "N": 400,
+      "I": 1600000,
+      "F": 120000,
+      "s": 650,
+      "v": 70,
+      "p": 0.0005,
+      "L": 100000
+    },
+    {
+      "id": "M03",
+      "N": 480,
+      "I": 1400000,
+      "F": 100000,
+      "s": 550,
+      "v": 60,
+      "p": 0.0005,
+      "L": 100000
+    }
+  ],
+  "profiles": [
+    [
+      "base",
+      [
+        18,
+        13,
+        15,
+        9,
+        13,
+        9,
+        7,
+        8,
+        8
+      ]
+    ],
+    [
+      "finanzas",
+      [
+        14,
+        12,
+        13,
+        12,
+        12,
+        18,
+        7,
+        7,
+        5
+      ]
+    ],
+    [
+      "operaciones",
+      [
+        25,
+        13,
+        13,
+        7,
+        12,
+        7,
+        8,
+        7,
+        8
+      ]
+    ],
+    [
+      "riesgo_datos",
+      [
+        10,
+        15,
+        22,
+        6,
+        25,
+        5,
+        5,
+        7,
+        5
+      ]
+    ],
+    [
+      "demo",
+      [
+        15,
+        11,
+        14,
+        7,
+        12,
+        6,
+        7,
+        10,
+        18
+      ]
+    ],
+    [
+      "presupuesto",
+      [
+        12,
+        12,
+        12,
+        24,
+        12,
+        7,
+        12,
+        5,
+        4
+      ]
+    ]
+  ]
+}
