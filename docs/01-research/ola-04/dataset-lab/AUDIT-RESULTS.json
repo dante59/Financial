@@ -1,0 +1,258 @@
+{
+  "version": "1.0",
+  "comparison": [
+    {
+      "path": "1year.arff",
+      "primaryMirrorBlob": "ca31f556d8f5c5e8fd2e1515f5971964f6e11397",
+      "secondMirrorBlob": "ca31f556d8f5c5e8fd2e1515f5971964f6e11397",
+      "primaryMirrorBytes": 3432892,
+      "secondMirrorBytes": 3432892,
+      "identicalGitBlob": true
+    },
+    {
+      "path": "2year.arff",
+      "primaryMirrorBlob": "1aff8ef0bd975adc0e353dcae88a61bcba0edc3f",
+      "secondMirrorBlob": "1aff8ef0bd975adc0e353dcae88a61bcba0edc3f",
+      "primaryMirrorBytes": 4987459,
+      "secondMirrorBytes": 4987459,
+      "identicalGitBlob": true
+    },
+    {
+      "path": "3year.arff",
+      "primaryMirrorBlob": "f420013c9d31313cffbffb39a14f2181603da9fe",
+      "secondMirrorBlob": "f420013c9d31313cffbffb39a14f2181603da9fe",
+      "primaryMirrorBytes": 5169674,
+      "secondMirrorBytes": 5169674,
+      "identicalGitBlob": true
+    },
+    {
+      "path": "4year.arff",
+      "primaryMirrorBlob": "a5718d5077985ddc589d041110cc0b163e0480ec",
+      "secondMirrorBlob": "a5718d5077985ddc589d041110cc0b163e0480ec",
+      "primaryMirrorBytes": 4829865,
+      "secondMirrorBytes": 4829865,
+      "identicalGitBlob": true
+    },
+    {
+      "path": "5year.arff",
+      "primaryMirrorBlob": "bb27ebc7df045322c1538e89e58fc5cc59ec6f2f",
+      "secondMirrorBlob": "bb27ebc7df045322c1538e89e58fc5cc59ec6f2f",
+      "primaryMirrorBytes": 2899490,
+      "secondMirrorBytes": 2899490,
+      "identicalGitBlob": true
+    }
+  ],
+  "totals": {
+    "rowsExamined": 73405,
+    "bytesExamined": 24182375,
+    "arffMissingRows": 23438,
+    "arffMissingCells": 41322,
+    "arffRepeatedRows": 401,
+    "arffClassPositiveRows": 2091,
+    "notDistinctEntities": true
+  },
+  "corporateRatios": [
+    {
+      "year": 2024,
+      "currentRatio": 1.1194769086326053,
+      "netMargin": 0.11402540882380262,
+      "grossMargin": 0.5557272966366298,
+      "liabilitiesAssets": 0.8243926799177047
+    },
+    {
+      "year": 2025,
+      "currentRatio": 1.2008302057316644,
+      "netMargin": 0.10857253338030805,
+      "grossMargin": 0.5832715438322096,
+      "liabilitiesAssets": 0.8464739389333669
+    }
+  ],
+  "corporateRevenueGrowth": 0.1050063879908818,
+  "corporateNetProfitGrowth": 0.05216323434526804,
+  "qa": {
+    "total": 28,
+    "pass": 28,
+    "checks": [
+      {
+        "id": "MIRROR_SECOND_BLOBS",
+        "actual": 5,
+        "expected": 5,
+        "pass": true
+      },
+      {
+        "id": "ARFF_RECORD_COUNT",
+        "actual": 43405,
+        "expected": 43405,
+        "pass": true
+      },
+      {
+        "id": "ARFF_BYTES",
+        "actual": 21319380,
+        "expected": 21319380,
+        "pass": true
+      },
+      {
+        "id": "ARFF_MISSING_ROWS",
+        "actual": 23438,
+        "expected": 23438,
+        "pass": true
+      },
+      {
+        "id": "ARFF_MISSING_CELLS",
+        "actual": 41322,
+        "expected": 41322,
+        "pass": true
+      },
+      {
+        "id": "ARFF_DUPLICATES",
+        "actual": 401,
+        "expected": 401,
+        "pass": true
+      },
+      {
+        "id": "ARFF_CLASS_COUNT",
+        "actual": 2091,
+        "expected": 2091,
+        "pass": true
+      },
+      {
+        "id": "ARFF_TARGET_LABELS",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "ARFF_HORIZON_ORDER",
+        "actual": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "expected": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "pass": true
+      },
+      {
+        "id": "ARFF_FIELD_SUMS",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "ARFF_MISSING_CLASS_SUMS",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "id": "CREDIT_25_FIELDS",
+        "actual": 25,
+        "expected": 25,
+        "pass": true
+      },
+      {
+        "id": "CREDIT_CLASS_TOTAL",
+        "actual": 30000,
+        "expected": 30000,
+        "pass": true
+      },
+      {
+        "id": "CREDIT_MISSING",
+        "actual": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "id": "COMBINED_ROWS_NOT_UNIQUE",
+        "actual": 73405,
+        "expected": 73405,
+        "pass": true
+      },
+      {
+        "id": "COMBINED_BYTES",
+        "actual": 24182375,
+        "expected": 24182375,
+        "pass": true
+      },
+      {
+        "id": "ARFF_UNIQUE_HASHES",
+        "actual": 5,
+        "expected": 5,
+        "pass": true
+      },
+      {
+        "id": "BALANCE_ASSETS_2024",
+        "actual": 273701677,
+        "expected": 273701677,
+        "pass": true
+      },
+      {
+        "id": "BALANCE_LIABILITIES_2024",
+        "actual": 225637659,
+        "expected": 225637659,
+        "pass": true
+      },
+      {
+        "id": "BALANCE_EQ_2024",
+        "actual": 273701677,
+        "expected": 273701677,
+        "pass": true
+      },
+      {
+        "id": "GROSS_2024",
+        "actual": 25546267,
+        "expected": 25546267,
+        "pass": true
+      },
+      {
+        "id": "NET_2024",
+        "actual": 5241642,
+        "expected": 5241642,
+        "pass": true
+      },
+      {
+        "id": "BALANCE_ASSETS_2025",
+        "actual": 332511045,
+        "expected": 332511045,
+        "pass": true
+      },
+      {
+        "id": "BALANCE_LIABILITIES_2025",
+        "actual": 281461934,
+        "expected": 281461934,
+        "pass": true
+      },
+      {
+        "id": "BALANCE_EQ_2025",
+        "actual": 332511045,
+        "expected": 332511045,
+        "pass": true
+      },
+      {
+        "id": "GROSS_2025",
+        "actual": 29627929,
+        "expected": 29627929,
+        "pass": true
+      },
+      {
+        "id": "NET_2025",
+        "actual": 5515063,
+        "expected": 5515063,
+        "pass": true
+      },
+      {
+        "id": "REPEAT",
+        "actual": true,
+        "expected": true,
+        "pass": true
+      }
+    ]
+  }
+}
