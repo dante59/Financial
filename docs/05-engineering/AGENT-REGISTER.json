@@ -8,7 +8,9 @@
   "orchestrator": {
     "id": "PE-00",
     "title": "Product Engineering Orchestrator",
-    "role": "Authority coordination, baseline, issue routing, gates, acceptance by owner, conflict resolution; no automatic agent execution"
+    "role": "Authority coordination, baseline, issue routing, gates, acceptance by owner, conflict resolution; no automatic agent execution",
+    "issue": 1,
+    "issueUrl": "https://github.com/dante59/Financial/issues/1"
   },
   "agents": [
     {
@@ -25,7 +27,9 @@
           "parent": "PE-01",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-01/SA-PE-01/T0.md",
-          "branch": "draft/ola5-sa-pe-01-t0"
+          "branch": "draft/ola5-sa-pe-01-t0",
+          "issue": 2,
+          "issueUrl": "https://github.com/dante59/Financial/issues/2"
         },
         {
           "id": "SA-PE-02",
@@ -34,7 +38,9 @@
           "parent": "PE-01",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-01/SA-PE-02/T0.md",
-          "branch": "draft/ola5-sa-pe-02-t0"
+          "branch": "draft/ola5-sa-pe-02-t0",
+          "issue": 2,
+          "issueUrl": "https://github.com/dante59/Financial/issues/2"
         },
         {
           "id": "SA-PE-03",
@@ -43,12 +49,16 @@
           "parent": "PE-01",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-01/SA-PE-03/T0.md",
-          "branch": "draft/ola5-sa-pe-03-t0"
+          "branch": "draft/ola5-sa-pe-03-t0",
+          "issue": 2,
+          "issueUrl": "https://github.com/dante59/Financial/issues/2"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-01/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-01-t0"
+      "branch": "draft/ola5-pe-01-t0",
+      "issue": 2,
+      "issueUrl": "https://github.com/dante59/Financial/issues/2"
     },
     {
       "id": "PE-02",
@@ -66,7 +76,9 @@
           "parent": "PE-02",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-02/SA-PE-04/T0.md",
-          "branch": "draft/ola5-sa-pe-04-t0"
+          "branch": "draft/ola5-sa-pe-04-t0",
+          "issue": 3,
+          "issueUrl": "https://github.com/dante59/Financial/issues/3"
         },
         {
           "id": "SA-PE-05",
@@ -75,7 +87,9 @@
           "parent": "PE-02",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-02/SA-PE-05/T0.md",
-          "branch": "draft/ola5-sa-pe-05-t0"
+          "branch": "draft/ola5-sa-pe-05-t0",
+          "issue": 3,
+          "issueUrl": "https://github.com/dante59/Financial/issues/3"
         },
         {
           "id": "SA-PE-06",
@@ -84,12 +98,16 @@
           "parent": "PE-02",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-02/SA-PE-06/T0.md",
-          "branch": "draft/ola5-sa-pe-06-t0"
+          "branch": "draft/ola5-sa-pe-06-t0",
+          "issue": 3,
+          "issueUrl": "https://github.com/dante59/Financial/issues/3"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-02/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-02-t0"
+      "branch": "draft/ola5-pe-02-t0",
+      "issue": 3,
+      "issueUrl": "https://github.com/dante59/Financial/issues/3"
     },
     {
       "id": "PE-03",
@@ -108,7 +126,9 @@
           "parent": "PE-03",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-03/SA-PE-07/T0.md",
-          "branch": "draft/ola5-sa-pe-07-t0"
+          "branch": "draft/ola5-sa-pe-07-t0",
+          "issue": 4,
+          "issueUrl": "https://github.com/dante59/Financial/issues/4"
         },
         {
           "id": "SA-PE-08",
@@ -117,7 +137,9 @@
           "parent": "PE-03",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-03/SA-PE-08/T0.md",
-          "branch": "draft/ola5-sa-pe-08-t0"
+          "branch": "draft/ola5-sa-pe-08-t0",
+          "issue": 4,
+          "issueUrl": "https://github.com/dante59/Financial/issues/4"
         },
         {
           "id": "SA-PE-09",
@@ -126,12 +148,16 @@
           "parent": "PE-03",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-03/SA-PE-09/T0.md",
-          "branch": "draft/ola5-sa-pe-09-t0"
+          "branch": "draft/ola5-sa-pe-09-t0",
+          "issue": 4,
+          "issueUrl": "https://github.com/dante59/Financial/issues/4"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-03/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-03-t0"
+      "branch": "draft/ola5-pe-03-t0",
+      "issue": 4,
+      "issueUrl": "https://github.com/dante59/Financial/issues/4"
     },
     {
       "id": "PE-04",
@@ -150,7 +176,9 @@
           "parent": "PE-04",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-04/SA-PE-10/T0.md",
-          "branch": "draft/ola5-sa-pe-10-t0"
+          "branch": "draft/ola5-sa-pe-10-t0",
+          "issue": 5,
+          "issueUrl": "https://github.com/dante59/Financial/issues/5"
         },
         {
           "id": "SA-PE-11",
@@ -159,7 +187,9 @@
           "parent": "PE-04",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-04/SA-PE-11/T0.md",
-          "branch": "draft/ola5-sa-pe-11-t0"
+          "branch": "draft/ola5-sa-pe-11-t0",
+          "issue": 5,
+          "issueUrl": "https://github.com/dante59/Financial/issues/5"
         },
         {
           "id": "SA-PE-12",
@@ -168,12 +198,16 @@
           "parent": "PE-04",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-04/SA-PE-12/T0.md",
-          "branch": "draft/ola5-sa-pe-12-t0"
+          "branch": "draft/ola5-sa-pe-12-t0",
+          "issue": 5,
+          "issueUrl": "https://github.com/dante59/Financial/issues/5"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-04/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-04-t0"
+      "branch": "draft/ola5-pe-04-t0",
+      "issue": 5,
+      "issueUrl": "https://github.com/dante59/Financial/issues/5"
     },
     {
       "id": "PE-05",
@@ -193,7 +227,9 @@
           "parent": "PE-05",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-05/SA-PE-13/T0.md",
-          "branch": "draft/ola5-sa-pe-13-t0"
+          "branch": "draft/ola5-sa-pe-13-t0",
+          "issue": 6,
+          "issueUrl": "https://github.com/dante59/Financial/issues/6"
         },
         {
           "id": "SA-PE-14",
@@ -202,7 +238,9 @@
           "parent": "PE-05",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-05/SA-PE-14/T0.md",
-          "branch": "draft/ola5-sa-pe-14-t0"
+          "branch": "draft/ola5-sa-pe-14-t0",
+          "issue": 6,
+          "issueUrl": "https://github.com/dante59/Financial/issues/6"
         },
         {
           "id": "SA-PE-15",
@@ -211,12 +249,16 @@
           "parent": "PE-05",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-05/SA-PE-15/T0.md",
-          "branch": "draft/ola5-sa-pe-15-t0"
+          "branch": "draft/ola5-sa-pe-15-t0",
+          "issue": 6,
+          "issueUrl": "https://github.com/dante59/Financial/issues/6"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-05/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-05-t0"
+      "branch": "draft/ola5-pe-05-t0",
+      "issue": 6,
+      "issueUrl": "https://github.com/dante59/Financial/issues/6"
     },
     {
       "id": "PE-06",
@@ -236,7 +278,9 @@
           "parent": "PE-06",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-06/SA-PE-16/T0.md",
-          "branch": "draft/ola5-sa-pe-16-t0"
+          "branch": "draft/ola5-sa-pe-16-t0",
+          "issue": 7,
+          "issueUrl": "https://github.com/dante59/Financial/issues/7"
         },
         {
           "id": "SA-PE-17",
@@ -245,7 +289,9 @@
           "parent": "PE-06",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-06/SA-PE-17/T0.md",
-          "branch": "draft/ola5-sa-pe-17-t0"
+          "branch": "draft/ola5-sa-pe-17-t0",
+          "issue": 7,
+          "issueUrl": "https://github.com/dante59/Financial/issues/7"
         },
         {
           "id": "SA-PE-18",
@@ -254,12 +300,16 @@
           "parent": "PE-06",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-06/SA-PE-18/T0.md",
-          "branch": "draft/ola5-sa-pe-18-t0"
+          "branch": "draft/ola5-sa-pe-18-t0",
+          "issue": 7,
+          "issueUrl": "https://github.com/dante59/Financial/issues/7"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-06/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-06-t0"
+      "branch": "draft/ola5-pe-06-t0",
+      "issue": 7,
+      "issueUrl": "https://github.com/dante59/Financial/issues/7"
     },
     {
       "id": "PE-07",
@@ -282,7 +332,9 @@
           "parent": "PE-07",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-07/SA-PE-19/T0.md",
-          "branch": "draft/ola5-sa-pe-19-t0"
+          "branch": "draft/ola5-sa-pe-19-t0",
+          "issue": 8,
+          "issueUrl": "https://github.com/dante59/Financial/issues/8"
         },
         {
           "id": "SA-PE-20",
@@ -291,7 +343,9 @@
           "parent": "PE-07",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-07/SA-PE-20/T0.md",
-          "branch": "draft/ola5-sa-pe-20-t0"
+          "branch": "draft/ola5-sa-pe-20-t0",
+          "issue": 8,
+          "issueUrl": "https://github.com/dante59/Financial/issues/8"
         },
         {
           "id": "SA-PE-21",
@@ -300,12 +354,16 @@
           "parent": "PE-07",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-07/SA-PE-21/T0.md",
-          "branch": "draft/ola5-sa-pe-21-t0"
+          "branch": "draft/ola5-sa-pe-21-t0",
+          "issue": 8,
+          "issueUrl": "https://github.com/dante59/Financial/issues/8"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-07/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-07-t0"
+      "branch": "draft/ola5-pe-07-t0",
+      "issue": 8,
+      "issueUrl": "https://github.com/dante59/Financial/issues/8"
     },
     {
       "id": "PE-08",
@@ -326,7 +384,9 @@
           "parent": "PE-08",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-08/SA-PE-22/T0.md",
-          "branch": "draft/ola5-sa-pe-22-t0"
+          "branch": "draft/ola5-sa-pe-22-t0",
+          "issue": 9,
+          "issueUrl": "https://github.com/dante59/Financial/issues/9"
         },
         {
           "id": "SA-PE-23",
@@ -335,7 +395,9 @@
           "parent": "PE-08",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-08/SA-PE-23/T0.md",
-          "branch": "draft/ola5-sa-pe-23-t0"
+          "branch": "draft/ola5-sa-pe-23-t0",
+          "issue": 9,
+          "issueUrl": "https://github.com/dante59/Financial/issues/9"
         },
         {
           "id": "SA-PE-24",
@@ -344,12 +406,16 @@
           "parent": "PE-08",
           "status": "PREPARED_NOT_DISPATCHED",
           "t0Path": "docs/05-engineering/workstreams/PE-08/SA-PE-24/T0.md",
-          "branch": "draft/ola5-sa-pe-24-t0"
+          "branch": "draft/ola5-sa-pe-24-t0",
+          "issue": 9,
+          "issueUrl": "https://github.com/dante59/Financial/issues/9"
         }
       ],
       "status": "PREPARED_NOT_DISPATCHED",
       "t0Path": "docs/05-engineering/workstreams/PE-08/T0-SYNTHESIS.md",
-      "branch": "draft/ola5-pe-08-t0"
+      "branch": "draft/ola5-pe-08-t0",
+      "issue": 9,
+      "issueUrl": "https://github.com/dante59/Financial/issues/9"
     }
   ],
   "gates": [
@@ -397,5 +463,13 @@
     "agents": 8,
     "subagents": 24,
     "total": 33
+  },
+  "coordination": {
+    "masterIssue": 1,
+    "masterUrl": "https://github.com/dante59/Financial/issues/1",
+    "verified": "2026-12-04",
+    "areas": 8,
+    "specialistsShareParentIssue": true,
+    "status": "9 issues verified open, roles not dispatched"
   }
 }
