@@ -109,6 +109,20 @@ EMPTY requiere cobertura conocida; cero no sustituye faltante. N/D corresponde a
 
 Export inicial JSON UTF-8 tipado: proyección mínima, mismo manifest/contexto, D6/D5, unidades/estados y conteos de integridad. C01 se recalcula desde inputs, no desde resultados enviados por browser. Buffer completo y control final; exceso/truncamiento/fallo no se anuncian como archivo válido. CSV es UNSUPPORTED; añadirlo requiere contrato y pruebas de lectores. No guardar, compartir, reimportar ni convertir export en baseline autoritativo.
 
+### Mapeo consolidado motor → API
+
+Este delta de integración mantiene las operaciones API14 y distingue fallo técnico de medida válida con N/D. Sólo expone causas de la petición propia autorizada; nunca datos internos o ajenos. [M15 §§2–4][M15] [A14 §10][A14]
+
+| Condición del motor | Respuesta API propuesta | Resultado y recuperación |
+|---|---|---|
+| INPUT_IDENTITY_CONFLICT | 409 INPUT_IDENTITY_CONFLICT | Ningún resultado/export nuevo; corregir identidad o recalcular explícitamente, sin reetiquetar el anterior |
+| NUMERIC_LIMIT por rango, representabilidad o presupuesto contractual | 422 VALIDATION_FAILED, motivo seguro NUMERIC_LIMIT | Sin clamp, truncamiento ni parcial; corregir supuestos/interdependencias. No retry automático |
+| NUMERIC_PRECISION_UNRESOLVED | 503 DEPENDENCY_UNAVAILABLE, causa tipada NUMERIC_PRECISION_UNRESOLVED, retryable=false | El servicio no certificó la precisión: ningún resultado, digest exitoso ni export. No convertirlo en cero/N/D; PE05/SA15 revisan algoritmo/presupuesto |
+| Input aceptado que dispara overflow/invariante inesperada | 500 INTERNAL_ERROR, correlación segura | Defecto técnico, sin culpar al usuario mediante 422 ni servir aproximación |
+| Medida legítimamente no calculable | 200 de representación completada; medida value=null/status=N_D y motivo específico | RECOGNITION_POLICY_OR_LEDGER_MISSING, EMPTY_DENOMINATOR, NO_INITIAL_INVESTMENT o NO_RECOVERY_WITHIN_HORIZON conservan significado; otros campos sólo si independientes |
+
+La falta de un campo obligatorio de request se valida como 422; no se convierte en N/D por conveniencia. Datos incompletos dentro de un contexto autorizado siguen la política de cobertura/medida. Integridad inválida conserva BLOCKED y dataset no publicado conserva409 DATASET_NOT_READY. Indisponibilidad Auth/DB o precisión no certificada es fallo de la operación, sin payload de cálculo utilizable. El usuario puede editar y solicitar otra operación; no se reintenta automáticamente un error determinístico de precisión. PE06/SA18 deben reflejar esta distinción y SA19/SA21 revisar sus negativos.
+
 ## 5. Motor, precisión y edición permitida
 
 ENG15 es transformación pura; la UI formatea, no recalcula dinero. Se recomienda decimal arbitrario/entero escalado con límites explícitos; la biblioteca sigue sin seleccionar. Distinguir magnitud exacta previa, importe contractual y presentación. El oráculo debe derivarse independientemente y fijar expected antes de comparar el motor. [M15 §§2–7][M15] [Q19 §§3–5][Q19]
