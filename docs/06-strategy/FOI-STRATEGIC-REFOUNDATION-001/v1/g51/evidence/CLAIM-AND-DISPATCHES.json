@@ -1,0 +1,236 @@
+{
+  "id": "FOI-SR001-G51-DISPATCHES-001",
+  "date": "2026-12-07",
+  "representation": "Registro estructurado de contratos de despacho efectivos; no transcripción byte a byte de mensajes de herramienta",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+  "workersAreTemporary": true,
+  "githubPublisher": "PE-00",
+  "simultaneousCollaboratorsMax": 3,
+  "contracts": [
+    {
+      "TASK_ID": "SR001-G51-PE01-PRODUCT",
+      "MESSAGE_ID": "SR001-G51-PE01-M01",
+      "AGENT_ID": "PE-01",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "STRATEGY_SHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00",
+      "ISSUE": "https://github.com/dante59/Financial/issues/2",
+      "MODE": "DOCUMENTARY_LOCAL_NO_GITHUB_WRITES",
+      "PHASE": "B producto; C preparación",
+      "GATE": "G51 OWNER_DECISION_PENDING; G52/Codex implementación bloqueados",
+      "OBJETIVO": "Preparar contrato concreto de producto B1/B2 con JTBD, requisitos, UX, métricas y criterios de aceptación",
+      "CONTEXTO": "SR-D01–05 aceptadas; B1/B2; H-CREDYT-03 informal; Codex elegido para construcción futura, no autorizado hoy",
+      "FUENTES": [
+        "01-VISION-AND-SCOPE.md",
+        "02-MARKET-AND-DISCOVERY.md",
+        "03-FINANCIAL-OPERATING-MODEL.md",
+        "04-ARCHITECTURE-UX-AI-GOVERNANCE.md",
+        "PE-01/T0-SYNTHESIS y SA01–03"
+      ],
+      "DEPENDENCIAS": [
+        "PE-02 semántica y escenarios",
+        "PE-05 dependencias técnicas",
+        "PE-07 revisión"
+      ],
+      "INSUMOS": "Paquete estratégico PR43 por SHA y contratos previos recuperados; no repetir T0",
+      "ALCANCE_PERMITIDO": "Lectura, análisis, documentación, comprobación aritmética acotada, revisión; PE00 además publicación documental autorizada",
+      "ALCANCE_PROHIBIDO": "Aplicación/código/SQL/labs/CI; Codex ejecución; Figma/main/merge/infra/datos privados/efectos reales/aceptación unilateral",
+      "METODOLOGIA": "Trazar 18 criterios estratégicos y 14 Must históricos; proponer requisitos finitos B1/B2, estados, flujos, datos y GWT positivo/negativo; diferenciar readiness, reserva, programación y confirmación; comparator desconocido sin ranking; preservar semántica D6",
+      "ENTREGABLES": [
+        "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md"
+      ],
+      "RUTAS_EXCLUSIVAS": "g51-work/PE-01/",
+      "CRITERIOS_ACEPTACION": "Toda capacidad Must tiene resultado observable, fuente, datos, flujo y aceptación; sin dependencia de datos privados ni producto no elegido",
+      "VALIDACIONES": "Coherencia documental y semántica, trazabilidad de fuente/versión y criterios. Pruebas de aplicación NOT_RUN",
+      "EVIDENCIAS": "Contrato completo y matriz de aceptación; SHA-256 local; referencias por SHA; validación documental; no QA de aplicación",
+      "CONDICIONES_PAUSA": "Conflicto de autoridad/HEAD/CLAIM/rutas, dato privado, acción fuera de permiso; preservar trabajo",
+      "CONDICIONES_BLOQUEO": "Falta de insumo bloquea la conclusión dependiente; no inventar cierre ni detener trabajo independiente. G51/G52/permiso bloquean implementación",
+      "FORMATO_RETORNO": "TASK_ID|AGENT_ID|STATUS|INPUT_SHAS|OUTPUT_PATH/HASH|DELTA|FINDINGS|DEPENDENCIES|NEXT_GATE"
+    },
+    {
+      "TASK_ID": "SR001-G51-PE02-DOMAIN",
+      "MESSAGE_ID": "SR001-G51-PE02-M01",
+      "AGENT_ID": "PE-02",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "STRATEGY_SHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00",
+      "ISSUE": "https://github.com/dante59/Financial/issues/3",
+      "MODE": "DOCUMENTARY_LOCAL_NO_GITHUB_WRITES",
+      "PHASE": "B producto; C preparación",
+      "GATE": "G51 OWNER_DECISION_PENDING; G52/Codex implementación bloqueados",
+      "OBJETIVO": "Especificar firma/desembolso simulado, comparabilidad de costos, recursos fechados y oráculos financieros",
+      "CONTEXTO": "SR-D01–05 aceptadas; B1/B2; H-CREDYT-03 informal; Codex elegido para construcción futura, no autorizado hoy",
+      "FUENTES": [
+        "03-FINANCIAL-OPERATING-MODEL.md",
+        "evidence/NUMERIC-EVIDENCE.json",
+        "PE-02/T0-SYNTHESIS y SA04–06",
+        "07-INDEPENDENT-REVIEW.md"
+      ],
+      "DEPENDENCIAS": [
+        "PE-01 alcance/criterios",
+        "PE-05 contratos técnicos",
+        "PE-07 recálculo independiente"
+      ],
+      "INSUMOS": "Paquete estratégico PR43 por SHA y contratos previos recuperados; no repetir T0",
+      "ALCANCE_PERMITIDO": "Lectura, análisis, documentación, comprobación aritmética acotada, revisión; PE00 además publicación documental autorizada",
+      "ALCANCE_PROHIBIDO": "Aplicación/código/SQL/labs/CI; Codex ejecución; Figma/main/merge/infra/datos privados/efectos reales/aceptación unilateral",
+      "METODOLOGIA": "Reutilizar identidades D6 y precisión; modelar ocho ejes, conjunción de guards, versiones, reserva sin liberación por simple expiry y escenarios alternativos sin sumarlos; comparar flujos contractualmente equivalentes; separar capital/caja/exposición/ingreso",
+      "ENTREGABLES": [
+        "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md"
+      ],
+      "RUTAS_EXCLUSIVAS": "g51-work/PE-02/",
+      "CRITERIOS_ACEPTACION": "Invariantes completos, entre 8 y 12 episodios con oráculos positivos/negativos; cifras reconcilian y no son política Credyt",
+      "VALIDACIONES": "Coherencia documental y semántica, trazabilidad de fuente/versión y criterios. Pruebas de aplicación NOT_RUN",
+      "EVIDENCIAS": "Documento y SCENARIO-ORACLES.json; verificaciones aritméticas delimitadas; escenarios versionados; hashes y fuentes",
+      "CONDICIONES_PAUSA": "Conflicto de autoridad/HEAD/CLAIM/rutas, dato privado, acción fuera de permiso; preservar trabajo",
+      "CONDICIONES_BLOQUEO": "Falta de insumo bloquea la conclusión dependiente; no inventar cierre ni detener trabajo independiente. G51/G52/permiso bloquean implementación",
+      "FORMATO_RETORNO": "TASK_ID|AGENT_ID|STATUS|INPUT_SHAS|OUTPUT_PATH/HASH|DELTA|FINDINGS|DEPENDENCIES|NEXT_GATE"
+    },
+    {
+      "TASK_ID": "SR001-G51-PE05-CODEX",
+      "MESSAGE_ID": "SR001-G51-PE05-M01",
+      "AGENT_ID": "PE-05",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "STRATEGY_SHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00",
+      "ISSUE": "https://github.com/dante59/Financial/issues/6",
+      "MODE": "DOCUMENTARY_LOCAL_NO_GITHUB_WRITES",
+      "PHASE": "B producto; C preparación",
+      "GATE": "G51 OWNER_DECISION_PENDING; G52/Codex implementación bloqueados",
+      "OBJETIVO": "Preparar construcción futura con Codex por unidades dependientes, contratos y rutas exclusivas",
+      "CONTEXTO": "SR-D01–05 aceptadas; B1/B2; H-CREDYT-03 informal; Codex elegido para construcción futura, no autorizado hoy",
+      "FUENTES": [
+        "04-ARCHITECTURE-UX-AI-GOVERNANCE.md",
+        "05-OPERATING-MODEL-ROADMAP.md",
+        "PE-05/T0-SYNTHESIS y SA13–15",
+        "PE-03 y SA20 contratos históricos",
+        "Ayuda local y documentación oficial Codex"
+      ],
+      "DEPENDENCIAS": [
+        "PE-01 requisitos",
+        "PE-02 oráculos",
+        "PE-03/04/06/08 futuros contratos, sin atribuir ejecución",
+        "PE-07 revisión"
+      ],
+      "INSUMOS": "Paquete estratégico PR43 por SHA y contratos previos recuperados; no repetir T0",
+      "ALCANCE_PERMITIDO": "Lectura, análisis, documentación, comprobación aritmética acotada, revisión; PE00 además publicación documental autorizada",
+      "ALCANCE_PROHIBIDO": "Aplicación/código/SQL/labs/CI; Codex ejecución; Figma/main/merge/infra/datos privados/efectos reales/aceptación unilateral",
+      "METODOLOGIA": "Ocho lotes candidatos, DAG sin dependencia circular, un integrador, paquetes/rutas exclusivos, pruebas significativas y validación de permisos; conservar Worker→PG y separar B04 de reserva financiera; verificar superficies/capacidad antes del futuro despacho",
+      "ENTREGABLES": [
+        "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md"
+      ],
+      "RUTAS_EXCLUSIVAS": "g51-work/PE-05/",
+      "CRITERIOS_ACEPTACION": "Cada futuro encargo tiene contrato completo y NOT_SENT; G51/G52/autoridad ausentes bloquean ejecución; ninguna promesa de capacidad instalada o fecha",
+      "VALIDACIONES": "Coherencia documental y semántica, trazabilidad de fuente/versión y criterios. Pruebas de aplicación NOT_RUN",
+      "EVIDENCIAS": "Plan y DISPATCH-CANDIDATES.json; fuentes oficiales y evidencia de lectura local; no lanzamiento Codex",
+      "CONDICIONES_PAUSA": "Conflicto de autoridad/HEAD/CLAIM/rutas, dato privado, acción fuera de permiso; preservar trabajo",
+      "CONDICIONES_BLOQUEO": "Falta de insumo bloquea la conclusión dependiente; no inventar cierre ni detener trabajo independiente. G51/G52/permiso bloquean implementación",
+      "FORMATO_RETORNO": "TASK_ID|AGENT_ID|STATUS|INPUT_SHAS|OUTPUT_PATH/HASH|DELTA|FINDINGS|DEPENDENCIES|NEXT_GATE"
+    },
+    {
+      "TASK_ID": "SR001-G51-PE00-CONTROL",
+      "MESSAGE_ID": "SR001-G51-PE00-M01",
+      "AGENT_ID": "PE-00",
+      "PARENT_AGENT_ID": "Dante Toro",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "STRATEGY_SHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00",
+      "ISSUE": "https://github.com/dante59/Financial/issues/1",
+      "MODE": "DOCUMENTARY_SINGLE_GITHUB_WRITER",
+      "PHASE": "B producto; C preparación",
+      "GATE": "G51 OWNER_DECISION_PENDING; G52/Codex implementación bloqueados",
+      "OBJETIVO": "Registrar decisiones, formalizar cambio de alcance, reconciliar contratos, publicar y verificar continuidad",
+      "CONTEXTO": "SR-D01–05 aceptadas; B1/B2; H-CREDYT-03 informal; Codex elegido para construcción futura, no autorizado hoy",
+      "FUENTES": [
+        "Decisión literal del propietario",
+        "Issue maestro",
+        "AGENTS/FOI/STATE/PR43",
+        "Retornos y contratos históricos por SHA"
+      ],
+      "DEPENDENCIAS": [
+        "PE-01",
+        "PE-02",
+        "PE-05",
+        "PE-07"
+      ],
+      "INSUMOS": "Paquete estratégico PR43 por SHA y contratos previos recuperados; no repetir T0",
+      "ALCANCE_PERMITIDO": "Lectura, análisis, documentación, comprobación aritmética acotada, revisión; PE00 además publicación documental autorizada",
+      "ALCANCE_PROHIBIDO": "Aplicación/código/SQL/labs/CI; Codex ejecución; Figma/main/merge/infra/datos privados/efectos reales/aceptación unilateral",
+      "METODOLOGIA": "Escritor único, mismo PR, adiciones aisladas; registro de H-CREDYT-03 y autoridad Codex; revisión de candidatos fijados y corrección por delta; update ref expected SHA y lectura remota completa",
+      "ENTREGABLES": [
+        "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/00-DECISIONS-G50-ADDENDUM.md"
+      ],
+      "RUTAS_EXCLUSIVAS": "g51-work/package/",
+      "CRITERIOS_ACEPTACION": "Autoridad exacta, cero cambio histórico/main, entregas concretas y riesgos, QA y decisión G51 separadas",
+      "VALIDACIONES": "Coherencia documental y semántica, trazabilidad de fuente/versión y criterios. Pruebas de aplicación NOT_RUN",
+      "EVIDENCIAS": "Addendum, STATE, despachos, manifiesto, commit/diff/readback y retornos en issues",
+      "CONDICIONES_PAUSA": "Conflicto de autoridad/HEAD/CLAIM/rutas, dato privado, acción fuera de permiso; preservar trabajo",
+      "CONDICIONES_BLOQUEO": "Falta de insumo bloquea la conclusión dependiente; no inventar cierre ni detener trabajo independiente. G51/G52/permiso bloquean implementación",
+      "FORMATO_RETORNO": "TASK_ID|AGENT_ID|STATUS|INPUT_SHAS|OUTPUT_PATH/HASH|DELTA|FINDINGS|DEPENDENCIES|NEXT_GATE"
+    },
+    {
+      "TASK_ID": "SR001-G51-PE07-REVIEW",
+      "MESSAGE_ID": "SR001-G51-PE07-M01",
+      "AGENT_ID": "PE-07",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "STRATEGY_SHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00",
+      "ISSUE": "https://github.com/dante59/Financial/issues/8",
+      "MODE": "DOCUMENTARY_LOCAL_NO_GITHUB_WRITES",
+      "PHASE": "B producto; C preparación",
+      "GATE": "G51 OWNER_DECISION_PENDING; G52/Codex implementación bloqueados",
+      "OBJETIVO": "Revisión independiente del contrato G51 nuevo y límites de preparación Codex",
+      "CONTEXTO": "SR-D01–05 aceptadas; B1/B2; H-CREDYT-03 informal; Codex elegido para construcción futura, no autorizado hoy",
+      "FUENTES": [
+        "Autoridad/decisión del propietario",
+        "Paquete nuevo",
+        "Dictamen anterior y reservas",
+        "Oráculos financieros"
+      ],
+      "DEPENDENCIAS": [
+        "Paquete 00–03 y evidencias terminado",
+        "Manifiesto de entrada congelado"
+      ],
+      "INSUMOS": "Paquete estratégico PR43 por SHA y contratos previos recuperados; no repetir T0",
+      "ALCANCE_PERMITIDO": "Lectura, análisis, documentación, comprobación aritmética acotada, revisión; PE00 además publicación documental autorizada",
+      "ALCANCE_PROHIBIDO": "Aplicación/código/SQL/labs/CI; Codex ejecución; Figma/main/merge/infra/datos privados/efectos reales/aceptación unilateral",
+      "METODOLOGIA": "Comprobar suficiencia G51, trazabilidad y consistencia, dinero/estados/roles, frontera de Codex y preservación; verificar hashes y cálculos focalizados; severidad P0–P3; devolver correcciones a productores",
+      "ENTREGABLES": [
+        "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/04-INDEPENDENT-REVIEW.md"
+      ],
+      "RUTAS_EXCLUSIVAS": "g51-work/PE-07/",
+      "CRITERIOS_ACEPTACION": "Dictamen identifica exactamente el objeto y hallazgos; sin autoaceptación, auditoría institucional o QA runtime inventada",
+      "VALIDACIONES": "Coherencia documental y semántica, trazabilidad de fuente/versión y criterios. Pruebas de aplicación NOT_RUN",
+      "EVIDENCIAS": "Informe independiente, QA-FINDINGS.json, SHA-256 de entradas y resultados de comprobación",
+      "CONDICIONES_PAUSA": "Conflicto de autoridad/HEAD/CLAIM/rutas, dato privado, acción fuera de permiso; preservar trabajo",
+      "CONDICIONES_BLOQUEO": "Falta de insumo bloquea la conclusión dependiente; no inventar cierre ni detener trabajo independiente. G51/G52/permiso bloquean implementación",
+      "FORMATO_RETORNO": "TASK_ID|AGENT_ID|STATUS|INPUT_SHAS|OUTPUT_PATH/HASH|DELTA|FINDINGS|DEPENDENCIES|NEXT_GATE"
+    }
+  ],
+  "steeringNotes": [
+    {
+      "id": "H-CREDYT-03b.1",
+      "communicatedTo": [
+        "PE-01",
+        "PE-02",
+        "PE-05"
+      ],
+      "message": "Aclaración posterior identifica proveedor referencial Xepelin; comparabilidad y políticas siguen desconocidas. No inferir apetito de riesgo de la tasa ni hardcode DICOM/TGR. PE00 verifica fuentes primarias. No nuevas unidades ni implementación.",
+      "evidence": "evidence/DISCOVERY-DELTA.md"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "id": "FOI-G52-PE06-SOURCES-001",
+  "task_id": "SR001-G52-PE06-UI-CONTRACT",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "authority": {
+    "url": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+    "read_in_full": true,
+    "main_read": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+    "product_commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82"
+  },
+  "governance_reads": [
+    {
+      "path": "AGENTS.md",
+      "base": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "depth": "FULL_LOCAL_RECOVERED_COPY"
+    },
+    {
+      "path": "docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+      "base": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "depth": "FULL_LOCAL_RECOVERED_COPY"
+    },
+    {
+      "path": "docs/00-governance/STATE.md",
+      "base": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "depth": "FINAL_V021_AND_RESERVES_TARGETED"
+    }
+  ],
+  "accepted_inputs": [
+    {
+      "id": "G51-01",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+      "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+      "git_blob_sha": "68bd95ad588f13bafa00979e636137bc0c46dd31",
+      "bytes": 42777,
+      "review_depth": "FULL",
+      "accepted_scope": "Product and financial annex accepted by owner comment7487651875; Codex planning is not implementation authorization"
+    },
+    {
+      "id": "G51-02",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+      "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+      "git_blob_sha": "c1ee11b9b629dbd06a29d080857efa08f084afd1",
+      "bytes": 35119,
+      "review_depth": "FULL",
+      "accepted_scope": "Product and financial annex accepted by owner comment7487651875; Codex planning is not implementation authorization"
+    },
+    {
+      "id": "G51-03",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+      "sha256": "fca3b58cab6e0d34a6b0586f0572420970c2661d45e0891d8c40416ca162a89b",
+      "git_blob_sha": "34bb0fb2f1cadbba8a88f27a7735759bea401eb1",
+      "bytes": 26453,
+      "review_depth": "SECTIONS_2_TO_5",
+      "accepted_scope": "Product and financial annex accepted by owner comment7487651875; Codex planning is not implementation authorization"
+    }
+  ],
+  "historical_sources": [
+    {
+      "id": "PE-04",
+      "url": "https://github.com/dante59/Financial/blob/959711844d7b8a24c20ac22acdd38eb014ea4bf4/docs/05-engineering/workstreams/PE-04/T0-SYNTHESIS.md",
+      "commit": "959711844d7b8a24c20ac22acdd38eb014ea4bf4",
+      "path": "docs/05-engineering/workstreams/PE-04/T0-SYNTHESIS.md",
+      "git_blob_sha": "5f364b5eb895f1a736bdfe799811f80747c763da",
+      "sha256": "79f52cef610e7c18ab5dcbf775147324e7d5cd40a99f85a88b708a6f3f73550d",
+      "bytes": 27508,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    },
+    {
+      "id": "SA-PE-10",
+      "url": "https://github.com/dante59/Financial/blob/9ede3f5c4dffb4664430015805dfcd050c30b64d/docs/05-engineering/workstreams/PE-04/SA-PE-10/T0.md",
+      "commit": "9ede3f5c4dffb4664430015805dfcd050c30b64d",
+      "path": "docs/05-engineering/workstreams/PE-04/SA-PE-10/T0.md",
+      "git_blob_sha": "79616f2bd42b21e86d1c55137e6edd35cbb0cf83",
+      "sha256": "b3fd696b09912cd6349d573352dee2372a4f069653a44b5815ef92be86809bc0",
+      "bytes": 32088,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "2",
+        "3"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    },
+    {
+      "id": "SA-PE-11",
+      "url": "https://github.com/dante59/Financial/blob/af544dbc7c40d13e8f2a95d19d6fa24370b40676/docs/05-engineering/workstreams/PE-04/SA-PE-11/T0.md",
+      "commit": "af544dbc7c40d13e8f2a95d19d6fa24370b40676",
+      "path": "docs/05-engineering/workstreams/PE-04/SA-PE-11/T0.md",
+      "git_blob_sha": "81c5d08d1dddfe27c8e15706413520a8214d96dd",
+      "sha256": "0ef1c09d2ad87924d960865dccf087cd4cb1e10ea9075fb1652969c40d22e526",
+      "bytes": 21321,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    },
+    {
+      "id": "SA-PE-12",
+      "url": "https://github.com/dante59/Financial/blob/1995c205155420a1b1faede323c1f89b09288d53/docs/05-engineering/workstreams/PE-04/SA-PE-12/T0.md",
+      "commit": "1995c205155420a1b1faede323c1f89b09288d53",
+      "path": "docs/05-engineering/workstreams/PE-04/SA-PE-12/T0.md",
+      "git_blob_sha": "aba1959d3a55e72b1e2de9731dbdb270355beebe",
+      "sha256": "4179b7c727fe8664649487be2e098ac86e2bbc4300d91cf1d241f0726c59d22d",
+      "bytes": 26988,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "3",
+        "4"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    },
+    {
+      "id": "PE-06",
+      "url": "https://github.com/dante59/Financial/blob/30b17e2f5ecdca9fd8d8d8d1adaf99874f224020/docs/05-engineering/workstreams/PE-06/T0-SYNTHESIS.md",
+      "commit": "30b17e2f5ecdca9fd8d8d8d1adaf99874f224020",
+      "path": "docs/05-engineering/workstreams/PE-06/T0-SYNTHESIS.md",
+      "git_blob_sha": "8574f6b5959b63d4393adda6737bbbd3a8c7af08",
+      "sha256": "8158f877444e991402bb0edfb2c2fd4042e2bc8bd615e320bd5606a6d9505ef1",
+      "bytes": 24273,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "4 targeted excerpt"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    },
+    {
+      "id": "SA-PE-16",
+      "url": "https://github.com/dante59/Financial/blob/466095380bb067c5333bedaadef3e27684707697/docs/05-engineering/workstreams/PE-06/SA-PE-16/T0.md",
+      "commit": "466095380bb067c5333bedaadef3e27684707697",
+      "path": "docs/05-engineering/workstreams/PE-06/SA-PE-16/T0.md",
+      "git_blob_sha": "24eeae051b24f02b3b10e76a001f6dd9392b705a",
+      "sha256": "3ba4bd90560dd5ed4fb19186f6499970dfa654259dddc6723a979ee94e15c689",
+      "bytes": 19857,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    },
+    {
+      "id": "SA-PE-17",
+      "url": "https://github.com/dante59/Financial/blob/3c8451a46eebd5ed123873276a403c0cb9c5c0f9/docs/05-engineering/workstreams/PE-06/SA-PE-17/T0.md",
+      "commit": "3c8451a46eebd5ed123873276a403c0cb9c5c0f9",
+      "path": "docs/05-engineering/workstreams/PE-06/SA-PE-17/T0.md",
+      "git_blob_sha": "d5df079f1eac4224f609ee8584a7fbcfb0e4dca9",
+      "sha256": "991188de0f9db099332719df0faa66d1e0d9f8623b82901549e05bcf5a208d39",
+      "bytes": 20025,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "2",
+        "3",
+        "4"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    },
+    {
+      "id": "SA-PE-18",
+      "url": "https://github.com/dante59/Financial/blob/db9820768c3fc36e4eab241b35f94610b572eaae/docs/05-engineering/workstreams/PE-06/SA-PE-18/T0.md",
+      "commit": "db9820768c3fc36e4eab241b35f94610b572eaae",
+      "path": "docs/05-engineering/workstreams/PE-06/SA-PE-18/T0.md",
+      "git_blob_sha": "60c403e099612b804146937cbd05a5cc7237be83",
+      "sha256": "76f22d619e4af1e39c6b778a1c8ccd4ddc1e8dda04dc25cf70655f89ae9a5452",
+      "bytes": 22413,
+      "remote_blob_match": true,
+      "local_exact_blob_match": true,
+      "content_retrieved": "FULL",
+      "review_depth": "TARGETED_SECTIONS",
+      "sections": [
+        "2",
+        "3",
+        "4"
+      ],
+      "status": "HISTORICAL_DOCUMENTARY_NOT_OWNER_ACCEPTED_RETROACTIVELY"
+    }
+  ],
+  "primary_web_sources": [
+    {
+      "id": "W3C-WCAG22",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "W3C Recommendation dated2024-12-12 confirmed at current URL; objective AA retained; no claim of conformance.",
+      "retrieval_ref": "turn121910828view0",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    },
+    {
+      "id": "W3C-ERROR-PREVENTION",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "Informative guidance on reviewing/correcting/confirming important submissions; applied to D6 as FOI interaction design.",
+      "retrieval_ref": "turn121910828view1",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    },
+    {
+      "id": "W3C-REFLOW",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/reflow.html",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "320CSSpx and necessary2D exceptions applied to local table scrolling, not entire page.",
+      "retrieval_ref": "turn151917655view2",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    },
+    {
+      "id": "W3C-STATUS",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "Programmatically available status changes without unnecessary focus transfer.",
+      "retrieval_ref": "turn151917655view3",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    },
+    {
+      "id": "W3C-AUTH",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "Assistance mechanisms include paste/password-manager support when passwords are used.",
+      "retrieval_ref": "turn121163389view0",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    },
+    {
+      "id": "W3C-FOCUS",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "Minimum criterion prohibits entirely hidden focus; FOI full visibility preference is stronger.",
+      "retrieval_ref": "turn121163389view1",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    },
+    {
+      "id": "W3C-TARGET",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "24x24CSSpx minimum with explicit exceptions; FOI44x44 preference remains separate.",
+      "retrieval_ref": "turn121163389view2",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    },
+    {
+      "id": "W3C-DIALOG",
+      "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+      "retrieved_on": "2026-12-07",
+      "source_kind": "PRIMARY_OFFICIAL",
+      "status": "OPENED_TARGETED_REVIEW",
+      "application": "Optional modal must implement focus/cycle/close/return behavior; default evidence remains in flow.",
+      "retrieval_ref": "turn121163389view3",
+      "interpretation": "Normative recommendation for WCAG22; Understanding/APG are informative guidance, not proof of an implementation."
+    }
+  ],
+  "peer_interfaces": [
+    {
+      "producer": "PE-05",
+      "status": "ARTIFACT_READBACK_COMPLETED_DOCUMENTARY",
+      "artifacts": [
+        {
+          "producer_path": "PE-05/ARCHITECTURE-AUTHORITY.md",
+          "publication_path": "ARCHITECTURE-AUTHORITY.md",
+          "bytes": 41934,
+          "sha256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12",
+          "provenance": "Exact snapshot read; later producer changes not implicitly consumed"
+        },
+        {
+          "producer_path": "PE-05/API-COMMAND-CATALOG.json",
+          "publication_path": "evidence/API-COMMAND-CATALOG.json",
+          "bytes": 81098,
+          "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+          "provenance": "Exact snapshot read; later producer changes not implicitly consumed"
+        }
+      ],
+      "read_depth": "Architecture by sections1–10; API targeted envelopes, recovery, authority locking, cashProtection, profiles/capabilities, R01/R02/R05/R06/R07/R10, C02/C06/C07/C09/C15/C16/C17/C18/C21/C22, CAN52/E01. Inventory mappings also from prior retrieved draft. Not an independent security audit.",
+      "consumed": [
+        "R01 bootstrap/exact query variants; X-FOI-Request-ID matches body request_id",
+        "Eight business profiles; C02 OPERATIONS_FORMALIZATION; presenter technical capability separate",
+        "R10 own object-scoped ALL/PENDING recovery after reload without in-memory command_id",
+        "Stable authority guard and fresh final authority; no UI permission grant",
+        "CAN52 exact includes/excludes and array normalization",
+        "C15 mutually exclusive modes; C07 condition_ids; C22 exact quote_version_id",
+        "CASH52, full unique loan service and one supported extension; exact0 residual allowed",
+        "E01 complete JSON limits and external descriptor"
+      ],
+      "runtime": "NOT_RUN"
+    },
+    {
+      "producer": "PE-03",
+      "status": "ARTIFACT_READBACK_COMPLETED_DOCUMENTARY",
+      "artifacts": [
+        {
+          "producer_path": "PE-03/DATA-MONEY-CONTRACT.md",
+          "publication_path": "DATA-MONEY-CONTRACT.md",
+          "bytes": 43741,
+          "sha256": "c3d343f1ce7d90fc88ba77602c1f38626ac48c85e017093e6b88657b87f866f7",
+          "provenance": "Exact snapshot read; later producer changes not implicitly consumed"
+        },
+        {
+          "producer_path": "PE-03/MODEL-CATALOG.json",
+          "publication_path": "evidence/MODEL-CATALOG.json",
+          "bytes": 77973,
+          "sha256": "e707b4647091882f76983e8b7c25d275d82af3c2fb2a838658ba6e03e8bda57b",
+          "provenance": "Exact snapshot read; later producer changes not implicitly consumed"
+        }
+      ],
+      "read_depth": "Prose sections2–3,6–6.2 and targeted CAN52/locking/C07. Model cashProtection/canonicalization/unknown and selected risk/signature/reserve/funding/payment/reversal/B2/receipt entities; C07 delta read at ca9b618aebccc8604000933d9a823625ac942ba807f9970f042606bf125960e3. Final e707 delta read: B2-only supplier_election.program_id mandatory non-null and required exact reference graph. Not full independent model audit.",
+      "consumed": [
+        "DEC52-MONEY/RATIO/RATE, time/revisions; measures distinct from errors",
+        "U protection and signed negative assignable after valid correction without cash/debt fabrication",
+        "C15 EXPLICIT/PRO_RATA; zero proof leaves but positive monetary commands",
+        "One F01 D30→D40 extension; full service once at current maturity/current D6 date, no inherited disbursement window",
+        "B2 immutable quote/program/obligation/representation/signature graph, supplier_election exclusively B2 with non-null program_id",
+        "C07 condition_ids+condition_policy_version/financial_snapshot_ids persist; R05 exact typed definitions/status"
+      ],
+      "runtime": "NOT_RUN"
+    },
+    {
+      "producer": "PE-02",
+      "status": "FINDINGS_AND_READBACK_SNAPSHOT_CONSUMED",
+      "artifacts": [
+        {
+          "producer_path": "PE-02/DOMAIN-REVIEW.md",
+          "publication_path": "DOMAIN-REVIEW.md",
+          "bytes": 20849,
+          "sha256": "aaf15de263b70d9744b5504ed52bf5430d50d8c3a7bf996c201754b97107fdd4",
+          "provenance": "Exact snapshot read; later producer changes not implicitly consumed"
+        },
+        {
+          "producer_path": "PE-02/DOMAIN-FINDINGS.json",
+          "publication_path": "evidence/DOMAIN-FINDINGS.json",
+          "bytes": 30589,
+          "sha256": "6e3067f696d380842f7fc5ec34885e97a1cf0adf4192369432599393b5a3bd84",
+          "provenance": "Exact snapshot read; later producer changes not implicitly consumed"
+        }
+      ],
+      "read_depth": "Original full domain prose, appended PE05/PE03 sections7–8 and B2-nullability addendum; JSON findings/status and producer readbacks. Arithmetic reused, not repeated as UI runtime tests.",
+      "source_status_at_read": "FOUR_CLOSED_DOM52_05_METADATA_CORRECTION_PENDING",
+      "consumed": [
+        "DOM52-01 U and valid post-WF08 negative assignable",
+        "DOM52-02 unique extension/full current-maturity service",
+        "DOM52-03 allocation discriminator",
+        "DOM52-04 known zero residual",
+        "DOM52-05 B2 exact signature/election binding; latest addendum retains P2 metadata clarification pending independent readback"
+      ],
+      "closure_authority": "PE02/PE07. PE06 read producer e707 correction afterward but does not independently close financial reviewer finding or assert later review read.",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "limitations": [
+    "No Figma, UI code, application tests, runtime, DB or infrastructure executed.",
+    "No full rereview of all research or institutional evidence.",
+    "Exact peer snapshots recorded; later peer changes not implicitly reviewed. PE02 review snapshot predates independent confirmation of final e707 metadata correction.",
+    "No application provenance, compatibility, security or accessibility conformity claim follows from documentation or historical pass counts.",
+    "Producer UI corrections do not close independent findings or accept G52/CASH52."
+  ],
+  "reconciliation": {
+    "id": "UI52-RB01",
+    "task_id": "SR001-G52-PE06-UI-CONTRACT",
+    "status": "DOCUMENTED_READBACK_COMPLETE_REVIEW_REQUESTED",
+    "issues": [
+      {
+        "id": "UI52-PEER-C07",
+        "status": "PRODUCER_MAPPING_READBACK_CONFIRMED",
+        "finding": "C07 condition_ids initially lacked explicit risk_assessment persisted field/version and R05 mapping.",
+        "resolved_by": "PE03 ca9b618 model risk_assessment exact fields/rules read; retained in final e707 model.",
+        "scope": "Documentary only, not runtime test."
+      },
+      {
+        "id": "DOM52-05-METADATA",
+        "status": "PRODUCER_CORRECTION_READ_INDEPENDENT_CLOSE_NOT_ASSERTED",
+        "finding": "B2-only supplier_election.program_id contained a misleading B1-null descriptor.",
+        "resolved_by": "e707b4647091882f76983e8b7c25d275d82af3c2fb2a838658ba6e03e8bda57b explicit non-null B2-only field/rule read. UI already required exact program graph.",
+        "remaining": "PE02/PE07 and PE00 integrated register document closure on final hashes."
+      }
+    ],
+    "gate": "G52_OWNER_DECISION_PENDING",
+    "cash52": "OWNER_DECISION_PENDING_G52",
+    "next": "PE00 freezes integrated hashes; PE07 reviews final package. Later peer-byte deltas need focused reconciliation, not assumed readback."
+  }
+}

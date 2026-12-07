@@ -1,0 +1,89 @@
+{
+  "id": "SR001-G52-EXECUTION-REGISTER",
+  "asOf": "2026-12-07",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "recordKind": "PRE_FINAL_INDEPENDENT_REVIEW_INPUT_SNAPSHOT",
+  "permanentConversationsCreated": false,
+  "codexDispatch": "NOT_SENT",
+  "githubWriter": "PE-00",
+  "units": [
+    {
+      "task": "SR001-G52-PE05-ARCH-AUTH",
+      "role": "PE-05",
+      "executor": "/root/g52_arch_pe05",
+      "status": "DOCUMENTARY_RETURNED_CROSS_REVIEWED"
+    },
+    {
+      "task": "SR001-G52-PE03-DATA-MONEY",
+      "role": "PE-03",
+      "executor": "/root/g52_data_pe03",
+      "status": "DOMAIN_CORRECTED_AND_QA_INTEGRATION_DELTA_RETURNED"
+    },
+    {
+      "task": "SR001-G52-PE06-UI-CONTRACT",
+      "role": "PE-06",
+      "executor": "/root/g52_ui_pe06",
+      "status": "DOCUMENTARY_READBACK_COMPLETE_REVIEW_REQUESTED"
+    },
+    {
+      "task": "SR001-G52-PE02-DOMAIN-REVIEW",
+      "role": "PE-02",
+      "executor": "/root/sr_domain_pe02",
+      "status": "REVIEWED_DOCUMENTARY_5_CLOSED_0_OPEN"
+    },
+    {
+      "task": "SR001-G52-PE08-BUILD-PREP",
+      "role": "PE-08",
+      "executor": "/root/g52_build_pe08",
+      "status": "RETURNED_FOR_INDEPENDENT_REVIEW"
+    },
+    {
+      "task": "SR001-G52-PE07-REVIEW",
+      "role": "PE-07",
+      "executor": "/root/sr_review_pe07",
+      "status": "INDEPENDENT_REVIEW_26_INPUTS_READ_ONE_P2_CORRECTED_AWAITING_READBACK"
+    },
+    {
+      "task": "SR001-G52-PE00-CONTROL",
+      "role": "PE-00",
+      "executor": "/root",
+      "status": "INTEGRATED_INPUTS_PREPARING_INDEPENDENT_REVIEW_AND_PUBLICATION"
+    }
+  ],
+  "executionNotes": [
+    {
+      "event": "INTERRUPTED_STATUS_OBSERVED_AND_RESUMED",
+      "roles": [
+        "PE-02",
+        "PE-05",
+        "PE-08"
+      ],
+      "cause": "UNKNOWN",
+      "action": "Resumed same registered units after checking local artifacts; no completed outputs or remote effects inferred",
+      "evidence": "Collaboration status and acknowledgements in PE00 session; producer draft hashes preserved"
+    },
+    {
+      "event": "PRODUCER_CROSS_REVIEW_COMPLETE",
+      "roles": [
+        "PE-03",
+        "PE-05",
+        "PE-06",
+        "PE-08"
+      ],
+      "domainReview": "DREV52-4_5_CLOSED_0_OPEN",
+      "note": "Independent reviewer will review exact frozen inputs next; no Codex, app or permanent conversations created."
+    },
+    {
+      "event": "INDEPENDENT_REVIEW_AND_CORRECTION",
+      "reviewer": "PE-07",
+      "finding": "G52-INT-01",
+      "severity": "P2",
+      "scope": "Four API/model state and nullable-ceiling boundaries",
+      "producer": "PE-03",
+      "status": "CORRECTED_FOR_FINAL_READBACK",
+      "firstManifestSHA256": "3143e62d5fdae8ef49d177791db6d6e65b84689af0a7344482bc6a686658fa85",
+      "productChanged": false,
+      "applicationRuntime": "NOT_RUN"
+    }
+  ]
+}

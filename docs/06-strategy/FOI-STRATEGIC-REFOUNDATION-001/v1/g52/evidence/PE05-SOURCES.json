@@ -1,0 +1,250 @@
+{
+  "id": "PE05-G52-SOURCES-001",
+  "date": "2026-12-07",
+  "task": "SR001-G52-PE05-ARCH-AUTH",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "liveChecks": {
+    "mainSHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+    "prHEAD": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+    "prDraft": true,
+    "prState": "open",
+    "authorityFound": true
+  },
+  "historicalSources": [
+    {
+      "id": "PE-05",
+      "path": "docs/05-engineering/workstreams/PE-05/T0-SYNTHESIS.md",
+      "commit": "801aecd5c98b882d6c900bdb2eb008319999cb00",
+      "expectedGitBlob": "36831419c667efabf1f9ae75fcc7880c4695a524",
+      "localGitBlob": "36831419c667efabf1f9ae75fcc7880c4695a524",
+      "matches": true,
+      "localSHA256": "9f116b2ca938f70d5ab3e794130960dd2fb2a895f59f9b2ca1a80e1627034332",
+      "retrievedFullContent": true,
+      "readingDepth": "TARGETED_SUBSTANTIVE: architecture/authority/API/revocation/admission/latest independent verdict",
+      "url": "https://github.com/dante59/Financial/blob/801aecd5c98b882d6c900bdb2eb008319999cb00/docs/05-engineering/workstreams/PE-05/T0-SYNTHESIS.md"
+    },
+    {
+      "id": "SA-PE-13",
+      "path": "docs/05-engineering/workstreams/PE-05/SA-PE-13/T0.md",
+      "commit": "c6ecc9b7228673d36d306c4b4104eaad1c21fad5",
+      "expectedGitBlob": "2de9e6c276e9de0f70082084b2de853897352d13",
+      "localGitBlob": "2de9e6c276e9de0f70082084b2de853897352d13",
+      "matches": true,
+      "localSHA256": "7894f2bc85a3eeb2319532bf35584f9bbd903837806349e8926e450a31792f6b",
+      "retrievedFullContent": true,
+      "readingDepth": "TARGETED_SUBSTANTIVE: architecture/authority/API/revocation/admission/latest independent verdict",
+      "url": "https://github.com/dante59/Financial/blob/c6ecc9b7228673d36d306c4b4104eaad1c21fad5/docs/05-engineering/workstreams/PE-05/SA-PE-13/T0.md"
+    },
+    {
+      "id": "SA-PE-14",
+      "path": "docs/05-engineering/workstreams/PE-05/SA-PE-14/T0.md",
+      "commit": "9eb9099654031bceacf83d302a08360a1104d799",
+      "expectedGitBlob": "4f9aca13f3c897063eee3df86e22dbbba37c0428",
+      "localGitBlob": "4f9aca13f3c897063eee3df86e22dbbba37c0428",
+      "matches": true,
+      "localSHA256": "ca6d22989a8295d0564fdaca5f89bd903f1650b568b18878d32c28b3a3a8de2e",
+      "retrievedFullContent": true,
+      "readingDepth": "TARGETED_SUBSTANTIVE: architecture/authority/API/revocation/admission/latest independent verdict",
+      "url": "https://github.com/dante59/Financial/blob/9eb9099654031bceacf83d302a08360a1104d799/docs/05-engineering/workstreams/PE-05/SA-PE-14/T0.md"
+    },
+    {
+      "id": "SA-PE-20",
+      "path": "docs/05-engineering/workstreams/PE-07/SA-PE-20/T0.md",
+      "commit": "cf07086210e9b76d088159343c4922bba18fd3a2",
+      "expectedGitBlob": "ff94ef708f9e93615669f4d228e73bfefe76e6c4",
+      "localGitBlob": "ff94ef708f9e93615669f4d228e73bfefe76e6c4",
+      "matches": true,
+      "localSHA256": "edeb467434c34a3c7f7e8b7861774dc9113714e563edf47f7fe86da42c2f5cb6",
+      "retrievedFullContent": true,
+      "readingDepth": "TARGETED_SUBSTANTIVE: architecture/authority/API/revocation/admission/latest independent verdict",
+      "url": "https://github.com/dante59/Financial/blob/cf07086210e9b76d088159343c4922bba18fd3a2/docs/05-engineering/workstreams/PE-07/SA-PE-20/T0.md"
+    },
+    {
+      "id": "PE-07",
+      "path": "docs/05-engineering/workstreams/PE-07/T0-SYNTHESIS.md",
+      "commit": "10c6a6697f9fb6dff75368a51625eeed071a9f93",
+      "expectedGitBlob": "b00a6f8f963d1934e5ac59d40f03abce14fa3ca4",
+      "localGitBlob": "b00a6f8f963d1934e5ac59d40f03abce14fa3ca4",
+      "matches": true,
+      "localSHA256": "0dd1c1b77cb09ab5f0500a4fd5fa8efd998684fa471381e0869f9156fd7da38c",
+      "retrievedFullContent": true,
+      "readingDepth": "TARGETED_SUBSTANTIVE: architecture/authority/API/revocation/admission/latest independent verdict",
+      "url": "https://github.com/dante59/Financial/blob/10c6a6697f9fb6dff75368a51625eeed071a9f93/docs/05-engineering/workstreams/PE-07/T0-SYNTHESIS.md"
+    }
+  ],
+  "acceptedProductSources": [
+    {
+      "path": "00-DECISIONS-G50-ADDENDUM.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "44d3bc39e831aa1a0abdfce6f81c7950bb48bbb90fd3c802cbcac2d5562da536",
+      "readingDepth": "SPECIALTY_SECTIONS_AND_GOVERNANCE",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/00-DECISIONS-G50-ADDENDUM.md"
+    },
+    {
+      "path": "01-PRODUCT-CONTRACT.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+      "readingDepth": "SPECIALTY_SECTIONS_AND_GOVERNANCE",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md"
+    },
+    {
+      "path": "02-FINANCIAL-WORKFLOW-CONTRACT.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+      "readingDepth": "SPECIALTY_SECTIONS_AND_GOVERNANCE",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md"
+    },
+    {
+      "path": "03-CODEX-READINESS-PLAN.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "fca3b58cab6e0d34a6b0586f0572420970c2661d45e0891d8c40416ca162a89b",
+      "readingDepth": "SPECIALTY_SECTIONS_AND_GOVERNANCE",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md"
+    },
+    {
+      "path": "04-INDEPENDENT-REVIEW.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "47a23f54cbe628431d4842626e8a49c3f944b15f2ea5823355a0a6a3a910b1cd",
+      "readingDepth": "SPECIALTY_SECTIONS_AND_GOVERNANCE",
+      "url": "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/04-INDEPENDENT-REVIEW.md"
+    }
+  ],
+  "primarySources": [
+    {
+      "id": "EXT01",
+      "url": "https://nodejs.org/docs/latest-v24.x/api/child_process.html",
+      "ref": "turn746894656view0",
+      "topic": "Signal delivery differs from termination; child lifecycle and descendants",
+      "retrievedVersion": "24.23.0 documentation",
+      "limit": "Observed local Node24.22.3 not tested for equivalence; first open failed, official version link then succeeded",
+      "consulted": "2026-12-07",
+      "classification": "D4_PRIMARY_DOCUMENTATION"
+    },
+    {
+      "id": "EXT02",
+      "url": "https://www.postgresql.org/docs/18/functions-admin.html",
+      "ref": "turn545071535view1",
+      "topic": "Cancel/terminate signals and wait result",
+      "limit": "No signaling or PG operation executed; no arbitrary-PID termination selected",
+      "consulted": "2026-12-07",
+      "classification": "D4_PRIMARY_DOCUMENTATION"
+    },
+    {
+      "id": "EXT03",
+      "url": "https://www.postgresql.org/docs/18/explicit-locking.html",
+      "ref": "turn569068421view1",
+      "topic": "Transaction/session locks and release semantics",
+      "limit": "No proof of FOI locking or cancellation",
+      "consulted": "2026-12-07",
+      "classification": "D4_PRIMARY_DOCUMENTATION"
+    },
+    {
+      "id": "EXT04",
+      "url": "https://node-postgres.com/features/transactions",
+      "ref": "turn569068421view3",
+      "topic": "Use same client throughout a transaction",
+      "limit": "Driver version/pins and compatibility require PE08 and runtime tests",
+      "consulted": "2026-12-07",
+      "classification": "D4_PRIMARY_DOCUMENTATION"
+    },
+    {
+      "id": "EXT05",
+      "url": "https://developers.cloudflare.com/hyperdrive/examples/connect-to-postgres/",
+      "ref": "turn545071535view3",
+      "topic": "Future Worker/PostgreSQL path and driver/runtime requirements",
+      "limit": "No provisioned binding, service plan or tested application equivalence",
+      "consulted": "2026-12-07",
+      "classification": "D4_PRIMARY_DOCUMENTATION"
+    },
+    {
+      "id": "EXT06",
+      "url": "https://supabase.com/docs/guides/auth/auth-hooks/custom-access-token-hook",
+      "ref": "turn569068421view2",
+      "topic": "Hook before access-token issuance and input fields",
+      "limit": "Future institutional adapter only; no complete atomicity or access proven",
+      "consulted": "2026-12-07",
+      "classification": "D4_PRIMARY_DOCUMENTATION"
+    },
+    {
+      "id": "EXT07",
+      "url": "https://www.postgresql.org/docs/18/monitoring-stats.html",
+      "ref": "turn545071535view2",
+      "topic": "Backend identity and snapshot freshness of activity",
+      "limit": "No actual backend inspection or identity discovered",
+      "consulted": "2026-12-07",
+      "classification": "D4_PRIMARY_DOCUMENTATION"
+    }
+  ],
+  "reuseDisposition": "REUSE_WITH_ADAPTATION for API/auth/limits; explicit LOCAL-D6 ADR plus persistent commands extend historical read-only M01; originals preserved",
+  "restrictions": "Documentation only. No app/SQL/Codex/Figma/infra/GitHub writes. Browser/native app unused. No private data or external credentials.",
+  "crossReviewRevision": "2 — CAN52 shared canonicalization, stable authority guard, combined G51 profile, concrete transport limits/queries, own-intent recovery",
+  "peerInputs": [
+    {
+      "publishedPath": "DATA-MONEY-CONTRACT.md",
+      "status": "LOCAL_DOCUMENTARY_DRAFT_NOT_YET_PUBLISHED",
+      "bytes": 36422,
+      "sha256": "6b8f2bd8415fa697d5c30552f528d801de661f1cb90d8dd40edbf1227b5c2398",
+      "readingDepth": "TARGETED_CROSS_CONTRACT: context/primitives, canonicalization, transaction, unknown/recovery, ALLOC52"
+    },
+    {
+      "publishedPath": "evidence/MODEL-CATALOG.json",
+      "status": "LOCAL_DOCUMENTARY_DRAFT_NOT_YET_PUBLISHED",
+      "bytes": 59362,
+      "sha256": "5876480978dfeffc60fa9383cf084001d1c77d6771313c5c6995ea5459cbc215",
+      "readingDepth": "TARGETED_STRUCTURED_FIELDS: context,numeric,budget,time,canonicalization,locking,unknown,controlReferences,payment/risk entities"
+    },
+    {
+      "publishedPath": "evidence/TRANSACTION-ORACLES.json",
+      "status": "LOCAL_DOCUMENTARY_DRAFT_NOT_YET_PUBLISHED",
+      "bytes": 34312,
+      "sha256": "ced69c67dff096647f74dc53b8aa3fd9e23025e9c8bd77c51cb176a08181eed0",
+      "readingDepth": "HASH_ONLY_THIS_CONTINUATION; not asserted independently rerun"
+    },
+    {
+      "publishedPath": "UI-INTEGRATION-CONTRACT.md",
+      "status": "LOCAL_DOCUMENTARY_DRAFT_NOT_YET_PUBLISHED",
+      "bytes": 27507,
+      "sha256": "8b8f65962bddeea6a9dee26775c327e1b79b081d6771c06b8e0a92aa3ff45151",
+      "readingDepth": "TARGETED_CROSS_CONTRACT: routes/command actors/recovery; final UI synchronization pending"
+    },
+    {
+      "publishedPath": "DOMAIN-REVIEW.md",
+      "status": "LOCAL_DOCUMENTARY_DRAFT_NOT_YET_PUBLISHED",
+      "bytes": 13528,
+      "sha256": "b381f93df4fe8abc537a624edd9a1913541015c624d567a5b287c5019645e524",
+      "readingDepth": "Sections3/4 findings: CASH52 disposition and DOM52-01..05; no claim to rerun numerical review"
+    }
+  ],
+  "crossReviewDecisions": [
+    {
+      "id": "PE05-CR02-CAN",
+      "source": "PE03 CAN52-001 final pre-review draft and PE00 request",
+      "disposition": "Aligned exact hash identity/exclusions and five named set arrays"
+    },
+    {
+      "id": "PE05-CR02-GUARD",
+      "source": "PE00 correction request; EXT03 locking semantics",
+      "disposition": "Candidate stable environment guard covers all authority insert/update/delete paths; runtime NOT_RUN"
+    },
+    {
+      "id": "PE05-CR02-ROLES",
+      "source": "Accepted G51 01-PRODUCT-CONTRACT.md §2 and B1-R04",
+      "disposition": "One OPERATIONS_FORMALIZATION profile; C02 not Commercial; presenter.demo.control is technical"
+    },
+    {
+      "id": "PE05-CR02-RECOVERY",
+      "source": "PE00 B1-R19 correction and PE03 own-intent index",
+      "disposition": "R01 bootstrap and own context/object R10 recovery, terminal and pending references"
+    },
+    {
+      "id": "PE05-CR02-DOMAIN",
+      "source": "PE02 active cross-review messages 2026-12-07",
+      "disposition": "C09 zero residual, C15 mutually exclusive explicit/proportional allocation, C17 one original extension, C18 full maturity service, C06/C22 exact B2 version; documentary candidate only"
+    },
+    {
+      "id": "CASH52-UNAPPLIED",
+      "source": "PE02 DOMAIN-REVIEW.md §3, exact hash in peerInputs",
+      "disposition": "Candidate protected U rule incorporated verbatim in meaning; no new finance endpoint; G52 owner decision and PE02 correction readback pending"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "id": "PE03-G52-SOURCES",
+  "date": "2026-12-07",
+  "task_id": "SR001-G52-PE03-DATA-MONEY",
+  "authority": {
+    "url": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+    "readDirectly": true,
+    "ownerG51Accepted": true,
+    "programmingAuthorized": false
+  },
+  "mainReadDirectly": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "acceptedG51": [
+    {
+      "path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+      "readDepth": "TARGETED_REQUIREMENTS_STATES_DATA_SECURITY"
+    },
+    {
+      "path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+      "readDepth": "FULL_REVIEW"
+    },
+    {
+      "path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "fca3b58cab6e0d34a6b0586f0572420970c2661d45e0891d8c40416ca162a89b",
+      "readDepth": "TARGETED_G52_CONDITIONS_AND_TASKS"
+    },
+    {
+      "path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/04-INDEPENDENT-REVIEW.md",
+      "commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "sha256": "47a23f54cbe628431d4842626e8a49c3f944b15f2ea5823355a0a6a3a910b1cd",
+      "readDepth": "INHERITED_PARENT_REVIEW;not new fullread byPE03"
+    }
+  ],
+  "historical": [
+    {
+      "role": "PE-02",
+      "path": "docs/05-engineering/workstreams/PE-02/T0-SYNTHESIS.md",
+      "commit": "543f56ca3d5214436e39db636408c746151558c3",
+      "git_blob_sha": "3eab85778849e4a4254e668de800c27820bb1c7b",
+      "bytes": 54809,
+      "sha256": "69b493ee2a620856393aab9c592499efeb818c98dd4d0cb85f98a2ce4893ba66",
+      "url": "https://github.com/dante59/Financial/blob/543f56ca3d5214436e39db636408c746151558c3/docs/05-engineering/workstreams/PE-02/T0-SYNTHESIS.md",
+      "readDepth": "FULL_RETRIEVAL_TARGETED_REVIEW §§3–3.3",
+      "retrievedAndBlobChecked": true
+    },
+    {
+      "role": "SA-PE-06",
+      "path": "docs/05-engineering/workstreams/PE-02/SA-PE-06/T0.md",
+      "commit": "38d897bf6080a0b34659697c6f49373ffa114040",
+      "git_blob_sha": "179fb80f3f194bffe3b1211e9e478552f6932618",
+      "bytes": 28339,
+      "sha256": "02972e135147b98107631c2db914f22f8e8d043e52935a16b264c72df72992eb",
+      "url": "https://github.com/dante59/Financial/blob/38d897bf6080a0b34659697c6f49373ffa114040/docs/05-engineering/workstreams/PE-02/SA-PE-06/T0.md",
+      "readDepth": "FULL_RETRIEVAL_TARGETED_REVIEW §§3,5–6",
+      "retrievedAndBlobChecked": true
+    },
+    {
+      "role": "PE-03",
+      "path": "docs/05-engineering/workstreams/PE-03/T0-SYNTHESIS.md",
+      "commit": "b036587230f2849c8136b0749e102bf3559c11ee",
+      "git_blob_sha": "f2a5b6d1c5884a1d065a870e8ee14e96a082f483",
+      "bytes": 54541,
+      "sha256": "9e09b93b9c1c21286c3b828d2045bfc57eb92aae59406c842d5345620e655b55",
+      "url": "https://github.com/dante59/Financial/blob/b036587230f2849c8136b0749e102bf3559c11ee/docs/05-engineering/workstreams/PE-03/T0-SYNTHESIS.md",
+      "readDepth": "FULL_RETRIEVAL_TARGETED_REVIEW §§3,7–9",
+      "retrievedAndBlobChecked": true
+    },
+    {
+      "role": "SA-PE-07",
+      "path": "docs/05-engineering/workstreams/PE-03/SA-PE-07/T0.md",
+      "commit": "dd2d6efc40bf20dd22d2b6786afdd4c8523f932f",
+      "git_blob_sha": "1fcd18630c17fb9c55d35ed7e41e660c081990b5",
+      "bytes": 17850,
+      "sha256": "dbd366ee617cd30049dc6d88852c26857ad7ffc06916738dcbfbd7cad4edc83d",
+      "url": "https://github.com/dante59/Financial/blob/dd2d6efc40bf20dd22d2b6786afdd4c8523f932f/docs/05-engineering/workstreams/PE-03/SA-PE-07/T0.md",
+      "readDepth": "FULL_RETRIEVAL_TARGETED_REVIEW §4",
+      "retrievedAndBlobChecked": true
+    },
+    {
+      "role": "SA-PE-08",
+      "path": "docs/05-engineering/workstreams/PE-03/SA-PE-08/T0.md",
+      "commit": "fb417b48c9ebf3fb5231145c419905af300ee512",
+      "git_blob_sha": "417a77b3e1cb2104b54d0ba0f5f1a6f71bc3f779",
+      "bytes": 62307,
+      "sha256": "4c57c6b4aa8a0eb762539bc7078600b00626d40108dddb4bafde5a29253f7846",
+      "url": "https://github.com/dante59/Financial/blob/fb417b48c9ebf3fb5231145c419905af300ee512/docs/05-engineering/workstreams/PE-03/SA-PE-08/T0.md",
+      "readDepth": "FULL_RETRIEVAL_TARGETED_REVIEW §§3–4,9",
+      "retrievedAndBlobChecked": true
+    },
+    {
+      "role": "SA-PE-09",
+      "path": "docs/05-engineering/workstreams/PE-03/SA-PE-09/T0.md",
+      "commit": "4b57cf24e9d6701b44b812a624340ec7fd505853",
+      "git_blob_sha": "cb11a259b586b0f6e9171c20820ca43e72c54292",
+      "bytes": 27540,
+      "sha256": "93e4ccb9325e0b8f390607e64b581bdcde2c32f96dbda0906318e61b3c1509d7",
+      "url": "https://github.com/dante59/Financial/blob/4b57cf24e9d6701b44b812a624340ec7fd505853/docs/05-engineering/workstreams/PE-03/SA-PE-09/T0.md",
+      "readDepth": "FULL_RETRIEVAL_TARGETED_REVIEW §§3–5",
+      "retrievedAndBlobChecked": true
+    },
+    {
+      "role": "SA-PE-15",
+      "path": "docs/05-engineering/workstreams/PE-05/SA-PE-15/T0.md",
+      "commit": "3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa",
+      "git_blob_sha": "3105da3a81511c022edc1fc438e516de279b0d0f",
+      "bytes": 28876,
+      "sha256": "d1c9e9436e99a451b461ef887822649e3a13d29fc01d2cd61aa23464f88051c8",
+      "url": "https://github.com/dante59/Financial/blob/3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa/docs/05-engineering/workstreams/PE-05/SA-PE-15/T0.md",
+      "readDepth": "FULL_RETRIEVAL_TARGETED_REVIEW §§2–5",
+      "retrievedAndBlobChecked": true
+    }
+  ],
+  "externalPrimary": [
+    {
+      "id": "PG18-NUM",
+      "url": "https://www.postgresql.org/docs/18/datatype-numeric.html",
+      "readDate": "2026-12-07",
+      "provider": "PostgreSQL Global Development Group",
+      "support": "Exact numeric versus inexact float; scale conversion may round; numeric ties away fromzero",
+      "limitations": "Technical referenceversion18; no installedversion or execution evidence"
+    },
+    {
+      "id": "PG18-LOCK",
+      "url": "https://www.postgresql.org/docs/18/explicit-locking.html",
+      "readDate": "2026-12-07",
+      "provider": "PostgreSQL Global Development Group",
+      "support": "Row lock retention to transaction end and lock behavior",
+      "limitations": "FOI ordering/cessation mechanism is candidate design, not vendor certification"
+    },
+    {
+      "id": "PG18-ISO",
+      "url": "https://www.postgresql.org/docs/18/transaction-iso.html",
+      "readDate": "2026-12-07",
+      "provider": "PostgreSQL Global Development Group",
+      "support": "READ COMMITTED snapshots perstatement; concurrency requires additional mechanism",
+      "limitations": "Not a proof that FOI serialization is implemented"
+    },
+    {
+      "id": "PG18-RLS",
+      "url": "https://www.postgresql.org/docs/18/ddl-rowsecurity.html",
+      "readDate": "2026-12-07",
+      "provider": "PostgreSQL Global Development Group",
+      "support": "Default deny policies, owner/superuser/BYPASSRLS exceptions and non-row surfaces",
+      "limitations": "Runtime roles, database and policies not configured or tested"
+    },
+    {
+      "id": "PG18-CONSTRAINTS",
+      "url": "https://www.postgresql.org/docs/18/ddl-constraints.html",
+      "readDate": "2026-12-07",
+      "provider": "PostgreSQL Global Development Group",
+      "support": "Key/reference constraints and limitation of isolatedCHECK for crossrow integrity",
+      "limitations": "NoDDLcreated; exact migrations remain future implementation"
+    }
+  ],
+  "coordination": {
+    "architecture": "PE05 directmessages; localD6 and lock/API/money agreed as candidates",
+    "ui": "PE06 readback prompted explicit persisted C07 condition_ids+policy version and R05 returned typed definitions; DEC52 fields and DOM52 projections aligned as candidates",
+    "domainReview": "DREV52-1 read fully; DOM52-01…05 corrections incorporated by producer, PE02 readback still pending; CASH52 explicit G52 owner decision pending",
+    "publication": "PE00 only; own local paths only",
+    "canonicalization": "CAN52-001: exact actor/context/version/digest fields and explicitly sorted set arrays aligned with final PE05 input",
+    "modelAliases": "Internal quote_id↔API quote_version_id, program_obligation_id↔API obligation_id; exact immutable references/revisions, no latest lookup; enums use API ACCEPT_ADVANCE/DECLINE_ADVANCE and PARTIAL/REMAINDER"
+  },
+  "notRun": [
+    "Application",
+    "PostgreSQL",
+    "RLS",
+    "concurrency",
+    "migrations",
+    "seed materialization",
+    "Codex",
+    "Cloudflare",
+    "Supabase",
+    "benchmark",
+    "institutional validation"
+  ],
+  "codeArtifactsCreated": false,
+  "documentaryCalculatorUsed": "Python Fraction/reference arithmetic only; no application code or executable SQL produced",
+  "currentEngineeringInputs": [
+    {
+      "publicationPath": "DOMAIN-REVIEW.md",
+      "readDepth": "FULL_REVIEW_ALL135LINES",
+      "sha256": "a8e6fbe2dd6774cea011d3b9e0fde44ace227d35d42a9b66d77bbfc70d67078d",
+      "bytes": 15355,
+      "origin": "Local peer artifact under same registered G52 documentary unit; not claimed published GitHub commit yet"
+    },
+    {
+      "publicationPath": "evidence/DOMAIN-FINDINGS.json",
+      "readDepth": "FULL_REVIEW_ALL650LINES_IN_CHUNKS",
+      "sha256": "b936da62c674b351ef415de015927a8544ed4c41b732e3858c0090d858643e65",
+      "bytes": 27581,
+      "origin": "Local peer artifact under same registered G52 documentary unit; not claimed published GitHub commit yet"
+    },
+    {
+      "publicationPath": "ARCHITECTURE-AUTHORITY.md",
+      "readDepth": "TARGETED_SECTIONS5_AND_FINANCIAL_COMMANDS_GUARD_AND_CASH52",
+      "sha256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12",
+      "bytes": 41934,
+      "origin": "Local peer artifact under same registered G52 documentary unit; not claimed published GitHub commit yet"
+    },
+    {
+      "publicationPath": "evidence/API-COMMAND-CATALOG.json",
+      "readDepth": "TARGETED_R05_C06_C07_C09_C13_C15_C16_C17_C18_C21_C22_CAN52_AUTHORITYLOCKING_CASH52",
+      "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+      "bytes": 81098,
+      "origin": "Local peer artifact under same registered G52 documentary unit; not claimed published GitHub commit yet"
+    }
+  ],
+  "documentaryCheckCount": 60,
+  "futureTransactionCaseCount": 46,
+  "integrationCorrection": {
+    "id": "G52-INT-01",
+    "source": "PE00 registered focused followup conveying independent PE07 P2 finding; not a claimed full reread of PE07 report",
+    "disposition": "PRODUCER_CORRECTED_PENDING_PE07_READBACK",
+    "scope": "C01 enum identity; C05/C21 NEEDS_INFORMATION; C08 conditional ceiling absence; no G51/formula/API/UI change",
+    "reread": [
+      {
+        "path": "API-COMMAND-CATALOG.json",
+        "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+        "readDepth": "FULL_C01_C05_C08_C21_DEFINITIONS_AND_PAYLOAD_RULES"
+      },
+      {
+        "path": "01-PRODUCT-CONTRACT.md",
+        "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+        "readDepth": "TARGETED_B1-R02_R07_R09_R10_R13_AND_B2-R01_R03"
+      },
+      {
+        "path": "02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+        "readDepth": "TARGETED_SECTIONS3.1_3.2_8.3_AND_FW-INV03"
+      }
+    ],
+    "documentaryValidation": "Four exact boundary cases specified in one TX52-46; JSON/enums/nullability/links checked, no runtime test"
+  }
+}

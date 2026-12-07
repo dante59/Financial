@@ -1,0 +1,357 @@
+{
+  "id": "SR001-G52-CLAIM-AND-DISPATCHES",
+  "date": "2026-12-07",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "claim": "SR001-G52-001",
+  "githubPublisher": "PE-00",
+  "workersAreTemporary": true,
+  "maximumConcurrentWorkersIncludingRoot": 4,
+  "contracts": [
+    {
+      "TASK_ID": "SR001-G52-PE05-ARCH-AUTH",
+      "MESSAGE_ID": "SR001-G52-PE05-ARCH-AUTH-M01",
+      "AGENT_ID": "PE-05",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00 (PE-00 sole GitHub writer)",
+      "MODE": "DOCUMENTARY_LOCAL_ONLY",
+      "PHASE": "C — engineering contracts",
+      "GATE": "G52_DOCUMENTARY; G51_OWNER_ACCEPTED; CODE_NOT_AUTHORIZED",
+      "CONTEXTO": "Dante accepted FOI-PRODUCT-CONTRACT-002 at BASE_SHA: B1 factoring CLP/30 days/H=0, nonnegative expected MC1, persistent isolated D6; B2 compact confirming later. All 63 prior strategic/G51 files frozen. G52 historical exit includes explicit local-programming authorization, which is absent. Current work prepares reviewable engineering; no software implementation.",
+      "FUENTES": [
+        "g51-work/package/00-DECISIONS-G50-ADDENDUM.md",
+        "g51-work/package/01-PRODUCT-CONTRACT.md",
+        "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "g51-work/package/03-CODEX-READINESS-PLAN.md",
+        "g51-work/package/04-INDEPENDENT-REVIEW.md",
+        "refoundation-work/cache/AGENTS.md",
+        "refoundation-work/cache/docs/00-governance/STATE.md",
+        "refoundation-work/cache/docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+        "refoundation-work/package/evidence/RETRIEVAL-MANIFEST.json (exact historical role paths, SHAs and blobs)"
+      ],
+      "INSUMOS": "Read accepted G51 fully for your specialty; verify owner comment and HEAD through GitHub; reuse exact historical role contracts by manifest SHA. Save newly retrieved references only in your exclusive local folder. Check current primary provider docs for material technical claims and record URLs/date/limits; no broad repeat research.",
+      "ALCANCE_PERMITIDO": "Read-only GitHub/public sources; local Markdown/JSON documentary specifications; hash and structural/calculation checks on documents. Coordinate peers by collaboration messages. PE-00 integrates and publishes later.",
+      "ALCANCE_PROHIBIDO": "No application/programming, executable SQL/migrations/configuration, Codex launch/review, tests of application, worktree, Figma, dependency installation, DB creation/start, infrastructure, services, credentials, external writes, main/merge/force-push, private data or real finance. Do not modify peers/G51/history. Do not claim permanent conversations/background work or gate acceptance.",
+      "METODOLOGIA": "Recover contract/history before design. Define a minimal coherent candidate honoring G51; alternatives only for material tradeoffs. Mark requirements vs design decisions vs unverified runtime. Concrete inputs/outputs/states/errors/negative cases. Resolve cross-contract dependencies by messaging peers; send blockers promptly. No placeholders as completed design.",
+      "VALIDACIONES": "All JSON parses; identifiers/linkage unique, consistent, complete; derive meaningful documentary oracles; hash final files. Application and infrastructure tests remain NOT_RUN. No tests that merely mirror implementation.",
+      "EVIDENCIAS": "Exact source SHA/path, live approval URL, retrieval metadata, primary documentation URLs, reasoned decisions, requirement mappings, final file sizes and SHA256; declare read depth and unverified claims.",
+      "CONDICIONES_PAUSA": "Pause only affected operation on authority contradiction, changed baseline, route collision or essential unresolved cross-contract interface; continue independent documentary work.",
+      "CONDICIONES_BLOQUEO": "An obligation requiring programming/infra/private evidence is NOT_RUN or blocked for future gate; do not declare an entire documentary task blocked when a candidate can be fully specified. Material change to G51 must be proposed, never assumed accepted.",
+      "FORMATO_RETORNO": "TASK_ID / role / status / input SHAs / outputs paths bytes SHA256 / key decisions / blockers / tests NOT_RUN / next gate. Notify PE-00 as soon as draft is ready for cross-review; never publish GitHub yourself.",
+      "ISSUE": "https://github.com/dante59/Financial/issues/6",
+      "OBJETIVO": "Produce candidate architecture, ADRs, API/command envelopes, authoritative permissions and SEC20-B04/LIMIT14 admission/cessation mechanism. Design must work coherently for a minimal local-first build and preserve Cloudflare→PostgreSQL as target without external provisioning. Explain authentication adapter and pre-cost admission without pretending a client counter or timeout proves global cessation. Bind requests to actor/run/generation/policy/version, transaction revalidation, command idempotency, revoked sessions, bounded outputs and audited denials. Define public/internal boundaries and concrete error semantics; coordinate with PE-03 and PE-06.",
+      "DEPENDENCIAS": [
+        "G51 accepted; no producer prerequisite",
+        "PE-03 money/state/schema contract must be reconciled",
+        "PE-06 consumes API authority/errors"
+      ],
+      "ENTREGABLES": [
+        "ARCHITECTURE-AUTHORITY.md",
+        "API-COMMAND-CATALOG.json",
+        "SOURCES.json"
+      ],
+      "RUTAS_EXCLUSIVAS": [
+        "g52-work/PE-05/"
+      ],
+      "CRITERIOS_ACEPTACION": "Read historical PE05/SA13/SA14/SA20/PE07; mechanisms satisfy published invariants without softening B04. API/read/command inventory covers 28 requirements, exposes no generic arbitrary writes and no live finance. Explicitly separate design-closed from runtime-verified."
+    },
+    {
+      "TASK_ID": "SR001-G52-PE03-DATA-MONEY",
+      "MESSAGE_ID": "SR001-G52-PE03-DATA-MONEY-M01",
+      "AGENT_ID": "PE-03",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00 (PE-00 sole GitHub writer)",
+      "MODE": "DOCUMENTARY_LOCAL_ONLY",
+      "PHASE": "C — engineering contracts",
+      "GATE": "G52_DOCUMENTARY; G51_OWNER_ACCEPTED; CODE_NOT_AUTHORIZED",
+      "CONTEXTO": "Dante accepted FOI-PRODUCT-CONTRACT-002 at BASE_SHA: B1 factoring CLP/30 days/H=0, nonnegative expected MC1, persistent isolated D6; B2 compact confirming later. All 63 prior strategic/G51 files frozen. G52 historical exit includes explicit local-programming authorization, which is absent. Current work prepares reviewable engineering; no software implementation.",
+      "FUENTES": [
+        "g51-work/package/00-DECISIONS-G50-ADDENDUM.md",
+        "g51-work/package/01-PRODUCT-CONTRACT.md",
+        "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "g51-work/package/03-CODEX-READINESS-PLAN.md",
+        "g51-work/package/04-INDEPENDENT-REVIEW.md",
+        "refoundation-work/cache/AGENTS.md",
+        "refoundation-work/cache/docs/00-governance/STATE.md",
+        "refoundation-work/cache/docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+        "refoundation-work/package/evidence/RETRIEVAL-MANIFEST.json (exact historical role paths, SHAs and blobs)"
+      ],
+      "INSUMOS": "Read accepted G51 fully for your specialty; verify owner comment and HEAD through GitHub; reuse exact historical role contracts by manifest SHA. Save newly retrieved references only in your exclusive local folder. Check current primary provider docs for material technical claims and record URLs/date/limits; no broad repeat research.",
+      "ALCANCE_PERMITIDO": "Read-only GitHub/public sources; local Markdown/JSON documentary specifications; hash and structural/calculation checks on documents. Coordinate peers by collaboration messages. PE-00 integrates and publishes later.",
+      "ALCANCE_PROHIBIDO": "No application/programming, executable SQL/migrations/configuration, Codex launch/review, tests of application, worktree, Figma, dependency installation, DB creation/start, infrastructure, services, credentials, external writes, main/merge/force-push, private data or real finance. Do not modify peers/G51/history. Do not claim permanent conversations/background work or gate acceptance.",
+      "METODOLOGIA": "Recover contract/history before design. Define a minimal coherent candidate honoring G51; alternatives only for material tradeoffs. Mark requirements vs design decisions vs unverified runtime. Concrete inputs/outputs/states/errors/negative cases. Resolve cross-contract dependencies by messaging peers; send blockers promptly. No placeholders as completed design.",
+      "VALIDACIONES": "All JSON parses; identifiers/linkage unique, consistent, complete; derive meaningful documentary oracles; hash final files. Application and infrastructure tests remain NOT_RUN. No tests that merely mirror implementation.",
+      "EVIDENCIAS": "Exact source SHA/path, live approval URL, retrieval metadata, primary documentation URLs, reasoned decisions, requirement mappings, final file sizes and SHA256; declare read depth and unverified claims.",
+      "CONDICIONES_PAUSA": "Pause only affected operation on authority contradiction, changed baseline, route collision or essential unresolved cross-contract interface; continue independent documentary work.",
+      "CONDICIONES_BLOQUEO": "An obligation requiring programming/infra/private evidence is NOT_RUN or blocked for future gate; do not declare an entire documentary task blocked when a candidate can be fully specified. Material change to G51 must be proposed, never assumed accepted.",
+      "FORMATO_RETORNO": "TASK_ID / role / status / input SHAs / outputs paths bytes SHA256 / key decisions / blockers / tests NOT_RUN / next gate. Notify PE-00 as soon as draft is ready for cross-review; never publish GitHub yourself.",
+      "ISSUE": "https://github.com/dante59/Financial/issues/4",
+      "OBJETIVO": "Produce candidate relational ER/data dictionary, money precision and rounding contract, transaction/locking/idempotency/ledger semantics, isolation/RLS expectations, and migration sequence in prose only. Preserve G51 financial results and scenario resets; client/payor/rights/exposure distinct. Fix canonical money/rate/time representation and bounds, negative/overflow/error cases. Define reservation, confirmation, receipts/applications/reversals/funding/loan service and UNKNOWN reconciliation atomic effects. Data-driven seeded case future: no runnable seed/SQL. Coordinate interfaces with PE-05.",
+      "DEPENDENCIAS": [
+        "G51 accepted and financial annex immutable",
+        "PE-05 authority and command interface must align",
+        "PE-02 review follows your draft"
+      ],
+      "ENTREGABLES": [
+        "DATA-MONEY-CONTRACT.md",
+        "MODEL-CATALOG.json",
+        "TRANSACTION-ORACLES.json",
+        "SOURCES.json"
+      ],
+      "RUTAS_EXCLUSIVAS": [
+        "g52-work/PE-03/"
+      ],
+      "CRITERIOS_ACEPTACION": "Read historical PE03/SA07/08/09, PE02/SA06/SA15. All 18 financial invariants, 12 WF episodes and B2 rights covered with constraints and tested-later negative expectations; exact ratios and results preserved. No automatic release merely on timeout; no unreviewed weakening of security/precision."
+    },
+    {
+      "TASK_ID": "SR001-G52-PE06-UI-CONTRACT",
+      "MESSAGE_ID": "SR001-G52-PE06-UI-CONTRACT-M01",
+      "AGENT_ID": "PE-06",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00 (PE-00 sole GitHub writer)",
+      "MODE": "DOCUMENTARY_LOCAL_ONLY",
+      "PHASE": "C — engineering contracts",
+      "GATE": "G52_DOCUMENTARY; G51_OWNER_ACCEPTED; CODE_NOT_AUTHORIZED",
+      "CONTEXTO": "Dante accepted FOI-PRODUCT-CONTRACT-002 at BASE_SHA: B1 factoring CLP/30 days/H=0, nonnegative expected MC1, persistent isolated D6; B2 compact confirming later. All 63 prior strategic/G51 files frozen. G52 historical exit includes explicit local-programming authorization, which is absent. Current work prepares reviewable engineering; no software implementation.",
+      "FUENTES": [
+        "g51-work/package/00-DECISIONS-G50-ADDENDUM.md",
+        "g51-work/package/01-PRODUCT-CONTRACT.md",
+        "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "g51-work/package/03-CODEX-READINESS-PLAN.md",
+        "g51-work/package/04-INDEPENDENT-REVIEW.md",
+        "refoundation-work/cache/AGENTS.md",
+        "refoundation-work/cache/docs/00-governance/STATE.md",
+        "refoundation-work/cache/docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+        "refoundation-work/package/evidence/RETRIEVAL-MANIFEST.json (exact historical role paths, SHAs and blobs)"
+      ],
+      "INSUMOS": "Read accepted G51 fully for your specialty; verify owner comment and HEAD through GitHub; reuse exact historical role contracts by manifest SHA. Save newly retrieved references only in your exclusive local folder. Check current primary provider docs for material technical claims and record URLs/date/limits; no broad repeat research.",
+      "ALCANCE_PERMITIDO": "Read-only GitHub/public sources; local Markdown/JSON documentary specifications; hash and structural/calculation checks on documents. Coordinate peers by collaboration messages. PE-00 integrates and publishes later.",
+      "ALCANCE_PROHIBIDO": "No application/programming, executable SQL/migrations/configuration, Codex launch/review, tests of application, worktree, Figma, dependency installation, DB creation/start, infrastructure, services, credentials, external writes, main/merge/force-push, private data or real finance. Do not modify peers/G51/history. Do not claim permanent conversations/background work or gate acceptance.",
+      "METODOLOGIA": "Recover contract/history before design. Define a minimal coherent candidate honoring G51; alternatives only for material tradeoffs. Mark requirements vs design decisions vs unverified runtime. Concrete inputs/outputs/states/errors/negative cases. Resolve cross-contract dependencies by messaging peers; send blockers promptly. No placeholders as completed design.",
+      "VALIDACIONES": "All JSON parses; identifiers/linkage unique, consistent, complete; derive meaningful documentary oracles; hash final files. Application and infrastructure tests remain NOT_RUN. No tests that merely mirror implementation.",
+      "EVIDENCIAS": "Exact source SHA/path, live approval URL, retrieval metadata, primary documentation URLs, reasoned decisions, requirement mappings, final file sizes and SHA256; declare read depth and unverified claims.",
+      "CONDICIONES_PAUSA": "Pause only affected operation on authority contradiction, changed baseline, route collision or essential unresolved cross-contract interface; continue independent documentary work.",
+      "CONDICIONES_BLOQUEO": "An obligation requiring programming/infra/private evidence is NOT_RUN or blocked for future gate; do not declare an entire documentary task blocked when a candidate can be fully specified. Material change to G51 must be proposed, never assumed accepted.",
+      "FORMATO_RETORNO": "TASK_ID / role / status / input SHAs / outputs paths bytes SHA256 / key decisions / blockers / tests NOT_RUN / next gate. Notify PE-00 as soon as draft is ready for cross-review; never publish GitHub yourself.",
+      "ISSUE": "https://github.com/dante59/Financial/issues/7",
+      "OBJETIVO": "Translate accepted product and existing UX/frontend research into implementable documentary UI/service contract: six workspaces, routes, view models, full state/error/accessibility behavior, synthetic principal switching, stale versions, UNKNOWN, reset/export, responsive design and 28 requirements to future tests. Reuse PE04 visual/a11y contracts; no new Figma or app. Coordinate API/error/state names with PE05/PE03. Define minimal coherent B1 design and B2 additions, data needed per view, interaction effects and disabled/denied distinctions.",
+      "DEPENDENCIAS": [
+        "G51 accepted",
+        "PE-05/03 interfaces under parallel specification; reconcile before final"
+      ],
+      "ENTREGABLES": [
+        "UI-INTEGRATION-CONTRACT.md",
+        "REQUIREMENT-TEST-MAP.json",
+        "SOURCES.json"
+      ],
+      "RUTAS_EXCLUSIVAS": [
+        "g52-work/PE-06/"
+      ],
+      "CRITERIOS_ACEPTACION": "Read PE04/SA10/11/12 and PE06/SA16/17/18. Every B1/B2 requirement and positive/negative accepted criterion mapped to named future test and owner; no optimistic financial success, no UI bypass or refresh grant. A11y tests NOT_RUN, contracts concrete."
+    },
+    {
+      "TASK_ID": "SR001-G52-PE02-DOMAIN-REVIEW",
+      "MESSAGE_ID": "SR001-G52-PE02-DOMAIN-REVIEW-M01",
+      "AGENT_ID": "PE-02",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00 (PE-00 sole GitHub writer)",
+      "MODE": "DOCUMENTARY_LOCAL_ONLY",
+      "PHASE": "C — engineering contracts",
+      "GATE": "G52_DOCUMENTARY; G51_OWNER_ACCEPTED; CODE_NOT_AUTHORIZED",
+      "CONTEXTO": "Dante accepted FOI-PRODUCT-CONTRACT-002 at BASE_SHA: B1 factoring CLP/30 days/H=0, nonnegative expected MC1, persistent isolated D6; B2 compact confirming later. All 63 prior strategic/G51 files frozen. G52 historical exit includes explicit local-programming authorization, which is absent. Current work prepares reviewable engineering; no software implementation.",
+      "FUENTES": [
+        "g51-work/package/00-DECISIONS-G50-ADDENDUM.md",
+        "g51-work/package/01-PRODUCT-CONTRACT.md",
+        "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "g51-work/package/03-CODEX-READINESS-PLAN.md",
+        "g51-work/package/04-INDEPENDENT-REVIEW.md",
+        "refoundation-work/cache/AGENTS.md",
+        "refoundation-work/cache/docs/00-governance/STATE.md",
+        "refoundation-work/cache/docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+        "refoundation-work/package/evidence/RETRIEVAL-MANIFEST.json (exact historical role paths, SHAs and blobs)"
+      ],
+      "INSUMOS": "Read accepted G51 fully for your specialty; verify owner comment and HEAD through GitHub; reuse exact historical role contracts by manifest SHA. Save newly retrieved references only in your exclusive local folder. Check current primary provider docs for material technical claims and record URLs/date/limits; no broad repeat research.",
+      "ALCANCE_PERMITIDO": "Read-only GitHub/public sources; local Markdown/JSON documentary specifications; hash and structural/calculation checks on documents. Coordinate peers by collaboration messages. PE-00 integrates and publishes later.",
+      "ALCANCE_PROHIBIDO": "No application/programming, executable SQL/migrations/configuration, Codex launch/review, tests of application, worktree, Figma, dependency installation, DB creation/start, infrastructure, services, credentials, external writes, main/merge/force-push, private data or real finance. Do not modify peers/G51/history. Do not claim permanent conversations/background work or gate acceptance.",
+      "METODOLOGIA": "Recover contract/history before design. Define a minimal coherent candidate honoring G51; alternatives only for material tradeoffs. Mark requirements vs design decisions vs unverified runtime. Concrete inputs/outputs/states/errors/negative cases. Resolve cross-contract dependencies by messaging peers; send blockers promptly. No placeholders as completed design.",
+      "VALIDACIONES": "All JSON parses; identifiers/linkage unique, consistent, complete; derive meaningful documentary oracles; hash final files. Application and infrastructure tests remain NOT_RUN. No tests that merely mirror implementation.",
+      "EVIDENCIAS": "Exact source SHA/path, live approval URL, retrieval metadata, primary documentation URLs, reasoned decisions, requirement mappings, final file sizes and SHA256; declare read depth and unverified claims.",
+      "CONDICIONES_PAUSA": "Pause only affected operation on authority contradiction, changed baseline, route collision or essential unresolved cross-contract interface; continue independent documentary work.",
+      "CONDICIONES_BLOQUEO": "An obligation requiring programming/infra/private evidence is NOT_RUN or blocked for future gate; do not declare an entire documentary task blocked when a candidate can be fully specified. Material change to G51 must be proposed, never assumed accepted.",
+      "FORMATO_RETORNO": "TASK_ID / role / status / input SHAs / outputs paths bytes SHA256 / key decisions / blockers / tests NOT_RUN / next gate. Notify PE-00 as soon as draft is ready for cross-review; never publish GitHub yourself.",
+      "ISSUE": "https://github.com/dante59/Financial/issues/3",
+      "OBJETIVO": "Independently review PE03 engineering interpretation against your accepted G51 financial annex, consult PE05 transaction boundaries. Identify any changed economics/flows/rounding/cash exposure or future fixture errors, and communicate material findings for producer correction. Author no replacement product and no executable engine.",
+      "DEPENDENCIAS": [
+        "PE-03 draft and PE05 transaction draft required",
+        "G51 financial source immutable"
+      ],
+      "ENTREGABLES": [
+        "DOMAIN-REVIEW.md",
+        "DOMAIN-FINDINGS.json"
+      ],
+      "RUTAS_EXCLUSIVAS": [
+        "g52-work/PE-02/"
+      ],
+      "CRITERIOS_ACEPTACION": "Reconcile monetary representation/rounding, constraints and transactional expected results against 18 invariants/12WF; price/cash/exposure/funding/lateness/overpayment/reversal/B2/reset. State review of exact input versions; close only reread corrections."
+    },
+    {
+      "TASK_ID": "SR001-G52-PE08-BUILD-PREP",
+      "MESSAGE_ID": "SR001-G52-PE08-BUILD-PREP-M01",
+      "AGENT_ID": "PE-08",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00 (PE-00 sole GitHub writer)",
+      "MODE": "DOCUMENTARY_LOCAL_ONLY",
+      "PHASE": "C — engineering contracts",
+      "GATE": "G52_DOCUMENTARY; G51_OWNER_ACCEPTED; CODE_NOT_AUTHORIZED",
+      "CONTEXTO": "Dante accepted FOI-PRODUCT-CONTRACT-002 at BASE_SHA: B1 factoring CLP/30 days/H=0, nonnegative expected MC1, persistent isolated D6; B2 compact confirming later. All 63 prior strategic/G51 files frozen. G52 historical exit includes explicit local-programming authorization, which is absent. Current work prepares reviewable engineering; no software implementation.",
+      "FUENTES": [
+        "g51-work/package/00-DECISIONS-G50-ADDENDUM.md",
+        "g51-work/package/01-PRODUCT-CONTRACT.md",
+        "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "g51-work/package/03-CODEX-READINESS-PLAN.md",
+        "g51-work/package/04-INDEPENDENT-REVIEW.md",
+        "refoundation-work/cache/AGENTS.md",
+        "refoundation-work/cache/docs/00-governance/STATE.md",
+        "refoundation-work/cache/docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+        "refoundation-work/package/evidence/RETRIEVAL-MANIFEST.json (exact historical role paths, SHAs and blobs)"
+      ],
+      "INSUMOS": "Read accepted G51 fully for your specialty; verify owner comment and HEAD through GitHub; reuse exact historical role contracts by manifest SHA. Save newly retrieved references only in your exclusive local folder. Check current primary provider docs for material technical claims and record URLs/date/limits; no broad repeat research.",
+      "ALCANCE_PERMITIDO": "Read-only GitHub/public sources; local Markdown/JSON documentary specifications; hash and structural/calculation checks on documents. Coordinate peers by collaboration messages. PE-00 integrates and publishes later.",
+      "ALCANCE_PROHIBIDO": "No application/programming, executable SQL/migrations/configuration, Codex launch/review, tests of application, worktree, Figma, dependency installation, DB creation/start, infrastructure, services, credentials, external writes, main/merge/force-push, private data or real finance. Do not modify peers/G51/history. Do not claim permanent conversations/background work or gate acceptance.",
+      "METODOLOGIA": "Recover contract/history before design. Define a minimal coherent candidate honoring G51; alternatives only for material tradeoffs. Mark requirements vs design decisions vs unverified runtime. Concrete inputs/outputs/states/errors/negative cases. Resolve cross-contract dependencies by messaging peers; send blockers promptly. No placeholders as completed design.",
+      "VALIDACIONES": "All JSON parses; identifiers/linkage unique, consistent, complete; derive meaningful documentary oracles; hash final files. Application and infrastructure tests remain NOT_RUN. No tests that merely mirror implementation.",
+      "EVIDENCIAS": "Exact source SHA/path, live approval URL, retrieval metadata, primary documentation URLs, reasoned decisions, requirement mappings, final file sizes and SHA256; declare read depth and unverified claims.",
+      "CONDICIONES_PAUSA": "Pause only affected operation on authority contradiction, changed baseline, route collision or essential unresolved cross-contract interface; continue independent documentary work.",
+      "CONDICIONES_BLOQUEO": "An obligation requiring programming/infra/private evidence is NOT_RUN or blocked for future gate; do not declare an entire documentary task blocked when a candidate can be fully specified. Material change to G51 must be proposed, never assumed accepted.",
+      "FORMATO_RETORNO": "TASK_ID / role / status / input SHAs / outputs paths bytes SHA256 / key decisions / blockers / tests NOT_RUN / next gate. Notify PE-00 as soon as draft is ready for cross-review; never publish GitHub yourself.",
+      "ISSUE": "https://github.com/dante59/Financial/issues/9",
+      "OBJETIVO": "Prepare reproducible local construction contract and refresh eight future Codex task prompts after consuming architecture/data/UI. Select concrete version strategy and test command interface; mark candidate package availability/runtime compatibility unverified where not checked. Produce specific first-lot request with exact allowed edits, environment capabilities, branch/worktree policy, dependency gates, integration and QA. Keep code launch disabled. Preserve GitHub/Cloudflare/Supabase destination; distinguish local synthetic PostgreSQL setup that needs future permission from external provisioning. Do not assume cloud authentication or Codex account capabilities.",
+      "DEPENDENCIAS": [
+        "PE05/PE03/PE06 drafts received",
+        "PE02 financial review consumed",
+        "PE07 final QA follows integration"
+      ],
+      "ENTREGABLES": [
+        "BUILD-AND-CODEX-CONTRACT.md",
+        "DISPATCH-CANDIDATES.json",
+        "ENVIRONMENT-CONTRACT.json",
+        "SOURCES.json"
+      ],
+      "RUTAS_EXCLUSIVAS": [
+        "g52-work/PE-08/"
+      ],
+      "CRITERIOS_ACEPTACION": "Read PE08/SA22/23/24 and accepted G51 Codex plan. Eight complete prompts with all mandatory fields, updated dependencies and exact proposed routes; no obsolete placeholder treated ready. G52 definition includes code authority, not silently waived. Record FIRST_LOT_PREPARED_NOT_SENT with staged checks before any future mutation."
+    },
+    {
+      "TASK_ID": "SR001-G52-PE07-REVIEW",
+      "MESSAGE_ID": "SR001-G52-PE07-REVIEW-M01",
+      "AGENT_ID": "PE-07",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00 (PE-00 sole GitHub writer)",
+      "MODE": "DOCUMENTARY_LOCAL_ONLY",
+      "PHASE": "C — engineering contracts",
+      "GATE": "G52_DOCUMENTARY; G51_OWNER_ACCEPTED; CODE_NOT_AUTHORIZED",
+      "CONTEXTO": "Dante accepted FOI-PRODUCT-CONTRACT-002 at BASE_SHA: B1 factoring CLP/30 days/H=0, nonnegative expected MC1, persistent isolated D6; B2 compact confirming later. All 63 prior strategic/G51 files frozen. G52 historical exit includes explicit local-programming authorization, which is absent. Current work prepares reviewable engineering; no software implementation.",
+      "FUENTES": [
+        "g51-work/package/00-DECISIONS-G50-ADDENDUM.md",
+        "g51-work/package/01-PRODUCT-CONTRACT.md",
+        "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "g51-work/package/03-CODEX-READINESS-PLAN.md",
+        "g51-work/package/04-INDEPENDENT-REVIEW.md",
+        "refoundation-work/cache/AGENTS.md",
+        "refoundation-work/cache/docs/00-governance/STATE.md",
+        "refoundation-work/cache/docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+        "refoundation-work/package/evidence/RETRIEVAL-MANIFEST.json (exact historical role paths, SHAs and blobs)"
+      ],
+      "INSUMOS": "Read accepted G51 fully for your specialty; verify owner comment and HEAD through GitHub; reuse exact historical role contracts by manifest SHA. Save newly retrieved references only in your exclusive local folder. Check current primary provider docs for material technical claims and record URLs/date/limits; no broad repeat research.",
+      "ALCANCE_PERMITIDO": "Read-only GitHub/public sources; local Markdown/JSON documentary specifications; hash and structural/calculation checks on documents. Coordinate peers by collaboration messages. PE-00 integrates and publishes later.",
+      "ALCANCE_PROHIBIDO": "No application/programming, executable SQL/migrations/configuration, Codex launch/review, tests of application, worktree, Figma, dependency installation, DB creation/start, infrastructure, services, credentials, external writes, main/merge/force-push, private data or real finance. Do not modify peers/G51/history. Do not claim permanent conversations/background work or gate acceptance.",
+      "METODOLOGIA": "Recover contract/history before design. Define a minimal coherent candidate honoring G51; alternatives only for material tradeoffs. Mark requirements vs design decisions vs unverified runtime. Concrete inputs/outputs/states/errors/negative cases. Resolve cross-contract dependencies by messaging peers; send blockers promptly. No placeholders as completed design.",
+      "VALIDACIONES": "All JSON parses; identifiers/linkage unique, consistent, complete; derive meaningful documentary oracles; hash final files. Application and infrastructure tests remain NOT_RUN. No tests that merely mirror implementation.",
+      "EVIDENCIAS": "Exact source SHA/path, live approval URL, retrieval metadata, primary documentation URLs, reasoned decisions, requirement mappings, final file sizes and SHA256; declare read depth and unverified claims.",
+      "CONDICIONES_PAUSA": "Pause only affected operation on authority contradiction, changed baseline, route collision or essential unresolved cross-contract interface; continue independent documentary work.",
+      "CONDICIONES_BLOQUEO": "An obligation requiring programming/infra/private evidence is NOT_RUN or blocked for future gate; do not declare an entire documentary task blocked when a candidate can be fully specified. Material change to G51 must be proposed, never assumed accepted.",
+      "FORMATO_RETORNO": "TASK_ID / role / status / input SHAs / outputs paths bytes SHA256 / key decisions / blockers / tests NOT_RUN / next gate. Notify PE-00 as soon as draft is ready for cross-review; never publish GitHub yourself.",
+      "ISSUE": "https://github.com/dante59/Financial/issues/8",
+      "OBJETIVO": "Independent documentary review of exact integrated G52 package and manifest after producers/domain review. Check authority, accepted scope, architecture/API/data/UI/build cross-consistency, B04/AUTH, monetary correctness, all 28 requirements and future test coverage, dispatch readiness conditions and honest NOT_RUN. Return findings P0–P3 and concrete decision recommendation; no owner acceptance.",
+      "DEPENDENCIAS": [
+        "All producers returned and PE00 frozen input manifest"
+      ],
+      "ENTREGABLES": [
+        "REVIEW.md",
+        "QA-FINDINGS.json"
+      ],
+      "RUTAS_EXCLUSIVAS": [
+        "g52-work/PE-07/"
+      ],
+      "CRITERIOS_ACEPTACION": "Full material contract review, no producer file edits. Hash exact inputs. Independently recalculate meaningful financial/orchestration oracles, evaluate authority/cessation/concurrency edge cases. Re-read corrected deltas; verdict names conditions and cannot treat documentary design as runtime proof."
+    },
+    {
+      "TASK_ID": "SR001-G52-PE00-CONTROL",
+      "MESSAGE_ID": "SR001-G52-PE00-CONTROL-M01",
+      "AGENT_ID": "PE-00",
+      "PARENT_AGENT_ID": "PE-00",
+      "AUTHORITY": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+      "REPOSITORY": "https://github.com/dante59/Financial",
+      "BASE_SHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "BRANCH": "draft/strategic-refoundation-001-pe-00 (PE-00 sole GitHub writer)",
+      "MODE": "DOCUMENTARY_LOCAL_ONLY",
+      "PHASE": "C — engineering contracts",
+      "GATE": "G52_DOCUMENTARY; G51_OWNER_ACCEPTED; CODE_NOT_AUTHORIZED",
+      "CONTEXTO": "Dante accepted FOI-PRODUCT-CONTRACT-002 at BASE_SHA: B1 factoring CLP/30 days/H=0, nonnegative expected MC1, persistent isolated D6; B2 compact confirming later. All 63 prior strategic/G51 files frozen. G52 historical exit includes explicit local-programming authorization, which is absent. Current work prepares reviewable engineering; no software implementation.",
+      "FUENTES": [
+        "g51-work/package/00-DECISIONS-G50-ADDENDUM.md",
+        "g51-work/package/01-PRODUCT-CONTRACT.md",
+        "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+        "g51-work/package/03-CODEX-READINESS-PLAN.md",
+        "g51-work/package/04-INDEPENDENT-REVIEW.md",
+        "refoundation-work/cache/AGENTS.md",
+        "refoundation-work/cache/docs/00-governance/STATE.md",
+        "refoundation-work/cache/docs/00-governance/FOI-RESEARCH-MASTER-002.md",
+        "refoundation-work/package/evidence/RETRIEVAL-MANIFEST.json (exact historical role paths, SHAs and blobs)"
+      ],
+      "INSUMOS": "Read accepted G51 fully for your specialty; verify owner comment and HEAD through GitHub; reuse exact historical role contracts by manifest SHA. Save newly retrieved references only in your exclusive local folder. Check current primary provider docs for material technical claims and record URLs/date/limits; no broad repeat research.",
+      "ALCANCE_PERMITIDO": "Read-only GitHub/public sources; local Markdown/JSON documentary specifications; hash and structural/calculation checks on documents. Coordinate peers by collaboration messages. PE-00 integrates and publishes later.",
+      "ALCANCE_PROHIBIDO": "No application/programming, executable SQL/migrations/configuration, Codex launch/review, tests of application, worktree, Figma, dependency installation, DB creation/start, infrastructure, services, credentials, external writes, main/merge/force-push, private data or real finance. Do not modify peers/G51/history. Do not claim permanent conversations/background work or gate acceptance.",
+      "METODOLOGIA": "Recover contract/history before design. Define a minimal coherent candidate honoring G51; alternatives only for material tradeoffs. Mark requirements vs design decisions vs unverified runtime. Concrete inputs/outputs/states/errors/negative cases. Resolve cross-contract dependencies by messaging peers; send blockers promptly. No placeholders as completed design.",
+      "VALIDACIONES": "All JSON parses; identifiers/linkage unique, consistent, complete; derive meaningful documentary oracles; hash final files. Application and infrastructure tests remain NOT_RUN. No tests that merely mirror implementation.",
+      "EVIDENCIAS": "Exact source SHA/path, live approval URL, retrieval metadata, primary documentation URLs, reasoned decisions, requirement mappings, final file sizes and SHA256; declare read depth and unverified claims.",
+      "CONDICIONES_PAUSA": "Pause only affected operation on authority contradiction, changed baseline, route collision or essential unresolved cross-contract interface; continue independent documentary work.",
+      "CONDICIONES_BLOQUEO": "An obligation requiring programming/infra/private evidence is NOT_RUN or blocked for future gate; do not declare an entire documentary task blocked when a candidate can be fully specified. Material change to G51 must be proposed, never assumed accepted.",
+      "FORMATO_RETORNO": "TASK_ID / role / status / input SHAs / outputs paths bytes SHA256 / key decisions / blockers / tests NOT_RUN / next gate. Notify PE-00 as soon as draft is ready for cross-review; never publish GitHub yourself.",
+      "ISSUE": "https://github.com/dante59/Financial/issues/1",
+      "OBJETIVO": "Record G51 acceptance, register claim/dispatches, integrate new G52 candidate preserving previous 63 files, reconcile decisions and dependencies, obtain independent review, publish same DRAFT PR and verify exact remote contents/history, prepare concrete owner decision.",
+      "DEPENDENCIAS": [
+        "All specialist returns and QA"
+      ],
+      "ENTREGABLES": [
+        "00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+        "STATE.json",
+        "evidence/CLAIM-AND-DISPATCHES.json",
+        "evidence/REVIEW-INPUT-MANIFEST.json"
+      ],
+      "RUTAS_EXCLUSIVAS": [
+        "g52-work/control/",
+        "g52-work/package/"
+      ],
+      "CRITERIOS_ACEPTACION": "Only authorized new g52 prefix; approved G51 hash preserved. Live preflight/expected-SHA publication, no duplicate PR, exact remote readback and area returns. Gate/code status truthfully separated."
+    }
+  ]
+}

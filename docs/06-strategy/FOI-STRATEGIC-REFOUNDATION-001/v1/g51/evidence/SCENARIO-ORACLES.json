@@ -1,0 +1,569 @@
+{
+  "task_id": "SR001-G51-PE02-DOMAIN",
+  "agent_id": "PE-02",
+  "version": "0.1-CANDIDATE",
+  "status": "DOCUMENTED_PRODUCT_CONTRACT_PENDING_G51",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+  "baseline_main": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "strategy_input_sha": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+  "contract_sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+  "notices": {
+    "D6": true,
+    "materialized_seed": false,
+    "application_tests": "NOT_RUN",
+    "institutional_validation": "NOT_PERFORMED",
+    "codex_implementation_dispatch": "NOT_SENT",
+    "G51": "OWNER_DECISION_PENDING",
+    "B04": "OPEN_G52"
+  },
+  "reported_reference": {
+    "historical_status": "UNIDENTIFIED",
+    "current_reference_company": "Xepelin",
+    "terms": "UNKNOWN",
+    "credit_policy_claims_Xepelin_Tanner": "UNVERIFIED_USER_REPORTED_PERCEPTION",
+    "all_numeric_quotes": "FICTIONAL_NOT_ATTRIBUTED_TO_A_COMPANY",
+    "clarification_record": "https://github.com/dante59/Financial/issues/1#issuecomment-7487101772"
+  },
+  "policies": {
+    "currency": "CLP",
+    "contractual_scale": 2,
+    "rounding": "half_up_final_component; totals from contractual components; no double rounding",
+    "calendar": "CAL-FW-001",
+    "D0": "2027-01-04",
+    "D30": "2027-02-03",
+    "D40": "2027-02-13",
+    "D31": "2027-02-04",
+    "D61": "2027-03-06",
+    "clock_offset": "UTC-03:00_FIXED_SYNTHETIC",
+    "service_window": "Monday-Friday09:00-17:00; no holidays in synthetic calendar",
+    "confirmation_cutoff": "16:00",
+    "interest": "ACT/360 calendar days",
+    "quote_v1_expires": "D0 15:00",
+    "decision_v1_expires": "D0 16:00",
+    "reservation_positive_created": "D0 12:20",
+    "reservation_positive_target": "D0 13:00",
+    "reservation_positive_expires": "D0 13:30",
+    "elapsed_metrics": "UTC elapsed minutes; open durations shown as censored age",
+    "B1_executable_profile": "30days,H=0,nonnegative_MC1; alternative price terms display-only",
+    "input_domain": "F>0; 0<=q<1; C>=0; H>=0; D>0; required currency/ratebase/horizon; missing is N/D not zero; invalid amounts rejected",
+    "maker_checker": "Distinct authorized effective D6 principals; presenter may alternate fictional personas explicitly; not institutional segregation between real people",
+    "no_effect_oracle": "No new draw, disbursement, exposure, reservation consumption/release, business decision/version change; secure rejection/audit event allowed and required as applicable"
+  },
+  "states": {
+    "signature": [
+      "PENDING",
+      "SIMULATED_COMPLETE",
+      "STALE"
+    ],
+    "resources": [
+      "NOT_RESERVED",
+      "RESERVED",
+      "RELEASED",
+      "CONSUMED"
+    ],
+    "release": [
+      "NOT_REQUIRED",
+      "REQUIRED",
+      "REQUESTED",
+      "CONFIRMED"
+    ],
+    "movement": [
+      "NOT_SCHEDULED",
+      "SCHEDULED",
+      "CONFIRMED_SIMULATED",
+      "FAILED",
+      "UNKNOWN",
+      "CANCELLED"
+    ],
+    "price_comparison": [
+      "COMPARABLE",
+      "CONDITIONS_DIFFER",
+      "NOT_COMPARABLE"
+    ],
+    "readiness": [
+      "READY_TO_SCHEDULE",
+      "READY_TO_DISBURSE_SIMULATED"
+    ]
+  },
+  "ledger": {
+    "id": "FW-LEDGER-001",
+    "companies": [
+      {
+        "id": "A",
+        "role": "supplier_assignor",
+        "current_assets": "18000000",
+        "current_liabilities": "12000000",
+        "total_assets": "40000000",
+        "total_liabilities": "24000000",
+        "equity": "16000000"
+      },
+      {
+        "id": "B",
+        "role": "supplier",
+        "current_assets": "8000000",
+        "current_liabilities": "4000000",
+        "total_assets": "15000000",
+        "total_liabilities": "9000000",
+        "equity": "6000000"
+      },
+      {
+        "id": "N",
+        "role": "buyer_debtor_anchor",
+        "current_assets": "45000000",
+        "current_liabilities": "30000000",
+        "total_assets": "100000000",
+        "total_liabilities": "55000000",
+        "equity": "45000000"
+      }
+    ],
+    "rights": [
+      {
+        "id": "R1",
+        "supplier": "A",
+        "debtor": "N",
+        "face": "6000000",
+        "due": "D30",
+        "operation": "F01"
+      },
+      {
+        "id": "R2",
+        "supplier": "A",
+        "debtor": "N",
+        "face": "4000000",
+        "due": "D30",
+        "operation": "F01"
+      },
+      {
+        "id": "R3",
+        "supplier": "B",
+        "debtor": "N",
+        "face": "3000000",
+        "due": "D61",
+        "operation": "B2_AFTER_WF08"
+      }
+    ],
+    "cash_initial": "2500000",
+    "buffer": "500000",
+    "funding_usable_capacity": "8000000",
+    "limit_supplier_A": "15000000",
+    "limit_supplier_B": "5000000",
+    "limit_debtor_N": "12000000",
+    "limit_group_N": "15000000",
+    "B2_program_limit": "5000000",
+    "financial_record_cut": "D0-1",
+    "fixture_status": "DOCUMENTARY_SPEC_ONLY"
+  },
+  "invariants": [
+    {
+      "id": "FW-INV01",
+      "requirement": "Lecturas, comandos y evidencia conservan escenario/generación/run, moneda y versiones; no mezclan contextos."
+    },
+    {
+      "id": "FW-INV02",
+      "requirement": "Un derecho económico no puede financiarse dos veces, aunque cambien producto, cedente presentado, intención o identidad técnica."
+    },
+    {
+      "id": "FW-INV03",
+      "requirement": "Importes contractuales y repartos conservan total a escala definida; N/D, rechazo y cero son distintos."
+    },
+    {
+      "id": "FW-INV04",
+      "requirement": "Comparación incompleta devuelve NOT_COMPARABLE; diferencias materiales se explican sin recomendar un ganador universal."
+    },
+    {
+      "id": "FW-INV05",
+      "requirement": "Firma sintética exige registrador autorizado, perfil/representación, entidad y documento/oferta exactos."
+    },
+    {
+      "id": "FW-INV06",
+      "requirement": "Cambio material invalida controles dependientes y preserva sus versiones anteriores; no libera reservas por efecto lateral."
+    },
+    {
+      "id": "FW-INV07",
+      "requirement": "Evaluador, aprobador, formalización, tesorería y maker/checker actúan dentro de permisos; urgencia no crea privilegio."
+    },
+    {
+      "id": "FW-INV08",
+      "requirement": "Preparación es predicado derivado; la confirmación revalida condiciones, ventana y autoridad actuales."
+    },
+    {
+      "id": "FW-INV09",
+      "requirement": "Límite cliente/deudor/grupo, fondeo utilizable y caja/buffer por fecha se satisfacen por separado."
+    },
+    {
+      "id": "FW-INV10",
+      "requirement": "Reserva vencida/incierta ocupa recursos hasta liberación confirmada de esa identidad; caducidad no equivale a disponibilidad."
+    },
+    {
+      "id": "FW-INV11",
+      "requirement": "Consumir reserva y crear flujos/exposición no duplica importes; reserva sustituida no recibe liberación de la anterior."
+    },
+    {
+      "id": "FW-INV12",
+      "requirement": "Reintento de misma intención no duplica efecto; UNKNOWN bloquea nuevo intento financiero hasta reconciliar."
+    },
+    {
+      "id": "FW-INV13",
+      "requirement": "Plazo de cobro y vencimiento de fondeo son independientes; prórroga exige evidencia nueva. Espera sin deuda no genera interés."
+    },
+    {
+      "id": "FW-INV14",
+      "requirement": "Recibo sintético, movimiento, aplicación y estado del expediente no se sustituyen entre sí."
+    },
+    {
+      "id": "FW-INV15",
+      "requirement": "Principal, ingreso, MC1 esperado, EL, caja y costo se separan; no se paga EL ni se deduce CV/CF dos veces."
+    },
+    {
+      "id": "FW-INV16",
+      "requirement": "Aplicaciones netas, saldo y no aplicado reconcilian con movimientos únicos; neto y bruto se muestran con cobertura."
+    },
+    {
+      "id": "FW-INV17",
+      "requirement": "Reversos acumulados no exceden el original por hoja; el final usa remanente, reaplicación es identidad nueva."
+    },
+    {
+      "id": "FW-INV18",
+      "requirement": "Reset produce generación nueva, conserva trazabilidad de anterior y rechaza comandos, firmas y reservas antiguos; alternativas no se suman."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "WF01",
+      "title": "firma pendiente",
+      "branch_start": "RUN-HAPPY inicial",
+      "positive_oracle": "Solicitud de firmas09:20; solo cliente registrado09:35; corte12:00: PENDING, falta firma financiera, espera160 minutos, caja2,5M, deuda0. Análisis A: liquidez1,5, capital de trabajo6M, endeudamiento60%, sin aprobación automática.",
+      "negative_oracle": "Intentar confirmar no crea movimiento ni exposición; urgencia o ratios favorables no eliminan el pendiente.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF02",
+      "title": "versión sustituida",
+      "branch_start": "bifurca WF01",
+      "positive_oracle": "Completar firma12:05 y crear oferta v2 q1,8%12:10: D9.820.000, B7.856.000, CF78.560, MC1 49.440. Firmas/decisión v1 quedan ineficaces para v2.",
+      "negative_oracle": "Reutilizar firmas/decisión/reserva v1 para v2 es rechazado. Variante con pasivo corriente faltante: FW-RISK01/02 N/D y evaluación incompleta; no se inventa solvencia.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF03",
+      "title": "reserva vence",
+      "branch_start": "bifurca preparación válida",
+      "positive_oracle": "Reservar F01: línea ocupada7,84M; caja reservada1,972M; libres28k. Caduca: reserva sigue ocupada. Release confirmado tras demostrar ausencia/cancelación sin efecto devuelve exactamente esos importes.",
+      "negative_oracle": "RELEASE_REQUESTED, timeout o caducidad solos no devuelven fondos. Si movimiento UNKNOWN, liberación/segunda reserva que lo evada quedan bloqueadas.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF04",
+      "title": "confirmar F01",
+      "branch_start": "continúa WF01 con firma financiera12:15",
+      "positive_oracle": "Reserva válida12:20 hasta13:30; maker programa13:00, checker distinto confirma13:00 antes de corte16:00 y expiraciones. Flujos +7,84M−9,8M−12k; caja528k; deuda7,84M; cartera10M; reserva CONSUMED.",
+      "negative_oracle": "Firma/decisión vencida, ventana cerrada, maker=checker o doble intención sobre R1/R2: sin efecto. Retry idéntico conserva los mismos totales.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF05",
+      "title": "precios",
+      "branch_start": "lectura sobre R1/R2",
+      "positive_oracle": "Comparar Q-A/Q-B:230k frente200k, líquido9,77M frente9,8M; Q-C/Q-D muestran plazo/retención y CONDITIONS_DIFFER.",
+      "negative_oracle": "Q-U devuelve NOT_COMPARABLE; no se asigna menor precio por ver «1,0%». No hay reserva/desembolso de Q-C/Q-D en B1.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF06",
+      "title": "pago parcial",
+      "branch_start": "RUN-HAPPY después WF04",
+      "positive_oracle": "D20: recibo P1=3M; caja3.528.000. Antes de aplicar: no aplicado3M, saldo10M. Aplicar1,8M a R1 y1,2M a R2: no aplicado0, saldo R1=4,2M/R2=2,8M,total7M.",
+      "negative_oracle": "Reintentar P1 no suma caja; recibir no implica aplicar. Deuda permanece7,84M y no se recalcula interés como si se hubiera amortizado.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF07",
+      "title": "reversos",
+      "branch_start": "continúa WF06",
+      "positive_oracle": "Reverso parcial de aplicación original0,6M/0,4M: no aplicado1M, saldos4,8M/3,2M. Final reversa solo1,2M/0,8M: no aplicado3M,saldo10M. Reaplicar3M con nueva identidad restaura saldos4,2M/2,8M. Caja continúa3.528.000.",
+      "negative_oracle": "Reverso final por1,8M/1,2M tras parcial excede remanente y se rechaza; reaplicar no permite volver a reversar original agotado.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF08",
+      "title": "cierre puntual",
+      "branch_start": "continúa WF07",
+      "positive_oracle": "D30: P2=7M aplicado4,2M/2,8M; cartera0, no aplicado0,caja10.528.000. Servicio deuda7,84M+78.400 deja2.609.600; línea utilizable8M. Excedente realizado109.600; MC1_quote69.600.",
+      "negative_oracle": "No restar EL40k como salida ni llamar ingreso a recuperación10M; saldo pagado sin aplicaciones queda inválido.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF09",
+      "title": "atraso",
+      "branch_start": "RUN-LATE bifurca WF04 sin P1/P2",
+      "positive_oracle": "Sin cobro al D30: caja proyectada−7.390.400, necesidad7.890.400 para buffer. Otra rama con prórroga explícita10d: CF104.533,33, MC1_quote revisado43.466,67, caja final D40=2.583.466,67.",
+      "negative_oracle": "No renovar deuda ni crear caja automáticamente; la proyección negativa se presenta como brecha. Antes de cobro/prórroga reconciliada, nueva colocación no consume recursos inexistentes.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF10",
+      "title": "B2 no elegible",
+      "branch_start": "RUN-B2 a partir WF08",
+      "positive_oracle": "R3 existe, pero programa/compromiso comprador o elección proveedor ausentes: lista exacta de bloqueos, derecho no financiado.",
+      "negative_oracle": "Tener un comprador conocido, factura o tasa atractiva no habilita confirming; no usar firma de F01 para R3.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF11",
+      "title": "B2 compacto",
+      "branch_start": "continúa WF10 con controles válidos",
+      "positive_oracle": "Programa P-N v1, cupo5M y R3 aprobado; proveedorB elige anticipo; q1,5%,D2.955.000,B2.364.000,CV8k,CF23.640,EL6k,MC1 7.360. Al D31 caja2.010.600, cartera3M; al D61 cobro/deuda/interés dejan2.622.960.",
+      "negative_oracle": "Antes de liquidar F01, F01+R3=13M excede límite deudor12M y recursos disponibles: bloquea. Después de financiar R3, intentar factoring del mismo derecho se rechaza aunque sea otro producto.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF12",
+      "title": "reset/aislamiento",
+      "branch_start": "bifurca cualquier run",
+      "positive_oracle": "Reset crea generación siguiente desde semilla y conserva referencia a anterior; caja nueva2,5M y exposición0 pertenecen solo al nuevo contexto.",
+      "negative_oracle": "Comando/firma/reserva/export con generación anterior no modifica ni revela la nueva; cifras de runs alternativos no se suman en una misma cartera.",
+      "runtime_validation": "NOT_RUN"
+    }
+  ],
+  "metrics": [
+    "FW-MET01",
+    "FW-MET02",
+    "FW-MET03",
+    "FW-MET04",
+    "FW-MET05",
+    "FW-MET06",
+    "FW-MET07",
+    "FW-MET08"
+  ],
+  "financial_analysis": [
+    "FW-RISK01_CURRENT_RATIO",
+    "FW-RISK02_WORKING_CAPITAL",
+    "FW-RISK03_DEBT_ASSET_RATIO"
+  ],
+  "checks": [
+    {
+      "id": "F01_nominal",
+      "actual": "10000000",
+      "expected": "10000000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "F01_cash_after_disbursement",
+      "actual": "528000",
+      "expected": "528000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "F01_cash_hold",
+      "actual": "1972000",
+      "expected": "1972000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "F01_free_before_reserve_consumption",
+      "actual": "28000",
+      "expected": "28000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "F01_free_after_reserve_consumption",
+      "actual": "28000",
+      "expected": "28000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "F01_MC1",
+      "actual": "69600",
+      "expected": "69600",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "Qv2_MC1",
+      "actual": "49440.00",
+      "expected": "49440",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "QB_cost",
+      "actual": "230000.000",
+      "expected": "230000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "QC_cost",
+      "actual": "240000.000",
+      "expected": "240000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "QD_initial",
+      "actual": "9350000",
+      "expected": "9350000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "QD_total_cost",
+      "actual": "150000",
+      "expected": "150000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF06_cash",
+      "actual": "3528000",
+      "expected": "3528000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF06_residual",
+      "actual": "7000000",
+      "expected": "7000000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF07_reversal_remaining",
+      "actual": "2000000",
+      "expected": "2000000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF08_cash",
+      "actual": "2609600",
+      "expected": "2609600",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF08_cash_expected_bridge",
+      "actual": "69600",
+      "expected": "69600",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF09_cash_shortfall",
+      "actual": "7390400",
+      "expected": "7390400",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF09_funding_extension",
+      "actual": "104533.33",
+      "expected": "104533.33",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "WF09_cash_terminal",
+      "actual": "2583466.67",
+      "expected": "2583466.67",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "B2_MC1",
+      "actual": "7360.00",
+      "expected": "7360",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "B2_cash_after_disbursement",
+      "actual": "2010600",
+      "expected": "2010600",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "B2_cash_terminal",
+      "actual": "2622960",
+      "expected": "2622960",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "A_current_ratio",
+      "actual": "1.5",
+      "expected": "1.5",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "A_working_capital",
+      "actual": "6000000",
+      "expected": "6000000",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "A_debt_asset_ratio",
+      "actual": "0.6",
+      "expected": "0.6",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "signature_weekend_elapsed",
+      "actual": "3860",
+      "expected": "3860",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "signature_weekend_service_auxiliary",
+      "actual": "20",
+      "expected": "20",
+      "result": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    }
+  ],
+  "arithmetic_method": "Python Decimal50 digits for money, exact identities and final component quantization; fixed-offset datetime for elapsed/calendar intersection. Documentary arithmetic only; application tests NOT_RUN.",
+  "all_arithmetic_checks_confirmed": true,
+  "metric_contracts": [
+    {
+      "id": "FW-MET01",
+      "label": "FW-MET01 Espera de firmas",
+      "formula_grain": "Minutos transcurridos UTC entre solicitud para versión vigente y último firmante requerido válido; si pendiente, edad al corte por separado. Una duración por oferta, no suma de esperas solapadas.",
+      "time_null_interpretation": "Sin solicitud/timestamps compatibles=N/D; WF01=160min al12:00. Versión nueva abre su propia espera; tiempo total del caso no se reinicia. Corresponde a B-KPI01. Ventanas CAL-FW regulan atención/confirmación, no recortan esta duración."
+    },
+    {
+      "id": "FW-MET02",
+      "label": "FW-MET02 Preparación",
+      "formula_grain": "Resultado de predicados READY_TO_SCHEDULE y READY_TO_DISBURSE_SIMULATED por operación/versión/corte, con lista de bloqueos.",
+      "time_null_interpretation": "YES/NO/UNKNOWN; política/cobertura faltante=UNKNOWN, noYES. NO identifica cada condición falsa; no porcentaje promedio de casillas."
+    },
+    {
+      "id": "FW-MET03",
+      "label": "FW-MET03 Espera por recursos",
+      "formula_grain": "Minutos transcurridos UTC de la unión de intervalos en que requisitos no financieros están completos pero faltan reserva/recursos válidos; por episodio.",
+      "time_null_interpretation": "Tiempo activo/espera se separan; cobertura incompleta=N/D. No contar dos veces espera simultánea de dos líneas ni atribuir toda espera a tesorería."
+    },
+    {
+      "id": "FW-MET04",
+      "label": "FW-MET04 Condiciones no financieras→confirmado",
+      "formula_grain": "Minutos transcurridos UTC desde primera completitud documental, de firmas y decisión de versión vigente hasta confirmación válida; origen excluye reserva/fondeo para capturar su espera. Mostrar interrupciones por pérdida de condición.",
+      "time_null_interpretation": "Pendiente se muestra edad censurada, no duración concluida; rechazo/cancelación no son desembolso exitoso. Corresponde a B-KPI02; no confundir con READY_TO_DISBURSE, que requiere recursos y programación."
+    },
+    {
+      "id": "FW-MET05",
+      "label": "FW-MET05 Costo y líquido",
+      "formula_grain": "D e I/otros flujos según §5 por cotización, moneda y calendario; costo nominal sobre un derecho único.",
+      "time_null_interpretation": "Impuesto/comisión/retención desconocidos en comparación externa=N/D/NOT_COMPARABLE; cero solo si está explícitamente definido."
+    },
+    {
+      "id": "FW-MET06",
+      "label": "FW-MET06 MC1 esperado",
+      "formula_grain": "I−CF−EL_quote−CV por operación/versiones y horizonte contractual.",
+      "time_null_interpretation": "Falta cualquiera de base/riesgo/costo requerido=N/D; no margen estimado por IA. En negativo puede calcularse, pero el perfil FW-POL-001 no permite desembolsar."
+    },
+    {
+      "id": "FW-MET07",
+      "label": "FW-MET07 Caja fechada",
+      "formula_grain": "Inicial + movimientos sintéticos únicos y confirmados hasta t; proyección añade solo compromisos/escenarios identificados sin duplicarlos.",
+      "time_null_interpretation": "Cobertura completa y saldo0≠N/D. Proyección negativa=brecha, no fondeo. Mostrar actual D6 y proyectada por separado."
+    },
+    {
+      "id": "FW-MET08",
+      "label": "FW-MET08 Disponible y exposición",
+      "formula_grain": "Línea utilizable−utilizado−reservado; caja propia−reserva de caja−buffer; nominal pendiente+nominal reservado por cedente/deudor/grupo.",
+      "time_null_interpretation": "Cada dimensión/unidad por corte; no sumar líneas con restricciones incompatibles ni stock de cortes distintos. Recurso UNKNOWN no se contabiliza como disponible."
+    }
+  ],
+  "calendar_oracle": {
+    "related_scenario": "WF01",
+    "start": "2027-01-08T16:50:00-03:00",
+    "end": "2027-01-11T09:10:00-03:00",
+    "elapsed_minutes": 3860,
+    "service_minutes_auxiliary": 20,
+    "financial_effect": "NONE",
+    "calendar": "CAL-FW-001",
+    "runtime_validation": "NOT_RUN"
+  }
+}

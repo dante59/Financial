@@ -1,0 +1,632 @@
+{
+  "id": "FOI-G52-PE08-SOURCES-002",
+  "version": "BUILD52-1",
+  "task_id": "SR001-G52-PE08-BUILD-PREP",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "producer_return_status": "RETURNED_FOR_INDEPENDENT_REVIEW",
+  "authority": {
+    "url": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+    "readback": "Child directly recovered GitHub issue authority and main earlier in this unit",
+    "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+    "main_observed_sha": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+    "no_github_write_by_child": true
+  },
+  "historical_retrievals": [
+    {
+      "id": "PE-08",
+      "path": "docs/05-engineering/workstreams/PE-08/T0-SYNTHESIS.md",
+      "commit": "34b21fdee6c038f5aaa43b3b0a7c3e9adb30ed72",
+      "blob": "eadcf9b3d710e467cd0c2d4d79da87039f356e68",
+      "blobMatched": true,
+      "sourceURL": "https://github.com/dante59/Financial/blob/34b21fdee6c038f5aaa43b3b0a7c3e9adb30ed72/docs/05-engineering/workstreams/PE-08/T0-SYNTHESIS.md",
+      "localPath": "/workspace/scratch/47103c59f832/g52-work/PE-08/cache/PE-08.md",
+      "chars": 22169,
+      "local_bytes": 22592,
+      "local_sha256": "972844d85991095e3ff42973a40e4f7ea5036c2da8ce4af8e1041fa6f96d5a99",
+      "computed_local_git_blob": "eadcf9b3d710e467cd0c2d4d79da87039f356e68",
+      "local_blob_matches_remote": true,
+      "read_depth": "Full substantive contract read; no historical lab rerun"
+    },
+    {
+      "id": "SA-PE-22",
+      "path": "docs/05-engineering/workstreams/PE-08/SA-PE-22/T0.md",
+      "commit": "9be3b3268d1daa637284702ba60e30d90877d352",
+      "blob": "a5dbb1083f4ac696b8a959b53c51e4d83fd7b9d4",
+      "blobMatched": true,
+      "sourceURL": "https://github.com/dante59/Financial/blob/9be3b3268d1daa637284702ba60e30d90877d352/docs/05-engineering/workstreams/PE-08/SA-PE-22/T0.md",
+      "localPath": "/workspace/scratch/47103c59f832/g52-work/PE-08/cache/SA-PE-22.md",
+      "chars": 19067,
+      "local_bytes": 19379,
+      "local_sha256": "a932251352b4f4e58c9480e217fd96ffbd9bfac8bc4bf7a9ccb869adef7424d7",
+      "computed_local_git_blob": "a5dbb1083f4ac696b8a959b53c51e4d83fd7b9d4",
+      "local_blob_matches_remote": true,
+      "read_depth": "Targeted sections2–9, relevant decisions/acceptance; not a new whole-research audit"
+    },
+    {
+      "id": "SA-PE-23",
+      "path": "docs/05-engineering/workstreams/PE-08/SA-PE-23/T0.md",
+      "commit": "daa34bee7546f4e2bc24df039f2a76f9fa98ecc6",
+      "blob": "b94b3d8195b040a918519e2a7d19b5bea77ea514",
+      "blobMatched": true,
+      "sourceURL": "https://github.com/dante59/Financial/blob/daa34bee7546f4e2bc24df039f2a76f9fa98ecc6/docs/05-engineering/workstreams/PE-08/SA-PE-23/T0.md",
+      "localPath": "/workspace/scratch/47103c59f832/g52-work/PE-08/cache/SA-PE-23.md",
+      "chars": 26481,
+      "local_bytes": 26855,
+      "local_sha256": "ecc0f748dbe9eafc64150e83585401452b83704033d6ef59c11fcf193b0fedbd",
+      "computed_local_git_blob": "b94b3d8195b040a918519e2a7d19b5bea77ea514",
+      "local_blob_matches_remote": true,
+      "read_depth": "Targeted sections3–7; sections4–5 reread after output truncation"
+    },
+    {
+      "id": "SA-PE-24",
+      "path": "docs/05-engineering/workstreams/PE-08/SA-PE-24/T0.md",
+      "commit": "46100a48a010dbea65ee1975efe58ef1b1e6d144",
+      "blob": "a65feb9bfab5b8430f8106d87d2d464cfc7e2f68",
+      "blobMatched": true,
+      "sourceURL": "https://github.com/dante59/Financial/blob/46100a48a010dbea65ee1975efe58ef1b1e6d144/docs/05-engineering/workstreams/PE-08/SA-PE-24/T0.md",
+      "localPath": "/workspace/scratch/47103c59f832/g52-work/PE-08/cache/SA-PE-24.md",
+      "chars": 18649,
+      "local_bytes": 19028,
+      "local_sha256": "b7ff16b014c505e9152bf2cc201727f085240917d4ec3340b2d1fdcabd413cdc",
+      "computed_local_git_blob": "a65feb9bfab5b8430f8106d87d2d464cfc7e2f68",
+      "local_blob_matches_remote": true,
+      "read_depth": "Targeted sections2–7, relevant observability/restore/cost decisions"
+    }
+  ],
+  "inputs_at_draft_return": [
+    {
+      "path": "g52-work/control/CLAIM-AND-DISPATCHES.json",
+      "bytes": 38612,
+      "sha256": "e7b4c4138493c16e711a85578f92a399839751e5f5a5566c416c5ee43da973f3",
+      "read_depth": "Full own28-field contract read",
+      "status": "VERIFIED_DOCUMENTARY_INPUT"
+    },
+    {
+      "path": "g52-work/control/ENV-READONLY-OBSERVATION.json",
+      "bytes": 2108,
+      "sha256": "5f1e84d06ef937ca16173d5cef59c0d1962c52bece1b913bda08cb42a7e455b6",
+      "read_depth": "Full",
+      "status": "VERIFIED_DOCUMENTARY_INPUT"
+    },
+    {
+      "path": "g52-work/control/DEPENDENCY-METADATA-OBSERVATION.json",
+      "bytes": 1458,
+      "sha256": "b7e1f4d4cc8a228bb34bcadbb778b9411beee92d1fb4db4669958be20c805fa9",
+      "read_depth": "Full",
+      "status": "VERIFIED_DOCUMENTARY_INPUT"
+    },
+    {
+      "path": "g52-work/control/ENV-PRIVILEGE-OBSERVATION.json",
+      "bytes": 399,
+      "sha256": "944b3e7ac22e8d38b74d469a0ae9a2672ac9211a519bb14a55413a207baa84a7",
+      "read_depth": "Full",
+      "status": "VERIFIED_DOCUMENTARY_INPUT"
+    },
+    {
+      "path": "g52-work/control/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+      "bytes": 15978,
+      "sha256": "75e7650b60b5438ec4d9d53f02a56496a9369de6702380ba8935543c4256bb9f",
+      "read_depth": "Full draft",
+      "status": "READ_DRAFT_PENDING_FINAL_READBACK"
+    },
+    {
+      "path": "g52-work/PE-05/ARCHITECTURE-AUTHORITY.md",
+      "bytes": 40861,
+      "sha256": "7ab3d86622f10a9df502c4b6f0d0715fe5464d7a3550d051637c04f9546adfae",
+      "read_depth": "Full substantive sections1–10, split reads to resolve truncation; later corrections may change",
+      "status": "READ_DRAFT_PENDING_FINAL_READBACK"
+    },
+    {
+      "path": "g52-work/PE-05/API-COMMAND-CATALOG.json",
+      "bytes": 77445,
+      "sha256": "1cbe6f7fa051a99edf3cfc1296ce5728cbc481225c40c99fbfd1c5c2ff5f6e9b",
+      "read_depth": "Structural/schema/ID inventory and selected command/limit fields, not a new runtime audit",
+      "status": "READ_DRAFT_PENDING_FINAL_READBACK"
+    },
+    {
+      "path": "g52-work/PE-03/DATA-MONEY-CONTRACT.md",
+      "bytes": 36422,
+      "sha256": "6b8f2bd8415fa697d5c30552f528d801de661f1cb90d8dd40edbf1227b5c2398",
+      "read_depth": "Full substantive sections1–10, split reads to resolve truncation; pendingCASH52 disposition",
+      "status": "READ_DRAFT_PENDING_FINAL_READBACK"
+    },
+    {
+      "path": "g52-work/PE-03/MODEL-CATALOG.json",
+      "bytes": 59362,
+      "sha256": "5876480978dfeffc60fa9383cf084001d1c77d6771313c5c6995ea5459cbc215",
+      "read_depth": "Present/hash recorded; final entity-by-entity read pending",
+      "status": "HASH_CAPTURED_NOT_FULL_READ"
+    },
+    {
+      "path": "g52-work/PE-03/TRANSACTION-ORACLES.json",
+      "bytes": 34312,
+      "sha256": "ced69c67dff096647f74dc53b8aa3fd9e23025e9c8bd77c51cb176a08181eed0",
+      "read_depth": "Structure/counts/selected first case and ratio fields; final full oracles read pending",
+      "status": "PARTIAL_READ_PENDING_FINAL_READBACK"
+    },
+    {
+      "path": "g52-work/PE-06/UI-INTEGRATION-CONTRACT.md",
+      "bytes": 27507,
+      "sha256": "8b8f65962bddeea6a9dee26775c327e1b79b081d6771c06b8e0a92aa3ff45151",
+      "read_depth": "Full substantive sections1–9, split reads; later peer recheck pending",
+      "status": "READ_DRAFT_PENDING_FINAL_READBACK"
+    },
+    {
+      "path": "g52-work/PE-06/REQUIREMENT-TEST-MAP.json",
+      "bytes": 59903,
+      "sha256": "ce48ff326c9f984f10005e7036be0e26210417fef9e2611ab1cccd6aeaec1458",
+      "read_depth": "Structure/counts/exampleGWT and previously supplied56criteria/12crosscutting coverage; not runtime proof",
+      "status": "PARTIAL_READ_PENDING_FINAL_READBACK"
+    },
+    {
+      "path": "g51-work/package/03-CODEX-READINESS-PLAN.md",
+      "bytes": 26453,
+      "sha256": "fca3b58cab6e0d34a6b0586f0572420970c2661d45e0891d8c40416ca162a89b",
+      "read_depth": "Full plan",
+      "status": "IMMUTABLE_G51_SOURCE"
+    },
+    {
+      "path": "g51-work/package/evidence/DISPATCH-CANDIDATES.json",
+      "bytes": 66311,
+      "sha256": "de8ac931ab4ce226727c15f63e1ecea6b3425e06b8f80220911fbc248556238c",
+      "read_depth": "All8metadata/paths/dependencies/acceptance and first complete prompt; generated new28-field prompts preserveIDs",
+      "status": "IMMUTABLE_G51_SOURCE"
+    },
+    {
+      "path": "g51-work/package/01-PRODUCT-CONTRACT.md",
+      "bytes": 42777,
+      "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+      "read_depth": "Accepted requirements/scope consumed through direct source and peer mapping; no new whole-product audit",
+      "status": "IMMUTABLE_G51_SOURCE"
+    },
+    {
+      "path": "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+      "bytes": 35119,
+      "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+      "read_depth": "Relevant B1/B2 profile/oracles/invariants and model boundaries, reused without financial redefinition",
+      "status": "IMMUTABLE_G51_SOURCE"
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "id": "PG-VERSION",
+      "url": "https://www.postgresql.org/support/versioning/",
+      "scope": "PostgreSQL18 supported line and18.7 current minor at research date; not latest major",
+      "retrieval_ref": "turn930384089view5",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "PG-RELEASE",
+      "url": "https://www.postgresql.org/docs/release/18.7/",
+      "scope": "Official18.7 release notes, release2026-11-12; not installed",
+      "retrieval_ref": "turn634788595view6",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "PG-SRC",
+      "url": "https://www.postgresql.org/ftp/source/v18.7/",
+      "scope": "Official source artifact listing; metadata only",
+      "retrieval_ref": "turn895859799view0",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "PG-SHA",
+      "url": "https://ftp.postgresql.org/pub/source/v18.7/postgresql-18.7.tar.bz2.sha256",
+      "scope": "Published SHA256441dfae4280cae3e0425e5f876f80559fb0731c140f1aae22b3e5a54d0411bfd; tarball not downloaded or hashed here",
+      "retrieval_ref": "turn759198060view0",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "PG-BUILD",
+      "url": "https://www.postgresql.org/docs/18/install-make.html",
+      "scope": "Official build/install and local prefix semantics; no configure/make/install executed",
+      "retrieval_ref": "turn895859799view1",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-PG",
+      "url": "https://www.npmjs.com/package/pg",
+      "scope": "pg8.23.1 verified via primary npm fallback after registry endpoint failed; pureJS candidate",
+      "retrieval_ref": "turn101266343search0",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "PG-TRANSACTIONS",
+      "url": "https://node-postgres.com/features/transactions",
+      "scope": "Same client for transaction statements; no pool.query transaction sequence; no driver runtime tested",
+      "retrieval_ref": "turn634788595view5",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-REACT",
+      "url": "https://registry.npmjs.org/react/latest",
+      "scope": "React19.3.1 metadata, MIT; candidate not installed",
+      "retrieval_ref": "turn930384089view0",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-REACT-DOM",
+      "url": "https://www.npmjs.com/package/react-dom?activeTab=versions",
+      "scope": "react-dom19.3.1 paired candidate; primary npm fallback",
+      "retrieval_ref": "turn101266343search3",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-TS",
+      "url": "https://registry.npmjs.org/typescript/latest",
+      "scope": "TypeScript7.0.2 CLI/native optional platform packages; metadata only",
+      "retrieval_ref": "turn930384089view1",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-VITE",
+      "url": "https://registry.npmjs.org/vite/latest",
+      "scope": "Vite8.4.1 engine ^20.19.0 or>=22.12.0; optional/native dependencies require lock review",
+      "retrieval_ref": "turn930384089view2",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-REACT-PLUGIN",
+      "url": "https://www.npmjs.com/package/%40vitejs/plugin-react?activeTab=versions",
+      "scope": "plugin-react6.3.1 exact metadata, MIT",
+      "retrieval_ref": "turn101266343search4",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "REACT-PLUGIN-CHANGELOG",
+      "url": "https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/CHANGELOG.md",
+      "scope": "6.3.1 official project changelog, Vite8.4 compatibility fix; not FOI test",
+      "retrieval_ref": "turn101266343search5",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-VITEST",
+      "url": "https://registry.npmjs.org/vitest/latest",
+      "scope": "Vitest5.1.2 engines acceptNode24, Vitepeer includes8; metadata compatibility only",
+      "retrieval_ref": "turn930384089view4",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-PLAYWRIGHT",
+      "url": "https://registry.npmjs.org/@playwright/test/latest",
+      "scope": "@playwright/test1.65.2 dependency playwright1.65.2, node>=20; no browser revision fetched",
+      "retrieval_ref": "turn655505200view2",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-TYPES-NODE",
+      "url": "https://www.npmjs.com/package/%40types/node?activeTab=versions",
+      "scope": "Existing24.19.4 selected for Node24 rather than latest26; metadata only",
+      "retrieval_ref": "turn565591438search0",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-TYPES-REACT",
+      "url": "https://www.npmjs.com/package/%40types/react?activeTab=versions",
+      "scope": "19.3.3 selected, types package not runtimeReact version",
+      "retrieval_ref": "turn565591438search1",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-TYPES-REACT-DOM",
+      "url": "https://www.npmjs.com/package/%40types/react-dom?activeTab=versions",
+      "scope": "19.3.0 selected; @types/react peer; metadata only",
+      "retrieval_ref": "turn256517219search2",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-TYPES-PG",
+      "url": "https://www.npmjs.com/package/%40types/pg?activeTab=versions",
+      "scope": "8.23.1 candidate; dependency tree still unresolved",
+      "retrieval_ref": "turn256517219search1",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-CI",
+      "url": "https://docs.npmjs.com/cli/v11/commands/npm-ci/",
+      "scope": "Matching existing lock required, node_modules removed, lock not rewritten, install scripts can be disabled; docs11.21.3 not observed11.19.1, flags checked at dispatch",
+      "retrieval_ref": "turn655505200view5",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "NPM-LOCK",
+      "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/",
+      "scope": "Lock records resolved dependency tree/integrity; actual lock not materialized",
+      "retrieval_ref": "turn634788595view4",
+      "access_date": "2026-12-07",
+      "source_kind": "PRIMARY_PROVIDER_OR_PACKAGE_PUBLISHER",
+      "runtime_validation": "NOT_RUN"
+    }
+  ],
+  "openai_local_official_documentation": [
+    {
+      "id": "OAI-SECURITY",
+      "url": "https://learn.chatgpt.com/docs/agent-approvals-security.md",
+      "access_date": "2026-12-07",
+      "mechanism": "Read available local official documentation first per openai-docs workflow",
+      "local_cache": "g51-work/PE-05/reference-cache/codex-manual.md",
+      "read_depth": "Local cached official manual lines11939–12050; sandbox/approvals/network separation and non-bypass; no client session inspected",
+      "no_codex_launch_or_review_or_login": true
+    },
+    {
+      "id": "OAI-WORKTREE",
+      "url": "https://learn.chatgpt.com/docs/environments/git-worktrees.md",
+      "access_date": "2026-12-07",
+      "mechanism": "Read available local official documentation first per openai-docs workflow",
+      "local_cache": "g51-work/PE-05/reference-cache/codex-manual.md",
+      "read_depth": "Local cached official manual lines23404–23465; worktree shared Git metadata and separate computer scope",
+      "no_codex_launch_or_review_or_login": true
+    },
+    {
+      "id": "OAI-LOCAL",
+      "url": "https://learn.chatgpt.com/docs/environments/local-environment.md",
+      "access_date": "2026-12-07",
+      "mechanism": "Read available local official documentation first per openai-docs workflow",
+      "local_cache": "g51-work/PE-05/reference-cache/codex-manual.md",
+      "read_depth": "Local cached official manual lines21967–22024; auto setup risk and local actions; no setup configured",
+      "no_codex_launch_or_review_or_login": true
+    }
+  ],
+  "current_executor_additional_observation": {
+    "method": "Python platform library read only",
+    "system": "Linux",
+    "release": "6.18.64",
+    "machine": "x86_64",
+    "libc": [
+      "glibc",
+      "2.41"
+    ],
+    "source_for_uid1000": "evidence/ENV-PRIVILEGE-OBSERVATION.json",
+    "not_user_desktop": true,
+    "no_process_network_or_credentials_inspected": true
+  },
+  "failed_retrieval_limits": [
+    "Registry pg/latest, react-dom/latest and exactversion, plugin-react/latest and tsx/latest endpoints failed; selected pg/react-dom/plugin verified by primary npm fallback. Failures do not establish package absence.",
+    "Old @types/node24.10.1 lookup unavailable; candidate24.19.4 verified via official npm versions page.",
+    "No source/package/browser artifact downloaded; registry metadata/URLs are not installation or compatibility evidence."
+  ],
+  "final_readback_pending": [
+    "PE07 independent integrated review; not claimed performed"
+  ],
+  "checks": {
+    "scope": "Documentary structure and metadata only; not app/database tests",
+    "status": "PASS_DOCUMENTARY",
+    "parsed_json_files": 3,
+    "unit_count": 8,
+    "prompt_fields_each": 28,
+    "requirement_union_count": 28,
+    "DAG": "ACYCLIC",
+    "unresolved_sha_disables_dispatch": true,
+    "root_code_allowlist_count": 12,
+    "direct_version_entries": 15,
+    "budget_arithmetic": "8+1=9 logical jobs;8+2=10PGconnections",
+    "historical_local_git_blobs_matched": 4,
+    "generated_vs_tracked_paths_separated": true,
+    "self_referential_commit_placeholder": false,
+    "pending_final_peer_readback": false,
+    "focused_correction_validation": {
+      "B2_MC1": "7360.00CLP",
+      "method": "Decimal documentary arithmetic45000−23640−6000−8000 to resolve discovered transcription error; not applicationtest",
+      "authority_guard_CASH52_CAN52_prompts": "updatedwithPE05finalsource",
+      "oracle_inventory": "PE03 60documentary calculations and45futuretransaction cases; executionNOT_RUN",
+      "schema": "8prompts still28fields; no codeauthority added"
+    },
+    "independent_PE07_review_pending": true,
+    "final_producer_cross_readback": "COMPLETE_DOCUMENTARY",
+    "supplier_election_descriptor": "CORRECTED_FINALe707_AND_REVIEWED_BY_PE02_DREV52-4",
+    "final_UI_revision_rule": "CONFIRMED may advance run_revision; do not require equality with prior expected revision; updatedprompt06"
+  },
+  "application_runtime_status": "NOT_RUN",
+  "database_runtime_status": "NOT_RUN",
+  "codex_status": "NOT_SENT; no exec/review/login",
+  "publication": "ParentPE00 only; root prose basename and JSON underevidence; SOURCES publishes asPE08-SOURCES.json",
+  "draft_snapshot_interpretation": "Hashes capture files present at producer return; peer contracts may have changed since substantive draft reading. Exact final consumption and financial/canonicalization disposition remain pending, not VERIFIED.",
+  "focused_readbacks_after_draft_return": [
+    {
+      "path": "g52-work/PE-05/ARCHITECTURE-AUTHORITY.md",
+      "bytes": 41934,
+      "sha256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12",
+      "read_depth": "Focused reread CAN52, stable guard§5, recovery, CASH52 and Q21–23; matched announced finalhash",
+      "status": "FINAL_PRODUCER_BYTES_CONSUMED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "path": "g52-work/PE-05/API-COMMAND-CATALOG.json",
+      "bytes": 81098,
+      "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+      "read_depth": "Parsed current JSON; read canonicalization,authorityLocking,cashProtection,commandRecovery; C06/C09/C15/C17/C18/C22 and R01/R02/R06/R07/R10, tests inventory",
+      "status": "FINAL_PRODUCER_BYTES_CONSUMED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "path": "g52-work/PE-03/DATA-MONEY-CONTRACT.md",
+      "bytes": 43741,
+      "sha256": "c3d343f1ce7d90fc88ba77602c1f38626ac48c85e017093e6b88657b87f866f7",
+      "read_depth": "Focused final corrections§3.2/5/6/7 and condition_ids,DOM52CASH52/service/versionB2; matched announced finalhash",
+      "status": "FINAL_PRODUCER_BYTES_CONSUMED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "path": "g52-work/PE-03/MODEL-CATALOG.json",
+      "bytes": 77767,
+      "sha256": "ca9b618aebccc8604000933d9a823625ac942ba807f9970f042606bf125960e3",
+      "read_depth": "Parsed39entities; detailed guard/CAN52/CASH52/domainCorrections and risk/loan/terms/receipt/application/reversal/program/election. Found nullableB1 descriptor onB2-only supplier_election.program_id; correction requested",
+      "status": "CONSUMED_PENDING_NARROW_DESCRIPTOR_CORRECTION"
+    },
+    {
+      "path": "g52-work/PE-03/TRANSACTION-ORACLES.json",
+      "bytes": 54219,
+      "sha256": "a033057be49dc822d8caa37f93b4697c272bd29eefaa96d3599dd86f773bbd10",
+      "read_depth": "Parsed all; focused NUM38–60/TX52-31…45 including CASH52/prorroga/service/ALLOC/guard/conditionlineage; counts60/45; no tests rerun",
+      "status": "FINAL_PRODUCER_BYTES_CONSUMED_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "path": "g52-work/PE-02/DOMAIN-REVIEW.md",
+      "bytes": 20203,
+      "sha256": "0d79f63c8fb5f539166fbf8bfcd2ab14af81f8fce5d3c1e57b1b11905d526eb1",
+      "read_depth": "Full§1–7 including43independent documentary checks,CASH52 disposition and PE05focused readback; PE03closure stillpending",
+      "status": "READ_PENDING_FINAL_SPECIALIST_CLOSURE"
+    },
+    {
+      "path": "g52-work/PE-06/UI-INTEGRATION-CONTRACT.md",
+      "bytes": 33488,
+      "sha256": "93f4eed7bb6957797f2415f04b30caca8e10941ab052db6b8f50cecd3476b521",
+      "read_depth": "Focused current proseCASH52/CAN52/C07/R10; matrix/sources stillbeingupdated, nofinalfreezeclaimed",
+      "status": "READ_IN_PROGRESS_PENDING_FINAL_UI_BYTES"
+    }
+  ],
+  "producer_documentary_corrections": [
+    {
+      "id": "BUILD52-ERR01",
+      "source": "PE02 DOMAIN-REVIEW.md §§2/7",
+      "scope": "CDX-B2-01 expected MC1 textual transcription",
+      "before": "MC117360 (ambiguous erroneous expected)",
+      "after": "MC1=7360.00CLP;45000−23640−6000−8000",
+      "status": "CORRECTED_DOCUMENTARY;runtimeNOT_RUN"
+    }
+  ],
+  "producer_inputs_complete": true,
+  "final_producer_readback": {
+    "status": "COMPLETED_DOCUMENTARY",
+    "supersedes": "Current dependency status in prior draft/focused-readback snapshots; preserve those historical hashes",
+    "date": "2026-12-07",
+    "sources": [
+      {
+        "path": "g52-work/PE-02/DOMAIN-REVIEW.md",
+        "bytes": 22033,
+        "sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+        "read_depth": "Final§8/addendaDREV52-4 read;5findingsclosed,0open; earlierstatus preservedhistorically",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-02/DOMAIN-FINDINGS.json",
+        "bytes": 31445,
+        "sha256": "4c587cfbf8bab4838ea2e0beb939c395b26d55e8b82c5fd7e551bd4b7c8f9e92",
+        "read_depth": "Finalversion/status/closurecount/findings and hashes parsed; prior43calculations reused, not rerun",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-03/DATA-MONEY-CONTRACT.md",
+        "bytes": 43741,
+        "sha256": "c3d343f1ce7d90fc88ba77602c1f38626ac48c85e017093e6b88657b87f866f7",
+        "read_depth": "Finalfinancial/guard/CAN52/C07 corrections previously consumed; unchanged exacthash confirmed",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-03/MODEL-CATALOG.json",
+        "bytes": 77973,
+        "sha256": "e707b4647091882f76983e8b7c25d275d82af3c2fb2a838658ba6e03e8bda57b",
+        "read_depth": "Finale707 delta read: supplier_election program_id non-null and B2-only required full graph; prior detailedentityread retained",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-03/TRANSACTION-ORACLES.json",
+        "bytes": 54219,
+        "sha256": "a033057be49dc822d8caa37f93b4697c272bd29eefaa96d3599dd86f773bbd10",
+        "read_depth": "Final60calculation/45futurecases snapshot unchanged; detailedNUM38–60/TX31–45 consumed earlier",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-03/SOURCES.json",
+        "bytes": 10616,
+        "sha256": "46666bf9798884ac1f9f6eb98a96e3bcaf91540070be6f197c87ba62f0df5fe3",
+        "read_depth": "Unchanged producer provenance hash recorded; not new wholehistoricalaudit",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-05/ARCHITECTURE-AUTHORITY.md",
+        "bytes": 41934,
+        "sha256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12",
+        "read_depth": "Finalhash unchanged; guard/CAN52/recovery/CASH52/Q21–23 consumed earlier",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-05/API-COMMAND-CATALOG.json",
+        "bytes": 81098,
+        "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+        "read_depth": "Finalhash unchanged; selected relevantinterfaces and fullinventory parsed earlier",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-05/SOURCES.json",
+        "bytes": 12865,
+        "sha256": "63c52c263a4e2590ac3065fd7f092e38b36eb2e34bc2378a7b0830b645552829",
+        "read_depth": "Finalproducer source hash recorded",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-06/UI-INTEGRATION-CONTRACT.md",
+        "bytes": 33488,
+        "sha256": "93f4eed7bb6957797f2415f04b30caca8e10941ab052db6b8f50cecd3476b521",
+        "read_depth": "Finalsections5–7 read: exactactors,CAN52,CASH52,C15/service/B2,recovery,revisioncorrelation,reset/export; remainingunchangeddraftsections read earlier",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-06/REQUIREMENT-TEST-MAP.json",
+        "bytes": 68608,
+        "sha256": "d86949ee6a0d7455525755b2f5b28ff6f7c8e2a2c185bd7afdf98a9e011798cd",
+        "read_depth": "Parsed fullmap; counts28requirements56GWT12crosscutting68planned0run; detailedR09/R11/R17/R19/B2R02/R03 corrections read",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      },
+      {
+        "path": "g52-work/PE-06/SOURCES.json",
+        "bytes": 20839,
+        "sha256": "15f68ae4c94689caa5b4a8cf9bc0f5d2a352944e48c1867ac1d35bdec3ecf92d",
+        "read_depth": "Reconciliation/limitations/peer_interfaces read; previousPE02snapshot explicitlyhistorical, finalPE02 independentlyconsumed here",
+        "status": "CONSUMED_DOCUMENTARY;NOT_RUNTIME_VERIFIED"
+      }
+    ],
+    "financial_review": {
+      "status": "REVIEWED_DOCUMENTARY_ALL_FIVE_FINDINGS_CLOSED",
+      "source": "DOMAIN-REVIEW.md DREV52-4",
+      "source_sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+      "closed": 5,
+      "open": 0,
+      "owner_cash52_acceptance": "PENDING_G52",
+      "runtime": "NOT_RUN"
+    },
+    "owner_decisions_pending": [
+      "G52 engineering includingCASH52",
+      "explicitCDX-B1-01 local construction/setup/Codex authorization"
+    ],
+    "code_dispatch": "NOT_SENT"
+  }
+}

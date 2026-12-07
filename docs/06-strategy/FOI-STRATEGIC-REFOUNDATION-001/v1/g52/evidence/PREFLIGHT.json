@@ -1,0 +1,473 @@
+{
+  "id": "SR001-G52-PREFLIGHT",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "repository": "dante59/Financial",
+  "mainSHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "productAcceptedSHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "branch": "draft/strategic-refoundation-001-pe-00",
+  "pr": 43,
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "authorityReadbackExact": true,
+  "claimsObserved": "No competing G52 claim found in master/area comments or PR titles at read time; observed scope only.",
+  "priorMasterCommentCount": 19,
+  "prs": [
+    {
+      "number": 43,
+      "head": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+      "branch": "draft/strategic-refoundation-001-pe-00",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 42,
+      "head": "34b21fdee6c038f5aaa43b3b0a7c3e9adb30ed72",
+      "branch": "draft/ola5-pe-08-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 41,
+      "head": "daa34bee7546f4e2bc24df039f2a76f9fa98ecc6",
+      "branch": "draft/ola5-sa-pe-23-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 40,
+      "head": "ee658bb9ac67e7f67b3434ebd1f68497e538ca1b",
+      "branch": "draft/ola5-sa-pe-21-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 39,
+      "head": "30b17e2f5ecdca9fd8d8d8d1adaf99874f224020",
+      "branch": "draft/ola5-pe-06-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 38,
+      "head": "46100a48a010dbea65ee1975efe58ef1b1e6d144",
+      "branch": "draft/ola5-sa-pe-24-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 37,
+      "head": "db9820768c3fc36e4eab241b35f94610b572eaae",
+      "branch": "draft/ola5-sa-pe-18-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 36,
+      "head": "3c8451a46eebd5ed123873276a403c0cb9c5c0f9",
+      "branch": "draft/ola5-sa-pe-17-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 35,
+      "head": "466095380bb067c5333bedaadef3e27684707697",
+      "branch": "draft/ola5-sa-pe-16-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 34,
+      "head": "801aecd5c98b882d6c900bdb2eb008319999cb00",
+      "branch": "draft/ola5-pe-05-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 33,
+      "head": "959711844d7b8a24c20ac22acdd38eb014ea4bf4",
+      "branch": "draft/ola5-pe-04-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 32,
+      "head": "9be3b3268d1daa637284702ba60e30d90877d352",
+      "branch": "draft/ola5-sa-pe-22-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 31,
+      "head": "3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa",
+      "branch": "draft/ola5-sa-pe-15-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 30,
+      "head": "af544dbc7c40d13e8f2a95d19d6fa24370b40676",
+      "branch": "draft/ola5-sa-pe-11-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 29,
+      "head": "9eb9099654031bceacf83d302a08360a1104d799",
+      "branch": "draft/ola5-sa-pe-14-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 28,
+      "head": "c9ed1788c33a2380c5b5e138da413b8d64af17ce",
+      "branch": "draft/ola5-pe-01-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 27,
+      "head": "fb417b48c9ebf3fb5231145c419905af300ee512",
+      "branch": "draft/ola5-sa-pe-08-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 26,
+      "head": "cf07086210e9b76d088159343c4922bba18fd3a2",
+      "branch": "draft/ola5-sa-pe-20-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 25,
+      "head": "0c6e84350e9eadb0a86b7898de95fc441e8d9727",
+      "branch": "draft/ola5-sa-pe-05-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 24,
+      "head": "1995c205155420a1b1faede323c1f89b09288d53",
+      "branch": "draft/ola5-sa-pe-12-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 23,
+      "head": "c6ecc9b7228673d36d306c4b4104eaad1c21fad5",
+      "branch": "draft/ola5-sa-pe-13-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 22,
+      "head": "9ede3f5c4dffb4664430015805dfcd050c30b64d",
+      "branch": "draft/ola5-sa-pe-10-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 21,
+      "head": "4b57cf24e9d6701b44b812a624340ec7fd505853",
+      "branch": "draft/ola5-sa-pe-09-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 20,
+      "head": "38d897bf6080a0b34659697c6f49373ffa114040",
+      "branch": "draft/ola5-sa-pe-06-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 19,
+      "head": "8b02693eed1d31c5c7cc15110c4adb5d7ba5dadd",
+      "branch": "draft/ola5-sa-pe-03-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 18,
+      "head": "b036587230f2849c8136b0749e102bf3559c11ee",
+      "branch": "draft/ola5-pe-03-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 17,
+      "head": "dd2d6efc40bf20dd22d2b6786afdd4c8523f932f",
+      "branch": "draft/ola5-sa-pe-07-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 16,
+      "head": "2bdc658a1c43a77405c6e576544c6d3064a32142",
+      "branch": "draft/ola5-sa-pe-19-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 15,
+      "head": "10c6a6697f9fb6dff75368a51625eeed071a9f93",
+      "branch": "draft/ola5-pe-07-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 14,
+      "head": "543f56ca3d5214436e39db636408c746151558c3",
+      "branch": "draft/ola5-pe-02-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 13,
+      "head": "75110404fa2418f134d0a1042132b81e9f52c6eb",
+      "branch": "draft/ola5-sa-pe-04-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 12,
+      "head": "c65250899df66831dae6681ac21f55c28141df0d",
+      "branch": "draft/ola5-sa-pe-02-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 11,
+      "head": "ba27110735766f10b4275a851494bde2893200db",
+      "branch": "draft/ola5-sa-pe-01-t0",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    },
+    {
+      "number": 10,
+      "head": "ed23f47c7cdf6168d628296f195f2a91e1493250",
+      "branch": "draft/ola5-pe-00-g50",
+      "draft": true,
+      "state": "open",
+      "merged_at": null
+    }
+  ],
+  "branches": [
+    {
+      "name": "draft/ola5-pe-00-g50",
+      "sha": "ed23f47c7cdf6168d628296f195f2a91e1493250"
+    },
+    {
+      "name": "draft/ola5-pe-01-t0",
+      "sha": "c9ed1788c33a2380c5b5e138da413b8d64af17ce"
+    },
+    {
+      "name": "draft/ola5-pe-02-t0",
+      "sha": "543f56ca3d5214436e39db636408c746151558c3"
+    },
+    {
+      "name": "draft/ola5-pe-03-t0",
+      "sha": "b036587230f2849c8136b0749e102bf3559c11ee"
+    },
+    {
+      "name": "draft/ola5-pe-04-t0",
+      "sha": "959711844d7b8a24c20ac22acdd38eb014ea4bf4"
+    },
+    {
+      "name": "draft/ola5-pe-05-t0",
+      "sha": "801aecd5c98b882d6c900bdb2eb008319999cb00"
+    },
+    {
+      "name": "draft/ola5-pe-06-t0",
+      "sha": "30b17e2f5ecdca9fd8d8d8d1adaf99874f224020"
+    },
+    {
+      "name": "draft/ola5-pe-07-t0",
+      "sha": "10c6a6697f9fb6dff75368a51625eeed071a9f93"
+    },
+    {
+      "name": "draft/ola5-pe-08-t0",
+      "sha": "34b21fdee6c038f5aaa43b3b0a7c3e9adb30ed72"
+    },
+    {
+      "name": "draft/ola5-sa-pe-01-t0",
+      "sha": "ba27110735766f10b4275a851494bde2893200db"
+    },
+    {
+      "name": "draft/ola5-sa-pe-02-t0",
+      "sha": "c65250899df66831dae6681ac21f55c28141df0d"
+    },
+    {
+      "name": "draft/ola5-sa-pe-03-t0",
+      "sha": "8b02693eed1d31c5c7cc15110c4adb5d7ba5dadd"
+    },
+    {
+      "name": "draft/ola5-sa-pe-04-t0",
+      "sha": "75110404fa2418f134d0a1042132b81e9f52c6eb"
+    },
+    {
+      "name": "draft/ola5-sa-pe-05-t0",
+      "sha": "0c6e84350e9eadb0a86b7898de95fc441e8d9727"
+    },
+    {
+      "name": "draft/ola5-sa-pe-06-t0",
+      "sha": "38d897bf6080a0b34659697c6f49373ffa114040"
+    },
+    {
+      "name": "draft/ola5-sa-pe-07-t0",
+      "sha": "dd2d6efc40bf20dd22d2b6786afdd4c8523f932f"
+    },
+    {
+      "name": "draft/ola5-sa-pe-08-t0",
+      "sha": "fb417b48c9ebf3fb5231145c419905af300ee512"
+    },
+    {
+      "name": "draft/ola5-sa-pe-09-t0",
+      "sha": "4b57cf24e9d6701b44b812a624340ec7fd505853"
+    },
+    {
+      "name": "draft/ola5-sa-pe-10-t0",
+      "sha": "9ede3f5c4dffb4664430015805dfcd050c30b64d"
+    },
+    {
+      "name": "draft/ola5-sa-pe-11-t0",
+      "sha": "af544dbc7c40d13e8f2a95d19d6fa24370b40676"
+    },
+    {
+      "name": "draft/ola5-sa-pe-12-t0",
+      "sha": "1995c205155420a1b1faede323c1f89b09288d53"
+    },
+    {
+      "name": "draft/ola5-sa-pe-13-t0",
+      "sha": "c6ecc9b7228673d36d306c4b4104eaad1c21fad5"
+    },
+    {
+      "name": "draft/ola5-sa-pe-14-t0",
+      "sha": "9eb9099654031bceacf83d302a08360a1104d799"
+    },
+    {
+      "name": "draft/ola5-sa-pe-15-t0",
+      "sha": "3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa"
+    },
+    {
+      "name": "draft/ola5-sa-pe-16-t0",
+      "sha": "466095380bb067c5333bedaadef3e27684707697"
+    },
+    {
+      "name": "draft/ola5-sa-pe-17-t0",
+      "sha": "3c8451a46eebd5ed123873276a403c0cb9c5c0f9"
+    },
+    {
+      "name": "draft/ola5-sa-pe-18-t0",
+      "sha": "db9820768c3fc36e4eab241b35f94610b572eaae"
+    },
+    {
+      "name": "draft/ola5-sa-pe-19-t0",
+      "sha": "2bdc658a1c43a77405c6e576544c6d3064a32142"
+    },
+    {
+      "name": "draft/ola5-sa-pe-20-t0",
+      "sha": "cf07086210e9b76d088159343c4922bba18fd3a2"
+    },
+    {
+      "name": "draft/ola5-sa-pe-21-t0",
+      "sha": "ee658bb9ac67e7f67b3434ebd1f68497e538ca1b"
+    },
+    {
+      "name": "draft/ola5-sa-pe-22-t0",
+      "sha": "9be3b3268d1daa637284702ba60e30d90877d352"
+    },
+    {
+      "name": "draft/ola5-sa-pe-23-t0",
+      "sha": "daa34bee7546f4e2bc24df039f2a76f9fa98ecc6"
+    },
+    {
+      "name": "draft/ola5-sa-pe-24-t0",
+      "sha": "46100a48a010dbea65ee1975efe58ef1b1e6d144"
+    },
+    {
+      "name": "draft/strategic-refoundation-001-pe-00",
+      "sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82"
+    },
+    {
+      "name": "main",
+      "sha": "187fcc4ea6dc274d2a9870cc0c02aff51816befd"
+    }
+  ],
+  "areas": [
+    {
+      "issue": 2,
+      "commentCount": 14,
+      "lastComment": 7487429029
+    },
+    {
+      "issue": 3,
+      "commentCount": 17,
+      "lastComment": 7487431477
+    },
+    {
+      "issue": 4,
+      "commentCount": 17,
+      "lastComment": 7486520802
+    },
+    {
+      "issue": 5,
+      "commentCount": 11,
+      "lastComment": 7486523605
+    },
+    {
+      "issue": 6,
+      "commentCount": 15,
+      "lastComment": 7487433881
+    },
+    {
+      "issue": 7,
+      "commentCount": 11,
+      "lastComment": 7486529247
+    },
+    {
+      "issue": 8,
+      "commentCount": 25,
+      "lastComment": 7487436482
+    },
+    {
+      "issue": 9,
+      "commentCount": 11,
+      "lastComment": 7486534732
+    }
+  ],
+  "preservation": "All 63 prior strategy/G51 files frozen; append only under g52/; PE00 sole GitHub writer."
+}

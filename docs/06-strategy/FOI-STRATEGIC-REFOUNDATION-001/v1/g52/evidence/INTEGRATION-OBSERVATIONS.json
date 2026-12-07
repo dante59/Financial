@@ -1,0 +1,144 @@
+{
+  "id": "SR001-G52-INTEGRATION-OBSERVATIONS",
+  "date": "2026-12-07",
+  "status": "PRE_FINAL_INDEPENDENT_REVIEW_READBACK",
+  "items": [
+    {
+      "id": "INT52-01",
+      "topic": "Unapplied receipts and allocable resources",
+      "owner": "PE-03",
+      "reviewer": "PE-02",
+      "origin": "PE03 producer observation",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "Preserve G51 cash totals while defining conservatively whether unapplied receipts are protected and unavailable for new financing; explicitly classify any scope consequence.",
+      "evidence": "g52-work/PE-03/DATA-MONEY-CONTRACT.md",
+      "disposition": "PE02 DOM52-01; CASH52 is explicit G52 candidate, preserve G51 money and protect U; final package QA to verify",
+      "applicationRuntime": "NOT_RUN",
+      "readbackFiles": [
+        "PE-03/DATA-MONEY-CONTRACT.md",
+        "PE-02/DOMAIN-REVIEW.md",
+        "PE-05/API-COMMAND-CATALOG.json",
+        "PE-06/UI-INTEGRATION-CONTRACT.md"
+      ]
+    },
+    {
+      "id": "INT52-02",
+      "topic": "Recovery after browser loses pending command identity",
+      "owner": "PE-05",
+      "consumer": "PE-06",
+      "origin": "PE00 integration review",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "B1-R19 close/reopen plus memory-only UI needs an authorized server path to recover own pending intent IDs, not only R10 with client-held ID. No new intent to resolve UNKNOWN.",
+      "disposition": "R01/R02/R05 and R10 own ALL/PENDING/object refs recover lost ACK without browser-only identity",
+      "applicationRuntime": "NOT_RUN",
+      "readbackFiles": [
+        "PE-05/ARCHITECTURE-AUTHORITY.md",
+        "PE-06/UI-INTEGRATION-CONTRACT.md"
+      ]
+    },
+    {
+      "id": "INT52-03",
+      "topic": "Global capacity and private control path",
+      "owner": "PE-05",
+      "reviewer": "PE-07",
+      "origin": "PE00 architecture review",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "Count all costful data/control work explicitly, keep recovery usable under occupied data tickets, bind proof to child/backend epoch identities; no PID-based race or timeout release.",
+      "disposition": "8 data/Auth plus1 privatecontrol;10PGconnections; child exit+close and freshbackendabsence; no PID/reap bypass",
+      "applicationRuntime": "NOT_RUN",
+      "readbackFiles": [
+        "PE-05/ARCHITECTURE-AUTHORITY.md",
+        "PE-05/API-COMMAND-CATALOG.json"
+      ]
+    },
+    {
+      "id": "INT52-04",
+      "topic": "Environment evidence vs execution readiness",
+      "owner": "PE-08",
+      "origin": "PE00 read-only observation",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "Distinguish current tool/path/package metadata from target pins, installed PostgreSQL, Codex authentication, package acquisition and tested compatibility. No setup or dispatch now.",
+      "disposition": "Inventory not readiness; actualenv/setup/lock/PG lifecycle/Codexauth unproved; no codepublication in proposed01",
+      "applicationRuntime": "NOT_RUN",
+      "readbackFiles": [
+        "PE-08/BUILD-AND-CODEX-CONTRACT.md"
+      ]
+    },
+    {
+      "id": "INT52-05",
+      "topic": "CAN52 principal and array semantics",
+      "owner": "PE-05 and PE-03",
+      "origin": "PE00 cross-catalog review",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "Principal included, session/epoch/grants excluded; exact five collections sorted, other arrays ordered, duplicate JSON keys rejected",
+      "applicationRuntime": "NOT_RUN",
+      "readbackFiles": [
+        "PE-03/DATA-MONEY-CONTRACT.md",
+        "PE-05/API-COMMAND-CATALOG.json",
+        "PE-06/UI-INTEGRATION-CONTRACT.md"
+      ]
+    },
+    {
+      "id": "INT52-06",
+      "topic": "Authority phantom inserts and stable lock guard",
+      "owner": "PE-05 and PE-03",
+      "origin": "PE00 authority review",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "Stable environment authority_guard before READY; shared decision lock and exclusive all mutations including insert/delete/A01/A03/A04, finalfresh recheck",
+      "applicationRuntime": "NOT_RUN",
+      "readbackFiles": [
+        "PE-05/ARCHITECTURE-AUTHORITY.md",
+        "PE-03/MODEL-CATALOG.json"
+      ]
+    },
+    {
+      "id": "INT52-07",
+      "topic": "Risk condition identity persisted for C07",
+      "owner": "PE-03",
+      "consumer": "PE-06",
+      "origin": "PE06 cross-read of current MODEL/API",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "Persist or unambiguously map immutable condition_ids/version refs; no client free text converted into controls",
+      "applicationRuntime": "NOT_RUN",
+      "readbackFiles": [
+        "PE-03/MODEL-CATALOG.json",
+        "PE-03/TRANSACTION-ORACLES.json",
+        "PE-06/UI-INTEGRATION-CONTRACT.md"
+      ]
+    },
+    {
+      "id": "INT52-08",
+      "topic": "B2 contribution transcription in future dispatch",
+      "owner": "PE-08",
+      "origin": "PE08 producer cross-read",
+      "state": "DOCUMENTARY_CORRECTION_READ_PENDING_PE07",
+      "requirement": "B2 expected MC1 equals7360CLP =45000−23640−6000−8000; not17360; no G51 change",
+      "disposition": "Producer corrected transcription in candidate B2 prompt, root read corrected build boundaries; final manifest fixes dispatch bytes",
+      "applicationRuntime": "NOT_RUN"
+    },
+    {
+      "id": "INT52-09",
+      "topic": "Supplier election program nullability",
+      "owner": "PE-03",
+      "reviewer": "PE-02",
+      "origin": "PE08 cross-read confirmed by PE00 and PE02",
+      "state": "CLOSED_DOCUMENTARY_BY_DOMAIN_READBACK",
+      "requirement": "supplier_election is B2-only and program_id required/non-null/exact contextualversion; no B1 rows",
+      "disposition": "MODEL e707b4647091882f76983e8b7c25d275d82af3c2fb2a838658ba6e03e8bda57b read in DREV52-4; DOM52-05 closed; shared quote/signature entities retain appropriate conditional B1 nullability",
+      "applicationRuntime": "NOT_RUN"
+    },
+    {
+      "id": "INT52-10",
+      "qaFinding": "G52-INT-01",
+      "topic": "API/model status and rejection ceiling mapping",
+      "owner": "PE-03",
+      "reviewer": "PE-07",
+      "origin": "Independent integrated review",
+      "state": "PRODUCER_CORRECTED_PENDING_PE07_READBACK",
+      "requirement": "C01 enum aligned; C05 and C21 preserve NEEDS_INFORMATION; C08 rejected API ceiling omitted and stored null rather than zero",
+      "disposition": "MAP52-INT01 v1 and TX52-46; four PE03 documents corrected without G51/API/UI/formula changes",
+      "applicationRuntime": "NOT_RUN"
+    }
+  ],
+  "interpretation": "Producer/readback observations, not independent QA or software results. Final QA reads manifest-bound package; any source snapshots preserve the state they actually observed."
+}

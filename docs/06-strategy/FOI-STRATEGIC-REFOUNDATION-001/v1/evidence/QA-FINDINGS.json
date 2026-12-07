@@ -1,0 +1,770 @@
+{
+  "schema": "FOI-SR001-PE07-REVIEW-V1",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "taskId": "SR001-PE07-REVIEW",
+  "messageId": "SR001-PE07-RETURN-001",
+  "agentId": "PE-07",
+  "parentAgentId": "PE-00",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7485773907",
+  "repository": "dante59/Financial",
+  "baseMainSHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "historicalPE00SHA": "ed23f47c7cdf6168d628296f195f2a91e1493250",
+  "historicalPE07SHA": "10c6a6697f9fb6dff75368a51625eeed071a9f93",
+  "verdict": "SUFICIENTE_DOCUMENTAL_PARA_DECISION_ESTRATEGICA",
+  "decisionScope": "SR-D01..05 and candidate G50 scope revision; not G51 product freeze",
+  "recommendation": "B staged: complete B1 factoring before compact B2 confirming",
+  "reviewerIndependence": "Separate reviewer from document producers within the same team; not external institutional audit",
+  "state": "REVIEWED_VERIFIED_DOCUMENTARY",
+  "ownerAcceptance": "OWNER_DECISION_PENDING",
+  "applicationTests": "NOT_RUN",
+  "institutionalValidation": "NOT_PERFORMED",
+  "publicationStatusAtIssuance": "NOT_PUBLISHED_BY_PE07_PE00_RECEIPT_REQUIRED",
+  "inputManifest": {
+    "path": "evidence/REVIEW-INPUT-MANIFEST.json",
+    "sha256": "54d0222b2f7b8f2b01f72d0fee4d467b9439cb4d35b3edab2bcffdb9ace3b672",
+    "fileCount": 48,
+    "allBytesAndSHA256Matched": true
+  },
+  "reviewedInputs": [
+    {
+      "path": "00-AUTHORITY-AND-DELIVERY-MAP.md",
+      "bytes": 8833,
+      "sha256": "d8f722ab801c41b2267729b74717ca225d8359cb16b7e796cda72f24dc18d60b",
+      "integrityResult": "MATCH",
+      "reviewScope": "documentary content review"
+    },
+    {
+      "path": "01-VISION-AND-SCOPE.md",
+      "bytes": 26042,
+      "sha256": "1626a05d1ff9125e43bbd72c07fbe675bf24ca4d5ea5309c5e0c61f86596a1c5",
+      "integrityResult": "MATCH",
+      "reviewScope": "documentary content review"
+    },
+    {
+      "path": "02-MARKET-AND-DISCOVERY.md",
+      "bytes": 41880,
+      "sha256": "7c2433321162aac1a74de62cf2d3567b676e928dca65b4eff8d0f2b4ce01ffce",
+      "integrityResult": "MATCH",
+      "reviewScope": "documentary content review"
+    },
+    {
+      "path": "03-FINANCIAL-OPERATING-MODEL.md",
+      "bytes": 60684,
+      "sha256": "a8cce0e1a0dbd7167eb336b3a6338f54fa58ed39b0c6e53e0cc335e59f5c3f18",
+      "integrityResult": "MATCH",
+      "reviewScope": "documentary content review"
+    },
+    {
+      "path": "04-ARCHITECTURE-UX-AI-GOVERNANCE.md",
+      "bytes": 30229,
+      "sha256": "98cef4b6b47de9ee80c6fd69539c242add251b02c64907db8c007861391a869f",
+      "integrityResult": "MATCH",
+      "reviewScope": "documentary content review"
+    },
+    {
+      "path": "05-OPERATING-MODEL-ROADMAP.md",
+      "bytes": 19685,
+      "sha256": "b27a0cc13671fa92650aed5bb42b51885f774bc1d8d01dc4af6aa9d3bc0cdd1e",
+      "integrityResult": "MATCH",
+      "reviewScope": "documentary content review"
+    },
+    {
+      "path": "06-RECOVERY-AND-REUSE.md",
+      "bytes": 53211,
+      "sha256": "dd4cd4de8e4f12287f7a2a4b70b63ba11d838894a1063d5914bf107be5a96ced",
+      "integrityResult": "MATCH",
+      "reviewScope": "documentary content review"
+    },
+    {
+      "path": "REGISTERS.json",
+      "bytes": 104320,
+      "sha256": "d866efd1ee73fe2c685ae3bf0ad14706c06bc7d150f5eb7a3429575cd5cb727a",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "REUSE-MATRIX.json",
+      "bytes": 351219,
+      "sha256": "18012bc7cb6966d75a8c27f4c6a860135b3f76cf2206cd071a6d3a86e544f22c",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "evidence/DOMAIN-SOURCES.json",
+      "bytes": 6618,
+      "sha256": "88fae16250aa58b90b9e1fb2f5c642dd7f5133cae2880e45769890cdbeeeed92",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "evidence/MARKET-SOURCES.json",
+      "bytes": 17321,
+      "sha256": "3d8e428e31c3c0a4eaf6026f5f975af25f9b9c718dd88060a026c212fd8915bf",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "evidence/NUMERIC-EVIDENCE.json",
+      "bytes": 10655,
+      "sha256": "4e3d9c08c238c6af8a0953a63e661793c3bb1adeb67b069ace006dca21533258",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "evidence/RECOVERY-CHECKS.json",
+      "bytes": 900,
+      "sha256": "bf1c1f088fb562684aeb53c82b4f0cbbcb4dddb24766ada4e4f232de418af3d3",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "evidence/RETRIEVAL-MANIFEST.json",
+      "bytes": 44712,
+      "sha256": "7a83083a4dead1f6eba8a8e3c2ae738edbb232dbb9277882788443147d222d53",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/INDEX.md",
+      "bytes": 5279,
+      "sha256": "3367f7f35f579aa4e636c8f9f5a2c2f89b0499735e36427efbd2b64962fb6908",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-00.md",
+      "bytes": 4910,
+      "sha256": "eb4dc54e2025e00557fb067f05a4e6b774e9bc73b675a84169da9dd38040292a",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-01.md",
+      "bytes": 4898,
+      "sha256": "958f736ab78749e028f62a493740c8af7036b02ea6d6d8c201d1d107078a0c47",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-02.md",
+      "bytes": 4922,
+      "sha256": "da6275bf8fb3c1c212243c2b0988507841e115ad65a9ec87a64b31bf7203a062",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-03.md",
+      "bytes": 4865,
+      "sha256": "d2f35642f70710c64c09b0e3d94b2ba32c021f147c7695860c013a932952dbbf",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-04.md",
+      "bytes": 4852,
+      "sha256": "8be6ff14bc082472e15343e48f8236572d4863f9c70e164cfc83c0a67ccc1185",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-05.md",
+      "bytes": 4866,
+      "sha256": "446be3e9c82aada5ae169592ffc9682168f7bc06767a1e4903985ff57df96dce",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-06.md",
+      "bytes": 4871,
+      "sha256": "78be3da80a6048e30b2ddaa26be4e4d484f8b6c59c20ccdbbace3d38421766ea",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-07.md",
+      "bytes": 4920,
+      "sha256": "775de5aac3b2a9c6b6748015417d200322da5face612aa223850c85f14a27eb4",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/PE-08.md",
+      "bytes": 4902,
+      "sha256": "82e29031a3de45e6e2e2a79e873ea54b7200594b2eea4797e99a030d86c94602",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-01.md",
+      "bytes": 4891,
+      "sha256": "b7c2f60d5a0b05b04e8d50ecfe6861bc6dce58c12134ddb9379bfd038b76f243",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-02.md",
+      "bytes": 4874,
+      "sha256": "4242ea1a9e9f3dff4f8fc8b3ad5dcd8a35b7b51c07b9cc6848644b1cf26a2ae0",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-03.md",
+      "bytes": 4856,
+      "sha256": "a6239678705130a14ec4be3c91b188a919e59fa89e6a17375945904b66ec6e33",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-04.md",
+      "bytes": 4899,
+      "sha256": "f2fdf0302a92e2b2ba9cca91ac48b6b4ee93d08dc695120c538760d03e951a23",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-05.md",
+      "bytes": 4867,
+      "sha256": "9e4ab14c67fc1c7c98b0b017c378c0d0b86fac5074d448959b267d41830674b5",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-06.md",
+      "bytes": 4957,
+      "sha256": "921e7da357b1270be4fae62f5f97eee5e36665eab92e2bee2f854b37e89e0ec3",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-07.md",
+      "bytes": 4894,
+      "sha256": "3daa450e768f44f24f76f4fa2c0e9524a92d7489ae3b3bf16c0f116aadb3ec26",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-08.md",
+      "bytes": 4902,
+      "sha256": "c781b3d9289f69c1725869ef7aee3b42e7fbd25435c8477fd51a797b7f69d739",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-09.md",
+      "bytes": 4909,
+      "sha256": "d000d181e950aac6f0a9fae07dc640f153254d3bb64f073d9a8ba432be0585c6",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-10.md",
+      "bytes": 4871,
+      "sha256": "09da32071e043dd543dab3536e17c675e08decc209c912a9eac92e03df00dec8",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-11.md",
+      "bytes": 4877,
+      "sha256": "d3c1693a58e60e4bdc1125f16aa0147742fa8a9cf653499210436735ae3ce8e5",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-12.md",
+      "bytes": 4864,
+      "sha256": "8848bc26f39efd9c59a48ae143a26417820392d705b8aa8b8433657829e84046",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-13.md",
+      "bytes": 4880,
+      "sha256": "0e66eb295ef1474610fb14bb0101c765d09e2fa518cee01de5f0278ee49ea24d",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-14.md",
+      "bytes": 4888,
+      "sha256": "7b7a45b5d8a84dbcd25b5d09bbba61975325c7039eb0be64a43efd153e494a48",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-15.md",
+      "bytes": 4911,
+      "sha256": "7f691e771c23475b7cfe14d283077e1cdf77c7ba560d539480663ad9e8b9b59c",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-16.md",
+      "bytes": 4873,
+      "sha256": "73024388460de6eddf336ff9ac09d909d9e59aa5bff8b50ec56aa47631624eae",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-17.md",
+      "bytes": 4893,
+      "sha256": "6e927fb05d74743ec6034b836193a13cd502ade2c4d7a437ba18c0c70ebe04e0",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-18.md",
+      "bytes": 4876,
+      "sha256": "6783ef60956aac40f5210aec54c2af43042bff733e4209cb1164b3cbf4bcbae4",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-19.md",
+      "bytes": 4921,
+      "sha256": "6245bb80f0bdc60c79c6e5669035418b7843163411042b9ad9a4f6148aff5c95",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-20.md",
+      "bytes": 4906,
+      "sha256": "c5c002c1eca23a4c15eeec77090629b363c59fe2b81e25555ffad4be62131073",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-21.md",
+      "bytes": 4871,
+      "sha256": "34510bd954d4342f92043f9ca20eecb5fb5de5a833ca1fef1eb28ff5e76e8731",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-22.md",
+      "bytes": 4859,
+      "sha256": "503baecab407fe8cc28bb3315121ef4a8841c27ffe8691788866d700bb8616ed",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-23.md",
+      "bytes": 4843,
+      "sha256": "a8cef2665872b49cf1afea5844ec4f5d252fb2f518ea87feabae3e6636a26466",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    },
+    {
+      "path": "prompts/SA-PE-24.md",
+      "bytes": 4882,
+      "sha256": "9de74180aed3861eba756634029b9be4b388ad3964fe11b6aee4a74235c62cee",
+      "integrityResult": "MATCH",
+      "reviewScope": "structure, metadata and targeted substantive review"
+    }
+  ],
+  "integrationNote": "PE00 editorial clarifications in final03 and06 were reviewed. Source producer artifacts are preserved. RECOVERY-CHECKS original hashes and NUMERIC-EVIDENCE source oracle are not hashes of edited integrated copies. Final input manifest pins integrated bytes.",
+  "severityDefinitions": {
+    "P0": "Critical authority/security/integrity defect invalidating the strategic decision",
+    "P1": "Material defect requiring correction before recommending that strategic decision",
+    "P2": "Relevant nonblocking clarity or responsibility defect",
+    "P3": "Minor presentation/traceability issue"
+  },
+  "currentDocumentaryDefectCounts": {
+    "openP0": 0,
+    "openP1": 0,
+    "openP2": 0,
+    "openP3": 0,
+    "closedP2": 4,
+    "meaning": "Applies only to strategic review scope; does not close historical or future-gate risks"
+  },
+  "findings": [
+    {
+      "id": "REV-SR001-01",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "Financial discount perspective could be ambiguous",
+      "consequence": "Mixing after-interest equity flows with WACC could double-count financing cost",
+      "requestedAction": "State shareholder cashflow and synthetic Ke explicitly",
+      "owner": "PE-02",
+      "verifiedResolution": [
+        "03-FINANCIAL-OPERATING-MODEL.md §11.1"
+      ],
+      "blocksStrategicDecision": false
+    },
+    {
+      "id": "REV-SR001-02",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "Technical lease/capacity and financial reservation semantics needed separation",
+      "consequence": "Closing a financial reservation contract could be mistaken for closure of SEC20-B04 technical concurrency",
+      "requestedAction": "Separate identities, contracts and closure evidence",
+      "owner": "PE-00/PE-05",
+      "verifiedResolution": [
+        "03-FINANCIAL-OPERATING-MODEL.md §6.2",
+        "04-ARCHITECTURE-UX-AI-GOVERNANCE.md §§3,8",
+        "05-OPERATING-MODEL-ROADMAP.md G52"
+      ],
+      "blocksStrategicDecision": false
+    },
+    {
+      "id": "REV-SR001-03",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "CAP19 producer ownership assigned to independent reviewer",
+      "consequence": "Could blur producer versus reviewer responsibility in subsequent execution",
+      "requestedAction": "Assign PE-05 owner, PE-03 contributor and PE-07 independent reviewer",
+      "owner": "PE-00",
+      "verifiedResolution": [
+        "REGISTERS.json capabilities CAP19"
+      ],
+      "blocksStrategicDecision": false
+    },
+    {
+      "id": "REV-SR001-04",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "Recovery document referenced local caches without public-package distinction",
+      "consequence": "A reader could expect sources and issue caches to be included in the new PR",
+      "requestedAction": "State local-only recovery cache and canonical originals by commit/manifest",
+      "owner": "PE-00",
+      "verifiedResolution": [
+        "06-RECOVERY-AND-REUSE.md §3"
+      ],
+      "blocksStrategicDecision": false
+    }
+  ],
+  "openGateConditions": [
+    {
+      "id": "COND-SR001-01",
+      "condition": "Owner strategic choice and formal G50 revision",
+      "owner": "OWNER",
+      "gate": "SR-D01..05 then G51",
+      "state": "OWNER_DECISION_PENDING",
+      "blocks": "Product freeze or implementation, not this strategic review"
+    },
+    {
+      "id": "COND-SR001-02",
+      "condition": "Persistent D6 action and permission contracts",
+      "owner": "PE-01/PE-02/PE-03/PE-05/PE-07",
+      "gate": "G51/G52",
+      "state": "CANDIDATE_NOT_ACCEPTED",
+      "blocks": "Implementation under old READ/CALC/DRAFT contract"
+    },
+    {
+      "id": "COND-SR001-03",
+      "condition": "SEC20-B04/LIMIT14 technical admission, cancellation and capacity release",
+      "owner": "PE-05/PE-08; SA-PE-20 review",
+      "gate": "G52",
+      "state": "OPEN_G52",
+      "blocks": "Engineering closure; deadline or lease is not proof of cessation"
+    },
+    {
+      "id": "COND-SR001-04",
+      "condition": "Financial reservation, exposure and payment concurrency",
+      "owner": "PE-02/PE-03/PE-05",
+      "gate": "G52-G54",
+      "state": "DESIGN_AND_TEST_REQUIRED",
+      "blocks": "Claim of runtime integrity"
+    },
+    {
+      "id": "COND-SR001-05",
+      "condition": "Source-specific license, privacy, purpose and integration authority",
+      "owner": "PE-03/PE-07",
+      "gate": "Before real acquisition or integration",
+      "state": "METADATA_ONLY_OR_FUTURE_AUTHORIZATION",
+      "blocks": "Real datasets, outreach and private integrations"
+    },
+    {
+      "id": "COND-SR001-06",
+      "condition": "OLA1 originals; R07-C original/reproducibility; R12 data/license; R11 personal evidence",
+      "owner": "PE-00 and historical workstream owners",
+      "gate": "Relevant dependent claim",
+      "state": "HISTORICAL_RESERVATIONS_PRESERVED",
+      "blocks": "Unsupported claims of original content, trained models, institutional validity or personal mastery"
+    },
+    {
+      "id": "COND-SR001-07",
+      "condition": "Demand, process and financial benefit validation",
+      "owner": "PE-01/PE-02",
+      "gate": "Authorized institutional discovery/evaluation",
+      "state": "OPEN_D7",
+      "blocks": "Measured Credyt impact claims, not a D6 demonstration"
+    },
+    {
+      "id": "COND-SR001-08",
+      "condition": "Application, PostgreSQL/RLS, financial engine, accessibility, integration and security tests",
+      "owner": "PE-03 through PE-08",
+      "gate": "G53-G55",
+      "state": "NOT_RUN",
+      "blocks": "Runtime PASS and product readiness"
+    },
+    {
+      "id": "COND-SR001-09",
+      "condition": "Permanent ChatGPT project conversations",
+      "owner": "PE-00",
+      "gate": "Actual capability and evidence",
+      "state": "NOT_VERIFIED",
+      "blocks": "Claims of 33 created chats or continuing background execution"
+    },
+    {
+      "id": "COND-SR001-10",
+      "condition": "Publication, fresh preflight and remote content readback",
+      "owner": "PE-00",
+      "gate": "Documentary delivery receipt",
+      "state": "PENDING_AT_REVIEW_ISSUANCE",
+      "blocks": "Claims that this local review verified final GitHub publication"
+    }
+  ],
+  "documentaryChecks": {
+    "candidateFileHashes": {
+      "checked": 48,
+      "matched": 48
+    },
+    "recoveredGitBlobs": {
+      "checked": 100,
+      "matched": 100,
+      "against": "Retrieved manifest, not full independent remote content audit"
+    },
+    "reusePaths": {
+      "total": 257,
+      "unique": 257,
+      "substantiveAll257Audit": false
+    },
+    "historicalRoleMappings": {
+      "checked": 32,
+      "matched": 32,
+      "fields": [
+        "parent",
+        "issue",
+        "branch",
+        "pr",
+        "commit",
+        "path"
+      ]
+    },
+    "areaCommentsCount": 109,
+    "permanentRoles": 33,
+    "individualPrompts": 33,
+    "requiredPromptFieldsChecked": 28,
+    "uniqueProposedPaths": 33,
+    "uniqueProposedBranches": 33,
+    "fronts": 12,
+    "capabilities": 20,
+    "structuredRisks": 16,
+    "relativeLinksMissingBeforeReviewAddition": [
+      "07-INDEPENDENT-REVIEW.md"
+    ],
+    "runtimeTestsExecuted": 0
+  },
+  "independentNumericalVerification": {
+    "scope": "Documentary arithmetic, not application test",
+    "decimalPrecisionDigits": 70,
+    "monthlyDiscount": "0.011714916919853284644169725530247384491184824789385760835502734135797",
+    "perspective": "Expected equity cashflow after debt interest, synthetic Ke15percent annual",
+    "scenarioRows": [
+      {
+        "scenario": "prudente",
+        "N_expected": "12",
+        "K_equity_and_buffer": "29400000.00",
+        "funding_capacity": "94080000.00",
+        "dated_monthly_cashflows": [
+          "-9000000",
+          "-600000",
+          "-600000",
+          "-30000000",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "91200",
+          "29491200"
+        ],
+        "NPV_with_K": "-15287404.63",
+        "NPV_without_K": "-9127539.62",
+        "IRR_annual_pct": "-13.22",
+        "IRR_residual": "-3E-62",
+        "ROI_defined_pct": "-16.83",
+        "simple_payback_month": null
+      },
+      {
+        "scenario": "base",
+        "N_expected": "28",
+        "K_equity_and_buffer": "68600000.00",
+        "funding_capacity": "219520000.00",
+        "dated_monthly_cashflows": [
+          "-9000000",
+          "-600000",
+          "-600000",
+          "-69200000",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "1012800",
+          "69612800"
+        ],
+        "NPV_with_K": "-7017904.91",
+        "NPV_without_K": "7355113.45",
+        "IRR_annual_pct": "8.18",
+        "IRR_residual": "1.04E-60",
+        "ROI_defined_pct": "11.38",
+        "simple_payback_month": 24
+      },
+      {
+        "scenario": "favorable",
+        "N_expected": "52.8",
+        "K_equity_and_buffer": "129360000.00",
+        "funding_capacity": "413952000.00",
+        "dated_monthly_cashflows": [
+          "-9000000",
+          "-600000",
+          "-600000",
+          "-129960000.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "2441280.0",
+          "131801280.0"
+        ],
+        "NPV_with_K": "5799819.67",
+        "NPV_without_K": "32903225.72",
+        "IRR_annual_pct": "18.26",
+        "IRR_residual": "6.7E-61",
+        "ROI_defined_pct": "26.49",
+        "simple_payback_month": 24
+      }
+    ],
+    "expectedMonthlyOperationsAtNPVZero": "41.57838832238386327051957014357984380109266126835964494793748423982702",
+    "cycleIdentitiesConfirmed": {
+      "factoringMC1": "69600.00",
+      "confirmingMC1": "43200.00",
+      "cashAfterOriginatingAndCost": "528000.00",
+      "cashAfterTimelyRecovery": "2609600.00",
+      "fundingDeficitWithoutExtension": "7390400.00",
+      "requiredResourcesIncludingBuffer": "7890400.00",
+      "incrementalInterest10days": "26133.33",
+      "MC1AfterExtension": "43466.67",
+      "cashAfterExtension": "2583466.67"
+    },
+    "sensitivityConfirmed": {
+      "discount1_8percentMC1": "49440.00",
+      "funding15percentMC1": "50000.00",
+      "nominal12MillionMC1": "85920.00",
+      "nominal12MillionAdditionalDebtCapacity": "1408000.00",
+      "nominal12MillionAdditionalOwnResources": "364000.00",
+      "preDebtWaitInterestSaving": "0.00"
+    },
+    "effortArithmetic": {
+      "B1BaseHours": [
+        120,
+        190
+      ],
+      "B2IncrementalBaseHours": [
+        35,
+        55
+      ],
+      "combinedBaseHours": [
+        155,
+        245
+      ],
+      "actualProductivityValidated": false
+    }
+  },
+  "primarySourcesIndependentlyReopened": [
+    {
+      "url": "https://www.credyt.cl/",
+      "checkedClaim": "Public offer and visible online/WhatsApp channels only; no internal process validation"
+    },
+    {
+      "url": "https://www.sii.cl/sobre_el_sii/nominapersonasjuridicas.html",
+      "checkedClaim": "Individual legal-entity lists differ from aggregates; files and licensing not acquired/audited"
+    },
+    {
+      "url": "https://supplychainfinanceforum.org/techniques/payables-finance/",
+      "checkedClaim": "Buyer-led approved-payables finance and supplier option; not universal substitutability"
+    },
+    {
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
+      "checkedClaim": "Law21.855 article único2 changes21.719 effective date to2027-10-15"
+    },
+    {
+      "url": "https://www.uaf.cl/es-cl/sujetos-obligados/sector-privado/quienes-deben-reportar",
+      "checkedClaim": "Factoring listed among obligated activities; Circular62/2025 referenced"
+    },
+    {
+      "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+      "checkedClaim": "SFA modification, gradual implementation and July2027 effective timing"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/ddl-rowsecurity.html",
+      "checkedClaim": "Superuser/BYPASSRLS and table owner exceptions; current URL does not pin FOI version"
+    },
+    {
+      "url": "https://supabase.com/docs/guides/getting-started/api-keys",
+      "checkedClaim": "Privileged key/role access can bypass RLS; least privilege and tests remain necessary"
+    }
+  ],
+  "excludedOrPending": [
+    "Final publication PR/commit/readback and delivery metadata",
+    "Application code and runtime tests",
+    "Full substantive re-audit of257historical paths",
+    "Re-download or file-specific license audit of public company lists",
+    "Institutional processes, policies, rates or private data",
+    "Predictive scoring or LLM provider evaluation",
+    "Permanent project conversation inventory",
+    "Owner acceptance and authority for future phases"
+  ],
+  "reviewOutput": {
+    "intendedPath": "07-INDEPENDENT-REVIEW.md",
+    "sha256": "6c4675a26c4a2da48e8981347dc75b2525b97e7780c8bf3cb6847a9f634f26d1"
+  },
+  "nextGate": "Owner strategic decision SR-D01..05, followed by new identified G51 product contract; no implementation authorization"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "SR001-G52-DEPENDENCY-METADATA-OBSERVATION",
+  "date": "2026-12-07",
+  "scope": "Read-only bundled package metadata; no install/import/build/test/registry access",
+  "basePathAvailable": true,
+  "packages": [
+    {
+      "package": "react",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "react-dom",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "typescript",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "vite",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "pg",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "vitest",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "@playwright/test",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "playwright",
+      "status": "METADATA_FOUND",
+      "version": "1.62.1",
+      "engines": {
+        "node": ">=20"
+      },
+      "peerDependencies": null
+    },
+    {
+      "package": "zod",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "@vitejs/plugin-react",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    },
+    {
+      "package": "tsx",
+      "status": "NOT_FOUND_AT_RUNTIME_NODE_MODULES"
+    }
+  ],
+  "runtimeCompatibility": "NOT_RUN",
+  "projectDependencySelection": "CANDIDATE_PENDING_ENGINEERING_REVIEW"
+}

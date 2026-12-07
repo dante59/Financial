@@ -1,0 +1,73 @@
+{
+  "id": "FOI-SR001-G51-REVIEW-INPUT-001",
+  "version": "1.0",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "mainSHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "parentStrategySHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+  "discoveryClarification": "https://github.com/dante59/Financial/issues/1#issuecomment-7487101772",
+  "entries": [
+    {
+      "path": "00-DECISIONS-G50-ADDENDUM.md",
+      "bytes": 15489,
+      "sha256": "44d3bc39e831aa1a0abdfce6f81c7950bb48bbb90fd3c802cbcac2d5562da536",
+      "gitBlobSHA": "339808d7f9f2e8ba4cdbc868f2dc0aec8de3a979"
+    },
+    {
+      "path": "01-PRODUCT-CONTRACT.md",
+      "bytes": 42777,
+      "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+      "gitBlobSHA": "68bd95ad588f13bafa00979e636137bc0c46dd31"
+    },
+    {
+      "path": "02-FINANCIAL-WORKFLOW-CONTRACT.md",
+      "bytes": 35119,
+      "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+      "gitBlobSHA": "c1ee11b9b629dbd06a29d080857efa08f084afd1"
+    },
+    {
+      "path": "03-CODEX-READINESS-PLAN.md",
+      "bytes": 26453,
+      "sha256": "fca3b58cab6e0d34a6b0586f0572420970c2661d45e0891d8c40416ca162a89b",
+      "gitBlobSHA": "34bb0fb2f1cadbba8a88f27a7735759bea401eb1"
+    },
+    {
+      "path": "STATE.json",
+      "bytes": 9366,
+      "sha256": "22aa77859fd054ad7212b39ed5d92241a4da76ac57923aab935287b98759056f",
+      "gitBlobSHA": "6ff31c9cd69f36cf60b00682d4b7544ad94dc08e"
+    },
+    {
+      "path": "evidence/CLAIM-AND-DISPATCHES.json",
+      "bytes": 16074,
+      "sha256": "304f3e61e54ec630394f8cad3af9209851e6951cab8d87124cfdee9ea30aa6d7",
+      "gitBlobSHA": "466f73126bc17f52633450bda986224611b4229e"
+    },
+    {
+      "path": "evidence/DISCOVERY-DELTA.md",
+      "bytes": 7720,
+      "sha256": "5fa775ef2fe23ef4053290becdc506c3147e0b76d7789ae0bdbc371d9fb4b8ea",
+      "gitBlobSHA": "333ba84ad2ea83aad739b5815b4076b031b3b892"
+    },
+    {
+      "path": "evidence/DISPATCH-CANDIDATES.json",
+      "bytes": 66311,
+      "sha256": "de8ac931ab4ce226727c15f63e1ecea6b3425e06b8f80220911fbc248556238c",
+      "gitBlobSHA": "1097e11e4f6f2fa08a49c18a5b5f0755636d558e"
+    },
+    {
+      "path": "evidence/SCENARIO-ORACLES.json",
+      "bytes": 23061,
+      "sha256": "bea3830896570dba502c1447a2d632c8dc54c79b155518eae759c58bdff9a590",
+      "gitBlobSHA": "87176ba2f3fb89142cd04922ad966cb1a5fc25b6"
+    }
+  ],
+  "excludes": [
+    "evidence/REVIEW-INPUT-MANIFEST.json",
+    "04-INDEPENDENT-REVIEW.md",
+    "evidence/QA-FINDINGS.json",
+    "final GitHub commit/PR metadata and issue receipt created after review"
+  ],
+  "scope": "Documentary product contract and future Codex preparation; not software tests or owner acceptance"
+}

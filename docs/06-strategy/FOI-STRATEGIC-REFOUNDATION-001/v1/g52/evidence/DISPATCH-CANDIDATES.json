@@ -1,0 +1,2120 @@
+{
+  "schema_version": "BUILD52-1",
+  "artifact": "FOI-G52-DISPATCH-CANDIDATES-002",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "task_id": "SR001-G52-PE08-BUILD-PREP",
+  "status": "FIRST_LOT_PREPARED_NOT_SENT",
+  "repository": "https://github.com/dante59/Financial",
+  "G51_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "G51_status": "OWNER_ACCEPTED",
+  "G52_status": "OWNER_DECISION_PENDING_INCLUDES_LOCAL_PROGRAMMING_AUTHORITY",
+  "implementation_tool_selected": "Codex",
+  "implementation_authorized": false,
+  "codex_ready": false,
+  "code_publication_authorized": false,
+  "engineering_commit": null,
+  "engineering_commit_resolution": "External activation receipt binds owner-accepted published commit before dispatch; document does not predict or self-reference its own commit hash.",
+  "first_lot": {
+    "task": "CDX-B1-01",
+    "only_foundation": true,
+    "complete_B1_or_G53_claim": false,
+    "proposed_git_rights": [
+      "read/fetch canonical repo under effective permission",
+      "new exclusive local branch/worktree",
+      "stage exact allowlisted files and local commit"
+    ],
+    "proposed_git_rights_exclude": [
+      "code push",
+      "code PR",
+      "main modification",
+      "merge",
+      "force-push",
+      "destructive rewrite",
+      "unapproved cherry-pick"
+    ],
+    "proposed_setup": "Explicit scoped local package/lock acquisition and inspected lifecycle exceptions; optional officialPG18.7 local source build with existing toolchain; isolated syntheticPG init/start. No browser download in01.",
+    "actual_authorization": "NOT_GRANTED"
+  },
+  "activation_required": [
+    "Owner-accepted G52 published SHA",
+    "explicit first-lot code/setup/Codex permission",
+    "GitHub claim/writer/branch/paths current preflight",
+    "financial review disposition and no unresolved material P0/P1 affecting scope",
+    "identified nonprivileged environment with actual permitted capabilities",
+    "resolved source+lock+fixture hashes at stages before their use",
+    "independent reviewer and stop criteria",
+    "Codex available account/capability without reading or emitting secrets"
+  ],
+  "parallel_plan": [
+    {
+      "wave": 1,
+      "units": [
+        "CDX-B1-01"
+      ],
+      "state": "OWNER_AUTHORITY_PENDING"
+    },
+    {
+      "wave": 2,
+      "units": [
+        "CDX-B1-02",
+        "CDX-B1-03",
+        "CDX-B1-06"
+      ],
+      "state": "UPSTREAM_AND_SEPARATE_DISPATCH_PENDING"
+    },
+    {
+      "wave": 3,
+      "units": [
+        "CDX-B1-04"
+      ],
+      "state": "UPSTREAM_PENDING"
+    },
+    {
+      "wave": 4,
+      "units": [
+        "CDX-B1-05"
+      ],
+      "state": "UPSTREAM_PENDING"
+    },
+    {
+      "wave": 5,
+      "units": [
+        "CDX-B1-07"
+      ],
+      "state": "UPSTREAM_PENDING"
+    },
+    {
+      "wave": 6,
+      "units": [
+        "CDX-B2-01"
+      ],
+      "state": "B1_REVIEW_AND_EXPLICIT_B2_ORDER_PENDING"
+    }
+  ],
+  "unit_count": 8,
+  "prompt_field_count": 28,
+  "units": [
+    {
+      "id": "CDX-B1-01",
+      "title": "Fundamento local y contratos D6",
+      "responsible_role": "PE-08",
+      "review": "PE-03 y PE-05 revisan contrato; PE-07 revisa evidencia de identidad/aislamiento independientemente.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [],
+      "product_requirements": [
+        "B1-R01",
+        "B1-R19",
+        "B1-R21",
+        "B1-R24"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-01",
+        "MESSAGE_ID": "CDX-B1-01-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-08",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b1-01-foundation",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/9",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Construir exclusivamente fundamento LOCAL-D6 reproducible: contratos tipados, fixture sintético verificable, esquema/migraciones, permisos/RLS, autoridad sintética, supervisor/admisión, control de ciclo de vida y harness. No recorrido B1 completo ni G53 por sí solo.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B1-R01",
+            "B1-R19",
+            "B1-R21",
+            "B1-R24"
+          ],
+          "API52_boundaries": [
+            "API52-R01",
+            "API52-R02",
+            "API52-R10 receipt infrastructure",
+            "API52-R11",
+            "API52-A01",
+            "API52-A02",
+            "API52-A03",
+            "API52-A04",
+            "API52-C19 platform clock",
+            "API52-C20 generation/reset"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Resolver el lock inicial antes de npm ci; revisar scripts/peers/native packages y fijar hashes reales. No instalar browser en01.",
+          "Materializar FW-LEDGER-001 desde G51, controles de cobertura/relaciones/ratios y manifests; las expectativas no se obtienen del motor que se prueba.",
+          "Implementar K52, DEC52 y CAN52 cerrados; JSON.parse no detecta claves duplicadas. Contratos compartidos no son permiso para ejecutar todo el dominio.",
+          "Crear cluster aislado, roles mínimos, RLS/contexto de transacción y secuencia M52-00…05; ningún dato privado ni conexión ajena.",
+          "Implementar owner epoch/tickets, máximo8 data/Auth+1 control,10conexiones; cese hijo+backend fresco, sin release por timeout.",
+          "Implementar sesiones sintéticas/presentador separado, revalidación nueva y reset con generación, historia, reconciliación y sin resucitar autoridad.",
+          "Mantener handlers financieros de otros lotes cerrados; probar infraestructura con fixtures/harness autorizados sin anunciar crédito/desembolso funcional.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees.",
+          "AUTH52 guardia estable del entorno: decisiones con shared antes de leer autoridad; toda inserción/update/delete de principal/sesión/grant/ACL/publicación con exclusive desde inicio, incluidasA01/A03/A04. Final-output reacquire en transacción nueva. No bloqueo sólo sobre filas encontradas.",
+          "CAN52 actor efectivo dentro de huella; sesión/epoch/grants/request_id/red/token fuera; command_id clave separada. Conjuntos exactos y hojas por right_id ordenados sólo después de validar unicidad; resto arrays preservados.",
+          "R01 arranca sin contexto previo; índice de intenciones propio por objeto permite R10 constatusALL recuperar también commit cuyo ACK se perdió; listado vacío no acredita efecto cero."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "Browser download",
+          "UI completa",
+          "motor/originación/tesorería/cartera de otros lotes",
+          "code push or code PR",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Resolver el lock inicial antes de npm ci; revisar scripts/peers/native packages y fijar hashes reales. No instalar browser en01.",
+          "Materializar FW-LEDGER-001 desde G51, controles de cobertura/relaciones/ratios y manifests; las expectativas no se obtienen del motor que se prueba.",
+          "Implementar K52, DEC52 y CAN52 cerrados; JSON.parse no detecta claves duplicadas. Contratos compartidos no son permiso para ejecutar todo el dominio.",
+          "Crear cluster aislado, roles mínimos, RLS/contexto de transacción y secuencia M52-00…05; ningún dato privado ni conexión ajena.",
+          "Implementar owner epoch/tickets, máximo8 data/Auth+1 control,10conexiones; cese hijo+backend fresco, sin release por timeout.",
+          "Implementar sesiones sintéticas/presentador separado, revalidación nueva y reset con generación, historia, reconciliación y sin resucitar autoridad.",
+          "Mantener handlers financieros de otros lotes cerrados; probar infraestructura con fixtures/harness autorizados sin anunciar crédito/desembolso funcional.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "Fundamento en rutas autorizadas; root manifests y lock exactos; versiones y scripts acotados",
+          "Fixture materializado más manifiesto, conteos/hashes/proveniencia y negativos separados",
+          "Migraciones/roles/supervisor/sesiones/puertos cerrados; pruebas PG y evidencia independiente",
+          "docs/07-delivery/b1/foundation/ con RUNBOOK.md, BUILD-MANIFEST.json, TEST-RESULTS.json, FINDINGS.json y diff permitido"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "package.json",
+          "package-lock.json",
+          ".npmrc",
+          ".nvmrc",
+          ".gitignore",
+          "tsconfig.base.json",
+          "tsconfig.api.json",
+          "tsconfig.web.json",
+          "tsconfig.test.json",
+          "vitest.config.ts",
+          "playwright.config.ts",
+          "vite.config.ts",
+          "packages/contracts/**",
+          "packages/fixtures/**",
+          "db/schema/**",
+          "db/migrations/**",
+          "apps/api/platform/**",
+          "tests/platform/**",
+          "docs/07-delivery/b1/foundation/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**",
+          ".foi-tools/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Segunda reproducción desde commit+lock+fixture registrados reproduce baseline y permisos; setup previo queda distinguido del run offline.",
+          "RLS y aislamiento se prueban con rol efectivo mínimo en PG real, no owner/SQLite; institución/escenario/generación/run y UUID ajenos no filtran hechos.",
+          "Credencial/principal/epoch/grant no controlados por cliente; cambio/revocación retira autoridad, sesión vieja no revive.",
+          "Ocho trabajos retenidos impiden noveno de datos; canal privado control queda acotado; child/backend survival, restart/PID ambiguity y callback tardío no liberan capacidad.",
+          "Reset no elimina evidencia ni libera UNKNOWN/tickets por decreto; una generación vieja no lee/actúa/exporta sobre nueva.",
+          "Diff sólo allowlist; secretos/runtime ignorados; sin push/PR de código o main; pruebas implementadas y observadas distinguidas de NOT_RUN.",
+          "ARCH52-Q21: alta/baja concurrente de grant/ACL/publicación no escapa a la guardia por fila ausente. ARCH52-Q22: recarga recupera intención propia sin command_id local, sin mostrar otro actor ni producir nuevo efecto."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run db:prepare",
+            "npm run fixture:verify",
+            "npm run fixture:load",
+            "npm run typecheck",
+            "npm run build:api",
+            "npm run test:platform",
+            "npm run local:start",
+            "npm run local:stop",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "BUILD52-PLATFORM reproducibility clean/restart",
+            "ARCH52-Q01/Q02/Q03/Q04/Q09/Q10/Q11/Q12/Q13/Q14/Q15/Q17/Q18/Q19/Q20 en la frontera de fundamento",
+            "TX52 casos de contexto/revocación/reset/intención cuando el harness permita el mecanismo real, sin atribuir dominio todavía no construido",
+            "B1-R01/R19/R21/R24 y WF12 en alcance fundamento; no marcar todos sus GWT integrados como PASS",
+            "ARCH52-Q21/Q22 sobre autoridad/recuperación del fundamento; Q23 pertenece a04/05/07 con dominio implementado, no PASS anticipado en01."
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-03 y PE-05 revisan contrato; PE-07 revisa evidencia de identidad/aislamiento independientemente."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "package.json",
+        "package-lock.json",
+        ".npmrc",
+        ".nvmrc",
+        ".gitignore",
+        "tsconfig.base.json",
+        "tsconfig.api.json",
+        "tsconfig.web.json",
+        "tsconfig.test.json",
+        "vitest.config.ts",
+        "playwright.config.ts",
+        "vite.config.ts",
+        "packages/contracts/**",
+        "packages/fixtures/**",
+        "db/schema/**",
+        "db/migrations/**",
+        "apps/api/platform/**",
+        "tests/platform/**",
+        "docs/07-delivery/b1/foundation/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**",
+        ".foi-tools/**"
+      ]
+    },
+    {
+      "id": "CDX-B1-02",
+      "title": "Motor financiero determinístico",
+      "responsible_role": "PE-05",
+      "review": "PE-02 valida semántica; PE-07/SA-PE-19 verifica oráculos de forma independiente.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-01"
+      ],
+      "product_requirements": [
+        "B1-R05",
+        "B1-R06",
+        "B1-R18",
+        "B1-R23"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-02",
+        "MESSAGE_ID": "CDX-B1-02-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b1-02-financial-engine",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Implementar motor financiero puro y exacto FW-POL-001/DEC52/ALLOC52: cotización, comparación, ratios, contribución, fondeo por tramos y explicaciones determinísticas. Sin autoridad financiera propia.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [
+            "CDX-B1-01"
+          ],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B1-R05",
+            "B1-R06",
+            "B1-R18",
+            "B1-R23"
+          ],
+          "API52_boundaries": [
+            "API52-X01",
+            "API52-X02",
+            "API52-X03 engine functions only"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Consumir contratos/fixture01 y oráculos G51/PE03/PE02 fijados por hash. No reescribir expectativas para obtener PASS.",
+          "Enteros de centavo y racionales exactos; 96dígitos intermedios, dominios/rangos, R2 half-up y puntos de redondeo DM52.",
+          "Implementar discount/I/D/B/CF/EL/MC1 sin Number/float para dinero, con prueba de precisión y razones N/D distintas de error técnico.",
+          "ALLOC52 mayor residuo/desempate por clave ASCII, tolerancia cero y reverso por remanente original; no reconstruir ranking para anular.",
+          "Comparar plazo/base/líquido/comisión/condiciones con NOT_COMPARABLE explícito; menor tasa sintética no afirma política de Xepelin/Tanner/Credyt.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "persistencia de operaciones",
+          "cambiar precios o fórmulas aceptadas",
+          "IA monetaria",
+          "root manifests/schema",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Consumir contratos/fixture01 y oráculos G51/PE03/PE02 fijados por hash. No reescribir expectativas para obtener PASS.",
+          "Enteros de centavo y racionales exactos; 96dígitos intermedios, dominios/rangos, R2 half-up y puntos de redondeo DM52.",
+          "Implementar discount/I/D/B/CF/EL/MC1 sin Number/float para dinero, con prueba de precisión y razones N/D distintas de error técnico.",
+          "ALLOC52 mayor residuo/desempate por clave ASCII, tolerancia cero y reverso por remanente original; no reconstruir ranking para anular.",
+          "Comparar plazo/base/líquido/comisión/condiciones con NOT_COMPARABLE explícito; menor tasa sintética no afirma política de Xepelin/Tanner/Credyt.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "Motor puro y contrato de exportación tipada",
+          "Pruebas numéricas/negativos, inputs/expected/observed, reconciliación de residuos",
+          "tests/financial-engine/evidence/ con hashes/versiones/hallazgos"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "packages/financial-engine/**",
+          "tests/financial-engine/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Casos F01 y WF05/08/09, cifras adversas y límites concilian al centavo; esperado independiente del código.",
+          "Cero, negativo permitido, faltante, división por cero, redondeo/residuo y bloqueo MC1<0 conservan significados.",
+          "Tramo40d calcula CF104533.33 total; no suma de interés diario redondeado.",
+          "Motor reproducible sin DB/red/LLM/reloj ambiental/azar; UI sólo presenta sus resultados.",
+          "B2 esperadoMC1=7360.00CLP (I45000.00−CF23640.00−EL6000.00−CV8000.00); no17360.00. Cierre sintético2622960.00 conserva referencia de recorrido."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run typecheck",
+            "npm run test:money",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "60 cálculos documentales PE03 como expected, convertidos a pruebas propias sin declarar que ya corrieron",
+            "TX52 numéricos/ALLOC y negativos correspondientes",
+            "WF05/WF08/WF09; FW-INV03/04/13/15/17",
+            "B1-R05/R06/R18/R23 GWT"
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-02 valida semántica; PE-07/SA-PE-19 verifica oráculos de forma independiente."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "packages/financial-engine/**",
+        "tests/financial-engine/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**"
+      ]
+    },
+    {
+      "id": "CDX-B1-03",
+      "title": "Expediente, firma y decisión simuladas",
+      "responsible_role": "PE-05",
+      "review": "PE-02 y PE-04 revisan flujo; PE-07 verifica autoridad y trazabilidad.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-01"
+      ],
+      "product_requirements": [
+        "B1-R02",
+        "B1-R03",
+        "B1-R04",
+        "B1-R07",
+        "B1-R08",
+        "B1-R09",
+        "B1-R10",
+        "B1-R15"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-03",
+        "MESSAGE_ID": "CDX-B1-03-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b1-03-origination",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Implementar expediente, necesidad, derechos, cotización versionada, evidencias/firmas ficticias, análisis de riesgo y decisión humana simulada; medir espera/trabajo sin mover recursos.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [
+            "CDX-B1-01"
+          ],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B1-R02",
+            "B1-R03",
+            "B1-R04",
+            "B1-R07",
+            "B1-R08",
+            "B1-R09",
+            "B1-R10",
+            "B1-R15"
+          ],
+          "API52_boundaries": [
+            "API52-R03",
+            "API52-R04",
+            "API52-R05",
+            "API52-C01",
+            "API52-C02",
+            "API52-C03",
+            "API52-C04",
+            "API52-C05",
+            "API52-C06",
+            "API52-C07",
+            "API52-C08",
+            "API52-C23"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Derivar permisos en servidor; señal distinta de necesidad/solvencia. Derechos naturales únicos del contexto.",
+          "Riesgo y decisión separados; commercial no se autoaprueba. Faltante/antecedentes tributarios no equivalen a score externo.",
+          "Consumir motor02 al integrar; contrato/doble puro durante paralelo se etiqueta NOT_INTEGRATED.",
+          "Firmas dos perfiles sintéticos B1, ligadas a documento/oferta/versión; cambios invalidan controles afectados sin borrar evidencia ni liberar reserva.",
+          "Persistir hechos/eventos/receipt bajo locks y revisión de run; consulta de receipt antes de revision conflict cuando es replay autorizado.",
+          "Medir calendario CAL-FW-001 y cohortes; viernes–lunes espera3860min, no20min.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees.",
+          "Consumir guardia estable AUTH52 y CAN52 del fundamento; no implementar variante de huella que cambie por nueva sesión del mismo actor.",
+          "C07 persiste condition_ids tipados únicos y condition_policy_version exacta junto con financial_snapshot_ids. R05 devuelve esas referencias/definiciones/estado; no reconstruir condiciones desde texto libre ni latest. Faltante crítico mantiene INCOMPLETE."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "reserva/desembolso",
+          "firma jurídica",
+          "scoring real",
+          "root/schema/contrato compartido sin delta",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Derivar permisos en servidor; señal distinta de necesidad/solvencia. Derechos naturales únicos del contexto.",
+          "Riesgo y decisión separados; commercial no se autoaprueba. Faltante/antecedentes tributarios no equivalen a score externo.",
+          "Consumir motor02 al integrar; contrato/doble puro durante paralelo se etiqueta NOT_INTEGRATED.",
+          "Firmas dos perfiles sintéticos B1, ligadas a documento/oferta/versión; cambios invalidan controles afectados sin borrar evidencia ni liberar reserva.",
+          "Persistir hechos/eventos/receipt bajo locks y revisión de run; consulta de receipt antes de revision conflict cuando es replay autorizado.",
+          "Medir calendario CAL-FW-001 y cohortes; viernes–lunes espera3860min, no20min.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "Handlers/proyecciones de expediente/riesgo/decisión con contrato API52",
+          "Pruebas positivas/negativas y auditoría contextual",
+          "tests/origination/evidence/ con doble vs integración declarados"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/origination/**",
+          "tests/origination/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Need/application/quote/evidence/risk/decision conservan IDs/grano/contexto y no producen dinero.",
+          "Cambios materiales conservan historial y evitan reutilizar firmas/decisiones obsoletas; urgencia no salta controles.",
+          "Derecho ajeno/duplicado, usuario sin grant, revisión obsoleta y firma inválida se rechazan sin efecto parcial.",
+          "Pendientes exponen causa/responsable/versión/tiempos; recomendado no se presenta como aprobado."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run typecheck",
+            "npm run test:origination",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "WF01/WF02/WF04 y negativos; B1-R02/R03/R04/R07/R08/R09/R10/R15",
+            "FW-INV01/02/05/06/07/08/12",
+            "TX52 idempotencia/contexto/revisión y ARCH52-Q02/Q03/Q06/Q07 en dominio",
+            "TX52-45 linajeC07→R05: condición/policy exactas y negativos de referencia/duplicado/faltante."
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-02 y PE-04 revisan flujo; PE-07 verifica autoridad y trazabilidad."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "apps/api/modules/origination/**",
+        "tests/origination/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**"
+      ]
+    },
+    {
+      "id": "CDX-B1-04",
+      "title": "Recursos y desembolso simulado",
+      "responsible_role": "PE-05",
+      "review": "PE-02/PE-03 revisan integridad; PE-07/SA-PE-19/20 revisan números y carreras.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-02",
+        "CDX-B1-03"
+      ],
+      "product_requirements": [
+        "B1-R11",
+        "B1-R12",
+        "B1-R13",
+        "B1-R14"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-04",
+        "MESSAGE_ID": "CDX-B1-04-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b1-04-capital-disbursement",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Implementar recursos por fecha, exposición nominal, reservas, programación/maker-checker, confirmación y fondeo sintéticos atómicos, con incertidumbre reconciliable.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [
+            "CDX-B1-02",
+            "CDX-B1-03"
+          ],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B1-R11",
+            "B1-R12",
+            "B1-R13",
+            "B1-R14"
+          ],
+          "API52_boundaries": [
+            "API52-R06",
+            "API52-R10",
+            "API52-C09",
+            "API52-C10",
+            "API52-C11",
+            "API52-C12",
+            "API52-C13",
+            "API52-C17",
+            "API52-C18",
+            "API52-C24"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Separar caja/línea/exposición/buffer/compromisos/dinero no aplicado según disposición financiera final, sin duplicar reserva e instrucción.",
+          "Reservar después de controles financieros; firma puede faltar para reserva, nunca para programación/confirmación.",
+          "Caducidad no libera; RELEASE_REQUEST no confirma; checker distinto y evidencia exacta de cero/liberación.",
+          "Confirmar bajo locks: deuda+fondeo+salida líquida+CV+derechos+reserva consumida+receipt+audit indivisibles; revalidar firmas/condiciones/calendario/MC1.",
+          "Resultado UNKNOWN conserva recursos/intención; receipt/efecto cero sólo con pruebas; timeout/cancel local no autoriza segunda intención.",
+          "Servicio deuda derivado, prórroga10d explícita, no pago libre ni refinanciamiento automático.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees.",
+          "CASH52 candidato sujeto a G52: U derivado protegido; C09/C13/C18 deducen compromisos por fecha una vez y sustituyen reserva por flujo sin doble resta. Residual exactamente0 permitido si resto cumple; déficit/desconocido bloquea.",
+          "C17 sólo extensión originalD30→D40 una vez sobre préstamo pendiente. C18 servicio íntegro una vez al vencimiento contractual vigenteD30/D40/D61; no prepagos, parciales, fechas/importes arbitrarios o nuevo servicio de deuda liquidada.",
+          "C18 exige que fecha simulada actual también iguale vencimiento contractual; D40 sábado no hereda corte de desembolso. Unicidad porloan/evento y tipos principal/interés impide segundo servicio bajo command_id nuevo."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "pagos/cesión/desembolsos reales",
+          "reglas de excepción de margen",
+          "cambios de límites seed",
+          "portfolio general",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Separar caja/línea/exposición/buffer/compromisos/dinero no aplicado según disposición financiera final, sin duplicar reserva e instrucción.",
+          "Reservar después de controles financieros; firma puede faltar para reserva, nunca para programación/confirmación.",
+          "Caducidad no libera; RELEASE_REQUEST no confirma; checker distinto y evidencia exacta de cero/liberación.",
+          "Confirmar bajo locks: deuda+fondeo+salida líquida+CV+derechos+reserva consumida+receipt+audit indivisibles; revalidar firmas/condiciones/calendario/MC1.",
+          "Resultado UNKNOWN conserva recursos/intención; receipt/efecto cero sólo con pruebas; timeout/cancel local no autoriza segunda intención.",
+          "Servicio deuda derivado, prórroga10d explícita, no pago libre ni refinanciamiento automático.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "Servicios treasury/disbursement y proyecciones de recursos/compromisos",
+          "Pruebas PG a dos sesiones con barreras y oráculos de caja/línea/exposición",
+          "tests/treasury/evidence/ y tests/disbursement/evidence/ con recibos/resultados sintéticos"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/treasury/**",
+          "apps/api/modules/disbursement/**",
+          "tests/treasury/**",
+          "tests/disbursement/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "WF03/04 bloqueo temporal y liberación exacta; maker=checker, fondos/línea/límites insuficientes, versión o firma viejas bloquean.",
+          "F01 pasa de caja2500000 a528000 con deuda7840000/cartera10000000 y reserva consumida, sin doble descuento de hold.",
+          "Dos sesiones no duplican reserva/derecho/desembolso; replay mismo digest no nuevo efecto y digest distinto409.",
+          "ACK perdido conserva UNKNOWN de transporte hasta recibo; ausencia sin cese no demuestra cero; no pagos reales.",
+          "Reserva con residualexactamente0 válida; nueva salida no usa U. Repetir samecommand devuelve recibo; nueva intención no sirve préstamo ya liquidado ni encadena prórrogas+10."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run typecheck",
+            "npm run test:treasury",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "WF03/WF04/WF09; B1-R11/R12/R13/R14",
+            "FW-INV08/09/10/11/12/13",
+            "TX52 reservas/confirmaciones/commit/UNKNOWN; ARCH52-Q04/Q05/Q06/Q07/Q08/Q15",
+            "ARCH52-Q23 en guardasC09/C13/C18; DOM52-02 servicio/prórroga e identidad; DOM52-04 residualcero, sin pruebas duplicadas.",
+            "TX52-32…37 yTX52-40 para servicio/prórroga/protección/residual0, sin modificar fixturesG51 por casos numéricos frontera."
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-02/PE-03 revisan integridad; PE-07/SA-PE-19/20 revisan números y carreras."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "apps/api/modules/treasury/**",
+        "apps/api/modules/disbursement/**",
+        "tests/treasury/**",
+        "tests/disbursement/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**"
+      ]
+    },
+    {
+      "id": "CDX-B1-05",
+      "title": "Cartera, aplicaciones y recuperación",
+      "responsible_role": "PE-05",
+      "review": "PE-02 valida dominio; PE-07/SA-PE-19 verifica reconciliaciones.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-04"
+      ],
+      "product_requirements": [
+        "B1-R16",
+        "B1-R17",
+        "B1-R18"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-05",
+        "MESSAGE_ID": "CDX-B1-05-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b1-05-portfolio",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Implementar cartera/aging, recibo no aplicado, aplicaciones y reversos por remanente, recuperación y conciliación, sin confundir caja con ingresos o margen.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [
+            "CDX-B1-04"
+          ],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B1-R16",
+            "B1-R17",
+            "B1-R18"
+          ],
+          "API52_boundaries": [
+            "API52-R07",
+            "API52-R08 portfolio projections",
+            "API52-C14",
+            "API52-C15",
+            "API52-C16"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Consumir disposición final de PE02 sobre dinero no aplicado y compromisos; no elegir variante entre contratos.",
+          "C14 crea caja y recibo únicos; C15 aplica sin mover caja; C16 reversa aplicación, nunca caja recibida ni solicitud de financiamiento.",
+          "Distribución ALLOC52 conserva prueba/hojas; límites de disponible/saldos/remanentes, ceros y sobrepago legítimo sin forzar asignación.",
+          "Revertir final niega remanentes exactos; principal deudor/financiador se mantiene separado de ingreso/EL.",
+          "Atraso afecta liquidez proyectada/aging sin prórroga implícita; conciliación por ID/signo/fecha/cobertura, no neto cero.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees.",
+          "CASH52: caja−reservasocupadas−buffer−U, antes de compromisos fechados restantes una vez. U=suma recibos−aplicacionesnetas. Recibo aumenta caja/U; aplicar reduceU; reverso aumentaU/saldo sin caja/deuda nueva.",
+          "C15 EXPLICIT requiere hojas y prohíbe total/economic_right_ids; PRO_RATA requiere totalpositivo+IDs únicos y prohíbe hojas de cliente. Derivar pesos/reparto bajo mismo run lock. Totalcero no genera aplicación; hojas cero sólo prueba de reparto."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "cobranza real",
+          "renegociación no aprobada",
+          "borrar movimientos",
+          "transformar expected loss en pago",
+          "root/schema sin delta",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Consumir disposición final de PE02 sobre dinero no aplicado y compromisos; no elegir variante entre contratos.",
+          "C14 crea caja y recibo únicos; C15 aplica sin mover caja; C16 reversa aplicación, nunca caja recibida ni solicitud de financiamiento.",
+          "Distribución ALLOC52 conserva prueba/hojas; límites de disponible/saldos/remanentes, ceros y sobrepago legítimo sin forzar asignación.",
+          "Revertir final niega remanentes exactos; principal deudor/financiador se mantiene separado de ingreso/EL.",
+          "Atraso afecta liquidez proyectada/aging sin prórroga implícita; conciliación por ID/signo/fecha/cobertura, no neto cero.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "Servicios portfolio y proyecciones autorizadas",
+          "Pruebas exactas de caja/saldo/no aplicado/remanentes y conciliación",
+          "tests/portfolio/evidence/ con expected independiente y estado de cada caso"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/portfolio/**",
+          "tests/portfolio/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Recibo3M deja caja3528000/no aplicado3M antes de aplicar; aplicación conserva caja y reduce saldos, reverso aumenta no aplicado/saldo sin caja nueva.",
+          "Dos aplicaciones/reversos concurrentes no exceden dinero/remanentes; idempotencia no duplica recibos.",
+          "WF08 cierre caja2609600 y excedente realizado109600 permanecen distintos de MC1 esperado69600.",
+          "Falta de cobertura N/D; diferencias compensadas no se declaran MATCH; atrasos mantienen obligaciones.",
+          "WF06 antes de aplicar: caja3528000,U3000000,asignableinmediato28000 antes de otros compromisos. Aplicar3M dejaU0/asignable3028000 sin mover caja.",
+          "Corrección posterior aWF08: reversar aplicación vigente3M mantiene caja2609600 y deudaservida0, restauraU/cartera3000000 y muestra asignable−890400. Conservar corrección; bloquear nuevas salidas insuficientes; reaplicación válida no requiere nuevo cobro."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run typecheck",
+            "npm run test:portfolio",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "WF06/WF07/WF08/WF09; B1-R16/R17/R18",
+            "FW-INV13/14/15/16/17",
+            "TX52 cobro/aplicación/reverso/sobrepago/concurrencia y negativos",
+            "ARCH52-Q23 y oráculosCASH52/DOM52-01; DOM52-03 EXPLICIT/PRO_RATA; matrizPE03 final comoexpected, sin repetir cálculo sólo por formalidad.",
+            "TX52-31/TX52-38/TX52-39 para corrección tardía, modos de reparto y snapshot concurrente."
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-02 valida dominio; PE-07/SA-PE-19 verifica reconciliaciones."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "apps/api/modules/portfolio/**",
+        "tests/portfolio/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**"
+      ]
+    },
+    {
+      "id": "CDX-B1-06",
+      "title": "Interfaz y evidencia integradas",
+      "responsible_role": "PE-06",
+      "review": "PE-04 revisa UX/accesibilidad; PE-05 contrato de servicio; PE-07 independencia.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-01"
+      ],
+      "product_requirements": [
+        "B1-R01",
+        "B1-R02",
+        "B1-R03",
+        "B1-R04",
+        "B1-R05",
+        "B1-R06",
+        "B1-R07",
+        "B1-R08",
+        "B1-R09",
+        "B1-R10",
+        "B1-R11",
+        "B1-R12",
+        "B1-R13",
+        "B1-R14",
+        "B1-R15",
+        "B1-R16",
+        "B1-R17",
+        "B1-R18",
+        "B1-R19",
+        "B1-R20",
+        "B1-R21",
+        "B1-R22",
+        "B1-R23"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-06",
+        "MESSAGE_ID": "CDX-B1-06-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-06",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b1-06-workspace",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/7",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Construir seis espacios profesionales y evidencia accesible del contrato UI, con contexto, estados inciertos, comandos explícitos y servicio como autoridad de datos/dinero.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [
+            "CDX-B1-01"
+          ],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B1-R01",
+            "B1-R02",
+            "B1-R03",
+            "B1-R04",
+            "B1-R05",
+            "B1-R06",
+            "B1-R07",
+            "B1-R08",
+            "B1-R09",
+            "B1-R10",
+            "B1-R11",
+            "B1-R12",
+            "B1-R13",
+            "B1-R14",
+            "B1-R15",
+            "B1-R16",
+            "B1-R17",
+            "B1-R18",
+            "B1-R19",
+            "B1-R20",
+            "B1-R21",
+            "B1-R22",
+            "B1-R23"
+          ],
+          "API52_boundaries": [
+            "API52-R01…R11",
+            "API52-X01…X03",
+            "API52-C01…C20",
+            "API52-C23",
+            "API52-C24",
+            "API52-E01",
+            "API52-A01…A04"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Seis espacios: comercial, expediente, riesgo/decisión, capital/desembolso, cartera, resultados/evidencia; responsive/teclado/foco y visuales definidos.",
+          "Sin dinero con Number ni autoridad derivada del selector; tokens/borradores sólo memoria, hechos confirmados servidor.",
+          "A03 revoca/intercambia personaje; neutralizar DOM/árbol accesible/anuncios/blobs antes; A02 revalida sin refresh.",
+          "Correlacionar sesión/contexto/solicitud/generación UI/publicación; CONFIRMED puede traer nueva run_revision, sin exigir igualdad con expected_run_revision anterior. Distinguir effect_revision histórica de current_revision, recargar proyecciones y rechazar respuestas tardías incompatibles.",
+          "UNKNOWN muestra consultarR10, no retry nuevo command_id; confirmar acciones permite revisar/corregir sin ejecutarlas anticipadamente.",
+          "E01 JSON íntegro1000registros/1048576bytes finales, descriptor externo; truncamiento/hash/permiso inválido no ofrece archivo.",
+          "Usar dobles contractuales sólo etiquetados; descargar browser exacto únicamente si la futura orden cubre esa adquisición.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees.",
+          "Mostrar caja/U protegido/reservas/buffer/compromisos y asignable negativo legítimo separados. R10 statusALL recupera commit/pending propios tras recarga; no nueva intención para buscar resultado. C15 presenta EXPLICIT/PRO_RATA excluyentes.",
+          "PerfilesAPI exactos: C02 yC21 OPERATIONS_FORMALIZATION; C01/C03/C22 COMMERCIAL; riesgo/aprobador, maker/checker yCOLLECTIONS separados. Seleccionar personaje no concede grant."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "Figma",
+          "UI B2 antes de su orden",
+          "frontend money engine",
+          "institucional Auth",
+          "root manifests/config",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Seis espacios: comercial, expediente, riesgo/decisión, capital/desembolso, cartera, resultados/evidencia; responsive/teclado/foco y visuales definidos.",
+          "Sin dinero con Number ni autoridad derivada del selector; tokens/borradores sólo memoria, hechos confirmados servidor.",
+          "A03 revoca/intercambia personaje; neutralizar DOM/árbol accesible/anuncios/blobs antes; A02 revalida sin refresh.",
+          "Correlacionar sesión/contexto/solicitud/generación UI/publicación; CONFIRMED puede traer nueva run_revision, sin exigir igualdad con expected_run_revision anterior. Distinguir effect_revision histórica de current_revision, recargar proyecciones y rechazar respuestas tardías incompatibles.",
+          "UNKNOWN muestra consultarR10, no retry nuevo command_id; confirmar acciones permite revisar/corregir sin ejecutarlas anticipadamente.",
+          "E01 JSON íntegro1000registros/1048576bytes finales, descriptor externo; truncamiento/hash/permiso inválido no ofrece archivo.",
+          "Usar dobles contractuales sólo etiquetados; descargar browser exacto únicamente si la futura orden cubre esa adquisición.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "UI sin identidad de Credyt ni datos privados, CSS/fuentes sistema",
+          "Dobles y pruebas de vista etiquetados, accesibilidad y carreras",
+          "tests/ui/evidence/ con browserrevision/digests y limitaciones"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "apps/web/**",
+          "tests/ui/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Los56 GWT se mantienen textualmente en matriz; cada UI52 asociado tiene expected/observed por separado y alcance del doble declarado.",
+          "No actualización optimista de dinero/reserva/firma/decisión; no localStorage/sessionStorage/IndexedDB de negocio ni tokens URL.",
+          "Teclado/foco/reflow/errores/estados/principal/UNKNOWN/export cumplen los12UI52-X afectados; WCAG2.2AA no se declara sólo por style tokens.",
+          "Visualizar estado no acredita PG/seguridad; integración completa espera07."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run typecheck",
+            "npm run build:web",
+            "npm run test:ui",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "UI52-B1-R01…R23-P/N relevantes; B1-R24 demostración integrada después",
+            "UI52-X01…X12",
+            "WF01…09 yWF12; API errores401/403/404/409/422/429/503/504",
+            "UI52-X11+ARCH52-Q22 recuperación; UI proyeccionesCASH52 y déficit sin cambiar caja, acreditación del backend sólo07."
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-04 revisa UX/accesibilidad; PE-05 contrato de servicio; PE-07 independencia."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "apps/web/**",
+        "tests/ui/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**"
+      ]
+    },
+    {
+      "id": "CDX-B1-07",
+      "title": "Integración y evidencia reproducible B1",
+      "responsible_role": "PE-08",
+      "review": "PE-07 independiente con especialidades PE-02/03/04/05/06; aceptación del gate sólo Dante.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-02",
+        "CDX-B1-03",
+        "CDX-B1-04",
+        "CDX-B1-05",
+        "CDX-B1-06"
+      ],
+      "product_requirements": [
+        "B1-R01",
+        "B1-R02",
+        "B1-R03",
+        "B1-R04",
+        "B1-R05",
+        "B1-R06",
+        "B1-R07",
+        "B1-R08",
+        "B1-R09",
+        "B1-R10",
+        "B1-R11",
+        "B1-R12",
+        "B1-R13",
+        "B1-R14",
+        "B1-R15",
+        "B1-R16",
+        "B1-R17",
+        "B1-R18",
+        "B1-R19",
+        "B1-R20",
+        "B1-R21",
+        "B1-R22",
+        "B1-R23",
+        "B1-R24"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-07",
+        "MESSAGE_ID": "CDX-B1-07-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-08",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b1-07-integration",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/9",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Ensamblar B1 revisado, ejecutar recorrido completo y negativos en mecanismo real, consolidar evidencia reproducible y preparar revisión independiente sin aceptar gates.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [
+            "CDX-B1-02",
+            "CDX-B1-03",
+            "CDX-B1-04",
+            "CDX-B1-05",
+            "CDX-B1-06"
+          ],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B1-R01",
+            "B1-R02",
+            "B1-R03",
+            "B1-R04",
+            "B1-R05",
+            "B1-R06",
+            "B1-R07",
+            "B1-R08",
+            "B1-R09",
+            "B1-R10",
+            "B1-R11",
+            "B1-R12",
+            "B1-R13",
+            "B1-R14",
+            "B1-R15",
+            "B1-R16",
+            "B1-R17",
+            "B1-R18",
+            "B1-R19",
+            "B1-R20",
+            "B1-R21",
+            "B1-R22",
+            "B1-R23",
+            "B1-R24"
+          ],
+          "API52_boundaries": [
+            "All B1 API52 routes only; B2 closed"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Resolver integración desde commits revisados de02…06 bajo permiso Git específico; nunca ensamblar ramas con writers activos o cherry-pick no autorizado.",
+          "Oportunidad→cadena/empresa→cotización→evaluación/firmas→decisión→capital→desembolso D6→cartera→recuperación→evidencia.",
+          "Aplicar matriz de28requisitos a etapa B1,56GWT como catálogo completo y 48GWT B1 como alcance actual; B2 queda NOT_RUN.",
+          "Probar PG/roles/contexto/revocación/locks/concurrencia/UNKNOWN/cese/limites/export reales, con fallos reproducibles, no sólo happy path.",
+          "Reproducción limpia desde manifest y defensa de cifra/caso; cotejar ingresos/principal/margen/caja, tiempos y restricciones.",
+          "Remitir PE07 hallazgos P0…P3 por hash; productor no firma aceptación independiente ni G53/G54.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "B2 activado",
+          "modificar otros módulos para ocultar fallo sin devolver al dueño",
+          "merge/main",
+          "deploy/cloud",
+          "aceptar G53/G54/G55",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Resolver integración desde commits revisados de02…06 bajo permiso Git específico; nunca ensamblar ramas con writers activos o cherry-pick no autorizado.",
+          "Oportunidad→cadena/empresa→cotización→evaluación/firmas→decisión→capital→desembolso D6→cartera→recuperación→evidencia.",
+          "Aplicar matriz de28requisitos a etapa B1,56GWT como catálogo completo y 48GWT B1 como alcance actual; B2 queda NOT_RUN.",
+          "Probar PG/roles/contexto/revocación/locks/concurrencia/UNKNOWN/cese/limites/export reales, con fallos reproducibles, no sólo happy path.",
+          "Reproducción limpia desde manifest y defensa de cifra/caso; cotejar ingresos/principal/margen/caja, tiempos y restricciones.",
+          "Remitir PE07 hallazgos P0…P3 por hash; productor no firma aceptación independiente ni G53/G54.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "Composition root y harness integración/seguridad/E2E",
+          "docs/07-delivery/b1/integration/ con manifiesto, evidencia, hallazgos, guion y limitaciones",
+          "Objeto por hash listo para dictamen PE07/decisión del propietario, no aprobado por productor"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "apps/api/composition/**",
+          "tests/integration/**",
+          "tests/security/**",
+          "tests/e2e/**",
+          "docs/07-delivery/b1/integration/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "B1-R01…24 tienen evidencia observable o bloqueo explícito; ninguna captura o double se usa como prueba monetaria/RLS.",
+          "No P0/P1 material sin disposición; ninguna política de tolerancia inventada permite gate unilateral.",
+          "Commit+lock+seed+entorno y expected/observed permiten reproducir; logs seguros, integridad de export y reset archivado.",
+          "B04 timeout/restart/identitygap y revocación demuestran comportamiento real de LOCAL-D6 sin extrapolar cloud.",
+          "CASH52/DOM52 final coherente entrePG/API/UI: U protegido, residualcero permitido y déficit tras corrección conservado; servicio/prórroga únicos y modosC15 excluyentes. Autoridad conguardia estable y recuperación propia sincommand_id probadas."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run fixture:verify",
+            "npm run typecheck",
+            "npm run build:api",
+            "npm run build:web",
+            "npm run test:integration",
+            "npm run test:security",
+            "npm run test:e2e",
+            "npm run local:start",
+            "npm run local:stop",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "48 GWT B1 +12 UI52-X según matriz; WF01…09/WF12",
+            "ARCH52-Q01…Q23 aplicables al perfil local",
+            "TX52 matriz45casos por etapa (B2NOT_RUN hasta su lote),18FW-INV",
+            "Reproducción independiente PE07 y revisión financiera PE02"
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-07 independiente con especialidades PE-02/03/04/05/06; aceptación del gate sólo Dante."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "apps/api/composition/**",
+        "tests/integration/**",
+        "tests/security/**",
+        "tests/e2e/**",
+        "docs/07-delivery/b1/integration/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**"
+      ]
+    },
+    {
+      "id": "CDX-B2-01",
+      "title": "Ampliación compacta confirming",
+      "responsible_role": "PE-05",
+      "review": "PE-02 valida diferencia financiera; PE-06/PE-04 interfaz; PE-07 independiente.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-07"
+      ],
+      "product_requirements": [
+        "B2-R01",
+        "B2-R02",
+        "B2-R03",
+        "B2-R04"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B2-01",
+        "MESSAGE_ID": "CDX-B2-01-G52-CANDIDATE-M01",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": {
+          "documentary_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+          "G51": "OWNER_ACCEPTED at 624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "implementation_authorized": false,
+          "activation_receipt": null,
+          "required": "Explicit owner G52 and task/setup/Git scope authority; PE00 registers and rereads before any implementation"
+        },
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": {
+          "status": "UNRESOLVED_BEFORE_DISPATCH",
+          "value": null,
+          "product_source_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "resolution": "01: exact owner-accepted published G52 engineering commit. Later: reviewed and authorized integration commit containing required inputs. Record resolved SHA externally; do not create self-referential hash or substitute observed main."
+        },
+        "BRANCH": {
+          "name": "codex/foi-b2-01-confirming",
+          "state": "PROPOSED_NOT_CREATED",
+          "exclusive_worktree": true,
+          "concurrent_writer": "None allowed; preflight CLAIM and branch head required"
+        },
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "FUTURE_LOCAL_IMPLEMENTATION_DISABLED_UNTIL_EXPLICIT_ACTIVATION",
+        "PHASE": "D — construcción local candidata; preparación en faseC",
+        "GATE": "G52 OWNER_DECISION_PENDING includes local programming authorization; later gates not accepted",
+        "OBJECTIVE": "Ampliar B1 con confirming compacto del programa/obligación/proveedor aceptados, conservando derechos canónicos y controles de capital/autoridad; verificar regresión B1.",
+        "CONTEXT": "G51 accepted B1 factoring CLP/30days/H0/nonnegative expected MC1 and B2 later. LOCAL-D6 candidate supervised TypeScript API+isolatedPG. No institutional affiliation or real finance. First lot foundation alone is not fullB1/G53. Current executor is not owner desktop. Historical reservations preserved.",
+        "SOURCES": [
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/REVIEW.md",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+          "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/01-PRODUCT-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+          "https://github.com/dante59/Financial/blob/624f9ac8e4c53f1cf018d25900c1b41ec3e78c82/docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md",
+          "docs/00-governance/STATE.md",
+          "docs/05-engineering/GATE-REGISTER.json",
+          "Issue1 latest authorizations, area issue, current branches/PRs/CLAIM"
+        ],
+        "DEPENDENCIES": {
+          "unit_ids": [
+            "CDX-B1-07"
+          ],
+          "conditions": [
+            "G52 technical disposition and owner authority",
+            "environment contract satisfied; current permissions unchanged by project mandate",
+            "PE02 final financial review consumed, P0/P1 disposition appropriate",
+            "upstream exact commits accepted for integration; input hashes recorded",
+            "single writer per routes and no equivalent active unit"
+          ],
+          "parallel_caveat": "03/06 may use frozen interface doubles after01; real integrated checks depend on02 and services. B2 waits for all overlapping B1 UI writers to close."
+        },
+        "INPUTS": {
+          "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+          "engineering_source_sha": null,
+          "environment_contract": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+          "product_requirements": [
+            "B2-R01",
+            "B2-R02",
+            "B2-R03",
+            "B2-R04"
+          ],
+          "API52_boundaries": [
+            "API52-R12",
+            "API52-C21",
+            "API52-C22",
+            "reused B1 ports under reviewed integration"
+          ],
+          "upstream_manifests": "Record exact implementation/lock/fixture/policy/calendar versions before use; null values block launch"
+        },
+        "ALLOWED_SCOPE": [
+          "Only after activation: code/documentation/tests in EXCLUSIVE_PATHS and commands explicitly listed below.",
+          "Exigir orden B2 explícita después de07 y cierre/transferencia de writer UI; B1 release no autoriza la ampliación.",
+          "Programa/ancla/proveedor/obligación/elección separados; R3 mismo derecho, no duplicado al cambiar producto.",
+          "Reutilizar evaluación/firmas/recursos/deuda/cartera por puertos aprobados; variaciones B2 sólo contrato.",
+          "Mantener elegibilidad/elección versión vigente; no programa inventado ni pago automático; oráculos FW10/11.",
+          "Prueba integrada de confirming y regresión de B1; cualquier cambio compartido vuelve al dueño con delta revisado.",
+          "Use approved synthetic fixture only; record expected independently from implementation.",
+          "Generated paths are private to this exclusive worktree, never committed; any dependency acquisition/PG start in this lot requires its explicit setup permission even if a prior lot already ran. No sharing live clusters or port assumptions across parallel worktrees.",
+          "C22 liga quote_version_id/programa/obligación/proveedor exactos; cambio material invalida elección sin borrar historia. C06 usa perfiles versionados del programaB2, no enumB1 impuesto. ServicioD61 íntegro único, CASH52 también vigente."
+        ],
+        "PROHIBITED_SCOPE": [
+          "Actualmente no ejecutar: este es un candidato documental; requiere activación explícita con SHA/rutas/entorno.",
+          "No modificar main, merge, force-push, reescritura destructiva, ramas/rutas ajenas ni contratos históricos.",
+          "No Figma, servicios/infra/cloud, datos privados/Credyt, contacto comercial, cesión/desembolso/pagos/cobranza reales.",
+          "No eludir controles técnicos o de aprobación, cambiar políticas del entorno ni reutilizar CONACHE/otros proyectos.",
+          "No aceptar gates por PASS de productor, no simular conversaciones permanentes ni ejecución en background.",
+          "crear programas libres",
+          "confirming real",
+          "nuevosproductos/tasas privadas",
+          "writer UI concurrente",
+          "infra/main/merge",
+          "Never commit node_modules, toolchain/cache, PG data/secrets/raw logs or generated build outputs. Tracked code paths are separately enumerated in this unit."
+        ],
+        "METHODOLOGY": [
+          "Read source contracts/history by SHA, then current authorities and baseline before changes.",
+          "Register claim/routes/input hashes and verify existing equivalent PR/branch; never duplicate or overwrite.",
+          "Resolve only authorized setup; stop affected stage on unavailable capability rather than changing environment constraints.",
+          "Exigir orden B2 explícita después de07 y cierre/transferencia de writer UI; B1 release no autoriza la ampliación.",
+          "Programa/ancla/proveedor/obligación/elección separados; R3 mismo derecho, no duplicado al cambiar producto.",
+          "Reutilizar evaluación/firmas/recursos/deuda/cartera por puertos aprobados; variaciones B2 sólo contrato.",
+          "Mantener elegibilidad/elección versión vigente; no programa inventado ni pago automático; oráculos FW10/11.",
+          "Prueba integrada de confirming y regresión de B1; cualquier cambio compartido vuelve al dueño con delta revisado.",
+          "Run meaningful acceptance/negative checks for actual mechanisms; no broad repeated tests without concrete risk.",
+          "Inspect diff/routes/secrets, collect evidence, request independent review, return; do not autoactivate successors."
+        ],
+        "DELIVERABLES": [
+          "Confirming compacto API+feature UI, oráculos y evidencia integrados",
+          "docs/07-delivery/b2/ con manifiesto, resultados/regresiones/hallazgos y demo actualizada"
+        ],
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/confirming/**",
+          "apps/web/features/confirming/**",
+          "tests/confirming/**",
+          "docs/07-delivery/b2/**",
+          "node_modules/**",
+          ".foi-local/**",
+          ".foi-cache/**",
+          ".foi-build/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "B2-R01…04 y ocho GWT tienen resultado observado o fallo honesto.",
+          "R3 F3000000/D2955000/B2364000/CF23640/EL6000/CV8000/MC1=7360.00 concilia; cierre caja2622960 del recorrido aceptado.",
+          "Derecho confirmado en confirming no puede financiarse de nuevo por factoring; empresa financiada/proveedor/pagador mantienen roles.",
+          "B1 preserva controles y oráculos; no producto adicional activado.",
+          "supplier_election es entidad exclusivaB2: program_id obligatorio no nulo y grafo completo exacto; no filasB1 ni fallback por latest."
+        ],
+        "VALIDATIONS": {
+          "future_commands": [
+            "npm run env:check",
+            "npm run typecheck",
+            "npm run build:api",
+            "npm run build:web",
+            "npm run test:confirming",
+            "npm run test:integration",
+            "npm run test:e2e",
+            "npm run evidence:collect"
+          ],
+          "command_bodies": "Must be inspected and comply with BUILD52 purpose; currently not implemented/run. No command-name blanket permission.",
+          "checks": [
+            "WF10/WF11 y regresiónWF01…09/WF12 afectados",
+            "B2-R01…04 P/N",
+            "TX52 B2/doblefinanciación yFW-INV01/02/08/09/11/12/14/15",
+            "TX52-41/TX52-42 y servicioD61 enTX52-36; programa/elegibilidad/elección/firma exactos yB1regresión."
+          ],
+          "shared_contract_changes": "Return to exclusive owner with delta; do not edit root/schema from another lot.",
+          "runtime_status": "NOT_RUN",
+          "reviewer": "PE-02 valida diferencia financiera; PE-06/PE-04 interfaz; PE-07 independiente."
+        },
+        "EVIDENCE": [
+          "Exact product/engineering/implementation commits; branch/head/claim/allowed diff",
+          "OS/runtime/PG/driver/lock/fixture hashes and acquisition provenance, no invented observed results",
+          "Input/expected independent/observed/result for each check, context+effective principal+policy/calendar/formula",
+          "Safe logs/screenshots/DB observations as appropriate, secrets omitted; failure and NOT_RUN visible",
+          "Findings P0/P1/P2/P3, reviewer identity/object hash/disposition; Git readback only if publication explicitly authorized"
+        ],
+        "PAUSE_CONDITIONS": [
+          "Authorization/HEAD/claim/route collision or source hash changed: pause affected operation and inform PE00.",
+          "Material conflict between domain/API/UI or engineering and accepted G51: no silent choice; return for disposition.",
+          "Required package lifecycle/network/OS privilege/PG/browser capability missing: stop setup stage; no bypass.",
+          "Ambiguous process/cluster identity, lost control/epoch or unresolved effect: CLOSED/QUARANTINED; no generic kill or timeout release."
+        ],
+        "BLOCK_CONDITIONS": [
+          "No exact owner acceptance/implementation authority/resolved SHA/identified environment: NOT_SENT.",
+          "No verified upstream contracts or material financial review: dependent scope blocked.",
+          "No real PG/browser for a test requiring it: NOT_RUN, never substitute PASS from doubles.",
+          "Any out-of-scope Git publication, cloud or real finance remains unauthorized."
+        ],
+        "RETURN_FORMAT": {
+          "required": [
+            "TASK_ID",
+            "AGENT_ID",
+            "STATUS",
+            "AUTHORITY_URL",
+            "BASE_SHA",
+            "BRANCH",
+            "IMPLEMENTATION_SHA",
+            "INPUT_HASHES",
+            "OUTPUT_PATHS_BYTES_SHA256",
+            "ACTUAL_COMMANDS",
+            "EXPECTED_OBSERVED_RESULTS",
+            "NOT_RUN",
+            "FINDINGS",
+            "REVIEW_REQUEST",
+            "NEXT_GATE"
+          ],
+          "completion_rule": "Producer completion is not owner acceptance; report exact bytes and limitations; no background promise."
+        }
+      },
+      "tracked_code_paths": [
+        "apps/api/modules/confirming/**",
+        "apps/web/features/confirming/**",
+        "tests/confirming/**",
+        "docs/07-delivery/b2/**"
+      ],
+      "generated_private_paths": [
+        "node_modules/**",
+        ".foi-local/**",
+        ".foi-cache/**",
+        ".foi-build/**"
+      ]
+    }
+  ],
+  "producer_return_status": "RETURNED_FOR_INDEPENDENT_REVIEW",
+  "final_peer_disposition_pending": [
+    "PE07 independent integrated review on final frozen hashes"
+  ],
+  "producer_documentary_corrections": [
+    {
+      "id": "BUILD52-ERR01",
+      "source": "PE02 DOMAIN-REVIEW.md §§2/7",
+      "scope": "CDX-B2-01 expected MC1 textual transcription",
+      "before": "MC117360 (ambiguous erroneous expected)",
+      "after": "MC1=7360.00CLP;45000−23640−6000−8000",
+      "status": "CORRECTED_DOCUMENTARY;runtimeNOT_RUN"
+    }
+  ],
+  "producer_inputs_complete": true,
+  "financial_review_state": {
+    "status": "REVIEWED_DOCUMENTARY_ALL_FIVE_FINDINGS_CLOSED",
+    "source": "DOMAIN-REVIEW.md DREV52-4",
+    "source_sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+    "closed": 5,
+    "open": 0,
+    "owner_cash52_acceptance": "PENDING_G52",
+    "runtime": "NOT_RUN"
+  }
+}

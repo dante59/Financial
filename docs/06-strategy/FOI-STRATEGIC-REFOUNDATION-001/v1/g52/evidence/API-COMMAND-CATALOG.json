@@ -1,0 +1,2077 @@
+{
+  "id": "API52-CATALOG-001",
+  "version": "1.0-CANDIDATE-CROSSREVIEW-2",
+  "date": "2026-12-07",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "acceptedProductSHA": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "scope": "LOCAL-D6 only; proposed G52; not executed",
+  "namespace": "/foi/v2",
+  "profile": {
+    "id": "LOCAL-D6-001",
+    "status": "CANDIDATE_OWNER_DECISION_PENDING",
+    "appRuntime": "supervised Node TypeScript API",
+    "dataPath": "one API→dedicated local PostgreSQL path",
+    "institutionalTarget": "Cloudflare Worker→Supabase PostgreSQL",
+    "institutionalEquivalence": "NOT_VERIFIED_BLOCKED",
+    "syntheticIdentity": "server-managed demo sessions, no provider identity claim",
+    "allApplicationTests": "NOT_RUN"
+  },
+  "commandEnvelope": {
+    "required": [
+      "request_id",
+      "command_id",
+      "command_type",
+      "institution_id",
+      "scenario_id",
+      "run_id",
+      "generation_id",
+      "expected_run_revision",
+      "expected_entity_revisions",
+      "contract_version",
+      "policy_version",
+      "payload"
+    ],
+    "additionalFields": "REJECT",
+    "derivedNeverTrustedFromClient": [
+      "principal_id",
+      "session_id",
+      "authority_epoch",
+      "grant",
+      "owner_epoch",
+      "ticket_id",
+      "current_revision",
+      "status",
+      "cash_balance",
+      "result_amount"
+    ],
+    "expectedEntityRevisions": "Exact command-required object ID→REV52 map; <=128 entries; keys must be unambiguous within the typed command object graph; collision rejects rather than overwrites",
+    "ids": "request_id/command_id:UUID52; context and entity references:ID52; immutable version references:VERSION52",
+    "revisionEncoding": "REV52; exact required object/version set from the published command graph; no optional omission of a required revision",
+    "moneyContract": "DEC52-MONEY known strings only for writes",
+    "rateContract": "RATE52 / DEC52-RATE exact bounded rational; published financial rules remain authoritative",
+    "payloadPresence": "All payload_fields required unless payload_rules explicitly declares conditional/optional/forbidden; null is not omission; additional payload fields rejected"
+  },
+  "readEnvelope": {
+    "requestId": "X-FOI-Request-ID: UUID52; authentication bearer never in query",
+    "contextFields": [
+      "institution_id",
+      "scenario_id",
+      "generation_id",
+      "run_id"
+    ],
+    "versionFields": [
+      "contract_version",
+      "policy_version",
+      "manifest_id"
+    ],
+    "selectorTypes": "context/entity:ID52; contract/policy/manifest:VERSION52; path selector supplied once, not duplicated in query",
+    "bootstrap": "R01 requires no preselected context, no version and no run; returns only currently granted context selectors and current publication versions",
+    "queryPolicy": "Only each route query.required/query.optional; unlisted/duplicate keys and GET bodies reject",
+    "projection": "Allowlist by route and fresh action/object grant; UI cannot choose arbitrary fields or joins",
+    "pagination": "PAGE52 only on routes listing page fields; cursor bound to exact normalized filters/current authority; no offsets or unrestricted sort",
+    "pageMaximum": 100,
+    "cursor": "PAGE52; new snapshot needed after stale publication/run/authority or session change"
+  },
+  "responseEnvelope": {
+    "common": [
+      "request_id",
+      "effective_context",
+      "run_revision",
+      "entity_revisions",
+      "contract_version",
+      "policy_version",
+      "manifest_id",
+      "simulated"
+    ],
+    "simulated": true,
+    "command": [
+      "command_id",
+      "outcome",
+      "effect_revision",
+      "current_revision",
+      "receipt_ref"
+    ],
+    "outcome": [
+      "CONFIRMED",
+      "REJECTED",
+      "UNKNOWN"
+    ],
+    "redaction": "never secrets/raw grants/private errors",
+    "bootstrapExceptions": {
+      "R01": "request_id/simulated and context list; each list member carries its own context/run/publication metadata. No invented top-level selected context or run revision.",
+      "A01-A04": "Session operation envelope supplies only applicable safe session/expiry/context-display fields; no business run revision is fabricated",
+      "errors": "Safe error envelope may omit unavailable protected context/revisions; never return cached facts to fill them"
+    }
+  },
+  "moneyType": {
+    "value": "canonical decimal string exactly2 or null",
+    "unit": "CLP",
+    "scale": 2,
+    "status": [
+      "VALUE",
+      "NOT_AVAILABLE",
+      "BLOCKED"
+    ],
+    "reason_code": "null iff VALUE; specific reason otherwise",
+    "numericTransport": "no binary JSON monetary number"
+  },
+  "reads": [
+    {
+      "id": "R01",
+      "method": "GET",
+      "path": "/contexts",
+      "description": "Granted context selectors only, no tenant/user directory",
+      "requirements": [
+        "B1-R01",
+        "B1-R21"
+      ],
+      "outputs": [
+        "context summaries with institution/scenario/current generation/run selectors",
+        "current contract/policy/manifest versions for subsequent reads",
+        "PAGE52 continuation if needed"
+      ],
+      "scope": "Current principal granted contexts only; no selected context or version prerequisite; no user/tenant directory",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [],
+        "optional": [
+          "limit",
+          "cursor"
+        ],
+        "pathRequired": {},
+        "unlisted": "REJECT",
+        "pagination": "PAGE52"
+      }
+    },
+    {
+      "id": "R02",
+      "method": "GET",
+      "path": "/runs/{run_id}",
+      "description": "Current run/generation/revision and minimal own pending command refs for reload recovery",
+      "requirements": [
+        "B1-R01",
+        "B1-R19",
+        "B1-R21",
+        "B1-R24"
+      ],
+      "outputs": [
+        "effective context",
+        "simulated clock",
+        "own pending-intent references"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [],
+        "pathRequired": {
+          "run_id": "ID52"
+        },
+        "unlisted": "REJECT",
+        "pagination": "No pagination parameters accepted"
+      },
+      "recovery": "At most100 own unresolved references with safe object_id; overflow flag plus permitted object-scoped R10 recovery. No actor selector; current actor derived server-side."
+    },
+    {
+      "id": "R03",
+      "method": "GET",
+      "path": "/opportunities",
+      "description": "Seeded opportunities, recorded needs and next actions scoped to run",
+      "requirements": [
+        "B1-R02",
+        "B1-R11"
+      ],
+      "outputs": [
+        "opportunity page",
+        "source/date/uncertainty",
+        "need and next action"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [
+          "limit",
+          "cursor"
+        ],
+        "pathRequired": {},
+        "unlisted": "REJECT",
+        "pagination": "PAGE52"
+      }
+    },
+    {
+      "id": "R04",
+      "method": "GET",
+      "path": "/companies/{company_id}",
+      "description": "Contextual roles, supply relationships and exposure without role duplication",
+      "requirements": [
+        "B1-R03",
+        "B1-R09",
+        "B2-R03"
+      ],
+      "outputs": [
+        "company projection",
+        "relationships",
+        "exposure dimensions"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [],
+        "pathRequired": {
+          "company_id": "ID52"
+        },
+        "unlisted": "REJECT",
+        "pagination": "No pagination parameters accepted"
+      }
+    },
+    {
+      "id": "R05",
+      "method": "GET",
+      "path": "/applications/{application_id}",
+      "description": "Exact application/quote/tasks/signatures/risk/decision versions and timeline",
+      "requirements": [
+        "B1-R04",
+        "B1-R05",
+        "B1-R07",
+        "B1-R08",
+        "B1-R09",
+        "B1-R10",
+        "B1-R15",
+        "B1-R19"
+      ],
+      "outputs": [
+        "application bundle",
+        "safe blockers",
+        "own pending-intent references"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [],
+        "pathRequired": {
+          "application_id": "ID52"
+        },
+        "unlisted": "REJECT",
+        "pagination": "No pagination parameters accepted"
+      },
+      "recovery": "At most100 own pending/recent terminal references ordered created_at DESC, command_id ASC, plus explicit has_more and object-scoped R10 continuation; aggregate state and recovery metadata are distinct."
+    },
+    {
+      "id": "R06",
+      "method": "GET",
+      "path": "/capital",
+      "description": "Resources, dated restrictions, reservations, movement and readiness predicates",
+      "requirements": [
+        "B1-R11",
+        "B1-R12",
+        "B1-R13",
+        "B1-R14",
+        "B2-R03"
+      ],
+      "outputs": [
+        "cash/funding separately",
+        "holds",
+        "movement",
+        "derived readiness",
+        "confirmed cash, derived protected U, occupied cash holds, buffer and dated commitments separately",
+        "immediate and dated assignable resources, including negative valid values and CASH_UNAVAILABLE reasons; no double counting"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [],
+        "pathRequired": {},
+        "unlisted": "REJECT",
+        "pagination": "No pagination parameters accepted"
+      }
+    },
+    {
+      "id": "R07",
+      "method": "GET",
+      "path": "/portfolio",
+      "description": "Rights, aging, receipts/applications/reversals and funding obligations",
+      "requirements": [
+        "B1-R16",
+        "B1-R17",
+        "B1-R18",
+        "B2-R04"
+      ],
+      "outputs": [
+        "portfolio page",
+        "cash receipt vs applied",
+        "loan obligations",
+        "coverage",
+        "receipt/application/reversal lineage explaining U; repayment state preserved after a payment-allocation reversal"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [
+          "limit",
+          "cursor"
+        ],
+        "pathRequired": {},
+        "unlisted": "REJECT",
+        "pagination": "PAGE52"
+      }
+    },
+    {
+      "id": "R08",
+      "method": "GET",
+      "path": "/results",
+      "description": "Versioned deterministic contribution/cash/operational measures",
+      "requirements": [
+        "B1-R15",
+        "B1-R18",
+        "B1-R23",
+        "B1-R24",
+        "B2-R04"
+      ],
+      "outputs": [
+        "DEC52 measures",
+        "B-KPI01..11",
+        "components and lineage"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [],
+        "pathRequired": {},
+        "unlisted": "REJECT",
+        "pagination": "No pagination parameters accepted"
+      }
+    },
+    {
+      "id": "R09",
+      "method": "GET",
+      "path": "/evidence",
+      "description": "Minimal permitted event/lineage projections, including reset reference",
+      "requirements": [
+        "B1-R20",
+        "B1-R21",
+        "B1-R23",
+        "B1-R24"
+      ],
+      "outputs": [
+        "audit projection",
+        "source/version references",
+        "no raw command secret"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [
+          "limit",
+          "cursor"
+        ],
+        "pathRequired": {},
+        "unlisted": "REJECT",
+        "pagination": "PAGE52"
+      }
+    },
+    {
+      "id": "R10",
+      "method": "GET",
+      "path": "/commands/{command_id} OR /commands?object_id={id}",
+      "description": "Current-authority own command receipt/status or bounded own pending-intent list",
+      "requirements": [
+        "B1-R12",
+        "B1-R14",
+        "B1-R19",
+        "B1-R21"
+      ],
+      "outputs": [
+        "command_id",
+        "resolution_status",
+        "original effect revision",
+        "current revision",
+        "safe object reference"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "Own-intent action/object projection only; audit of another actor goes through authorized R09 projection, never R10 payload",
+      "test_status": "NOT_RUN",
+      "queryVariants": [
+        {
+          "path": "/commands/{command_id}",
+          "pathRequired": {
+            "command_id": "UUID52"
+          },
+          "required": [
+            "institution_id",
+            "scenario_id",
+            "generation_id",
+            "run_id",
+            "contract_version",
+            "policy_version",
+            "manifest_id"
+          ],
+          "optional": []
+        },
+        {
+          "path": "/commands",
+          "pathRequired": {},
+          "required": [
+            "institution_id",
+            "scenario_id",
+            "generation_id",
+            "run_id",
+            "contract_version",
+            "policy_version",
+            "manifest_id",
+            "object_id"
+          ],
+          "optional": [
+            "limit",
+            "cursor",
+            "status"
+          ],
+          "status": "PENDING|ALL, defaultALL; own actor only; PENDING means admitted intent without conclusive disposition"
+        }
+      ],
+      "listSemantics": "Fresh authority + same current generation + grant to selected object, then own actor index only. object_id required and must refer to permitted current application/opportunity/right/receipt/loan/program or run. Creation intents indexed under authorized source object; no arbitrary registry scan. Order created_at DESC then command_id ASC; cursor-bound PAGE52. Return command_id,type,safe object reference,created_at,resolution_status,receipt_ref/effect revision when known; no payload/tokens/other actor rows. Empty page/NOT_FOUND never proves zero effect."
+    },
+    {
+      "id": "R11",
+      "method": "GET",
+      "path": "/policies",
+      "description": "Published product/formula/numeric/calendar/rule policies in allowed context",
+      "requirements": [
+        "B1-R01",
+        "B1-R05",
+        "B1-R18",
+        "B1-R23"
+      ],
+      "outputs": [
+        "versioned policies",
+        "bounds",
+        "reason catalogue"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [],
+        "pathRequired": {},
+        "unlisted": "REJECT",
+        "pagination": "No pagination parameters accepted"
+      }
+    },
+    {
+      "id": "R12",
+      "method": "GET",
+      "path": "/confirming/programs/{program_id}",
+      "description": "B2 defined program, approved obligation and election/eligibility",
+      "requirements": [
+        "B2-R01",
+        "B2-R02",
+        "B2-R03",
+        "B2-R04"
+      ],
+      "outputs": [
+        "program",
+        "buyer/provider roles",
+        "obligation/election",
+        "B2 controls"
+      ],
+      "scope": "current granted context; archived context denied",
+      "permission": "read projection-specific",
+      "test_status": "NOT_RUN",
+      "query": {
+        "required": [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id"
+        ],
+        "optional": [],
+        "pathRequired": {
+          "program_id": "ID52"
+        },
+        "unlisted": "REJECT",
+        "pagination": "No pagination parameters accepted"
+      }
+    }
+  ],
+  "calculations": [
+    {
+      "id": "X01",
+      "method": "POST",
+      "path": "/quotes/preview",
+      "requirements": [
+        "B1-R05",
+        "B1-R18"
+      ],
+      "inputs": [
+        "application_id",
+        "discount_rate",
+        "commission_amount",
+        "expected versions"
+      ],
+      "effect": "none in business; bounded audit allowed",
+      "outputs": [
+        "deterministic quote",
+        "components",
+        "input/result digest",
+        "DEC52 precision proof"
+      ],
+      "authority": "COMMERCIAL with calc.quote grant",
+      "envelope": {
+        "required": [
+          "request_id",
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id",
+          "expected_run_revision",
+          "payload"
+        ],
+        "additionalFields": "REJECT",
+        "types": "Shared ID52/VERSION52/REV52/UUID52 primitives; no command_id because no business intent created"
+      },
+      "payloadPresence": "All listed inputs required; no unknown keys; at most8 offers in X02, each closed structure governed by approved comparison policy; data from another scope never accepted as authority"
+    },
+    {
+      "id": "X02",
+      "method": "POST",
+      "path": "/quotes/compare",
+      "requirements": [
+        "B1-R06",
+        "B2-R02"
+      ],
+      "inputs": [
+        "up to8 approved synthetic offer structures",
+        "source/term/recourse/fees/retention/flows/unknown reasons"
+      ],
+      "effect": "none in business",
+      "outputs": [
+        "COMPARABLE|CONDITIONS_DIFFER|NOT_COMPARABLE",
+        "total cost/liquid/dated flows/reasons"
+      ],
+      "authority": "granted quote comparison; no auto winner for differing conditions",
+      "envelope": {
+        "required": [
+          "request_id",
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id",
+          "expected_run_revision",
+          "payload"
+        ],
+        "additionalFields": "REJECT",
+        "types": "Shared ID52/VERSION52/REV52/UUID52 primitives; no command_id because no business intent created"
+      },
+      "payloadPresence": "All listed inputs required; no unknown keys; at most8 offers in X02, each closed structure governed by approved comparison policy; data from another scope never accepted as authority"
+    },
+    {
+      "id": "X03",
+      "method": "POST",
+      "path": "/explanations",
+      "requirements": [
+        "B1-R23"
+      ],
+      "inputs": [
+        "authorized object/result reference and versions"
+      ],
+      "effect": "none in business",
+      "outputs": [
+        "deterministic rule/source/input explanation or explicit missing information"
+      ],
+      "authority": "same permitted underlying projection; no LLM/external call",
+      "envelope": {
+        "required": [
+          "request_id",
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "contract_version",
+          "policy_version",
+          "manifest_id",
+          "expected_run_revision",
+          "payload"
+        ],
+        "additionalFields": "REJECT",
+        "types": "Shared ID52/VERSION52/REV52/UUID52 primitives; no command_id because no business intent created"
+      },
+      "payloadPresence": "All listed inputs required; no unknown keys; at most8 offers in X02, each closed structure governed by approved comparison policy; data from another scope never accepted as authority"
+    }
+  ],
+  "commands": [
+    {
+      "id": "C01",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "NEED_RECORD",
+      "roles": [
+        "COMMERCIAL"
+      ],
+      "requirements": [
+        "B1-R02",
+        "B1-R15"
+      ],
+      "payload_fields": {
+        "opportunity_id": "id",
+        "need_status": "SIGNAL|CONFIRMED_NEED",
+        "product_candidate": "FACTORING|CONFIRMING",
+        "reason": "TEXT52",
+        "next_action": "TEXT52",
+        "priority": "NORMAL|URGENT"
+      },
+      "effect": "Record a D6 need/follow-up; urgency changes queue metadata only",
+      "negative": "signal does not approve customer; priority never bypasses guards",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C02",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "APPLICATION_CREATE",
+      "roles": [
+        "OPERATIONS_FORMALIZATION"
+      ],
+      "requirements": [
+        "B1-R04",
+        "B2-R03"
+      ],
+      "payload_fields": {
+        "opportunity_id": "id",
+        "product": "FACTORING|CONFIRMING",
+        "economic_right_ids": "IDSET52,1..100 items; eligible published rights only",
+        "recourse_policy_id": "published policy id",
+        "program_id": "ID52; required if product=CONFIRMING, forbidden if product=FACTORING"
+      },
+      "effect": "Create application linked to eligible rights/context",
+      "negative": "duplicate/already financed/other-context right rejects all",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest",
+        "conditional": "program_id required only for CONFIRMING; no null placeholder for FACTORING"
+      }
+    },
+    {
+      "id": "C03",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "QUOTE_VERSION_CREATE",
+      "roles": [
+        "COMMERCIAL"
+      ],
+      "requirements": [
+        "B1-R05",
+        "B1-R06",
+        "B1-R08",
+        "B1-R18"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "discount_rate": "DEC52-RATE",
+        "commission_amount": "known DEC52 decimal",
+        "valid_until": "D6 timestamp",
+        "reason": "TEXT52"
+      },
+      "effect": "Recompute and append quote version; nominal/term/funding/cost/PD/LGD from linked rights and published policy",
+      "negative": "material change invalidates dependent controls; old holds remain occupied",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C04",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "EVIDENCE_RECORD",
+      "roles": [
+        "OPERATIONS_FORMALIZATION"
+      ],
+      "requirements": [
+        "B1-R07"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "requirement_id": "id",
+        "evidence_template_id": "seeded D6 id",
+        "note": "TEXT52",
+        "responsible_principal_ref": "allowed assignee selector"
+      },
+      "effect": "Record synthetic receipt/task assignment from seeded templates",
+      "negative": "no upload; receipt is not verification",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C05",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "EVIDENCE_REVIEW",
+      "roles": [
+        "OPERATIONS_FORMALIZATION"
+      ],
+      "requirements": [
+        "B1-R07",
+        "B1-R09"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "evidence_id": "id",
+        "review_result": "VERIFIED|REJECTED|NEEDS_INFORMATION",
+        "reason": "TEXT52"
+      },
+      "effect": "Review exact evidence version",
+      "negative": "wrong version or missing critical source cannot become verified",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C06",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "SIGNATURE_RECORD",
+      "roles": [
+        "OPERATIONS_FORMALIZATION"
+      ],
+      "requirements": [
+        "B1-R08",
+        "B1-R13"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "signer_profile_id": "VERSION52 member of exact product/program signature requirements: B1 SIG-CLIENT-REP|SIG-FINANCE-REP; B2 only versioned profiles of the active seeded program",
+        "representation_id": "seeded id",
+        "document_version_id": "id",
+        "quote_version_id": "id",
+        "declaration": "SIMULATION_DECLARATION"
+      },
+      "effect": "Append synthetic signature statement for exact version and represented party",
+      "negative": "no real signature provider; mismatch/unknown representation fails",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C07",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "RISK_ASSESSMENT_RECORD",
+      "roles": [
+        "RISK"
+      ],
+      "requirements": [
+        "B1-R09",
+        "B1-R10"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "financial_snapshot_ids": "IDSET52,0..100 authorized seeded snapshots; missing required evidence forces INCOMPLETE and cannot approve",
+        "recommendation": "RECOMMEND|CONDITIONAL|DO_NOT_RECOMMEND|INCOMPLETE",
+        "reason": "TEXT52",
+        "condition_ids": "IDSET52,0..100 published typed condition references; definitions derive from current policy"
+      },
+      "effect": "Store human D6 assessment referencing deterministic ratios and sources",
+      "negative": "no automatic score; unknown commercial/tax facts cannot close required condition",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C08",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "DECISION_RECORD",
+      "roles": [
+        "APPROVER"
+      ],
+      "requirements": [
+        "B1-R10",
+        "B1-R13"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "assessment_id": "id",
+        "decision": "APPROVED|CONDITIONAL|REJECTED",
+        "approved_ceiling": "Known positive MONEY52 for APPROVED/CONDITIONAL; forbidden for REJECTED",
+        "valid_until": "D6 timestamp",
+        "condition_ids": "IDSET52,0..100 published typed conditions; CONDITIONAL requires at least1",
+        "reason": "TEXT52"
+      },
+      "effect": "Record human decision for current quote/right/conditions",
+      "negative": "commercial cannot invoke; cannot edit a credit facility or move funds",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest",
+        "decision": "APPROVED/CONDITIONAL require positive approved_ceiling within reviewed amount; REJECTED omits approved_ceiling and creates no financial entitlement. CONDITIONAL requires nonempty condition_ids; valid_until is an explicit TIMESTAMP52 decision window and never enables financing after rejection"
+      }
+    },
+    {
+      "id": "C09",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "RESERVE_RESOURCES",
+      "roles": [
+        "TREASURY_MAKER"
+      ],
+      "requirements": [
+        "B1-R11",
+        "B1-R12"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "target_date": "ISO date",
+        "expires_at": "D6 timestamp",
+        "reason": "TEXT52"
+      },
+      "effect": "Derive and reserve own cash/funding/limit amounts atomically",
+      "negative": "Resource deficit or line failure or duplicate holds rejects. Residual available balance exactly0 after reservation and minimum buffer is valid when all other guards hold; no client reserve amount.",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      },
+      "cash_guard": "CASH52-UNAPPLIED candidate; protected U and all dated commitments counted once, revalidated atomically; deficit/unknown blocks with CASH_UNAVAILABLE"
+    },
+    {
+      "id": "C10",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "RELEASE_REQUEST",
+      "roles": [
+        "TREASURY_MAKER"
+      ],
+      "requirements": [
+        "B1-R12"
+      ],
+      "payload_fields": {
+        "reservation_id": "id",
+        "reason": "TEXT52"
+      },
+      "effect": "Record request against exact unconsumed reservation",
+      "negative": "request alone returns no resources",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C11",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "RELEASE_CONFIRM",
+      "roles": [
+        "TREASURY_CHECKER"
+      ],
+      "requirements": [
+        "B1-R12"
+      ],
+      "payload_fields": {
+        "reservation_id": "id",
+        "release_request_id": "id",
+        "reason": "TEXT52"
+      },
+      "effect": "Confirm own hold release only with no-effect/cancellation evidence",
+      "negative": "checker distinct from requester; UNKNOWN or consumed hold blocks",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C12",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "DISBURSEMENT_SCHEDULE",
+      "roles": [
+        "TREASURY_MAKER"
+      ],
+      "requirements": [
+        "B1-R13"
+      ],
+      "payload_fields": {
+        "application_id": "id",
+        "reservation_id": "id",
+        "scheduled_for": "D6 timestamp"
+      },
+      "effect": "Record proposed movement/window/amount derived from exact versions",
+      "negative": "requires derived READY_TO_SCHEDULE; no paid status",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C13",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "DISBURSEMENT_CONFIRM",
+      "roles": [
+        "TREASURY_CHECKER"
+      ],
+      "requirements": [
+        "B1-R13",
+        "B1-R14",
+        "B2-R03"
+      ],
+      "payload_fields": {
+        "movement_id": "id",
+        "reason": "TEXT52"
+      },
+      "effect": "Atomically confirm funding draw, disbursement, CV, consumed hold, exposure, audit and receipt",
+      "negative": "maker differs; recheck all controls/window/amount versions; no external money",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      },
+      "cash_guard": "CASH52-UNAPPLIED candidate; protected U and all dated commitments counted once, revalidated atomically; deficit/unknown blocks with CASH_UNAVAILABLE"
+    },
+    {
+      "id": "C14",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "PAYMENT_RECEIVE",
+      "roles": [
+        "COLLECTIONS"
+      ],
+      "requirements": [
+        "B1-R16",
+        "B1-R17"
+      ],
+      "payload_fields": {
+        "payer_id": "id",
+        "receipt_amount": "known positive DEC52 decimal",
+        "value_date": "ISO date",
+        "evidence_template_id": "seeded D6 receipt id",
+        "reason": "TEXT52"
+      },
+      "effect": "Record synthetic cash receipt independently of allocation; under CASH52 candidate both cash and protected U increase equally",
+      "negative": "overpayment may remain unapplied; no real bank import",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C15",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "PAYMENT_APPLY",
+      "roles": [
+        "COLLECTIONS"
+      ],
+      "requirements": [
+        "B1-R17",
+        "B2-R04"
+      ],
+      "payload_fields": {
+        "receipt_id": "ID52",
+        "allocation_mode": "EXPLICIT|PRO_RATA",
+        "allocations": "EXPLICIT only:1..100 closed rows {right_id:ID52,amount:positive MONEY52}; unique right_id",
+        "economic_right_ids": "PRO_RATA only:IDSET52,1..100 items",
+        "total_amount": "PRO_RATA only:positive MONEY52",
+        "reason": "TEXT52"
+      },
+      "effect": "Apply available receipt to same-context eligible rights, preserving explicit leaves or deriving proportional leaves with ALLOC52-1; no new cash movement; under CASH52 candidate reduce protected U by valid applied amount",
+      "negative": "Aggregate cannot exceed unapplied receipt, any leaf cannot exceed current right balance; duplicate/cross-context rights reject; explicit leaves never silently rebalanced; PRO_RATA client-derived leaves forbidden",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest",
+        "conditional": "EXPLICIT requires allocations and forbids economic_right_ids/total_amount; PRO_RATA requires economic_right_ids+total_amount and forbids allocations. No null placeholders. Server sums explicit valid leaves unchanged; PRO_RATA derives current balances/weights and ALLOC52-1 leaves under the same run lock."
+      }
+    },
+    {
+      "id": "C16",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "APPLICATION_REVERSE",
+      "roles": [
+        "COLLECTIONS"
+      ],
+      "requirements": [
+        "B1-R17"
+      ],
+      "payload_fields": {
+        "original_payment_application_id": "id",
+        "reversal_mode": "PARTIAL|REMAINDER",
+        "partial_allocations": "PARTIAL only:1..100 closed rows {right_id:ID52,amount:positive MONEY52}, unique original right_id",
+        "reason": "TEXT52"
+      },
+      "effect": "Reverse PAYMENT ALLOCATION, not finance application or cash receipt; under CASH52 candidate restore protected U and receivable balance while preserving cash and completed debt service, even if correction exposes negative assignable resources",
+      "negative": "per-leaf cumulative reversals never exceed original; reapplication new id",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest",
+        "conditional": "PARTIAL requires partial_allocations; REMAINDER forbids it and derives exact remaining leaves from original application; no null placeholders"
+      }
+    },
+    {
+      "id": "C17",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "FUNDING_EXTENSION_RECORD",
+      "roles": [
+        "TREASURY_MAKER"
+      ],
+      "requirements": [
+        "B1-R16",
+        "B1-R18"
+      ],
+      "payload_fields": {
+        "loan_id": "id",
+        "extension_policy_id": "FW09-EXT10",
+        "evidence_template_id": "seeded D6 extension proof",
+        "reason": "TEXT52"
+      },
+      "effect": "Record one explicit original D30→D40 extension under FW09-EXT10, preserving receivable maturity and revised expected funding cost",
+      "negative": "Only the supported original outstanding D30 loan, once; no repeated+10 chain, implicit refinancing, generic new loan or arbitrary revised date",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C18",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "FUNDING_SERVICE_RECORD",
+      "roles": [
+        "TREASURY_CHECKER"
+      ],
+      "requirements": [
+        "B1-R16",
+        "B1-R18",
+        "B2-R04"
+      ],
+      "payload_fields": {
+        "loan_id": "id",
+        "settlement_basis_version": "id",
+        "value_date": "ISO date",
+        "reason": "TEXT52"
+      },
+      "effect": "Settle full outstanding principal plus derived due interest once, using the exact existing loan/settlement version at its current contractual maturity D30/D40/D61 as applicable",
+      "negative": "No partial service, prepayment, duplicate service, arbitrary date or amount; unpaid outstanding loan required and value_date must equal its current due date. Insufficient available cash blocks; no fabricated refinancing.",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      },
+      "cash_guard": "CASH52-UNAPPLIED candidate; protected U and all dated commitments counted once, revalidated atomically; deficit/unknown blocks with CASH_UNAVAILABLE"
+    },
+    {
+      "id": "C19",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "CLOCK_ADVANCE",
+      "roles": [],
+      "requirements": [
+        "B1-R15",
+        "B1-R16",
+        "B1-R19"
+      ],
+      "payload_fields": {
+        "target_simulated_at": "UTC timestamp in [D0,D0+3650 days]",
+        "reason": "TEXT52"
+      },
+      "effect": "Advance deterministic D6 clock monotonically under run lock",
+      "negative": "no backwards change; never changes authentication/admission real clocks",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      },
+      "requiredCapability": "presenter.demo.control"
+    },
+    {
+      "id": "C20",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "SCENARIO_RESET",
+      "roles": [],
+      "requirements": [
+        "B1-R19",
+        "B1-R24"
+      ],
+      "payload_fields": {
+        "baseline_manifest_id": "published seed id",
+        "reason": "TEXT52"
+      },
+      "effect": "Archive generation and create new run/generation atomically from approved baseline",
+      "negative": "pending potentially-committing work blocks; old authority/holds do not migrate",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      },
+      "requiredCapability": "presenter.demo.control"
+    },
+    {
+      "id": "C21",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "PROGRAM_OBLIGATION_REVIEW",
+      "roles": [
+        "OPERATIONS_FORMALIZATION"
+      ],
+      "requirements": [
+        "B2-R01",
+        "B2-R03"
+      ],
+      "payload_fields": {
+        "program_id": "seeded id",
+        "obligation_id": "seeded id",
+        "review_result": "APPROVED|REJECTED|NEEDS_INFORMATION",
+        "evidence_template_id": "seeded D6 id",
+        "reason": "TEXT52"
+      },
+      "effect": "Record synthetic buyer-obligation review in defined program",
+      "negative": "does not approve a financing automatically or create arbitrary program",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C22",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "SUPPLIER_ELECTION_RECORD",
+      "roles": [
+        "COMMERCIAL"
+      ],
+      "requirements": [
+        "B2-R02",
+        "B2-R03"
+      ],
+      "payload_fields": {
+        "program_id": "id",
+        "obligation_id": "id",
+        "supplier_id": "id",
+        "election": "ACCEPT_ADVANCE|DECLINE_ADVANCE",
+        "reason": "TEXT52",
+        "quote_version_id": "VERSION52 exact eligible quote linked to obligation/supplier/program"
+      },
+      "effect": "Record simulated supplier election for exact eligible quote/program/obligation/supplier version. Material quote/program/obligation changes invalidate election readiness; new explicit election required, old fact preserved.",
+      "negative": "no real consent; missing obligation approval or conflicting funded right blocks",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C23",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "SIGNATURE_VOID",
+      "roles": [
+        "OPERATIONS_FORMALIZATION"
+      ],
+      "requirements": [
+        "B1-R08",
+        "B1-R13"
+      ],
+      "payload_fields": {
+        "signature_record_id": "id",
+        "reason": "TEXT52"
+      },
+      "effect": "Append invalidation of synthetic signature without deleting history",
+      "negative": "not a revision transfer; dependent readiness becomes blocked",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    },
+    {
+      "id": "C24",
+      "method": "POST",
+      "path": "/commands",
+      "command_type": "MOVEMENT_CANCEL",
+      "roles": [
+        "TREASURY_CHECKER"
+      ],
+      "requirements": [
+        "B1-R12",
+        "B1-R13",
+        "B1-R14"
+      ],
+      "payload_fields": {
+        "movement_id": "id",
+        "reason": "TEXT52"
+      },
+      "effect": "Cancel scheduled intent only after evidence of no incompatible confirmation",
+      "negative": "UNKNOWN or already-confirmed movement cannot be cancelled to free resources",
+      "scope": "current authorised context only",
+      "preconditions": "AUTH52 + current generation + exact expected versions + command-specific guards",
+      "transaction": "TX52 ordered locks and atomic audit/receipt; DEC52 exact money",
+      "test_status": "NOT_RUN",
+      "payload_rules": {
+        "presence": "All listed fields required except explicit conditions below; extra fields/null rejected",
+        "references": "id/seeded/published/assignee references use ID52 or VERSION52 and must resolve inside the authorized scope",
+        "text": "TEXT52",
+        "amounts": "MONEY52 and field-specific positive/nonnegative rules; no unknown write",
+        "versions": "Envelope and linked immutable version graph must match; no implicit latest"
+      }
+    }
+  ],
+  "authentication": [
+    {
+      "id": "A01",
+      "method": "POST",
+      "path": "/session/login",
+      "inputs": [
+        "presenter_code",
+        "local high-entropy presenter credential"
+      ],
+      "grant": "server preprovisioned",
+      "effect": "admit presenter control session max60min; no financial role"
+    },
+    {
+      "id": "A02",
+      "method": "GET",
+      "path": "/session",
+      "inputs": [
+        "opaque bearer token"
+      ],
+      "effect": "current authority revalidation only; no refresh/extension",
+      "outputs": [
+        "safe current identity/context/action display",
+        "expiry"
+      ]
+    },
+    {
+      "id": "A03",
+      "method": "POST",
+      "path": "/session/principal",
+      "inputs": [
+        "presenter bearer credential",
+        "selected_principal_id",
+        "current_session_ref"
+      ],
+      "effect": "atomic old character session revoke+new allowlisted character session max10min/not beyond presenter session",
+      "unknown": "clear protected UI; require new authenticated exchange; no old-session restoration"
+    },
+    {
+      "id": "A04",
+      "method": "POST",
+      "path": "/session/logout",
+      "inputs": [
+        "current bearer token",
+        "scope CURRENT|PRESENTER_AND_CHILDREN"
+      ],
+      "effect": "revoke own current session or own presenter tree; no other principal administration",
+      "failure": "local clear does not claim remote revoke confirmed"
+    }
+  ],
+  "export": {
+    "id": "E01",
+    "method": "POST",
+    "path": "/exports/evidence",
+    "requirements": [
+      "B1-R20",
+      "B1-R24"
+    ],
+    "inputs": [
+      "authorized context/projection",
+      "object refs",
+      "expected run revision",
+      "result digest where applicable"
+    ],
+    "maxRecords": 1000,
+    "maxUTF8Bytes": 1048576,
+    "integrity": "complete buffer only; descriptor outside hashed bytes; SHA256 and count/length",
+    "authorization": "explicit export grant plus underlying read; fresh final recheck",
+    "excludes": [
+      "CSV",
+      "public storage/link",
+      "raw secrets",
+      "reimport",
+      "partial success"
+    ]
+  },
+  "commandRecovery": {
+    "lookupOrder": [
+      "fresh current authority",
+      "current generation",
+      "same command_id+actor+digest receipt",
+      "only for new intent: expected revisions"
+    ],
+    "reloadDiscovery": "R01 bootstraps granted current context/versions. R02 returns own pending object references; R05 returns bounded own pending/recent terminal references. R10 object-scoped list defaults ALL and recovers both unresolved and committed receipts after reload; same effective principal/current authority required, no global or other-actor registry.",
+    "notFound": "not proof of zero effect",
+    "unknown": "block incompatible new intents until authoritative reconciliation; no automatic retry",
+    "zeroEffect": "Terminal disposition for original command_id, only after previous worker/backend cannot commit and fresh absence of commit receipt. Same-id replay returns historical zero without executing. New explicit intention/new command_id only after proof plus fresh authority/state/financial guards.",
+    "resolution_status": [
+      "CONFIRMED",
+      "REJECTED",
+      "UNKNOWN",
+      "NOT_FOUND",
+      "ZERO_EFFECT_CONFIRMED"
+    ],
+    "zeroTransportOutcome": "REJECTED with reason ZERO_EFFECT_CONFIRMED; R10 resolution_status preserves the precise terminal meaning",
+    "objectIndex": "Persist principal/context/authorized source object for every intent before effect. Creation commands retain source opportunity reference; newly created object may be added. Reset outcome recovered as minimal current-generation audit lineage through R09, not an old-generation general read.",
+    "scope": "Audit of other actors uses only separately granted R09 minimal projection; R10 remains own actor only"
+  },
+  "errors": [
+    {
+      "http": 401,
+      "code": "AUTHENTICATION_REQUIRED",
+      "meaning": "Clear protected UI"
+    },
+    {
+      "http": 403,
+      "code": "ACTION_DENIED",
+      "meaning": "Own known context only"
+    },
+    {
+      "http": 404,
+      "code": "UNAVAILABLE",
+      "meaning": "Missing/foreign indistinguishable"
+    },
+    {
+      "http": 409,
+      "code": "CONTEXT_STALE",
+      "meaning": "Generation/manifest mismatch"
+    },
+    {
+      "http": 409,
+      "code": "REVISION_CONFLICT",
+      "meaning": "Explicit reread/review before new intent"
+    },
+    {
+      "http": 409,
+      "code": "IDEMPOTENCY_CONFLICT",
+      "meaning": "Same ID different content/principal denied"
+    },
+    {
+      "http": 422,
+      "code": "VALIDATION_FAILED",
+      "meaning": "Input/precondition outside contract, including NUMERIC_LIMIT or CASH_UNAVAILABLE; no clamp; report safe own-context guard reason"
+    },
+    {
+      "http": 429,
+      "code": "RATE_LIMITED",
+      "meaning": "No automatic mutation retry"
+    },
+    {
+      "http": 503,
+      "code": "AUTHORITY_UNAVAILABLE",
+      "meaning": "No facts/output"
+    },
+    {
+      "http": 503,
+      "code": "DEPENDENCY_UNAVAILABLE",
+      "meaning": "Includes unresolved precision or control unavailable"
+    },
+    {
+      "http": 504,
+      "code": "DEADLINE_EXCEEDED",
+      "meaning": "Command outcome may be UNKNOWN"
+    },
+    {
+      "http": 500,
+      "code": "INTERNAL_ERROR",
+      "meaning": "Safe correlation only"
+    }
+  ],
+  "limits": {
+    "policy": "LIMIT52-LOCAL-001",
+    "maxBusinessAuthJobs": 8,
+    "maxSerialControlOperations": 1,
+    "maxTotalLogicalJobs": 9,
+    "maxPGConnections": 10,
+    "maxControlConnections": 2,
+    "maxHTTPConnections": 32,
+    "maxHeadersBytes": 8192,
+    "maxBodyBytes": 32768,
+    "maxJSONDepth": 8,
+    "receiveDeadlineMs": 2000,
+    "responseDeadlineMs": 10000,
+    "observationThresholdMs": 12000,
+    "expiryReleasesTicket": false,
+    "maxGlobalAdmissionsPer60s": 120,
+    "maxSubjectAdmissionsPer60s": 30,
+    "maxSubjectCalculationsPer60s": 6,
+    "maxSubjectExportsPer60s": 2,
+    "maxSubjectActive": 2,
+    "maxSubjectMutationCalcExport": 1,
+    "maxLoginExchangesActive": 2,
+    "maxQueuedControlOperations": 8,
+    "clock": "primary real PG time for quota/auth; monotonic request deadline; not D6",
+    "maxTextUnicodeScalars": 500,
+    "maxTextUTF8Bytes": 2000,
+    "maxIdASCIIBytes": 96,
+    "maxQueryBytes": 4096,
+    "maxProtectedResponseUTF8Bytes": 1048576,
+    "responseOverflow": "Reject entire response with safe VALIDATION_FAILED/PROJECTION_TOO_LARGE; never truncate protected data",
+    "maxExpectedEntityRevisions": 128
+  },
+  "control": {
+    "tables": [
+      "admission_owner",
+      "admission_ticket",
+      "authority_guard"
+    ],
+    "states": [
+      "ADMITTED",
+      "RUNNING",
+      "DRAINING",
+      "QUARANTINED",
+      "RELEASED"
+    ],
+    "ownerModes": [
+      "CLOSED",
+      "READY",
+      "DRAINING",
+      "QUARANTINED"
+    ],
+    "ticketIdentity": [
+      "environment_id",
+      "ticket_id",
+      "ticket_generation",
+      "owner_epoch"
+    ],
+    "backendIdentity": [
+      "cluster_fingerprint",
+      "database",
+      "role",
+      "backend_pid",
+      "backend_start",
+      "registered_ticket_nonce"
+    ],
+    "releaseRequires": [
+      "retained registered child exit+close or verified never-started proof",
+      "fresh backend absence or verified never-connected proof",
+      "atomic matching ticket/generation/epoch"
+    ],
+    "prohibited": [
+      "client PID authority",
+      "automatic PID signaling",
+      "timeout/lease release",
+      "resetting counters on restart",
+      "financial writes via recovery",
+      "business credential admin"
+    ],
+    "uncertainty": "quarantine and preserve occupied capacity; private bounded recovery only"
+  },
+  "tests": [
+    {
+      "id": "ARCH52-Q01",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q02",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q03",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q04",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q05",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q06",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q07",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q08",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q09",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q10",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q11",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q12",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q13",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q14",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q15",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q16",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q17",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q18",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q19",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q20",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q21",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q22",
+      "status": "NOT_RUN",
+      "oracle": "ARCHITECTURE-AUTHORITY.md §9",
+      "runtimeNeeded": true
+    },
+    {
+      "id": "ARCH52-Q23",
+      "status": "NOT_RUN",
+      "oracle": "CASH52 candidate: receive leaves assignable unchanged, apply releases U only, valid post-service reversal can expose deficit while preserving cash/debt; all insufficient outflows denied",
+      "runtimeNeeded": true
+    }
+  ],
+  "requirements": [
+    "B1-R01",
+    "B1-R02",
+    "B1-R03",
+    "B1-R04",
+    "B1-R05",
+    "B1-R06",
+    "B1-R07",
+    "B1-R08",
+    "B1-R09",
+    "B1-R10",
+    "B1-R11",
+    "B1-R12",
+    "B1-R13",
+    "B1-R14",
+    "B1-R15",
+    "B1-R16",
+    "B1-R17",
+    "B1-R18",
+    "B1-R19",
+    "B1-R20",
+    "B1-R21",
+    "B1-R22",
+    "B1-R23",
+    "B1-R24",
+    "B2-R01",
+    "B2-R02",
+    "B2-R03",
+    "B2-R04"
+  ],
+  "crossCuttingRequirements": {
+    "B1-R01": "all context-bearing operations",
+    "B1-R21": "all protected operations",
+    "B1-R22": "UI contract accessibility for all API states",
+    "B1-R24": "full integrated demonstration + independent evidence"
+  },
+  "prohibitedCapabilities": [
+    "real finance",
+    "credit autoapproval",
+    "arbitrary limit changes",
+    "external API/data connector",
+    "legal signature",
+    "institutional identities",
+    "arbitrary SQL",
+    "direct business Data API",
+    "LLM money calculation"
+  ],
+  "canonicalization": {
+    "id": "CAN52-001",
+    "keys": "Closed known ASCII schema fields and allowed ASCII ID map keys, ordinal lexical order",
+    "strings": "Preserve valid Unicode scalar sequences; reject NUL/unpaired surrogate; no NFC normalization",
+    "duplicates": "Reject duplicate object keys before ordinary JSON parse; reject duplicate set IDs or duplicate right_id leaves before sorting",
+    "numbers": "Only bounded safe control integers with canonical decimal lexical form; reject scientific notation, nonfinite, -0; monetary/rate/revision values are canonical strings",
+    "encoding": "UTF8 without BOM, no whitespace outside strings, JSON required escapes only",
+    "arrayOrdering": {
+      "sortAfterDuplicateValidation": {
+        "economic_right_ids": "ID ascending",
+        "condition_ids": "ID ascending",
+        "financial_snapshot_ids": "ID ascending",
+        "allocations": "right_id ascending",
+        "partial_allocations": "right_id ascending"
+      },
+      "allOthers": "Preserve meaningful order; new schema-version rule required for any other normalization"
+    },
+    "hashIncludes": [
+      "effective_principal_id derived server-side",
+      "command_type",
+      "full context:institution_id/scenario_id/generation_id/run_id",
+      "expected_run_revision and expected_entity_revisions",
+      "contract_version",
+      "policy_version",
+      "payload"
+    ],
+    "hashExcludes": [
+      "request_id",
+      "network timestamps",
+      "session_id",
+      "epoch",
+      "grants",
+      "tokens",
+      "secrets"
+    ],
+    "commandId": "command_id is the separately stored idempotency key, not a content field; same key binds actor and digest permanently",
+    "digest": "SHA256",
+    "originActor": "Different effective principal cannot reuse original command identity; principal selection is never trusted from payload",
+    "authority": "Digest proves content only; current authority checked independently on every replay"
+  },
+  "stageActivation": {
+    "B1": "first authorized build only",
+    "B2": "commands C21/C22, R12 and confirming product paths remain disabled until B2 implementation and entry conditions; no generic client feature switch"
+  },
+  "primitives": {
+    "ID52": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,96}$",
+      "source": "MODEL-CATALOG.json context.identifier",
+      "semantics": "Published or server-issued identifier; matching lexical form never grants existence or access"
+    },
+    "VERSION52": {
+      "base": "ID52",
+      "semantics": "Exact immutable reference present in current publication manifest; no client-created version or implicit latest"
+    },
+    "REV52": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "maximum": "9223372036854775807",
+      "source": "MODEL-CATALOG.json context.revisionTransport"
+    },
+    "UUID52": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
+      "semantics": "Canonical lowercase UUIDv4 for request_id and command_id; not authority"
+    },
+    "TEXT52": {
+      "type": "string",
+      "minUnicodeScalarValues": 1,
+      "maxUnicodeScalarValues": 500,
+      "maxUTF8Bytes": 2000,
+      "nonblank": "At least one scalar outside Unicode White_Space; reject rather than silently trim",
+      "prohibited": "NUL, unpaired surrogate, C0/C1 controls except TAB/LF/CR",
+      "normalization": "Preserve valid supplied scalar sequence; no NFC, HTML or executable URL interpretation"
+    },
+    "IDSET52": {
+      "items": "ID52",
+      "minItems": 0,
+      "maxItems": 100,
+      "duplicates": "REJECT before canonical sorting; command may require nonempty"
+    },
+    "MONEY52": {
+      "source": "DEC52-MONEY in DATA-MONEY-CONTRACT.md and MODEL-CATALOG.json",
+      "write": "Known canonical decimal string, exactly2 fractional digits, no negative zero/scientific form; per action absolute<=10000000000.00 CLP; field-specific positive/nonnegative rule applies",
+      "projectionAbsoluteMax": "1000000000000000000.00"
+    },
+    "RATE52": {
+      "source": "DEC52-RATE in DATA-MONEY-CONTRACT.md and MODEL-CATALOG.json",
+      "numerator": "canonical nonnegative integer string <=1000000000000",
+      "denominator": "canonical positive integer string <=1000000000000",
+      "basis": "TOTAL_TERM|SIMPLE_PERIOD|ANNUAL_SIMPLE_ACT360",
+      "period_days": "required positive integer for SIMPLE_PERIOD; forbidden otherwise; allowed value fixed by published policy",
+      "decimalEntry": "UI converts at most12 fractional digits exactly; API accepts rational object only",
+      "eligibility": "Discount q<1 and accepted financial-policy guards still apply"
+    },
+    "DATE52": {
+      "type": "string",
+      "format": "YYYY-MM-DD valid Gregorian date",
+      "min": "2000-01-01",
+      "max": "2100-12-31",
+      "semantics": "Value/maturity date; narrower product/run rules prevail"
+    },
+    "TIMESTAMP52": {
+      "type": "string",
+      "format": "YYYY-MM-DDTHH:mm:ss.sssZ exactly24 ASCII characters; valid UTC Gregorian instant; no leap-second input",
+      "dateRange": "DATE52",
+      "semantics": "Explicit timestamp; C19 confined to D0..D0+3650 calendar days; auth uses separate real clock"
+    },
+    "PAGE52": {
+      "limit": "optional query canonical decimal integer1..100; default50",
+      "cursor": "optional opaque authenticated ASCII base64url string1..2048 bytes; max5min and never beyond current session expiry",
+      "binding": "operation, exact normalized selectors, projection, principal, session, authority/publication epochs and run revision where applicable",
+      "stale": "Changed binding/revision rejects; no silent page mixing"
+    },
+    "CLOSED52": {
+      "unknownFields": "REJECT",
+      "duplicateKeys": "REJECT before parser",
+      "null": "Forbidden unless field explicitly allows it",
+      "arrays": "Each collection has fixed item type/count; no generic object trees",
+      "query": "Unknown or duplicate query keys rejected; percent-decode exactly once as valid UTF8; no selector from request body on GET",
+      "requestId": "All operations require X-FOI-Request-ID UUID52; if a body has request_id it must match; browser must not put token/secret in URL"
+    }
+  },
+  "businessProfiles": [
+    "COMMERCIAL",
+    "OPERATIONS_FORMALIZATION",
+    "RISK",
+    "APPROVER",
+    "TREASURY_MAKER",
+    "TREASURY_CHECKER",
+    "COLLECTIONS",
+    "AUDIT_MANAGEMENT"
+  ],
+  "technicalCapabilities": {
+    "presenter.demo.control": "C19/C20 only, plus own allowlisted principal exchange; not a business profile or financial grant",
+    "rule": "Role membership alone never grants action/object access"
+  },
+  "authorityLocking": {
+    "guard": "One persistent authority_guard(environment_id) row for the isolated LOCAL-D6 environment; created only during authorized CLOSED bootstrap",
+    "lifecycle": "Never deleted, replaced or recycled while runtime active; missing/wrong environment or epoch => fail closed",
+    "decision": "Acquire shared guard before reading principal/session/grants/ACL/publication; hold throughout authority decision/domain transaction or bounded read projection",
+    "mutations": "ALL principal/session/grant/ACL/publication inserts, updates, deletes, suspensions, expiries recorded as mutations and revocations require exclusive guard FIRST, including A01/A03/A04 and publisher changes",
+    "phantomSafety": "Stable guard exists independently of any grant row; inserts/deletes/absent grant rows cannot escape the protocol",
+    "noUpgrade": "Authority writers request exclusive at transaction start; never upgrade after taking scenario/run locks",
+    "order": [
+      "admission owner epoch fence",
+      "authority_guard shared or exclusive according to operation",
+      "scenario shared or reset exclusive",
+      "run shared for read/exclusive for mutation",
+      "child objects ordered by full contextual key"
+    ],
+    "finalOutput": "Fresh separate transaction on same dedicated connection reacquires shared guard and rechecks authority/publication; old snapshot is not reused",
+    "writerBoundary": "Only private audited typed authority routines; no direct DML for app roles. Maintenance bootstrap/migration requires admission CLOSED and same guard protocol. Domain quote/ledger versions are domain writes, not grants/publication edits",
+    "cost": "Coarse environment guard deliberately serializes authority changes in this small local profile; distributed future profile needs new proof"
+  },
+  "cashProtection": {
+    "id": "CASH52-UNAPPLIED",
+    "status": "DOCUMENTED_CANDIDATE_OWNER_DECISION_PENDING",
+    "reviewSource": "DOMAIN-REVIEW.md §3; DOM52-01 pending reviewer readback",
+    "U": "Sum of confirmed contextual receipt amounts minus valid net applications; derived, nonnegative, not editable",
+    "immediateAssignable": "confirmed_cash - occupied_cash_reservations - minimum_buffer - U, before other dated commitments that must be counted exactly once",
+    "receive": "PAYMENT_RECEIVE increases cash and U equally; no automatic assignable capacity",
+    "apply": "PAYMENT_APPLY decreases U only; no cash change or automatic funding service",
+    "reverse": "APPLICATION_REVERSE increases U and receivable balance only; cash and completed funding service remain unchanged",
+    "negativeAfterCorrection": "Valid correction may reveal negative assignable cash; preserve correction and show deficit. Block insufficient new reservations/outflows, permit valid corrective reapplication. Never fabricate cash or undo served debt",
+    "guards": "C09/C13/C18 evaluate protected funds and dated commitments atomically with current run state. Planned movement and its own reservation represent one commitment, never double deduction. At confirmation replace own hold with actual flow atomically; funding service already represented in projection is not counted twice",
+    "noNewEndpoint": [
+      "RELEASE_UNAPPLIED",
+      "free classification",
+      "cash refund",
+      "cash receipt reversal"
+    ],
+    "separation": "U is not own capital, profit, nominal exposure or retention H; no assertion about institutional legal ownership",
+    "acceptance": "Proposed G52 engineering clarification anchored in B1-R11/B-KPI07, not prior owner acceptance or runtime validation"
+  }
+}

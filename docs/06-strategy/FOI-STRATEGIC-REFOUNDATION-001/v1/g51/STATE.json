@@ -1,0 +1,255 @@
+{
+  "id": "FOI-SR001-G51-STATE-001",
+  "version": "1.0",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "recordKind": "REVIEW_INPUT_SNAPSHOT",
+  "repository": "dante59/Financial",
+  "parentStrategySHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+  "mainSHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "authority": {
+    "owner": "Dante Toro",
+    "operator": "PE-00",
+    "source": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+    "approvalVerbatim": "Apruebo SR-D01 a SR-D05 del PR #43. Selecciono B por etapas: B1 factoring completo como primera demostración y B2 confirming compacto como ampliación. Apruebo preparar el nuevo contrato de producto y la revisión formal del alcance G50. Esta decisión no acepta todavía G51 ni autoriza programación, Figma, merge o infraestructura.",
+    "readback": "EXACT",
+    "claim": "SR001-G51-001",
+    "branch": "draft/strategic-refoundation-001-pe-00",
+    "pr": 43,
+    "exclusivePrefix": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g51/",
+    "githubWriter": "PE-00",
+    "historicalFilesMayChange": false
+  },
+  "decisions": [
+    {
+      "id": "SR-D01",
+      "state": "OWNER_ACCEPTED",
+      "scope": "Visión V2; referencia independiente Credyt"
+    },
+    {
+      "id": "SR-D02",
+      "state": "OWNER_ACCEPTED",
+      "scope": "B por etapas: B1 factoring completo primera demo; B2 confirming compacto ampliación"
+    },
+    {
+      "id": "SR-D03",
+      "state": "OWNER_ACCEPTED_AS_REQUIREMENT",
+      "scope": "Persistencia y acciones D6 como requisito de producto; no ejecución actual"
+    },
+    {
+      "id": "SR-D04",
+      "state": "OWNER_ACCEPTED",
+      "scope": "IA gradual, núcleo financiero determinístico"
+    },
+    {
+      "id": "SR-D05",
+      "state": "OWNER_ACCEPTED",
+      "scope": "Preparar contrato de producto y revisión formal del alcance G50"
+    }
+  ],
+  "observations": [
+    {
+      "id": "H-CREDYT-03a",
+      "source": "Observación informal transmitida por el propietario",
+      "statement": "Conseguir firma y desembolsar",
+      "evidenceState": "REPORTED_OBSERVATION",
+      "institutionallyValidated": false,
+      "quantification": "UNKNOWN_D7",
+      "candidateImpact": "Formalización versionada, controles de preparación, recursos por fecha y desembolso simulado"
+    },
+    {
+      "id": "H-CREDYT-03b",
+      "source": "Observación informal transmitida por el propietario",
+      "statement": "tasa de otros clientes es mas bajo",
+      "evidenceState": "REPORTED_OBSERVATION",
+      "comparator": "UNIDENTIFIED",
+      "institutionallyValidated": false,
+      "quantification": "UNKNOWN_D7",
+      "candidateImpact": "Comparación contractual de costos y líquido; desconocido o no comparable sin datos suficientes",
+      "supersededForComparatorIdentityBy": "H-CREDYT-03b.1"
+    },
+    {
+      "id": "H-CREDYT-03c",
+      "source": "Observación informal transmitida por el propietario",
+      "statement": "recursos de la financiera",
+      "evidenceState": "REPORTED_OBSERVATION",
+      "institutionallyValidated": false,
+      "quantification": "UNKNOWN_D7",
+      "candidateImpact": "Caja, fondeo utilizable, reservas, compromisos y recuperaciones por fecha"
+    },
+    {
+      "id": "H-CREDYT-03b.1",
+      "source": "Aclaración del propietario en respuesta durante ejecución",
+      "evidenceState": "REPORTED_OBSERVATION_WITH_PRIMARY_SOURCE_CHECK",
+      "referencedProviders": [
+        "Xepelin",
+        "Tanner"
+      ],
+      "comparatorIdentity": "REFERENCE_PROVIDER_IDENTIFIED",
+      "contractComparability": "UNKNOWN",
+      "institutionallyValidated": false,
+      "relativeRateClaim": "Percepción de menor tasa de Xepelin; no cotizaciones comparables aportadas",
+      "riskPolicyClaim": "Percepción de diferencias de criterios comerciales/tributarios; no políticas generales verificadas",
+      "candidateImpact": "Comparar costo y condiciones con evidencia; separar antecedentes comerciales y deuda tributaria, fuente/corte/estado/revisión; no reglas ni scoring inferidos",
+      "evidence": "evidence/DISCOVERY-DELTA.md",
+      "sourceRecord": "https://github.com/dante59/Financial/issues/1#issuecomment-7487101772"
+    }
+  ],
+  "codex": {
+    "selectedByOwner": true,
+    "purpose": "Futura construcción de la aplicación",
+    "implementationAuthorized": false,
+    "dispatchState": "NOT_SENT",
+    "environmentAuthenticated": "NOT_VERIFIED",
+    "accountConcurrency": "NOT_VERIFIED",
+    "futureUnits": "evidence/DISPATCH-CANDIDATES.json",
+    "prerequisites": [
+      "G51 identificado y aceptado",
+      "G52 y contratos técnicos resueltos",
+      "Autorización explícita de programación delimitada",
+      "Entorno permitido y capacidad efectiva verificados",
+      "Entradas por SHA y rutas exclusivas",
+      "Oráculos y revisión independiente",
+      "Integración controlada"
+    ],
+    "localObservation": "Ayuda de instalación consultada por PE-05; no demuestra login, capacidades de cuenta ni autorización",
+    "applicationRuntime": "NOT_RUN"
+  },
+  "gates": [
+    {
+      "id": "G50",
+      "historicalState": "AUTHORIZED_HISTORICAL_PRESERVED",
+      "scopeAmendment": "OWNER_SCOPE_DECISION_ACCEPTED_DOCUMENTED_ADDENDUM",
+      "evidence": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618"
+    },
+    {
+      "id": "G51",
+      "state": "OWNER_DECISION_PENDING",
+      "preparation": "CANDIDATE_UNDER_DOCUMENTARY_REVIEW",
+      "acceptance": null
+    },
+    {
+      "id": "G52",
+      "state": "BLOCKED_FOR_IMPLEMENTATION",
+      "open": [
+        "SEC20-B04/LIMIT14",
+        "Contratos de escritura D6/autorización",
+        "Precisión y serialización numérica",
+        "Persistencia/eventos/idempotencia",
+        "Entorno y plan de pruebas",
+        "Autorización de programación"
+      ]
+    },
+    {
+      "id": "G53",
+      "state": "NOT_AUTHORIZED",
+      "exitAdaptation": "PROPOSED_D6_CONTROLLED_ACTIONS"
+    },
+    {
+      "id": "G54",
+      "state": "NOT_AUTHORIZED",
+      "exitAdaptation": "PROPOSED_B1_B2_ACCEPTANCE_INSTEAD_OF_HISTORICAL_THREE_VIEWS"
+    },
+    {
+      "id": "G55",
+      "state": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "OLA6",
+      "state": "BLOCKED"
+    }
+  ],
+  "roleContinuity": {
+    "registeredRoles": 33,
+    "newPermanentRoles": 0,
+    "previousStrategicPrompts": 33,
+    "permanentChatsCreatedInThisUnit": 0,
+    "historicalConversationEvidence": {
+      "source": "Extractos de conversaciones del proyecto aportados en el contexto de esta sesión",
+      "dateOfExcerpts": "2026-12-04",
+      "roleIDs": [
+        "PE-03",
+        "SA-PE-07",
+        "SA-PE-19",
+        "PE-07",
+        "SA-PE-20",
+        "SA-PE-08",
+        "PE-02",
+        "SA-PE-04",
+        "SA-PE-02"
+      ],
+      "existence": "HISTORICAL_CONTEXT_OBSERVED",
+      "currentIdentityAndActivity": "NOT_VERIFIED",
+      "reactivatedByThisUnit": false
+    },
+    "temporaryWorkers": "Ver evidencia de despachos y recibo final; no equivale a conversaciones permanentes"
+  },
+  "preservation": {
+    "originalMainBlobs": 222,
+    "originalEngineeringPRs": 33,
+    "strategicParentFiles": 51,
+    "researchReportsOrFiches": 28,
+    "engineeringDeliverables": 32,
+    "policy": "Conservar rutas, contenido y estados históricos; no aceptación retrospectiva",
+    "reserves": [
+      "OLA1 fichas parciales/originales",
+      "R07-C original/hash/resultado reportado",
+      "R11 defensa privada",
+      "R12 datos/licencias/representatividad",
+      "R13 no aceptado retrospectivamente",
+      "PG/RLS/concurrencia/seguridad/restore no probados"
+    ]
+  },
+  "units": [
+    {
+      "task": "SR001-G51-PE01-PRODUCT",
+      "role": "PE-01",
+      "temporaryAgent": "/root/g51_product_pe01",
+      "state": "RETURNED_FOR_REVIEW",
+      "output": "01-PRODUCT-CONTRACT.md"
+    },
+    {
+      "task": "SR001-G51-PE02-DOMAIN",
+      "role": "PE-02",
+      "temporaryAgent": "/root/sr_domain_pe02",
+      "state": "RETURNED_FOR_REVIEW",
+      "output": "02-FINANCIAL-WORKFLOW-CONTRACT.md"
+    },
+    {
+      "task": "SR001-G51-PE05-CODEX",
+      "role": "PE-05",
+      "temporaryAgent": "/root/g51_codex_pe05",
+      "state": "RETURNED_FOR_REVIEW",
+      "output": "03-CODEX-READINESS-PLAN.md"
+    },
+    {
+      "task": "SR001-G51-PE00-CONTROL",
+      "role": "PE-00",
+      "temporaryAgent": "/root",
+      "state": "INTEGRATED_FOR_REVIEW",
+      "output": "00-DECISIONS-G50-ADDENDUM.md"
+    },
+    {
+      "task": "SR001-G51-PE07-REVIEW",
+      "role": "PE-07",
+      "temporaryAgent": "/root/sr_review_pe07",
+      "state": "INDEPENDENT_REVIEW_IN_PROGRESS",
+      "output": "04-INDEPENDENT-REVIEW.md"
+    }
+  ],
+  "review": {
+    "inputManifest": "evidence/REVIEW-INPUT-MANIFEST.json",
+    "independentReport": "04-INDEPENDENT-REVIEW.md",
+    "findings": "evidence/QA-FINDINGS.json",
+    "result": "SEE_INDEPENDENT_REPORT",
+    "softwareTests": "NOT_RUN",
+    "productContractOwnerAcceptance": "NOT_GRANTED_G51"
+  },
+  "publication": {
+    "mode": "DRAFT",
+    "newFilesOnly": true,
+    "finalCommit": "Recorded by PE-00 in final issue #1 RETURN after publication to avoid self-reference",
+    "verification": "Remote content/blob/diff checks recorded in final RETURN",
+    "supersedingStateRule": "This is the frozen review input snapshot; independent review and final master receipt describe later events"
+  }
+}

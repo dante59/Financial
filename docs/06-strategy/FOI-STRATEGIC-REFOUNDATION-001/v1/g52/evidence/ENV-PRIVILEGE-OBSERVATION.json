@@ -1,0 +1,11 @@
+{
+  "id": "SR001-G52-ENV-PRIVILEGE-OBSERVATION",
+  "date": "2026-12-07",
+  "scope": "Read-only current executor effective UID and platform; no identity database, process, credentials, services or account changes",
+  "system": "Linux",
+  "architecture": "x86_64",
+  "effective_uid": 1000,
+  "nonprivileged_uid": true,
+  "root_postgres_init_eligible": true,
+  "future_environment_authorized": false
+}
