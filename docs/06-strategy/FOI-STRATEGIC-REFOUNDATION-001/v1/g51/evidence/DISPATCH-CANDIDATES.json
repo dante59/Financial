@@ -1,0 +1,1094 @@
+{
+  "schema_version": "1.0-CANDIDATE",
+  "artifact": "SR001-G51-CODEX-DISPATCH-CANDIDATES",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "status": "PREPARED_NOT_DISPATCHED",
+  "implementation_tool_selected": "CODEX",
+  "implementation_authorized": false,
+  "codex_ready": false,
+  "strategic_source_sha": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+  "main_observed_sha": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "owner_authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+  "activation_required": {
+    "accepted_product_sha": null,
+    "accepted_engineering_sha": null,
+    "explicit_coding_authority_url": null,
+    "execution_surface": null,
+    "worktree_path": null,
+    "runtime_and_db_versions": null,
+    "exact_file_allowlists": null,
+    "allowed_commands": null,
+    "reviewer_assignment": null,
+    "current_claim_url": null
+  },
+  "activation_rule": "No lanzar ningún prompt mientras un campo requerido siga sin resolver o contradiga autoridad. Los null representan ausencia de activación, no instrucciones de usar defaults.",
+  "unit_count": 8,
+  "units": [
+    {
+      "id": "CDX-B1-01",
+      "title": "Fundamento local y contratos D6",
+      "responsible_role": "PE-08",
+      "review": "PE-03 y PE-05 revisan contrato; PE-07 revisa evidencia de identidad/aislamiento independientemente.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [],
+      "product_requirements": [
+        "B1-R01",
+        "B1-R19",
+        "B1-R21",
+        "B1-R24"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-01",
+        "MESSAGE_ID": "CDX-B1-01-CANDIDATE-V1",
+        "AGENT_ID": "PE-08",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b1-01-foundation (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/9",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B1",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Materializar la fundación local aprobada: contratos tipados, fixture D6 integrado, contexto de autoridad y persistencia, sin funciones financieras externas.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [],
+        "INPUTS": {
+          "requirements": [
+            "B1-R01",
+            "B1-R19",
+            "B1-R21",
+            "B1-R24"
+          ],
+          "financial_contract": [
+            "FW-INV01",
+            "FW-INV07",
+            "FW-INV18"
+          ],
+          "scenario_catalog": [
+            "WF12"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Consumir ER, grants/RLS, API y políticas aceptadas por PE03/05; crear sólo estructura y dependencias fijadas. Un solo escritor mantiene manifests, lockfile y configuración. Si una dependencia no existe o la versión difiere, registrar bloqueo sin instalar alternativas arbitrarias.",
+        "DELIVERABLES": "Proyecto local reproducible, contratos compartidos versionados, esquema/migración/fixture permitidos, adaptadores mínimos y manifiesto de runtime/DB; devolver inventario exacto de archivos raíz escritos.",
+        "EXCLUSIVE_PATHS": [
+          "packages/contracts/**",
+          "packages/fixtures/**",
+          "db/schema/**",
+          "db/migrations/**",
+          "apps/api/platform/**",
+          "tests/platform/**",
+          "ROOT_CONFIG_EXACT_ALLOWLIST_REQUIRED"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Arranque reproducible desde el baseline técnico y las versiones fijadas, con datos exclusivamente D6 y sin red financiera.",
+          "Cada ejecución conserva institution/scenario/run/versión; reset no contamina otro run ni restaura autoridad revocada.",
+          "Ninguna selección de rol o identificador enviado por UI concede permiso; las pruebas de RLS usan PostgreSQL real cuando ese contrato sea parte del lote.",
+          "El cambio se limita a la allowlist, con archivos raíz enumerados expresamente antes de iniciar."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "Arranque reproducible desde el baseline técnico y las versiones fijadas, con datos exclusivamente D6 y sin red financiera.",
+            "Cada ejecución conserva institution/scenario/run/versión; reset no contamina otro run ni restaura autoridad revocada.",
+            "Ninguna selección de rol o identificador enviado por UI concede permiso; las pruebas de RLS usan PostgreSQL real cuando ese contrato sea parte del lote.",
+            "El cambio se limita a la allowlist, con archivos raíz enumerados expresamente antes de iniciar."
+          ],
+          "negative": "Intentar acceder a un escenario ajeno, usar un grant revocado o resetear con identidad vieja debe rechazarse sin revelar ni cambiar hechos.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-03 y PE-05 revisan contrato; PE-07 revisa evidencia de identidad/aislamiento independientemente."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    },
+    {
+      "id": "CDX-B1-02",
+      "title": "Motor financiero determinístico",
+      "responsible_role": "PE-05",
+      "review": "PE-02 valida semántica; PE-07/SA-PE-19 verifica oráculos de forma independiente.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-01"
+      ],
+      "product_requirements": [
+        "B1-R05",
+        "B1-R06",
+        "B1-R18",
+        "B1-R23"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-02",
+        "MESSAGE_ID": "CDX-B1-02-CANDIDATE-V1",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b1-02-financial-engine (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B1",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Implementar el único motor de cotización, comparación de costo y contribución bajo política CLP/fecha/precisión aprobada; producir razones verificables.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [
+          "CDX-B1-01"
+        ],
+        "INPUTS": {
+          "requirements": [
+            "B1-R05",
+            "B1-R06",
+            "B1-R18",
+            "B1-R23"
+          ],
+          "financial_contract": [
+            "FW-INV03",
+            "FW-INV04",
+            "FW-INV15",
+            "FW-INV16"
+          ],
+          "scenario_catalog": [
+            "WF05",
+            "WF08",
+            "WF09"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Reutilizar fórmulas y el caso 10M/9,8M/7,84M/69.600 del contrato financiero, con sus supuestos. Aplicar rangos/redondeo explicitados y diferenciar valores esperados, devengados y caja. No definir tasas internas de Credyt ni duplicar fórmula en UI.",
+        "DELIVERABLES": "Funciones puras tipadas, contratos de error/estado, resultados por versión y pruebas con oráculos independientes ya aprobados; ningún saldo persistente modificado por calcular.",
+        "EXCLUSIVE_PATHS": [
+          "packages/financial-engine/**",
+          "tests/financial-engine/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Todos los importes concilian con oráculo versionado y política monetaria, incluidas fronteras y residuos.",
+          "Comparación sólo si monto, plazo, líquido, fees y condiciones pertinentes permiten la medida definida; faltantes producen NOT_COMPARABLE.",
+          "La reducción sintética 2%→1,8% muestra líquido y contribución correctos sin inferir que es una tarifa real.",
+          "Los resultados conservan inputs/corte/versión y pueden reproducirse sin el LLM."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "Todos los importes concilian con oráculo versionado y política monetaria, incluidas fronteras y residuos.",
+            "Comparación sólo si monto, plazo, líquido, fees y condiciones pertinentes permiten la medida definida; faltantes producen NOT_COMPARABLE.",
+            "La reducción sintética 2%→1,8% muestra líquido y contribución correctos sin inferir que es una tarifa real.",
+            "Los resultados conservan inputs/corte/versión y pueden reproducirse sin el LLM."
+          ],
+          "negative": "Monto fuera de rango, horizonte incompatible o comisiones omitidas no producen un resultado silenciosamente válido ni un ranking comercial.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-02 valida semántica; PE-07/SA-PE-19 verifica oráculos de forma independiente."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    },
+    {
+      "id": "CDX-B1-03",
+      "title": "Expediente, firma y decisión simuladas",
+      "responsible_role": "PE-05",
+      "review": "PE-02 y PE-04 revisan flujo; PE-07 verifica autoridad y trazabilidad.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-01"
+      ],
+      "product_requirements": [
+        "B1-R02",
+        "B1-R03",
+        "B1-R04",
+        "B1-R07",
+        "B1-R08",
+        "B1-R09",
+        "B1-R10",
+        "B1-R15"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-03",
+        "MESSAGE_ID": "CDX-B1-03-CANDIDATE-V1",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b1-03-origination (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B1",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Conectar oportunidad/empresa/derechos con expediente, pendientes, firma simulada versionada y decisión humana ficticia con segregación.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [
+          "CDX-B1-01"
+        ],
+        "INPUTS": {
+          "requirements": [
+            "B1-R02",
+            "B1-R03",
+            "B1-R04",
+            "B1-R07",
+            "B1-R08",
+            "B1-R09",
+            "B1-R10",
+            "B1-R15"
+          ],
+          "financial_contract": [
+            "FW-INV01",
+            "FW-INV02",
+            "FW-INV05",
+            "FW-INV06",
+            "FW-INV07"
+          ],
+          "scenario_catalog": [
+            "WF01",
+            "WF02",
+            "WF04"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Consumir contratos de cotización y autoridad congelados, usando dobles tipados sólo donde el consumidor sea explícito. Conservar documento presente versus verificado, firma PENDING/SIMULATED_COMPLETE/STALE y decisión vigente/invalidada. Evaluación incompleta no acredita solvencia.",
+        "DELIVERABLES": "Comandos y consultas de originación aprobados, transición de estados por ejes, trazas de pendientes/esperas y pruebas de precondiciones. No firma electrónica legal, contacto ni cesión.",
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/origination/**",
+          "tests/origination/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Cambiar una condición material invalida la firma/decisión afectada sin borrar el evento anterior.",
+          "Principal comercial no se autoaprueba y una decisión no reserva recursos ni confirma desembolso.",
+          "Cada pendiente conserva responsable, estado, versión y tiempos según el contrato de métricas.",
+          "Los derechos elegibles pertenecen al contexto y no se incorporan por identificador global sin autorización."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "Cambiar una condición material invalida la firma/decisión afectada sin borrar el evento anterior.",
+            "Principal comercial no se autoaprueba y una decisión no reserva recursos ni confirma desembolso.",
+            "Cada pendiente conserva responsable, estado, versión y tiempos según el contrato de métricas.",
+            "Los derechos elegibles pertenecen al contexto y no se incorporan por identificador global sin autorización."
+          ],
+          "negative": "Firma simulada antigua, analista sin permiso o expediente incompleto impiden la transición dependiente; la urgencia comercial no elimina el control.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-02 y PE-04 revisan flujo; PE-07 verifica autoridad y trazabilidad."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    },
+    {
+      "id": "CDX-B1-04",
+      "title": "Recursos y desembolso simulado",
+      "responsible_role": "PE-05",
+      "review": "PE-02/PE-03 revisan integridad; PE-07/SA-PE-19/20 revisan números y carreras.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-02",
+        "CDX-B1-03"
+      ],
+      "product_requirements": [
+        "B1-R11",
+        "B1-R12",
+        "B1-R13",
+        "B1-R14"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-04",
+        "MESSAGE_ID": "CDX-B1-04-CANDIDATE-V1",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b1-04-capital-disbursement (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B1",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Controlar recursos fechados y convertir una intención válida en un único efecto de desembolso D6 y exposición, preservando reservas y resultado incierto.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [
+          "CDX-B1-02",
+          "CDX-B1-03"
+        ],
+        "INPUTS": {
+          "requirements": [
+            "B1-R11",
+            "B1-R12",
+            "B1-R13",
+            "B1-R14"
+          ],
+          "financial_contract": [
+            "FW-INV08",
+            "FW-INV09",
+            "FW-INV10",
+            "FW-INV11",
+            "FW-INV12",
+            "FW-INV13"
+          ],
+          "scenario_catalog": [
+            "WF03",
+            "WF04",
+            "WF09"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Revalidar al comando los contratos, permisos y expected version. Reserva financiera distinta de admisión técnica LIMIT14. Sin capacidad confirmada no financiar, aunque exista cupo. Confirmar efecto y ledger dentro del protocolo aceptado; no reintentar ciegamente UNKNOWN.",
+        "DELIVERABLES": "Disponibilidad por fecha/fuente, reserva y liberación conciliadas, predicado READY_TO_DISBURSE_SIMULATED, programación/confirmación y evidencia de idempotencia/concurrencia permitida.",
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/treasury/**",
+          "apps/api/modules/disbursement/**",
+          "tests/treasury/**",
+          "tests/disbursement/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Reserva vencida sigue ocupando recursos hasta liberación confirmada; sólo el dueño/identidad/generación correctos la libera.",
+          "Insuficiencia de caja o fondeo por fecha bloquea independientemente de límite comercial.",
+          "Duplicado de misma intención produce el mismo efecto contractual y no una segunda colocación; payload incompatible se rechaza.",
+          "UNKNOWN conserva indisponibilidad y requiere reconciliación; FAILED sólo cuando efecto cero esté confirmado."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "Reserva vencida sigue ocupando recursos hasta liberación confirmada; sólo el dueño/identidad/generación correctos la libera.",
+            "Insuficiencia de caja o fondeo por fecha bloquea independientemente de límite comercial.",
+            "Duplicado de misma intención produce el mismo efecto contractual y no una segunda colocación; payload incompatible se rechaza.",
+            "UNKNOWN conserva indisponibilidad y requiere reconciliación; FAILED sólo cuando efecto cero esté confirmado."
+          ],
+          "negative": "Dos intenciones que compiten por los mismos recursos no deben superar la capacidad; un callback tardío no libera/consume otra reserva. No ejecutar si G52-LIMIT14 aplicable sigue abierto.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-02/PE-03 revisan integridad; PE-07/SA-PE-19/20 revisan números y carreras."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    },
+    {
+      "id": "CDX-B1-05",
+      "title": "Cartera, aplicaciones y recuperación",
+      "responsible_role": "PE-05",
+      "review": "PE-02 valida dominio; PE-07/SA-PE-19 verifica reconciliaciones.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-04"
+      ],
+      "product_requirements": [
+        "B1-R16",
+        "B1-R17",
+        "B1-R18"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-05",
+        "MESSAGE_ID": "CDX-B1-05-CANDIDATE-V1",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b1-05-portfolio (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B1",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Conservar cartera, vencimientos, dinero sintético recibido/aplicado, reverso elegible y repercusión de atraso sobre recursos.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [
+          "CDX-B1-04"
+        ],
+        "INPUTS": {
+          "requirements": [
+            "B1-R16",
+            "B1-R17",
+            "B1-R18"
+          ],
+          "financial_contract": [
+            "FW-INV13",
+            "FW-INV14",
+            "FW-INV15",
+            "FW-INV16",
+            "FW-INV17"
+          ],
+          "scenario_catalog": [
+            "WF06",
+            "WF07",
+            "WF08",
+            "WF09"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Consumir movimientos confirmados de desembolso; no materializar una segunda operación desde un evento leído. Separar principal, ingreso, costo, esperado y realizado. Los escenarios alternativos no suman como cartera simultánea. Mantener corrección histórica REV19-02.",
+        "DELIVERABLES": "Consultas y comandos de cartera aprobados, aging/contexto temporal, aplicación parcial y reverso de remanente, reconciliación de caja/exposición y pruebas documentadas.",
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/portfolio/**",
+          "tests/portfolio/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Cobro recibido y aplicación son estados distintos y conciliables.",
+          "Un reverso cancela sólo el remanente elegible, conserva la historia y no crea un saldo negativo no autorizado.",
+          "Un atraso modifica la disponibilidad proyectada sin crear extensión de deuda ni refinanciación por defecto.",
+          "Margen gerencial y caja no cuentan principal como ingreso ni descuentan dos veces la misma pérdida esperada."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "Cobro recibido y aplicación son estados distintos y conciliables.",
+            "Un reverso cancela sólo el remanente elegible, conserva la historia y no crea un saldo negativo no autorizado.",
+            "Un atraso modifica la disponibilidad proyectada sin crear extensión de deuda ni refinanciación por defecto.",
+            "Margen gerencial y caja no cuentan principal como ingreso ni descuentan dos veces la misma pérdida esperada."
+          ],
+          "negative": "Pago duplicado, aplicación superior al saldo o reverso ya consumido se rechazan/conciliarán según la identidad aprobada; no se edita un saldo para hacer pasar la prueba.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-02 valida dominio; PE-07/SA-PE-19 verifica reconciliaciones."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    },
+    {
+      "id": "CDX-B1-06",
+      "title": "Interfaz y evidencia integradas",
+      "responsible_role": "PE-06",
+      "review": "PE-04 revisa UX/accesibilidad; PE-05 contrato de servicio; PE-07 independencia.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-01"
+      ],
+      "product_requirements": [
+        "B1-R01",
+        "B1-R02",
+        "B1-R03",
+        "B1-R04",
+        "B1-R05",
+        "B1-R06",
+        "B1-R07",
+        "B1-R08",
+        "B1-R09",
+        "B1-R10",
+        "B1-R11",
+        "B1-R12",
+        "B1-R13",
+        "B1-R14",
+        "B1-R15",
+        "B1-R16",
+        "B1-R17",
+        "B1-R18",
+        "B1-R19",
+        "B1-R20",
+        "B1-R21",
+        "B1-R22",
+        "B1-R23"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-06",
+        "MESSAGE_ID": "CDX-B1-06-CANDIDATE-V1",
+        "AGENT_ID": "PE-06",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b1-06-workspace (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/7",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B1",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Construir los seis espacios y el expediente con acciones efectivamente permitidas, estados explícitos y explicación del costo, bloqueos y recursos.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [
+          "CDX-B1-01"
+        ],
+        "INPUTS": {
+          "requirements": [
+            "B1-R01",
+            "B1-R02",
+            "B1-R03",
+            "B1-R04",
+            "B1-R05",
+            "B1-R06",
+            "B1-R07",
+            "B1-R08",
+            "B1-R09",
+            "B1-R10",
+            "B1-R11",
+            "B1-R12",
+            "B1-R13",
+            "B1-R14",
+            "B1-R15",
+            "B1-R16",
+            "B1-R17",
+            "B1-R18",
+            "B1-R19",
+            "B1-R20",
+            "B1-R21",
+            "B1-R22",
+            "B1-R23"
+          ],
+          "financial_contract": [
+            "FW-INV01",
+            "FW-INV02",
+            "FW-INV03",
+            "FW-INV04",
+            "FW-INV05",
+            "FW-INV06",
+            "FW-INV07",
+            "FW-INV08",
+            "FW-INV09",
+            "FW-INV10",
+            "FW-INV11",
+            "FW-INV12",
+            "FW-INV13",
+            "FW-INV14",
+            "FW-INV15",
+            "FW-INV16",
+            "FW-INV17",
+            "FW-INV18"
+          ],
+          "scenario_catalog": [
+            "WF01",
+            "WF02",
+            "WF03",
+            "WF04",
+            "WF05",
+            "WF06",
+            "WF07",
+            "WF08",
+            "WF09",
+            "WF12"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Usar dobles contractuales sólo para desarrollo/interacción identificados; consumir importes del motor, no recalcularlos en UI. No confundir sesión/rol de demostración con autoridad. Limpiar resultado anterior cuando cambia contexto y no mostrar éxito frente a respuesta incierta.",
+        "DELIVERABLES": "Interfaz conectable a contratos congelados, navegación accesible, estados de error/vacío/conflicto, evidencia D6 y pruebas de interacción. Integración final necesita B1-02…05.",
+        "EXCLUSIVE_PATHS": [
+          "apps/web/**",
+          "tests/ui/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Preparación, firma, reserva, programación y confirmación se presentan separadas, con acción y explicación válidas.",
+          "Teclado, foco, etiquetas y equivalentes tabulares de gráficos cubren el recorrido aprobado; estado desconocido no se representa como cero.",
+          "Una respuesta tardía no habilita una acción de otra versión/contexto.",
+          "Export conserva contexto, D6, permiso e integridad sin datos privados; prueba con dobles no se informa como prueba de backend o RLS."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "Preparación, firma, reserva, programación y confirmación se presentan separadas, con acción y explicación válidas.",
+            "Teclado, foco, etiquetas y equivalentes tabulares de gráficos cubren el recorrido aprobado; estado desconocido no se representa como cero.",
+            "Una respuesta tardía no habilita una acción de otra versión/contexto.",
+            "Export conserva contexto, D6, permiso e integridad sin datos privados; prueba con dobles no se informa como prueba de backend o RLS."
+          ],
+          "negative": "Cambiar rol desde payload, recibir denegación, perder vigencia o cambiar de escenario retira datos/acciones que ya no correspondan; no existe fallback a privilegios mayores.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-04 revisa UX/accesibilidad; PE-05 contrato de servicio; PE-07 independencia."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    },
+    {
+      "id": "CDX-B1-07",
+      "title": "Integración y evidencia reproducible B1",
+      "responsible_role": "PE-08",
+      "review": "PE-07 independiente con especialidades PE-02/03/04/05/06; aceptación del gate sólo Dante.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-02",
+        "CDX-B1-03",
+        "CDX-B1-04",
+        "CDX-B1-05",
+        "CDX-B1-06"
+      ],
+      "product_requirements": [
+        "B1-R01",
+        "B1-R02",
+        "B1-R03",
+        "B1-R04",
+        "B1-R05",
+        "B1-R06",
+        "B1-R07",
+        "B1-R08",
+        "B1-R09",
+        "B1-R10",
+        "B1-R11",
+        "B1-R12",
+        "B1-R13",
+        "B1-R14",
+        "B1-R15",
+        "B1-R16",
+        "B1-R17",
+        "B1-R18",
+        "B1-R19",
+        "B1-R20",
+        "B1-R21",
+        "B1-R22",
+        "B1-R23",
+        "B1-R24"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B1-07",
+        "MESSAGE_ID": "CDX-B1-07-CANDIDATE-V1",
+        "AGENT_ID": "PE-08",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b1-07-integration (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/9",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B1",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Ensamblar SHAs revisados y demostrar el recorrido B1 completo con el servicio/base efectivos y escenarios negativos trazables.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [
+          "CDX-B1-02",
+          "CDX-B1-03",
+          "CDX-B1-04",
+          "CDX-B1-05",
+          "CDX-B1-06"
+        ],
+        "INPUTS": {
+          "requirements": [
+            "B1-R01",
+            "B1-R02",
+            "B1-R03",
+            "B1-R04",
+            "B1-R05",
+            "B1-R06",
+            "B1-R07",
+            "B1-R08",
+            "B1-R09",
+            "B1-R10",
+            "B1-R11",
+            "B1-R12",
+            "B1-R13",
+            "B1-R14",
+            "B1-R15",
+            "B1-R16",
+            "B1-R17",
+            "B1-R18",
+            "B1-R19",
+            "B1-R20",
+            "B1-R21",
+            "B1-R22",
+            "B1-R23",
+            "B1-R24"
+          ],
+          "financial_contract": [
+            "FW-INV01",
+            "FW-INV02",
+            "FW-INV03",
+            "FW-INV04",
+            "FW-INV05",
+            "FW-INV06",
+            "FW-INV07",
+            "FW-INV08",
+            "FW-INV09",
+            "FW-INV10",
+            "FW-INV11",
+            "FW-INV12",
+            "FW-INV13",
+            "FW-INV14",
+            "FW-INV15",
+            "FW-INV16",
+            "FW-INV17",
+            "FW-INV18"
+          ],
+          "scenario_catalog": [
+            "WF01",
+            "WF02",
+            "WF03",
+            "WF04",
+            "WF05",
+            "WF06",
+            "WF07",
+            "WF08",
+            "WF09",
+            "WF12"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Consumir las entregas por SHA con writer único. Cualquier defecto de dominio vuelve a su productor; no reescribir fórmulas en integración. Ejecutar sólo las pruebas aprobadas relevantes, registrar NOT_RUN real y revisar con PE07 que no produjo la implementación.",
+        "DELIVERABLES": "Release candidate local identificada, matriz requisito→test→resultado, manifiesto de versiones/datos, guion de demo, hallazgos y procedimiento de parada. No declarar G54/G55 aceptados.",
+        "EXCLUSIVE_PATHS": [
+          "apps/api/composition/**",
+          "tests/integration/**",
+          "tests/security/**",
+          "tests/e2e/**",
+          "docs/07-delivery/b1/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "B1-R01…24 tienen evidencia del resultado observable o bloqueo explícito, sin ocultar un Must incumplido.",
+          "Flujo completo desde oportunidad a recuperación y export concilia datos, dinero, estados y permisos en la misma revisión.",
+          "Pruebas de seguridad/concurrencia se ejecutan sobre el mecanismo real; mocks no sustituyen RLS.",
+          "No quedan P0/P1 abiertos para recomendar el gate salvo decisión expresa aplicable del propietario, sin ampliar autoridad automáticamente."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "B1-R01…24 tienen evidencia del resultado observable o bloqueo explícito, sin ocultar un Must incumplido.",
+            "Flujo completo desde oportunidad a recuperación y export concilia datos, dinero, estados y permisos en la misma revisión.",
+            "Pruebas de seguridad/concurrencia se ejecutan sobre el mecanismo real; mocks no sustituyen RLS.",
+            "No quedan P0/P1 abiertos para recomendar el gate salvo decisión expresa aplicable del propietario, sin ampliar autoridad automáticamente."
+          ],
+          "negative": "Revocación, contexto ajeno, cambio material, insuficiencia de recursos, duplicado, UNKNOWN, pago parcial/reverso y reset prueban fallos de forma reproducible sin efectos reales.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-07 independiente con especialidades PE-02/03/04/05/06; aceptación del gate sólo Dante."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    },
+    {
+      "id": "CDX-B2-01",
+      "title": "Ampliación compacta confirming",
+      "responsible_role": "PE-05",
+      "review": "PE-02 valida diferencia financiera; PE-06/PE-04 interfaz; PE-07 independiente.",
+      "state": "PREPARED_NOT_DISPATCHED",
+      "branch_created": false,
+      "execution_started": false,
+      "dependencies": [
+        "CDX-B1-07"
+      ],
+      "product_requirements": [
+        "B2-R01",
+        "B2-R02",
+        "B2-R03",
+        "B2-R04"
+      ],
+      "prompt": {
+        "TASK_ID": "CDX-B2-01",
+        "MESSAGE_ID": "CDX-B2-01-CANDIDATE-V1",
+        "AGENT_ID": "PE-05",
+        "PARENT_AGENT_ID": "PE-00",
+        "AUTHORITY": "Hoy sólo preparación documental autorizada en issuecomment-7486740618. FUTURE_EXECUTION_REQUIRES_EXPLICIT_CODING_AUTHORITY; no interpretar este JSON como permiso.",
+        "REPOSITORY": "https://github.com/dante59/Financial",
+        "BASE_SHA": "UNRESOLVED_FOR_EXECUTION; fijar HEAD técnico aceptado antes del despacho. main observado 187fcc4ea6dc274d2a9870cc0c02aff51816befd no habilita implementación.",
+        "BRANCH": "codex/foi-b2-01-confirming (PROPOSED_NOT_CREATED; comprobar inexistencia o continuidad antes de reservar)",
+        "ISSUE": "https://github.com/dante59/Financial/issues/6",
+        "MODE": "PREPARED_NOT_DISPATCHED. Hoy READ_ONLY; no ejecución de código. La modalidad de implementación debe ser reemplazada mediante encargo autorizado y registrado.",
+        "PHASE": "D futura construcción local B2",
+        "GATE": "G51 pendiente; G52 abierto; implementación bloqueada. Antes de activación verificar gates/autoridad exactos y vetos del lote.",
+        "OBJECTIVE": "Añadir programa comprador/proveedores y anticipo elegible con exposición consolidada, compartiendo controles B1 y preservando diferencias del producto.",
+        "CONTEXT": "B por etapas aceptada estratégicamente. H-CREDYT-03 y aclaración03b.1 son observaciones informales: firmas/desembolso, otras financieras como referencia percibida (Xepelin/Tanner) con condiciones/políticas no verificadas, y recursos de la financiera. No convertir las percepciones sobre riesgo, DICOM o TGR en reglas institucionales; evaluación manual con fuente/fecha/UNKNOWN y antecedentes comerciales/tributarios separados. Sólo simulación D6; sin conectores institucionales o bureaux/TGR. El ejecutor Codex futuro no es nuevo rol permanente ni agente financiero del producto.",
+        "SOURCES": [
+          "g51/01-PRODUCT-CONTRACT.md B1-R01…24/B2-R01…04",
+          "g51/02-FINANCIAL-WORKFLOW-CONTRACT.md FW-INV01…18/WF01…WF12",
+          "g51/03-CODEX-READINESS-PLAN.md",
+          "AGENTS.md y último STATE/maestro/área por SHA",
+          "Contratos G52 aceptados que correspondan al lote y sus consumidores"
+        ],
+        "DEPENDENCIES": [
+          "CDX-B1-07"
+        ],
+        "INPUTS": {
+          "requirements": [
+            "B2-R01",
+            "B2-R02",
+            "B2-R03",
+            "B2-R04"
+          ],
+          "financial_contract": [
+            "FW-INV01",
+            "FW-INV02",
+            "FW-INV03",
+            "FW-INV04",
+            "FW-INV05",
+            "FW-INV06",
+            "FW-INV07",
+            "FW-INV08",
+            "FW-INV09",
+            "FW-INV10",
+            "FW-INV11",
+            "FW-INV12",
+            "FW-INV13",
+            "FW-INV14",
+            "FW-INV15",
+            "FW-INV16",
+            "FW-INV17",
+            "FW-INV18"
+          ],
+          "scenario_catalog": [
+            "WF10",
+            "WF11",
+            "WF01",
+            "WF02",
+            "WF03",
+            "WF04",
+            "WF05",
+            "WF06",
+            "WF07",
+            "WF08",
+            "WF09",
+            "WF12"
+          ],
+          "required_frozen_inputs": [
+            "G51_PRODUCT_SHA",
+            "G52_CONTRACTS_SHA",
+            "FIXTURE_AND_ORACLE_HASHES",
+            "INPUT_COMPONENT_SHAS",
+            "AUTHORITY_AND_SCOPE",
+            "REVIEWER"
+          ],
+          "oracle_binding": "Cada escenario remite al esperado documental en 02-FINANCIAL-WORKFLOW-CONTRACT y SCENARIO-ORACLES; G52 fija materialización/versiones/hash sin sustituirlo por la misma fórmula del implementador."
+        },
+        "ALLOWED_SCOPE": "Estado actual: lectura del candidato. Sólo tras activación expresa: implementar la unidad en rutas y entorno exactos, cálculos/pruebas autorizados y devolución de evidencia. Permisos Git de commit/push/PR se verifican separadamente.",
+        "PROHIBITED_SCOPE": "Ahora: no código ni SQL/migraciones/tests/labs/CI, no sesión Codex de implementación. Incluso después de activar: fuera de rutas, main/merge/force-push, infraestructura/deploy/servicios, contactos/datos privados/real firma/cesión/pagos/cobranza/crédito; cualquier extensión requiere su autoridad correspondiente. No ampliar grants ni desactivar controles para pasar tests.",
+        "METHODOLOGY": "Confirmar que el contrato G51/G52 B2 y sus permisos estén vigentes. Reservar nueva propiedad de rutas tras cerrar escritores B1; nunca editar en paralelo el apps/web de otro lote. Evitar tratar confirming como cambio de etiqueta de factoring.",
+        "DELIVERABLES": "Recorrido confirming D6, contrato programa/obligación/elección, oráculos propios y regresión B1. Toda ampliación del kernel requiere delta registrado por sus dueños.",
+        "EXCLUSIVE_PATHS": [
+          "apps/api/modules/confirming/**",
+          "apps/web/features/confirming/**",
+          "tests/confirming/**",
+          "docs/07-delivery/b2/**"
+        ],
+        "ACCEPTANCE_CRITERIA": [
+          "Sólo obligaciones elegibles bajo programa vigente admiten una elección de anticipo del proveedor.",
+          "Cliente, comprador/pagador y proveedor conservan sus roles y exposición pertinentes.",
+          "Un derecho financiado no se financia por segunda vez al cambiar producto.",
+          "El recorrido confirming supera sus oráculos y B1 conserva sus pruebas afectadas sin regresión."
+        ],
+        "VALIDATIONS": {
+          "positive": [
+            "Sólo obligaciones elegibles bajo programa vigente admiten una elección de anticipo del proveedor.",
+            "Cliente, comprador/pagador y proveedor conservan sus roles y exposición pertinentes.",
+            "Un derecho financiado no se financia por segunda vez al cambiar producto.",
+            "El recorrido confirming supera sus oráculos y B1 conserva sus pruebas afectadas sin regresión."
+          ],
+          "negative": "Programa vencido, obligación no elegible, proveedor no autorizado o factura ya financiada bloquean el anticipo; no crear fondeo real o firma legal.",
+          "runtime_status_today": "NOT_RUN",
+          "review": "PE-02 valida diferencia financiera; PE-06/PE-04 interfaz; PE-07 independiente."
+        },
+        "EVIDENCE": "RETURN con TASK_ID, responsable, autoridad, input/output SHA, diff y rutas, versiones, fixture/oráculo/hash, comandos y resultados realmente ejecutados, fallos/NOT_RUN, revisión y próximo gate. Lectura remota por commit sólo si publicación autorizada.",
+        "PAUSE_CONDITIONS": [
+          "Cambio de HEAD/CLAIM/ruta no explicado",
+          "Datos privados o credenciales expuestos",
+          "Orden fuera de autoridad o necesidad de nuevo efecto externo",
+          "Estado de operación incierto: preservar y reconciliar, no repetir ciegamente"
+        ],
+        "BLOCK_CONDITIONS": [
+          "G51 o G52 requeridos sin decisión verificable",
+          "Falta autorización explícita de código/entorno/comandos",
+          "Dependencia no entregada en SHA compatible",
+          "Veto técnico compartido no resuelto o resultado de prueba material fallido",
+          "Falta de permiso real o rechazo del control de aprobación: no eludirlo"
+        ],
+        "RETURN_FORMAT": "TASK_ID | AGENT_ID | STATUS | AUTHORITY | BASE_SHA | INPUT_SHAS | OUTPUT_SHA/PATHS | DIFF | TESTS_EXECUTED/RESULTS/NOT_RUN | REVIEW | FINDINGS | DEPENDENCIES | NEXT_GATE"
+      }
+    }
+  ]
+}

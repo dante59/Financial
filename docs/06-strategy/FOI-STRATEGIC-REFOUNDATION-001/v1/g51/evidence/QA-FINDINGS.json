@@ -1,0 +1,711 @@
+{
+  "schema": "FOI-SR001-G51-PE07-REVIEW-V1",
+  "taskId": "SR001-G51-PE07-REVIEW",
+  "messageId": "SR001-G51-PE07-RETURN-001",
+  "agentId": "PE-07",
+  "parentAgentId": "PE-00",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "repository": "dante59/Financial",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7486740618",
+  "discoveryClarification": "https://github.com/dante59/Financial/issues/1#issuecomment-7487101772",
+  "mainSHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "parentStrategySHA": "a6b1a42fc9509c6b274706ade7c70fbaabb7270a",
+  "verdict": "SUFICIENTE_DOCUMENTAL_PARA_DECISION_G51",
+  "reviewState": "REVIEWED_VERIFIED_DOCUMENTARY",
+  "ownerAcceptance": "OWNER_DECISION_PENDING_G51",
+  "reviewerIndependence": "Reviewer did not produce input documents; independent within same team,not external institutional audit",
+  "recommendation": "Accept the exact identified product contract: B1 factoring first,CLP30days/H0 executable profile and nonnegative MC1 without manual exception; B2 confirming later; explicit exclusions and separate delivery acceptance",
+  "inputManifest": {
+    "path": "evidence/REVIEW-INPUT-MANIFEST.json",
+    "sha256": "a530d2aa60081b76d7ac2ac6c3c1c2149106faa6bc7a67236b2f4c333478887d",
+    "entries": 9,
+    "allBytesSHA256AndGitBlobsMatch": true
+  },
+  "reviewedInputs": [
+    {
+      "path": "00-DECISIONS-G50-ADDENDUM.md",
+      "bytes": 15489,
+      "sha256": "44d3bc39e831aa1a0abdfce6f81c7950bb48bbb90fd3c802cbcac2d5562da536",
+      "gitBlobSHA": "339808d7f9f2e8ba4cdbc868f2dc0aec8de3a979",
+      "integrityResult": "MATCH",
+      "readScope": "Full documentary content reviewed"
+    },
+    {
+      "path": "01-PRODUCT-CONTRACT.md",
+      "bytes": 42777,
+      "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+      "gitBlobSHA": "68bd95ad588f13bafa00979e636137bc0c46dd31",
+      "integrityResult": "MATCH",
+      "readScope": "Full documentary content reviewed"
+    },
+    {
+      "path": "02-FINANCIAL-WORKFLOW-CONTRACT.md",
+      "bytes": 35119,
+      "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+      "gitBlobSHA": "c1ee11b9b629dbd06a29d080857efa08f084afd1",
+      "integrityResult": "MATCH",
+      "readScope": "Full documentary content reviewed"
+    },
+    {
+      "path": "03-CODEX-READINESS-PLAN.md",
+      "bytes": 26453,
+      "sha256": "fca3b58cab6e0d34a6b0586f0572420970c2661d45e0891d8c40416ca162a89b",
+      "gitBlobSHA": "34bb0fb2f1cadbba8a88f27a7735759bea401eb1",
+      "integrityResult": "MATCH",
+      "readScope": "Full documentary content reviewed"
+    },
+    {
+      "path": "STATE.json",
+      "bytes": 9366,
+      "sha256": "22aa77859fd054ad7212b39ed5d92241a4da76ac57923aab935287b98759056f",
+      "gitBlobSHA": "6ff31c9cd69f36cf60b00682d4b7544ad94dc08e",
+      "integrityResult": "MATCH",
+      "readScope": "Structured contract/state/oracle/trace reviewed"
+    },
+    {
+      "path": "evidence/CLAIM-AND-DISPATCHES.json",
+      "bytes": 16074,
+      "sha256": "304f3e61e54ec630394f8cad3af9209851e6951cab8d87124cfdee9ea30aa6d7",
+      "gitBlobSHA": "466f73126bc17f52633450bda986224611b4229e",
+      "integrityResult": "MATCH",
+      "readScope": "Structured contract/state/oracle/trace reviewed"
+    },
+    {
+      "path": "evidence/DISCOVERY-DELTA.md",
+      "bytes": 7720,
+      "sha256": "5fa775ef2fe23ef4053290becdc506c3147e0b76d7789ae0bdbc371d9fb4b8ea",
+      "gitBlobSHA": "333ba84ad2ea83aad739b5815b4076b031b3b892",
+      "integrityResult": "MATCH",
+      "readScope": "Full documentary content reviewed"
+    },
+    {
+      "path": "evidence/DISPATCH-CANDIDATES.json",
+      "bytes": 66311,
+      "sha256": "de8ac931ab4ce226727c15f63e1ecea6b3425e06b8f80220911fbc248556238c",
+      "gitBlobSHA": "1097e11e4f6f2fa08a49c18a5b5f0755636d558e",
+      "integrityResult": "MATCH",
+      "readScope": "Structured contract/state/oracle/trace reviewed"
+    },
+    {
+      "path": "evidence/SCENARIO-ORACLES.json",
+      "bytes": 23061,
+      "sha256": "bea3830896570dba502c1447a2d632c8dc54c79b155518eae759c58bdff9a590",
+      "gitBlobSHA": "87176ba2f3fb89142cd04922ad966cb1a5fc25b6",
+      "integrityResult": "MATCH",
+      "readScope": "Structured contract/state/oracle/trace reviewed"
+    }
+  ],
+  "outputReview": {
+    "intendedPath": "04-INDEPENDENT-REVIEW.md",
+    "sha256": "47a23f54cbe628431d4842626e8a49c3f944b15f2ea5823355a0a6a3a910b1cd",
+    "words": 2140
+  },
+  "severityDefinitions": {
+    "P0": "Critical defect of authority,integrity or security",
+    "P1": "Material incoherence requiring correction before recommending affected freeze",
+    "P2": "Relevant nonblocking ambiguity",
+    "P3": "Minor defect"
+  },
+  "findings": [
+    {
+      "id": "G51-REV01",
+      "severity": "P1",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "Signature KPI measured service minutes in product but elapsed UTC minutes in domain",
+      "consequence": "Same signature could yield materially inconsistent durations across modules",
+      "requestedAction": "Choose one primary measure and label service-time auxiliary separately",
+      "owner": "PE-01/PE-02",
+      "resolution": "B-KPI01 and FW-MET01 now elapsed UTC; open cases censored age; shared Friday-to-Monday oracle3860minutes versus20service auxiliary",
+      "evidence": [
+        "01-PRODUCT-CONTRACT.md §5 B-KPI01 and temporal oracle",
+        "02-FINANCIAL-WORKFLOW-CONTRACT.md §9 FW-MET01 and calendar oracle"
+      ],
+      "blocksG51Decision": false
+    },
+    {
+      "id": "G51-REV02",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "Payment over balance wording conflated legitimate excess receipt and excessive application",
+      "consequence": "Could reject money received that must remain unapplied",
+      "requestedAction": "Reject application above balance, preserve legitimate receipt excess as unapplied",
+      "owner": "PE-02",
+      "resolution": "Domain§6 explicitly separates receipt and application and retains excess unapplied",
+      "evidence": [
+        "02-FINANCIAL-WORKFLOW-CONTRACT.md §6"
+      ],
+      "blocksG51Decision": false
+    },
+    {
+      "id": "G51-REV03",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "Physical presenter versus separate D6 identities was ambiguous",
+      "consequence": "Could conflict with demo using a single presenter or imply institutional human segregation",
+      "requestedAction": "Require distinct effective preauthorized principals while allowing explicit D6 character switching",
+      "owner": "PE-02/PE-01",
+      "resolution": "Same principal changing role label fails; single presenter may use distinct D6 principals, without proving institutional segregation",
+      "evidence": [
+        "02-FINANCIAL-WORKFLOW-CONTRACT.md §7",
+        "01-PRODUCT-CONTRACT.md §2"
+      ],
+      "blocksG51Decision": false
+    },
+    {
+      "id": "G51-REV04",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "SLA numerator could include early completions not yet in exigible denominator",
+      "consequence": "Inconsistent population could create ratio above100percent",
+      "requestedAction": "Make numerator a subset of the same exigible cohort at cutoff",
+      "owner": "PE-01",
+      "resolution": "B-KPI04 explicitly fixes same cohort, early non-exigible exclusions,open exigible failures andzero-denominatorND",
+      "evidence": [
+        "01-PRODUCT-CONTRACT.md §5 B-KPI04"
+      ],
+      "blocksG51Decision": false
+    },
+    {
+      "id": "G51-REV05",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "issue": "No effect wording could be read as no rejection audit event",
+      "consequence": "Could prevent required evidence of denied commands",
+      "requestedAction": "Separate forbidden business effects from safe required rejection audit",
+      "owner": "PE-02",
+      "resolution": "Domain§7 excludes financial/state/decision effects but permits and requires appropriate secure rejection audit",
+      "evidence": [
+        "02-FINANCIAL-WORKFLOW-CONTRACT.md §7"
+      ],
+      "blocksG51Decision": false
+    }
+  ],
+  "currentFindingCounts": {
+    "openP0": 0,
+    "openP1": 0,
+    "openP2": 0,
+    "openP3": 0,
+    "closedP1": 1,
+    "closedP2": 4,
+    "scope": "Current documentary product review only; does not close future engineering or historical risks"
+  },
+  "openGateConditions": [
+    {
+      "id": "G51-C01",
+      "condition": "Owner acceptance of identified product contract",
+      "state": "OWNER_DECISION_PENDING",
+      "gate": "G51",
+      "owner": "Dante Toro",
+      "blocks": "Product OWNER_ACCEPTED, not documentary sufficiency"
+    },
+    {
+      "id": "G51-C02",
+      "condition": "Money ranges/precision,schemas and command contracts",
+      "state": "OPEN_ENGINEERING_CONTRACTS",
+      "gate": "G52",
+      "owner": "PE-02/PE-03/PE-05",
+      "blocks": "Engineering freeze and code dispatch"
+    },
+    {
+      "id": "G51-C03",
+      "condition": "AUTH14 and SEC20-B04/LIMIT14 admission,revocation,cessation",
+      "state": "OPEN_G52",
+      "gate": "G52",
+      "owner": "PE-03/PE-05/PE-08; PE-07 review",
+      "blocks": "Claims of effective authorization or technical concurrency guarantees"
+    },
+    {
+      "id": "G51-C04",
+      "condition": "Financial reservations,ledger atomicity,UNKNOWN reconciliation",
+      "state": "DESIGN_AND_RUNTIME_EVIDENCE_REQUIRED",
+      "gate": "G52-G54",
+      "owner": "PE-03/PE-05 with PE-02",
+      "blocks": "Runtime financial integrity"
+    },
+    {
+      "id": "G51-C05",
+      "condition": "Materialized fixture/hash,reset,retention and bounded export",
+      "state": "SPEC_ONLY_NOT_MATERIALIZED",
+      "gate": "G52-G54",
+      "owner": "PE-03/PE-05/PE-06/PE-08",
+      "blocks": "Claims of executable seed,isolation or restore"
+    },
+    {
+      "id": "G51-C06",
+      "condition": "Coding authority and effective Codex environment",
+      "state": "NOT_AUTHORIZED_NOT_DISPATCHED",
+      "gate": "After identified G51/G52 prerequisites",
+      "owner": "PE-00/PE-08 and owner",
+      "blocks": "Any of eight implementation units"
+    },
+    {
+      "id": "G51-C07",
+      "condition": "Real functional/financial/data/security/accessibility/integration tests",
+      "state": "NOT_RUN",
+      "gate": "G53-G55",
+      "owner": "PE-07 and specialists",
+      "blocks": "Software PASS/readiness"
+    },
+    {
+      "id": "G51-C08",
+      "condition": "Institutional data,policy,lawful access and integration agreements",
+      "state": "UNKNOWN_OR_FUTURE_AUTHORIZATION",
+      "gate": "Institutional evolution separately",
+      "owner": "Owner and appropriate institution",
+      "blocks": "Real contacts/financial effects,institutional validity/adoption/benefits"
+    },
+    {
+      "id": "G51-C09",
+      "condition": "Historical OLA1,R07-C,R11,R12,R13 reservations",
+      "state": "PRESERVED_NOT_CLOSED",
+      "gate": "Relevant future dependent claim",
+      "owner": "PE-00 and historical workstreams",
+      "blocks": "Claims of recovered originals,representative data,validated models or demonstrated personal mastery"
+    },
+    {
+      "id": "G51-C10",
+      "condition": "Publication preflight,remote readback,and preservation of51parent files",
+      "state": "PENDING_AT_LOCAL_REVIEW_ISSUANCE",
+      "gate": "PE-00 documentary delivery receipt",
+      "owner": "PE-00",
+      "blocks": "Claim that PE-07 verified future GitHub publication"
+    }
+  ],
+  "documentaryChecks": {
+    "inputEntries": 9,
+    "entryHashesMatched": 9,
+    "jsonFilesParsedIncludingManifest": 5,
+    "oracleContractHashMatchesFinalDomain": true,
+    "productMustB1": 24,
+    "productMustB2": 4,
+    "uniqueRequirementIds": 28,
+    "positiveNegativeGWTCriteriaDocumented": 56,
+    "JTBD": 6,
+    "functionalProfiles": 8,
+    "stateAxes": 8,
+    "productKPIDefinitions": 11,
+    "domainMetrics": 8,
+    "financialRatios": 3,
+    "domainInvariants": 18,
+    "workflowScenarios": 12,
+    "historicalMustDispositions": 14,
+    "strategicCriteriaTraced": 18,
+    "futureCodexUnits": 8,
+    "fieldsPerCodexPrompt": 28,
+    "codexRequirementCoverageUnmapped": [],
+    "dependencyGraph": "ACYCLIC",
+    "dependencyLayers": [
+      [
+        "CDX-B1-01"
+      ],
+      [
+        "CDX-B1-02",
+        "CDX-B1-03",
+        "CDX-B1-06"
+      ],
+      [
+        "CDX-B1-04"
+      ],
+      [
+        "CDX-B1-05"
+      ],
+      [
+        "CDX-B1-07"
+      ],
+      [
+        "CDX-B2-01"
+      ]
+    ],
+    "codexUnitsActuallyStarted": 0,
+    "futureBranchesCreated": 0,
+    "relativeLinksPendingOnlyReviewerAddition": [
+      "04-INDEPENDENT-REVIEW.md"
+    ],
+    "applicationTestsExecuted": 0
+  },
+  "independentArithmetic": {
+    "scope": "Independent documentary arithmetic only; no application/lab/test execution",
+    "decimal_precision_digits": 60,
+    "checkCount": 54,
+    "allMatched": true,
+    "checks": [
+      {
+        "id": "F01_liquid",
+        "actual": "9800000.00",
+        "expected": "9800000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_debt",
+        "actual": "7840000.000",
+        "expected": "7840000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_interest",
+        "actual": "78400.00000",
+        "expected": "78400",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_MC1",
+        "actual": "69600.00000",
+        "expected": "69600",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_own_plus_CV_hold",
+        "actual": "1972000.000",
+        "expected": "1972000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_free_cash_above_buffer_and_hold",
+        "actual": "28000.000",
+        "expected": "28000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_cash_after_disbursement",
+        "actual": "528000.000",
+        "expected": "528000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_cash_after_partial_receipt",
+        "actual": "3528000.000",
+        "expected": "3528000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R1_after_application",
+        "actual": "4200000",
+        "expected": "4200000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R1_after_partial_reversal",
+        "actual": "4800000",
+        "expected": "4800000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R1_after_final_reversal",
+        "actual": "6000000",
+        "expected": "6000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R1_after_reapplication_new_identity",
+        "actual": "4200000",
+        "expected": "4200000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R2_after_application",
+        "actual": "2800000",
+        "expected": "2800000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R2_after_partial_reversal",
+        "actual": "3200000",
+        "expected": "3200000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R2_after_final_reversal",
+        "actual": "4000000",
+        "expected": "4000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "R2_after_reapplication_new_identity",
+        "actual": "2800000",
+        "expected": "2800000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_cash_before_debt_settlement",
+        "actual": "10528000.000",
+        "expected": "10528000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_final_cash",
+        "actual": "2609600.00000",
+        "expected": "2609600",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_realized_surplus",
+        "actual": "109600.00000",
+        "expected": "109600",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "F01_MC1_EL_bridge",
+        "actual": "69600.00000",
+        "expected": "69600.00000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Without_extension_cash_projection",
+        "actual": "-7390400.00000",
+        "expected": "-7390400",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Without_extension_buffer_need",
+        "actual": "7890400.00000",
+        "expected": "7890400",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Extension_interest",
+        "actual": "104533.33",
+        "expected": "104533.33",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Extension_MC1",
+        "actual": "43466.670",
+        "expected": "43466.67",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Extension_cash",
+        "actual": "2583466.670",
+        "expected": "2583466.67",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B2_liquid",
+        "actual": "2955000.000",
+        "expected": "2955000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B2_debt",
+        "actual": "2364000.0000",
+        "expected": "2364000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B2_interest",
+        "actual": "23640.000000",
+        "expected": "23640",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B2_EL",
+        "actual": "6000.0000",
+        "expected": "6000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B2_MC1",
+        "actual": "7360.000000",
+        "expected": "7360",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B2_cash_after_disbursement",
+        "actual": "2010600.00000",
+        "expected": "2010600",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B2_final_cash",
+        "actual": "2622960.000000",
+        "expected": "2622960",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Q-A_total_cost_if_contractual_hold_returned",
+        "actual": "200000.00",
+        "expected": "200000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Q-B_total_cost_if_contractual_hold_returned",
+        "actual": "230000.000",
+        "expected": "230000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Q-C_total_cost_if_contractual_hold_returned",
+        "actual": "240000.000",
+        "expected": "240000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Q-D_total_cost_if_contractual_hold_returned",
+        "actual": "150000.000",
+        "expected": "150000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "A_balance",
+        "actual": "40000000",
+        "expected": "40000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "A_current_ratio",
+        "actual": "1.5",
+        "expected": "1.5",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "A_working_capital",
+        "actual": "6000000",
+        "expected": "6000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "A_leverage",
+        "actual": "0.6",
+        "expected": "0.6",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B_balance",
+        "actual": "15000000",
+        "expected": "15000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B_current_ratio",
+        "actual": "2",
+        "expected": "2",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B_working_capital",
+        "actual": "4000000",
+        "expected": "4000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "B_leverage",
+        "actual": "0.6",
+        "expected": "0.6",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "N_balance",
+        "actual": "100000000",
+        "expected": "100000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "N_current_ratio",
+        "actual": "1.5",
+        "expected": "1.5",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "N_working_capital",
+        "actual": "15000000",
+        "expected": "15000000",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "N_leverage",
+        "actual": "0.55",
+        "expected": "0.55",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Signature_elapsed_cross_weekend_minutes",
+        "actual": "3860",
+        "expected": "3860",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Signature_service_auxiliary_only_minutes",
+        "actual": "20",
+        "expected": "20",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Calendar_D30",
+        "actual": "30",
+        "expected": "30",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Calendar_D40",
+        "actual": "40",
+        "expected": "40",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Calendar_D31",
+        "actual": "31",
+        "expected": "31",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      },
+      {
+        "id": "Calendar_D61",
+        "actual": "61",
+        "expected": "61",
+        "result": "VERIFIED_DOCUMENTARY_ARITHMETIC"
+      }
+    ]
+  },
+  "sourceRechecks": [
+    {
+      "url": "https://xepelin.com/blog/fintech/como-se-determinan-las-tasas-de-factoring-en-xepelin",
+      "scope": "Corporate explanation by invoice/product/risk; no current price comparison or validated model"
+    },
+    {
+      "url": "https://tanner.cl/terminos-y-condiciones-campana",
+      "scope": "Campaign explicitly dated2023; not universal current factoring policy"
+    },
+    {
+      "url": "https://portal-ayuda.tgr.cl/ayuda/mis-datos-y-claves-en-tgr/que-es-la-cartola-fiscal",
+      "scope": "Public explanation only; no taxpayer record accessed"
+    },
+    {
+      "url": "https://portal-ayuda.tgr.cl/ayuda/convenios-de-pago/que-es-un-convenio-de-pago-y-tipos-de-convenios",
+      "scope": "Public payment-agreement explanation; agreement does not imply debt absent"
+    }
+  ],
+  "sourceLimits": [
+    "Did not recover inaccessible Xepelin help/tariff content reported by producer",
+    "Did not obtain private rates,commercial reports,taxpayer statements or institutional policies",
+    "Did not rerun earlier broad research or all257historical contents",
+    "Did not independently run CLI help,authenticate Codex or verify account capacity"
+  ],
+  "productLimits": [
+    "One fictional institution and synthetic CLP data",
+    "Initially disbursable B1 profile30days,H0,MC1>=0 without manual exception",
+    "Other pricing structures comparison-only until new approved scope",
+    "B2 separate programme/obligation/provider choice and delivery acceptance",
+    "General VAN/TIR,optimization and full TDABC pools outside initial application",
+    "No external contact,legal signature,assignment,credit/payment/collection effects"
+  ],
+  "codex": {
+    "selected": true,
+    "implementationAuthorized": false,
+    "ready": false,
+    "dispatch": "NOT_SENT",
+    "preparedUnits": 8,
+    "activationPlaceholdersAreBlocking": true
+  },
+  "runtimeStatus": "NOT_RUN",
+  "institutionalValidation": "NOT_PERFORMED",
+  "permanentProjectConversationsCreatedByThisReview": 0,
+  "stateRecordSemantics": "REVIEW_INPUT_SNAPSHOT; report and later PE00 receipt represent subsequent events; no implicit background activity",
+  "publicationStatus": "NOT_PUBLISHED_BY_PE07; final PR/commit,remote readback,diff and51parent-file preservation excluded and pending PE00 receipt",
+  "excluded": [
+    "evidence/REVIEW-INPUT-MANIFEST.json",
+    "04-INDEPENDENT-REVIEW.md",
+    "evidence/QA-FINDINGS.json",
+    "final GitHub commit/PR metadata and issue receipt created after review"
+  ],
+  "nextGate": "Owner decision on identified G51 product contract; then documentary G52 and explicit scoped coding authority before Codex"
+}
