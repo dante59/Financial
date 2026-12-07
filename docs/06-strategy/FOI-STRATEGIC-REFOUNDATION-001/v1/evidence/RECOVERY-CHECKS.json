@@ -1,0 +1,27 @@
+{
+  "scope": "DOCUMENT_RECOVERY_CHECK_ONLY_NOT_APPLICATION_OR_FINANCIAL_QA",
+  "checks": {
+    "matrix_paths": true,
+    "main_paths": true,
+    "research_28": true,
+    "engineering_32": true,
+    "role_returns_32": true,
+    "full_reads_100": true,
+    "valid_dispositions": true,
+    "source_git_blobs_100": true,
+    "all_preserved": true,
+    "all_current_tests_not_run": true
+  },
+  "sourceFilesMatched": 100,
+  "sourceFilesChecked": 100,
+  "areaIssues": 8,
+  "areaComments": 109,
+  "newApplicationTestsExecuted": 0,
+  "independentReview": "PENDING_PE07",
+  "ownerAcceptance": "PENDING",
+  "artifactSHA256": {
+    "RECOVERY.md": "b99f3cd05db239d1a63152b6238b260e0e9568f5d3076ce337dc99ddfc9d813e",
+    "REUSE-MATRIX.json": "18012bc7cb6966d75a8c27f4c6a860135b3f76cf2206cd071a6d3a86e544f22c",
+    "RETRIEVAL-MANIFEST.json": "7a83083a4dead1f6eba8a8e3c2ae738edbb232dbb9277882788443147d222d53"
+  }
+}

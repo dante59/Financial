@@ -1,0 +1,294 @@
+{
+  "unit": "SR001-PE02-DOMAIN",
+  "artifact_version": "0.1-CANDIDATE",
+  "date": "2026-12-07",
+  "data_classification": "D6_SYNTHETIC_AND_D5_DERIVED",
+  "institutional_validation": "NOT_PERFORMED",
+  "application_tests": "NOT_RUN",
+  "scope": "Arithmetic supporting a document; not application source, fixture implementation, financial engine certification, owner acceptance or institutional validation.",
+  "method": {
+    "decimal_precision_digits": 60,
+    "currency": "CLP",
+    "output_money_rounding": "half_up_0.01",
+    "npv_check": "Direct dated-flow discounted sum reconciled to closed-form sum of annuity and capital commitment/release",
+    "irr_check": "Decimal bisection 300 iterations; residual checked; one sign-change for provided vectors"
+  },
+  "cycle": {
+    "nominal": "10000000.00",
+    "discount_total_on_nominal": ".02",
+    "disbursement": "9800000.00",
+    "debt": "7840000.00",
+    "equity_in_disbursement": "1960000.00",
+    "funding_annual_simple_rate": ".12",
+    "funding_days": "30",
+    "funding_base": "360",
+    "funding_cost": "78400.00",
+    "PD_horizon_D6": ".01",
+    "LGD_D6": ".40",
+    "EL_managerial": "40000.00",
+    "external_cost": "12000.00",
+    "MC1_expected": "69600.00",
+    "MC2_expected_12min_at_200": "67200.00",
+    "cash_initial": "2500000.00",
+    "liquidity_buffer": "500000.00",
+    "cash_after_originating_and_cost": "528000.00",
+    "cash_after_on_time_collection_and_debt_service": "2609600.00",
+    "cash_excess_no_default": "109600.00",
+    "cash_gap_day30_if_no_collection": "7390400.00",
+    "required_funds_to_keep_buffer_day30": "7890400.00",
+    "funding_cost_if_explicit_extension_40d": "104533.33",
+    "MC1_if_extended_40d": "43466.67",
+    "cash_terminal_day40": "2583466.67"
+  },
+  "economic_model": {
+    "id": "SR001-ECON-001",
+    "perspective": "shareholder_expected_cash_after_debt_interest",
+    "discount_annual_Ke_synthetic": ".15",
+    "discount_monthly": "0.01171491691985328464416972553024738449118482478938576083550",
+    "initial_tech_investment": "9000000",
+    "fixed_monthly_operating_cost": "600000",
+    "tech_nominal_TCO_24months": "23400000",
+    "operation_MC1": "69600",
+    "additional_customer_acquisition_per_operation": "12000",
+    "net_contribution_per_operation": "57600",
+    "operating_periods": "months4..24 inclusive; 21 one-month cycles",
+    "capital_timing": "K at t3; return K at t24 after final cycle; no simultaneous perpetual continuation value",
+    "cost_timing": "For this economic scenario, operating external/acquisition costs paid at cycle end. Separate from cycle example where operational external cost is paid at origin.",
+    "loss_treatment": "Expected cash shortfalls simplified by EL once in contribution; final capital return assumes those losses already absorbed; no duplicate terminal loss.",
+    "funding_condition": "80% debt available and renewable; debt principal is financing capacity and netted cash flow, not an expense. If unavailable, funded activity is blocked under this structure.",
+    "taxes": "EXCLUDED; institutional after-tax reconciliation required",
+    "capacity_savings_cash": "0 unless separate budget action proved",
+    "breakeven_expected_operations_per_month": "41.5783883223838632705195701435798438010926612683596449479270",
+    "zero_benefit_no_expansion_npv": "-21489529.43",
+    "scenarios": [
+      {
+        "id": "prudente",
+        "Q": "100",
+        "commercial_conversion": ".20",
+        "post_commercial_funded_fraction": ".60",
+        "expected_operations_per_month": "12.0000",
+        "contribution_after_incremental_acquisition": "691200.0000",
+        "disbursement_capacity": "117600000.0000",
+        "external_debt_capacity": "94080000.0000",
+        "own_equity_in_portfolio": "23520000.0000",
+        "liquidity_buffer": "5880000.0000",
+        "incremental_equity_commitment_K": "29400000.0000",
+        "flows_end_of_month": [
+          "-9000000",
+          "-600000",
+          "-600000",
+          "-30000000.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "91200.0000",
+          "29491200.0000"
+        ],
+        "npv_equity_flow": "-15287404.63",
+        "counterfactual_npv_omitting_K_not_recommended": "-9127539.62",
+        "nominal_net": "-8884800.0000",
+        "roi_cash_outlay_ratio": "-0.168272727272727272727272727272727272727272727272727272727273",
+        "monthly_irr": "-0.0117450960398700270321463657387474769741386914131902156060814",
+        "annual_effective_irr": "-0.132183831861329100968495835901739593297488255695994679003992",
+        "irr_residual": "-6E-52",
+        "payback_first_month_end": null
+      },
+      {
+        "id": "base",
+        "Q": "160",
+        "commercial_conversion": ".25",
+        "post_commercial_funded_fraction": ".70",
+        "expected_operations_per_month": "28.0000",
+        "contribution_after_incremental_acquisition": "1612800.0000",
+        "disbursement_capacity": "274400000.0000",
+        "external_debt_capacity": "219520000.0000",
+        "own_equity_in_portfolio": "54880000.0000",
+        "liquidity_buffer": "13720000.0000",
+        "incremental_equity_commitment_K": "68600000.0000",
+        "flows_end_of_month": [
+          "-9000000",
+          "-600000",
+          "-600000",
+          "-69200000.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "1012800.0000",
+          "69612800.0000"
+        ],
+        "npv_equity_flow": "-7017904.91",
+        "counterfactual_npv_omitting_K_not_recommended": "7355113.45",
+        "nominal_net": "10468800.0000",
+        "roi_cash_outlay_ratio": "0.113791304347826086956521739130434782608695652173913043478261",
+        "monthly_irr": "0.0065712758288173520658097463462152581385370581368219986002750",
+        "annual_effective_irr": "0.08176865958760681624802030200666809753459768707014592803193",
+        "irr_residual": "-3.4E-51",
+        "payback_first_month_end": 24
+      },
+      {
+        "id": "favorable",
+        "Q": "220",
+        "commercial_conversion": ".30",
+        "post_commercial_funded_fraction": ".80",
+        "expected_operations_per_month": "52.8000",
+        "contribution_after_incremental_acquisition": "3041280.0000",
+        "disbursement_capacity": "517440000.0000",
+        "external_debt_capacity": "413952000.0000",
+        "own_equity_in_portfolio": "103488000.0000",
+        "liquidity_buffer": "25872000.0000",
+        "incremental_equity_commitment_K": "129360000.0000",
+        "flows_end_of_month": [
+          "-9000000",
+          "-600000",
+          "-600000",
+          "-129960000.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "2441280.0000",
+          "131801280.0000"
+        ],
+        "npv_equity_flow": "5799819.67",
+        "counterfactual_npv_omitting_K_not_recommended": "32903225.72",
+        "nominal_net": "40466880.0000",
+        "roi_cash_outlay_ratio": "0.264904948939512961508248232521602513747054202670856245090338",
+        "monthly_irr": "0.0140763773564980470533886257212655108654125478115460759904450",
+        "annual_effective_irr": "0.18262755209254779050172077892487817715817713727098336935119",
+        "irr_residual": "1.9E-51",
+        "payback_first_month_end": 24
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "prudente_npv_expected",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "prudente_npv_omitting_capital_expected",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "prudente_npv_closed_form",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "prudente_funding_balance",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "prudente_irr_residual",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "base_npv_expected",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "base_npv_omitting_capital_expected",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "base_npv_closed_form",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "base_funding_balance",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "base_irr_residual",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "favorable_npv_expected",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "favorable_npv_omitting_capital_expected",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "favorable_npv_closed_form",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "favorable_funding_balance",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "favorable_irr_residual",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "cycle_day0",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "cycle_day30",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "cycle_expected_vs_cash",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "confirming_reused",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    },
+    {
+      "id": "partial_then_final_reversal",
+      "status": "DOCUMENTARY_ARITHMETIC_CONFIRMED"
+    }
+  ],
+  "check_count": 20,
+  "all_documentary_checks_confirmed": true
+}

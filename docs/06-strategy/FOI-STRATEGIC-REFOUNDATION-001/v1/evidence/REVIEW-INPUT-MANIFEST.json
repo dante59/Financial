@@ -1,0 +1,254 @@
+{
+  "schema": "FOI-SR001-REVIEW-INPUTS-V1",
+  "date": "2026-12-07",
+  "scope": "Candidate strategy and documentary evidence, no runtime",
+  "baseSHA": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "excludes": [
+    "07-INDEPENDENT-REVIEW.md",
+    "evidence/QA-FINDINGS.json",
+    "evidence/REVIEW-INPUT-MANIFEST.json",
+    "final publication receipt and delivery metadata"
+  ],
+  "files": [
+    {
+      "path": "00-AUTHORITY-AND-DELIVERY-MAP.md",
+      "bytes": 8833,
+      "sha256": "d8f722ab801c41b2267729b74717ca225d8359cb16b7e796cda72f24dc18d60b"
+    },
+    {
+      "path": "01-VISION-AND-SCOPE.md",
+      "bytes": 26042,
+      "sha256": "1626a05d1ff9125e43bbd72c07fbe675bf24ca4d5ea5309c5e0c61f86596a1c5"
+    },
+    {
+      "path": "02-MARKET-AND-DISCOVERY.md",
+      "bytes": 41880,
+      "sha256": "7c2433321162aac1a74de62cf2d3567b676e928dca65b4eff8d0f2b4ce01ffce"
+    },
+    {
+      "path": "03-FINANCIAL-OPERATING-MODEL.md",
+      "bytes": 60684,
+      "sha256": "a8cce0e1a0dbd7167eb336b3a6338f54fa58ed39b0c6e53e0cc335e59f5c3f18"
+    },
+    {
+      "path": "04-ARCHITECTURE-UX-AI-GOVERNANCE.md",
+      "bytes": 30229,
+      "sha256": "98cef4b6b47de9ee80c6fd69539c242add251b02c64907db8c007861391a869f"
+    },
+    {
+      "path": "05-OPERATING-MODEL-ROADMAP.md",
+      "bytes": 19685,
+      "sha256": "b27a0cc13671fa92650aed5bb42b51885f774bc1d8d01dc4af6aa9d3bc0cdd1e"
+    },
+    {
+      "path": "06-RECOVERY-AND-REUSE.md",
+      "bytes": 53211,
+      "sha256": "dd4cd4de8e4f12287f7a2a4b70b63ba11d838894a1063d5914bf107be5a96ced"
+    },
+    {
+      "path": "REGISTERS.json",
+      "bytes": 104320,
+      "sha256": "d866efd1ee73fe2c685ae3bf0ad14706c06bc7d150f5eb7a3429575cd5cb727a"
+    },
+    {
+      "path": "REUSE-MATRIX.json",
+      "bytes": 351219,
+      "sha256": "18012bc7cb6966d75a8c27f4c6a860135b3f76cf2206cd071a6d3a86e544f22c"
+    },
+    {
+      "path": "evidence/DOMAIN-SOURCES.json",
+      "bytes": 6618,
+      "sha256": "88fae16250aa58b90b9e1fb2f5c642dd7f5133cae2880e45769890cdbeeeed92"
+    },
+    {
+      "path": "evidence/MARKET-SOURCES.json",
+      "bytes": 17321,
+      "sha256": "3d8e428e31c3c0a4eaf6026f5f975af25f9b9c718dd88060a026c212fd8915bf"
+    },
+    {
+      "path": "evidence/NUMERIC-EVIDENCE.json",
+      "bytes": 10655,
+      "sha256": "4e3d9c08c238c6af8a0953a63e661793c3bb1adeb67b069ace006dca21533258"
+    },
+    {
+      "path": "evidence/RECOVERY-CHECKS.json",
+      "bytes": 900,
+      "sha256": "bf1c1f088fb562684aeb53c82b4f0cbbcb4dddb24766ada4e4f232de418af3d3"
+    },
+    {
+      "path": "evidence/RETRIEVAL-MANIFEST.json",
+      "bytes": 44712,
+      "sha256": "7a83083a4dead1f6eba8a8e3c2ae738edbb232dbb9277882788443147d222d53"
+    },
+    {
+      "path": "prompts/INDEX.md",
+      "bytes": 5279,
+      "sha256": "3367f7f35f579aa4e636c8f9f5a2c2f89b0499735e36427efbd2b64962fb6908"
+    },
+    {
+      "path": "prompts/PE-00.md",
+      "bytes": 4910,
+      "sha256": "eb4dc54e2025e00557fb067f05a4e6b774e9bc73b675a84169da9dd38040292a"
+    },
+    {
+      "path": "prompts/PE-01.md",
+      "bytes": 4898,
+      "sha256": "958f736ab78749e028f62a493740c8af7036b02ea6d6d8c201d1d107078a0c47"
+    },
+    {
+      "path": "prompts/PE-02.md",
+      "bytes": 4922,
+      "sha256": "da6275bf8fb3c1c212243c2b0988507841e115ad65a9ec87a64b31bf7203a062"
+    },
+    {
+      "path": "prompts/PE-03.md",
+      "bytes": 4865,
+      "sha256": "d2f35642f70710c64c09b0e3d94b2ba32c021f147c7695860c013a932952dbbf"
+    },
+    {
+      "path": "prompts/PE-04.md",
+      "bytes": 4852,
+      "sha256": "8be6ff14bc082472e15343e48f8236572d4863f9c70e164cfc83c0a67ccc1185"
+    },
+    {
+      "path": "prompts/PE-05.md",
+      "bytes": 4866,
+      "sha256": "446be3e9c82aada5ae169592ffc9682168f7bc06767a1e4903985ff57df96dce"
+    },
+    {
+      "path": "prompts/PE-06.md",
+      "bytes": 4871,
+      "sha256": "78be3da80a6048e30b2ddaa26be4e4d484f8b6c59c20ccdbbace3d38421766ea"
+    },
+    {
+      "path": "prompts/PE-07.md",
+      "bytes": 4920,
+      "sha256": "775de5aac3b2a9c6b6748015417d200322da5face612aa223850c85f14a27eb4"
+    },
+    {
+      "path": "prompts/PE-08.md",
+      "bytes": 4902,
+      "sha256": "82e29031a3de45e6e2e2a79e873ea54b7200594b2eea4797e99a030d86c94602"
+    },
+    {
+      "path": "prompts/SA-PE-01.md",
+      "bytes": 4891,
+      "sha256": "b7c2f60d5a0b05b04e8d50ecfe6861bc6dce58c12134ddb9379bfd038b76f243"
+    },
+    {
+      "path": "prompts/SA-PE-02.md",
+      "bytes": 4874,
+      "sha256": "4242ea1a9e9f3dff4f8fc8b3ad5dcd8a35b7b51c07b9cc6848644b1cf26a2ae0"
+    },
+    {
+      "path": "prompts/SA-PE-03.md",
+      "bytes": 4856,
+      "sha256": "a6239678705130a14ec4be3c91b188a919e59fa89e6a17375945904b66ec6e33"
+    },
+    {
+      "path": "prompts/SA-PE-04.md",
+      "bytes": 4899,
+      "sha256": "f2fdf0302a92e2b2ba9cca91ac48b6b4ee93d08dc695120c538760d03e951a23"
+    },
+    {
+      "path": "prompts/SA-PE-05.md",
+      "bytes": 4867,
+      "sha256": "9e4ab14c67fc1c7c98b0b017c378c0d0b86fac5074d448959b267d41830674b5"
+    },
+    {
+      "path": "prompts/SA-PE-06.md",
+      "bytes": 4957,
+      "sha256": "921e7da357b1270be4fae62f5f97eee5e36665eab92e2bee2f854b37e89e0ec3"
+    },
+    {
+      "path": "prompts/SA-PE-07.md",
+      "bytes": 4894,
+      "sha256": "3daa450e768f44f24f76f4fa2c0e9524a92d7489ae3b3bf16c0f116aadb3ec26"
+    },
+    {
+      "path": "prompts/SA-PE-08.md",
+      "bytes": 4902,
+      "sha256": "c781b3d9289f69c1725869ef7aee3b42e7fbd25435c8477fd51a797b7f69d739"
+    },
+    {
+      "path": "prompts/SA-PE-09.md",
+      "bytes": 4909,
+      "sha256": "d000d181e950aac6f0a9fae07dc640f153254d3bb64f073d9a8ba432be0585c6"
+    },
+    {
+      "path": "prompts/SA-PE-10.md",
+      "bytes": 4871,
+      "sha256": "09da32071e043dd543dab3536e17c675e08decc209c912a9eac92e03df00dec8"
+    },
+    {
+      "path": "prompts/SA-PE-11.md",
+      "bytes": 4877,
+      "sha256": "d3c1693a58e60e4bdc1125f16aa0147742fa8a9cf653499210436735ae3ce8e5"
+    },
+    {
+      "path": "prompts/SA-PE-12.md",
+      "bytes": 4864,
+      "sha256": "8848bc26f39efd9c59a48ae143a26417820392d705b8aa8b8433657829e84046"
+    },
+    {
+      "path": "prompts/SA-PE-13.md",
+      "bytes": 4880,
+      "sha256": "0e66eb295ef1474610fb14bb0101c765d09e2fa518cee01de5f0278ee49ea24d"
+    },
+    {
+      "path": "prompts/SA-PE-14.md",
+      "bytes": 4888,
+      "sha256": "7b7a45b5d8a84dbcd25b5d09bbba61975325c7039eb0be64a43efd153e494a48"
+    },
+    {
+      "path": "prompts/SA-PE-15.md",
+      "bytes": 4911,
+      "sha256": "7f691e771c23475b7cfe14d283077e1cdf77c7ba560d539480663ad9e8b9b59c"
+    },
+    {
+      "path": "prompts/SA-PE-16.md",
+      "bytes": 4873,
+      "sha256": "73024388460de6eddf336ff9ac09d909d9e59aa5bff8b50ec56aa47631624eae"
+    },
+    {
+      "path": "prompts/SA-PE-17.md",
+      "bytes": 4893,
+      "sha256": "6e927fb05d74743ec6034b836193a13cd502ade2c4d7a437ba18c0c70ebe04e0"
+    },
+    {
+      "path": "prompts/SA-PE-18.md",
+      "bytes": 4876,
+      "sha256": "6783ef60956aac40f5210aec54c2af43042bff733e4209cb1164b3cbf4bcbae4"
+    },
+    {
+      "path": "prompts/SA-PE-19.md",
+      "bytes": 4921,
+      "sha256": "6245bb80f0bdc60c79c6e5669035418b7843163411042b9ad9a4f6148aff5c95"
+    },
+    {
+      "path": "prompts/SA-PE-20.md",
+      "bytes": 4906,
+      "sha256": "c5c002c1eca23a4c15eeec77090629b363c59fe2b81e25555ffad4be62131073"
+    },
+    {
+      "path": "prompts/SA-PE-21.md",
+      "bytes": 4871,
+      "sha256": "34510bd954d4342f92043f9ca20eecb5fb5de5a833ca1fef1eb28ff5e76e8731"
+    },
+    {
+      "path": "prompts/SA-PE-22.md",
+      "bytes": 4859,
+      "sha256": "503baecab407fe8cc28bb3315121ef4a8841c27ffe8691788866d700bb8616ed"
+    },
+    {
+      "path": "prompts/SA-PE-23.md",
+      "bytes": 4843,
+      "sha256": "a8cef2665872b49cf1afea5844ec4f5d252fb2f518ea87feabae3e6636a26466"
+    },
+    {
+      "path": "prompts/SA-PE-24.md",
+      "bytes": 4882,
+      "sha256": "9de74180aed3861eba756634029b9be4b388ad3964fe11b6aee4a74235c62cee"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "unit": "SR001-PE02-DOMAIN",
+  "status": "DOCUMENTED_NOT_INSTITUTIONAL_VALIDATION",
+  "external": [
+    {
+      "id": "FIN-S01",
+      "url": "https://www.credyt.cl/",
+      "title": "Credyt Chile — Soluciones financieras",
+      "classification": "COMPANY_PUBLIC_CLAIM",
+      "consulted": "2026-12-07",
+      "ref": "turn178696297view3",
+      "use": "Productos publicados: factoring, confirming, capital de trabajo y leasing. No contrato ni evaluación institucional; ordering no confirmado como oferta propia."
+    },
+    {
+      "id": "FIN-S02",
+      "url": "https://supplychainfinanceforum.org/techniques/factoring/",
+      "title": "Global Supply Chain Finance Forum — Factoring",
+      "classification": "D4_PRIMARY_SECTOR_DEFINITION",
+      "consulted": "2026-12-07",
+      "ref": "turn178696297view0",
+      "use": "Receivables purchase; servicios de administración/cobranza y variantes con/sin recurso."
+    },
+    {
+      "id": "FIN-S03",
+      "url": "https://supplychainfinanceforum.org/techniques/payables-finance/",
+      "title": "Global Supply Chain Finance Forum — Payables Finance",
+      "classification": "D4_PRIMARY_SECTOR_DEFINITION",
+      "consulted": "2026-12-07",
+      "ref": "turn178696297view1",
+      "use": "Programa buyer-led, compromiso comprador y opción de anticipo proveedor; no elegibilidad universal."
+    },
+    {
+      "id": "FIN-S04",
+      "url": "https://supplychainfinanceforum.org/techniques/pre-shipment-finance/",
+      "title": "Global Supply Chain Finance Forum — Pre-shipment Finance",
+      "classification": "D4_PRIMARY_SECTOR_DEFINITION",
+      "consulted": "2026-12-07",
+      "ref": "turn178696297view2",
+      "use": "Financiamiento ejecución preentrega, dependencia de orden/capacidad y enlace posentrega."
+    },
+    {
+      "id": "FIN-S05",
+      "url": "https://www.sii.cl/preguntas_frecuentes/factura_electronica/001_003_7069.htm",
+      "title": "SII — Publicación de facturas y procedimiento de cesión",
+      "source_updated": "2025-05-23",
+      "classification": "D2_OFFICIAL",
+      "consulted": "2026-12-07",
+      "ref": "turn893627266search7",
+      "use": "Publicación no sustituye informar cesión electrónica al RPETC."
+    },
+    {
+      "id": "FIN-S05B",
+      "url": "https://www.sii.cl/destacados/factura_electronica/guias_ayuda/como_realizar_cesion_fe.htm",
+      "title": "SII — Cómo realizar la cesión de una factura electrónica",
+      "classification": "D2_OFFICIAL",
+      "consulted": "2026-12-07",
+      "ref": "turn893627266search5",
+      "use": "Distinción de archivo de cesión y registro; sin acceso ni ejecución FOI."
+    },
+    {
+      "id": "FIN-S06",
+      "url": "https://www.cmfchile.cl/educa/621/w3-article-27148.html",
+      "title": "CMF Educa — Qué es el Leasing",
+      "classification": "D2_OFFICIAL_EDUCATIONAL",
+      "consulted": "2026-12-07",
+      "ref": "turn504305562search3",
+      "use": "Adquisición del bien por arrendador y arriendo; no extrapolar normativa bancaria."
+    },
+    {
+      "id": "FIN-S07",
+      "url": "https://www.ifrs.org/content/dam/ifrs/project/fi-impairment/ifrs-standard/published-documents/project-summary-july-2014.pdf",
+      "title": "IFRS Foundation — Project Summary IFRS 9 Financial Instruments",
+      "published": "2014-07",
+      "pages": "16-18",
+      "classification": "D4_PRIMARY_STANDARD_SETTER_EXPLANATION",
+      "consulted": "2026-12-07",
+      "ref": "turn178696297view6",
+      "use": "12-month vs lifetime ECL, discount/timing; no dictamen de cumplimiento NIIF."
+    }
+  ],
+  "internal": [
+    {
+      "id": "PE02",
+      "path": "docs/05-engineering/workstreams/PE-02/T0-SYNTHESIS.md",
+      "commit": "543f56ca3d5214436e39db636408c746151558c3",
+      "blob": "3eab85778849e4a4254e668de800c27820bb1c7b",
+      "reading": "Retrieved full text; domain sections inspected. Historical tests not rerun."
+    },
+    {
+      "id": "SA04",
+      "path": "docs/05-engineering/workstreams/PE-02/SA-PE-04/T0.md",
+      "commit": "75110404fa2418f134d0a1042132b81e9f52c6eb",
+      "blob": "96826fc97c3fa5e4f57f75e97779197525dfcff0",
+      "reading": "Retrieved full text; domain sections inspected. Historical tests not rerun."
+    },
+    {
+      "id": "SA05",
+      "path": "docs/05-engineering/workstreams/PE-02/SA-PE-05/T0.md",
+      "commit": "0c6e84350e9eadb0a86b7898de95fc441e8d9727",
+      "blob": "41c0b1bc7e180149328527a6b2710e608a8fd1dd",
+      "reading": "Retrieved full text; domain sections inspected. Historical tests not rerun."
+    },
+    {
+      "id": "SA06",
+      "path": "docs/05-engineering/workstreams/PE-02/SA-PE-06/T0.md",
+      "commit": "38d897bf6080a0b34659697c6f49373ffa114040",
+      "blob": "179fb80f3f194bffe3b1211e9e478552f6932618",
+      "reading": "Retrieved full text; domain sections inspected. Historical tests not rerun."
+    },
+    {
+      "id": "SA15",
+      "path": "docs/05-engineering/workstreams/PE-05/SA-PE-15/T0.md",
+      "commit": "3c81d31ba2aa5b37ee001e2f8329dca3f34e8caa",
+      "blob": "3105da3a81511c022edc1fc438e516de279b0d0f",
+      "reading": "Retrieved full text; domain sections inspected. Historical tests not rerun."
+    },
+    {
+      "id": "BASE",
+      "path": "docs/02-financial-models/BASELINE.md",
+      "commit": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "blob": "baf0dc84d51cedf7b8fdf2742cc995043e198e7f",
+      "reading": "Retrieved full text; domain sections inspected. Historical tests not rerun."
+    },
+    {
+      "id": "INDEX1",
+      "path": "docs/01-research/ola-01/INDEX.md",
+      "commit": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "blob": "215c4d8cba8d829673c4594edd7a1e66567ca72f",
+      "reading": "Retrieved full text; domain sections inspected. Historical tests not rerun."
+    },
+    {
+      "id": "R02-B",
+      "path": "docs/01-research/ola-01/XEP-RESEARCH-006.md",
+      "commit": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "blob": "22c004a00ec387235e7af70d3da83ee02c960639",
+      "reading": "Read full recovered synthesis; original remains missing."
+    },
+    {
+      "id": "R01-B",
+      "path": "docs/01-research/ola-01/XEP-RESEARCH-002.md",
+      "commit": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+      "blob": "ca7539a5796498723bbdd9823b2b103b4ed00f7c",
+      "reading": "Read full recovered synthesis; original remains missing."
+    }
+  ],
+  "observations": [
+    {
+      "id": "H-CREDYT-02",
+      "text": "Rapidez, tasas y líneas afectan a la empresa, según observación informal reportada por el propietario.",
+      "status": "INFORMAL_REPORTED_HYPOTHESIS",
+      "validation": "NOT_VALIDATED"
+    }
+  ]
+}
+
