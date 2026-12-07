@@ -1,0 +1,81 @@
+{
+  "id": "SR001-G52-ENV-READONLY-OBSERVATION",
+  "date": "2026-12-07",
+  "environment": "Current ChatGPT scratch executor, not the user desktop",
+  "scope": "Executable paths and version commands only; no dependency install, no database access/start/init, no Docker daemon use, no Codex exec/review/login or config read",
+  "tools": [
+    {
+      "tool": "node",
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+      "presence": "FOUND",
+      "versionOutput": "v24.22.3",
+      "exitCode": 0
+    },
+    {
+      "tool": "npm",
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm",
+      "presence": "FOUND",
+      "versionOutput": "11.19.1",
+      "exitCode": 0
+    },
+    {
+      "tool": "pnpm",
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/bin/fallback/pnpm",
+      "presence": "FOUND",
+      "versionOutput": "11.25.0",
+      "exitCode": 0
+    },
+    {
+      "tool": "psql",
+      "path": null,
+      "presence": "NOT_ON_PATH"
+    },
+    {
+      "tool": "postgres",
+      "path": null,
+      "presence": "NOT_ON_PATH"
+    },
+    {
+      "tool": "initdb",
+      "path": null,
+      "presence": "NOT_ON_PATH"
+    },
+    {
+      "tool": "pg_ctl",
+      "path": null,
+      "presence": "NOT_ON_PATH"
+    },
+    {
+      "tool": "docker",
+      "path": null,
+      "presence": "NOT_ON_PATH"
+    },
+    {
+      "tool": "codex",
+      "path": "/opt/codex/bin/codex",
+      "presence": "FOUND"
+    },
+    {
+      "tool": "git",
+      "path": "/usr/local/bin/git",
+      "presence": "FOUND",
+      "versionOutput": "git version 2.56.1",
+      "exitCode": 0
+    },
+    {
+      "tool": "python",
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "presence": "FOUND",
+      "versionOutput": "Python 3.12.16",
+      "exitCode": 0
+    }
+  ],
+  "notVerified": [
+    "available authenticated Codex session",
+    "network/package acquisition",
+    "version compatibility",
+    "database isolation",
+    "future user-machine environment",
+    "running services or credentials"
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "schema_version": "BUILD52-1",
+  "artifact": "FOI-ENVIRONMENT-CONTRACT-002",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "task_id": "SR001-G52-PE08-BUILD-PREP",
+  "status": "DOCUMENTED_CANDIDATE",
+  "implementation_authorized": false,
+  "codex_ready": false,
+  "execution_started": false,
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "engineering_sha": null,
+  "engineering_sha_resolution": "Resolve owner-accepted published G52 commit into an external activation receipt before execution; this candidate does not hash itself into a commit.",
+  "current_executor_observation": {
+    "scope": "Read-only current ChatGPT executor; NOT user desktop",
+    "system": "Linux",
+    "kernel": "6.18.64",
+    "architecture": "x86_64",
+    "libc": [
+      "glibc",
+      "2.41"
+    ],
+    "source": "evidence/ENV-READONLY-OBSERVATION.json",
+    "no_process_network_or_credential_inspection": true,
+    "codex_path_observed": "/opt/codex/bin/codex",
+    "codex_version_authentication_capacity": "NOT_VERIFIED",
+    "postgres_and_docker": "NOT_ON_PATH is not globally absent",
+    "bundled_playwright_observed": "1.62.1; metadata only, not substituted for selected 1.65.2",
+    "effective_uid": 1000,
+    "nonprivileged_uid": true,
+    "privilege_evidence": "evidence/ENV-PRIVILEGE-OBSERVATION.json",
+    "uid_scope": "Current executor only; no PG init/run, account change or future environment permission"
+  },
+  "candidate_profile": {
+    "id": "LOCAL-D6",
+    "os_family": "Linux",
+    "architecture": "x86_64",
+    "libc_family": "glibc",
+    "exact_execution_fingerprint": "RESOLVE_AND_RECORD_BEFORE_MUTATION; not yet selected/verified",
+    "user": "non-privileged; root blocks PG initialization, no automatic user creation",
+    "components": [
+      "supervised TypeScript API/admission owner",
+      "isolated PostgreSQL18.7",
+      "React browser UI in later lot"
+    ],
+    "future_target": [
+      "GitHub",
+      "Cloudflare Worker",
+      "Supabase PostgreSQL"
+    ],
+    "provider_equivalence": "NOT_VERIFIED; AUTH14 and B04 future profile remain pending",
+    "business_route": "browser -> single API -> isolated PG; no Data API fallback",
+    "parallel_capacity": "One first implementation lot. Future parallel units require individual claims and disjoint paths."
+  },
+  "direct_versions": [
+    {
+      "name": "node",
+      "version": "24.22.3",
+      "kind": "runtime",
+      "source": "ENV-READONLY-OBSERVATION",
+      "status": "OBSERVED_VERSION_NOT_BUILD_VERIFIED",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "npm",
+      "version": "11.19.1",
+      "kind": "package_manager",
+      "source": "ENV-READONLY-OBSERVATION",
+      "status": "OBSERVED_VERSION_NOT_BUILD_VERIFIED",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "postgresql",
+      "version": "18.7",
+      "kind": "database",
+      "source": "PG-VERSION",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "pg",
+      "version": "8.23.1",
+      "kind": "runtime_dependency",
+      "source": "NPM-PG",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "@types/pg",
+      "version": "8.23.1",
+      "kind": "dev_dependency",
+      "source": "NPM-TYPES-PG",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "typescript",
+      "version": "7.0.2",
+      "kind": "dev_dependency",
+      "source": "NPM-TS",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "@types/node",
+      "version": "24.19.4",
+      "kind": "dev_dependency",
+      "source": "NPM-TYPES-NODE",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "kind": "runtime_dependency",
+      "source": "NPM-REACT",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "kind": "runtime_dependency",
+      "source": "NPM-REACT-DOM",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "@types/react",
+      "version": "19.3.3",
+      "kind": "dev_dependency",
+      "source": "NPM-TYPES-REACT",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "@types/react-dom",
+      "version": "19.3.0",
+      "kind": "dev_dependency",
+      "source": "NPM-TYPES-REACT-DOM",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "vite",
+      "version": "8.4.1",
+      "kind": "dev_dependency",
+      "source": "NPM-VITE",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "version": "6.3.1",
+      "kind": "dev_dependency",
+      "source": "NPM-REACT-PLUGIN",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "vitest",
+      "version": "5.1.2",
+      "kind": "dev_dependency",
+      "source": "NPM-VITEST",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    },
+    {
+      "name": "@playwright/test",
+      "version": "1.65.2",
+      "kind": "dev_dependency",
+      "source": "NPM-PLAYWRIGHT",
+      "status": "PRIMARY_METADATA_CANDIDATE",
+      "runtime_compatibility": "NOT_RUN"
+    }
+  ],
+  "package_strategy": {
+    "manager": "npm only",
+    "exact_direct_versions": true,
+    "range_tags_forbidden": [
+      "latest",
+      "^",
+      "~"
+    ],
+    "single_root_manifest": true,
+    "lock_materialized": false,
+    "lock_sha256": null,
+    "lock_initial_resolution_command": "npm install --package-lock-only --ignore-scripts --no-audit --no-fund --strict-peer-deps",
+    "reproduction_command": "npm ci --ignore-scripts --no-audit --no-fund --strict-peer-deps",
+    "ci_preconditions": [
+      "matching reviewed lock and manifest",
+      "exclusive FOI worktree; ci removes node_modules",
+      "reviewed registry URLs/integrities/licenses/peer dependencies/native packages",
+      "all flags verified against actual npm11.19.1"
+    ],
+    "lifecycle_scripts": "Disabled by default; individual exact package/script exception requires recorded code/network/path review under explicit setup permission. No unreviewed script or privilege escalation.",
+    "audit_network": "npm automatic audit/fund disabled; vulnerability/license review separately scoped",
+    "forbidden": [
+      "force/legacy-peer-deps to suppress incompatibility",
+      "global package installation",
+      "implicit npx download",
+      "remote shell piping",
+      "copying shared runtime node_modules",
+      "npm publish",
+      "dependency change without reviewed delta"
+    ],
+    "excluded_dependencies": [
+      "ORM",
+      "Redis",
+      "external queues",
+      "CSS framework",
+      "remote fonts",
+      "Zod",
+      "tsx",
+      "cloud SDK",
+      "AI SDK",
+      "pg-native"
+    ],
+    "typescript": "CLI compilation only; platform optional binaries pinned by reviewed lock; no private compiler plugin API",
+    "validator": "CAN52 strict bounded JSON rejects duplicate keys, invalid Unicode/NUL and domains before ordinary parsing; JSON.parse alone insufficient"
+  },
+  "postgres_acquisition": {
+    "authorized_now": false,
+    "first_choice": "Existing exact18.7 binary with independently recorded provenance/build/dependency identity in approved environment",
+    "fallback": "Official18.7 source build in exclusive local prefix if existing toolchain supports it",
+    "source_url": "https://ftp.postgresql.org/pub/source/v18.7/postgresql-18.7.tar.bz2",
+    "published_sha256_url": "https://ftp.postgresql.org/pub/source/v18.7/postgresql-18.7.tar.bz2.sha256",
+    "published_sha256": "441dfae4280cae3e0425e5f876f80559fb0731c140f1aae22b3e5a54d0411bfd",
+    "artifact_downloaded_or_hash_verified": false,
+    "local_prefix": ".foi-tools/postgresql/18.7/",
+    "build_boundary": [
+      "TLS download to local cache, hash check before extraction",
+      "reject archive path traversal/symlinks escaping destination",
+      "configure/make/make install only official inspected source and owned prefix",
+      "record compiler/options/libc/dependency versions and build manifest",
+      "no apt/sudo/system package install/Docker/global prefix",
+      "missing compiler/library/nonprivileged identity -> BLOCKED_SETUP_CAPABILITY",
+      "no reuse or upgrade of existing cluster"
+    ]
+  },
+  "browser_acquisition": {
+    "first_lot": "NOT_NEEDED_NOT_ALLOWED",
+    "later_lots": [
+      "CDX-B1-06",
+      "CDX-B1-07"
+    ],
+    "requires_separate_lot_authorization": true,
+    "package": "@playwright/test1.65.2",
+    "browser": "Chromium matching Playwright1.65.2 recorded revision, URL and digest",
+    "revision_currently": null,
+    "cache": ".foi-cache/playwright/",
+    "os_dependencies": "Must already be available or require separate reviewed environment change; no install --with-deps/sudo",
+    "observed_shared_1_62_1": "Not equivalent or evidence of candidate browsers"
+  },
+  "paths": {
+    "tracked_root_allowlist": [
+      "package.json",
+      "package-lock.json",
+      ".npmrc",
+      ".nvmrc",
+      ".gitignore",
+      "tsconfig.base.json",
+      "tsconfig.api.json",
+      "tsconfig.web.json",
+      "tsconfig.test.json",
+      "vitest.config.ts",
+      "playwright.config.ts",
+      "vite.config.ts"
+    ],
+    "runtime_untracked": [
+      ".foi-local/**",
+      ".foi-tools/**",
+      ".foi-cache/**",
+      "node_modules/**",
+      ".foi-build/**"
+    ],
+    "workspace_absolute_path": null,
+    "path_resolution": "Resolve canonical absolute non-symlink root inside explicitly approved worktree and record in activation receipt. Null means not executable.",
+    "secrets": ".foi-local/secrets/; private OS permissions, outside Git, never log values",
+    "pgdata": ".foi-local/postgresql/data/",
+    "pgsocket": ".foi-local/postgresql/socket/",
+    "technical_logs": ".foi-local/logs/",
+    "raw_evidence": ".foi-local/evidence/",
+    "forbidden_scope": [
+      "CONACHE",
+      "other project clusters",
+      "HOME/CODEX_HOME changes",
+      "global system configs",
+      "shared credential or session stores"
+    ]
+  },
+  "network": {
+    "currently_used_for_setup": false,
+    "candidate_local_bindings": {
+      "api": "127.0.0.1:43170",
+      "ui": "127.0.0.1:43171",
+      "postgres": "127.0.0.1:55473"
+    },
+    "port_conflict": "Stop; do not terminate unknown process or silently choose another port",
+    "future_acquisition_hosts": [
+      "registry.npmjs.org",
+      "ftp.postgresql.org"
+    ],
+    "future_git_reads": "Canonical dante59/Financial only through permitted GitHub/git transport",
+    "browser_hosts": "Resolve verified Playwright distribution URLs at later authorized lot; not generic Internet permission",
+    "forbidden": [
+      "LAN/0.0.0.0 bind",
+      "public tunnel",
+      "financial/CRM endpoints",
+      "telemetry with secrets",
+      "external database",
+      "institutional Auth",
+      "cloud deployment"
+    ]
+  },
+  "limits": {
+    "data_auth_tickets": 8,
+    "private_control_operations": 1,
+    "max_logical_jobs_including_control": 9,
+    "pg_connections_data": 8,
+    "pg_connections_control": 2,
+    "max_pg_connections": 10,
+    "cross_request_pool": false,
+    "max_http_connections": 32,
+    "header_bytes": 8192,
+    "body_bytes": 32768,
+    "body_receive_seconds": 2,
+    "response_deadline_seconds": 10,
+    "deadline_releases_ticket": false,
+    "technical_log_segment_bytes": 10485760,
+    "technical_logs_total_bytes": 104857600,
+    "technical_logs_days_after_lot_close": 7,
+    "runtime_data_logs_evidence_soft_budget_bytes": 1073741824,
+    "toolchain_cache_soft_budget_bytes": 6442450944,
+    "performance_or_provider_sla": "NOT_CLAIMED",
+    "budget_exceeded": "Stop new unsafe work; no silent deletion of audit/financial evidence"
+  },
+  "identity_and_data": {
+    "institutional_data": false,
+    "data_class": "D6 and authorized D5_FROM_D6 only",
+    "db_runtime_role": "not owner/superuser/BYPASSRLS",
+    "maintainer_control_business_roles_separate": true,
+    "principal_source": "Server-managed synthetic principals; presenter capability is not financial permission",
+    "credentials_created": false,
+    "fixture_materialized": false,
+    "fixture_hash": null,
+    "reset": "Archive generation and retain audit; reconcile work that may commit; never erase UNKNOWN/authority/tickets",
+    "financial_scope": "B1 CLP30days H0 and nonnegative expected MC1; B2 only later authorized lot",
+    "authority_guard": "Stable environment guard shared before every authority decision, exclusive before all authority mutations including inserts/deletes and auth session routes; fresh final transaction reacquires; runtime NOT_RUN",
+    "canonicalization": "CAN52-001 effective principal included; session/epoch/grants/request_id/network excluded; idempotency command_id separate; exact schema set ordering only",
+    "cash_protection": "CASH52-UNAPPLIED candidate for G52: derived U protected; receive/apply/reverse preserve cash identity; valid correction can expose negative assignable resources and block insufficient new outflows; no legal-ownership inference"
+  },
+  "operation": {
+    "evidence_policy": "Input/expected/observed/result/versions/context/reviewer; NOT_RUN remains separate",
+    "technical_logging": "Allowlisted IDs/status/timing/digests; no secret/token/SQL/body",
+    "business_audit_retention": "Keep entire demo lifetime; no reset deletion; later explicit disposal approval",
+    "technical_cleanup": "Only own closed, verified/exported segments by explicit operator action",
+    "backup_restore_first_lot": false,
+    "rollback_not_restore": true,
+    "restore_future": "Separate approval, isolated destination, new fingerprint/epoch, reconcile authority/tickets; no resurrection",
+    "shutdown": "Only exact owned process/cluster with matching fingerprint; ambiguous identity -> quarantine, no PID rediscovery kill"
+  },
+  "commands_future": [
+    "npm run env:check",
+    "npm run db:prepare",
+    "npm run fixture:verify",
+    "npm run fixture:load",
+    "npm run typecheck",
+    "npm run build:api",
+    "npm run build:web",
+    "npm run test:platform",
+    "npm run test:money",
+    "npm run test:origination",
+    "npm run test:treasury",
+    "npm run test:portfolio",
+    "npm run test:ui",
+    "npm run test:e2e",
+    "npm run test:security",
+    "npm run test:integration",
+    "npm run local:start",
+    "npm run local:stop",
+    "npm run evidence:collect",
+    "npm run test:confirming"
+  ],
+  "command_implementation_status": "Scripts do not exist and were not run in this documentary unit; exact script bodies must be reviewed against command purpose before use",
+  "activation_required": [
+    "Owner-accepted G52 published SHA",
+    "explicit first-lot code/setup/Codex permission",
+    "GitHub claim/writer/branch/paths current preflight",
+    "financial review disposition and no unresolved material P0/P1 affecting scope",
+    "identified nonprivileged environment with actual permitted capabilities",
+    "resolved source+lock+fixture hashes at stages before their use",
+    "independent reviewer and stop criteria",
+    "Codex available account/capability without reading or emitting secrets"
+  ],
+  "gate_state": {
+    "G51": "OWNER_ACCEPTED_FOR_PRODUCT_SHA",
+    "G52": "OWNER_DECISION_PENDING_INCLUDES_LOCAL_PROGRAMMING_AUTHORITY",
+    "first_lot": "PREPARED_NOT_SENT",
+    "application_tests": "NOT_RUN",
+    "postgres_tests": "NOT_RUN",
+    "compatibility_tests": "NOT_RUN",
+    "repository_code_writes": "NOT_RUN",
+    "external_infrastructure": "NOT_RUN"
+  },
+  "producer_return_status": "RETURNED_FOR_INDEPENDENT_REVIEW",
+  "final_peer_disposition_pending": [
+    "PE07 independent integrated review on final frozen hashes"
+  ],
+  "producer_inputs_complete": true,
+  "financial_review_state": {
+    "status": "REVIEWED_DOCUMENTARY_ALL_FIVE_FINDINGS_CLOSED",
+    "source": "DOMAIN-REVIEW.md DREV52-4",
+    "source_sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+    "closed": 5,
+    "open": 0,
+    "owner_cash52_acceptance": "PENDING_G52",
+    "runtime": "NOT_RUN"
+  }
+}

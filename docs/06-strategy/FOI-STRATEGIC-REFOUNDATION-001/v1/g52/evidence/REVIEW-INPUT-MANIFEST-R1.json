@@ -1,0 +1,233 @@
+{
+  "id": "FOI-G52-REVIEW-INPUT-MANIFEST-001",
+  "version": "1.0",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "repository": "dante59/Financial",
+  "claim": "SR001-G52-001",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "main_sha": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "branch": "draft/strategic-refoundation-001-pe-00",
+  "publication_prefix": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/",
+  "kind": "EXACT_DOCUMENTARY_REVIEW_INPUTS_NOT_SOFTWARE",
+  "file_count": 26,
+  "total_bytes": 795213,
+  "entries": [
+    {
+      "path": "00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+      "producer": "PE-00",
+      "bytes": 19438,
+      "sha256": "a337f4158cbc34d69e9a95e016a4176033307f3bca02d84bc271e0994939a0bd",
+      "git_blob_sha": "03ca468d5eb9063f759334b006ae5aaec404d64f"
+    },
+    {
+      "path": "ARCHITECTURE-AUTHORITY.md",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+      "producer": "PE-05",
+      "bytes": 41934,
+      "sha256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12",
+      "git_blob_sha": "18c0bc19c857b857503c53c85c31d396f8281c9c"
+    },
+    {
+      "path": "BUILD-AND-CODEX-CONTRACT.md",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+      "producer": "PE-08",
+      "bytes": 26923,
+      "sha256": "9cf7de4e982f8f5c37a87ae978ebfe1bc90cbe91e84788aad39052b211cd91b7",
+      "git_blob_sha": "453450341762f7169aa448c4522150630250cf1e"
+    },
+    {
+      "path": "DATA-MONEY-CONTRACT.md",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+      "producer": "PE-03",
+      "bytes": 43741,
+      "sha256": "c3d343f1ce7d90fc88ba77602c1f38626ac48c85e017093e6b88657b87f866f7",
+      "git_blob_sha": "928c145755809c6d6885de331f52261ee5a57c24"
+    },
+    {
+      "path": "DOMAIN-REVIEW.md",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+      "producer": "PE-02",
+      "bytes": 22033,
+      "sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+      "git_blob_sha": "97ac4d40cb5bf3c4feaf16335935bf3c1b5eadf7"
+    },
+    {
+      "path": "STATE.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/STATE.json",
+      "producer": "PE-00",
+      "bytes": 5408,
+      "sha256": "81f5466c0c7581c7ade5351133cbc96815f050ced95019963c5b07d3a0a567fe",
+      "git_blob_sha": "1134fec8ebee67aadfcc47e0090fee1cffddadb7"
+    },
+    {
+      "path": "UI-INTEGRATION-CONTRACT.md",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+      "producer": "PE-06",
+      "bytes": 33488,
+      "sha256": "93f4eed7bb6957797f2415f04b30caca8e10941ab052db6b8f50cecd3476b521",
+      "git_blob_sha": "7bee7ad81d15cc8df12f21199953f60982e2b89f"
+    },
+    {
+      "path": "evidence/API-COMMAND-CATALOG.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+      "producer": "PE-05",
+      "bytes": 81098,
+      "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+      "git_blob_sha": "f0434387a93b272cbd849e5647e4ff4515eb574b"
+    },
+    {
+      "path": "evidence/CLAIM-AND-DISPATCHES.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/CLAIM-AND-DISPATCHES.json",
+      "producer": "PE-00",
+      "bytes": 38612,
+      "sha256": "e7b4c4138493c16e711a85578f92a399839751e5f5a5566c416c5ee43da973f3",
+      "git_blob_sha": "7b49697e3c75af6dc8c90eab5f49dff7ac3be59e"
+    },
+    {
+      "path": "evidence/DEPENDENCY-METADATA-OBSERVATION.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/DEPENDENCY-METADATA-OBSERVATION.json",
+      "producer": "PE-00",
+      "bytes": 1458,
+      "sha256": "b7e1f4d4cc8a228bb34bcadbb778b9411beee92d1fb4db4669958be20c805fa9",
+      "git_blob_sha": "cdc6cad531aea952991d6894fbad7b8e12af677c"
+    },
+    {
+      "path": "evidence/DISPATCH-CANDIDATES.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/DISPATCH-CANDIDATES.json",
+      "producer": "PE-08",
+      "bytes": 129753,
+      "sha256": "a046f8c5cb174d33100412fe0cc6a081f924db089f1cf3a1d54540fac2d0399e",
+      "git_blob_sha": "26a78c3306432b39c883289145526f357095962f"
+    },
+    {
+      "path": "evidence/DOMAIN-FINDINGS.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/DOMAIN-FINDINGS.json",
+      "producer": "PE-02",
+      "bytes": 31445,
+      "sha256": "4c587cfbf8bab4838ea2e0beb939c395b26d55e8b82c5fd7e551bd4b7c8f9e92",
+      "git_blob_sha": "bd4ff0247b7349fac8677ff9f932251070660d54"
+    },
+    {
+      "path": "evidence/ENV-PRIVILEGE-OBSERVATION.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENV-PRIVILEGE-OBSERVATION.json",
+      "producer": "PE-00",
+      "bytes": 399,
+      "sha256": "944b3e7ac22e8d38b74d469a0ae9a2672ac9211a519bb14a55413a207baa84a7",
+      "git_blob_sha": "60f4d716aed89a3c6343395042feaee17067ed3b"
+    },
+    {
+      "path": "evidence/ENV-READONLY-OBSERVATION.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENV-READONLY-OBSERVATION.json",
+      "producer": "PE-00",
+      "bytes": 2108,
+      "sha256": "5f1e84d06ef937ca16173d5cef59c0d1962c52bece1b913bda08cb42a7e455b6",
+      "git_blob_sha": "f3691f28c0a1cc6b31aa010714ae8c287dd92c1a"
+    },
+    {
+      "path": "evidence/ENVIRONMENT-CONTRACT.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+      "producer": "PE-08",
+      "bytes": 16585,
+      "sha256": "7d049decd19737e827d0ab71424e64c8bcdc3d23a0c79c3db116379333a36c0f",
+      "git_blob_sha": "1f191d99be0b03382d5f79ee4fd88422de5d6651"
+    },
+    {
+      "path": "evidence/EXECUTION-REGISTER.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/EXECUTION-REGISTER.json",
+      "producer": "PE-00",
+      "bytes": 2317,
+      "sha256": "f5f0469f1c928289fd7dd75bbdc70dd1e0c3d357ceea462b43e3323a81b20f4e",
+      "git_blob_sha": "9d5dbdd38ce58d08c731b2e5d361234cabf25e00"
+    },
+    {
+      "path": "evidence/INTEGRATION-OBSERVATIONS.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/INTEGRATION-OBSERVATIONS.json",
+      "producer": "PE-00",
+      "bytes": 6314,
+      "sha256": "26fb47f71d0db858b13f3c23e3ea1154c98dd3fe2e79482ef0235a21b3a78c3b",
+      "git_blob_sha": "f9bca7786c4270fcf9e25da518c5902388addd01"
+    },
+    {
+      "path": "evidence/MODEL-CATALOG.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+      "producer": "PE-03",
+      "bytes": 77973,
+      "sha256": "e707b4647091882f76983e8b7c25d275d82af3c2fb2a838658ba6e03e8bda57b",
+      "git_blob_sha": "eda84af22893e805f3b6a8c44909a7e32b63630b"
+    },
+    {
+      "path": "evidence/OWNER-ACCEPTANCE.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/OWNER-ACCEPTANCE.json",
+      "producer": "PE-00",
+      "bytes": 4856,
+      "sha256": "7e60f941fe8f506972dfaf011bd0fa52068880ef0b9c61fd63b31ceb70456df7",
+      "git_blob_sha": "c0d4eea47fca6a01c20f8a8435aef41d24d5f8af"
+    },
+    {
+      "path": "evidence/PE03-SOURCES.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE03-SOURCES.json",
+      "producer": "PE-03",
+      "bytes": 10616,
+      "sha256": "46666bf9798884ac1f9f6eb98a96e3bcaf91540070be6f197c87ba62f0df5fe3",
+      "git_blob_sha": "cdb4dca906680efb80b1c535e0ac071722e2381c"
+    },
+    {
+      "path": "evidence/PE05-SOURCES.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE05-SOURCES.json",
+      "producer": "PE-05",
+      "bytes": 12865,
+      "sha256": "63c52c263a4e2590ac3065fd7f092e38b36eb2e34bc2378a7b0830b645552829",
+      "git_blob_sha": "e584dc0e1dabf704cd713fa752d69b137cb5d456"
+    },
+    {
+      "path": "evidence/PE06-SOURCES.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE06-SOURCES.json",
+      "producer": "PE-06",
+      "bytes": 20839,
+      "sha256": "15f68ae4c94689caa5b4a8cf9bc0f5d2a352944e48c1867ac1d35bdec3ecf92d",
+      "git_blob_sha": "fbf70e0a037e736208cdb36797e15fcb6bc89210"
+    },
+    {
+      "path": "evidence/PE08-SOURCES.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE08-SOURCES.json",
+      "producer": "PE-08",
+      "bytes": 30099,
+      "sha256": "e46545086c2e186de58f6da3e86164c4c39c5b83165013062d19f9a00ad9fabd",
+      "git_blob_sha": "a188f3a26e058f2d9c38a3ea21c371c15de525b9"
+    },
+    {
+      "path": "evidence/PREFLIGHT.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PREFLIGHT.json",
+      "producer": "PE-00",
+      "bytes": 12084,
+      "sha256": "48100110ab39e0b94c786c4b2fb0ff17a7304a175275d7021a9727e8f6b8fe01",
+      "git_blob_sha": "2be9792707f38a65f807decc6914ed2e2182578c"
+    },
+    {
+      "path": "evidence/REQUIREMENT-TEST-MAP.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+      "producer": "PE-06",
+      "bytes": 68608,
+      "sha256": "d86949ee6a0d7455525755b2f5b28ff6f7c8e2a2c185bd7afdf98a9e011798cd",
+      "git_blob_sha": "5ef2d3138a640195abde988abcb2b374d0f1e0a4"
+    },
+    {
+      "path": "evidence/TRANSACTION-ORACLES.json",
+      "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+      "producer": "PE-03",
+      "bytes": 54219,
+      "sha256": "a033057be49dc822d8caa37f93b4697c272bd29eefaa96d3599dd86f773bbd10",
+      "git_blob_sha": "53b98d9651fe32fa1bd7b459e5aaa876ccb7a980"
+    }
+  ],
+  "excluded": [
+    "evidence/REVIEW-INPUT-MANIFEST.json",
+    "REVIEW.md",
+    "evidence/QA-FINDINGS.json",
+    "Later publication SHA/remote receipts recorded externally"
+  ],
+  "snapshot_rule": "Input snapshots preserve actual prior states; independent REVIEW and later issue receipt state subsequent dispositions. No owner G52 acceptance or implementation authority."
+}

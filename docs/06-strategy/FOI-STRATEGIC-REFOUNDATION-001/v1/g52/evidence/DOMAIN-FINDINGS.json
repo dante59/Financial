@@ -1,0 +1,876 @@
+{
+  "id": "SR001-G52-PE02-DOMAIN-FINDINGS",
+  "task_id": "SR001-G52-PE02-DOMAIN-REVIEW",
+  "version": "DREV52-4-FINAL_FOCUSED_REVIEW",
+  "status": "REVIEWED_DOCUMENTARY_ALL_FIVE_FINDINGS_CLOSED",
+  "date": "2026-12-07",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "authority_read_directly": true,
+  "main_read_directly": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+  "accepted_G51_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "inputs": [
+    {
+      "path": "g51-work/package/01-PRODUCT-CONTRACT.md",
+      "bytes": 42777,
+      "sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9"
+    },
+    {
+      "path": "g51-work/package/02-FINANCIAL-WORKFLOW-CONTRACT.md",
+      "bytes": 35119,
+      "sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c"
+    },
+    {
+      "path": "g52-work/PE-03/DATA-MONEY-CONTRACT.md",
+      "bytes": 36422,
+      "sha256": "6b8f2bd8415fa697d5c30552f528d801de661f1cb90d8dd40edbf1227b5c2398"
+    },
+    {
+      "path": "g52-work/PE-03/MODEL-CATALOG.json",
+      "bytes": 59362,
+      "sha256": "5876480978dfeffc60fa9383cf084001d1c77d6771313c5c6995ea5459cbc215"
+    },
+    {
+      "path": "g52-work/PE-03/TRANSACTION-ORACLES.json",
+      "bytes": 34312,
+      "sha256": "ced69c67dff096647f74dc53b8aa3fd9e23025e9c8bd77c51cb176a08181eed0"
+    },
+    {
+      "path": "g52-work/PE-03/SOURCES.json",
+      "bytes": 8433,
+      "sha256": "c2d4b629f4903c41b78f7c74e84d703d6a302bad484b3c7532860efaf12d1629"
+    },
+    {
+      "path": "g52-work/PE-05/ARCHITECTURE-AUTHORITY.md",
+      "bytes": 35597,
+      "sha256": "3b30bdb71f34d3c4aace0bd0f6e9170db90b2ebdeb2276ed3e2097810c1abd7f"
+    },
+    {
+      "path": "g52-work/PE-05/API-COMMAND-CATALOG.json",
+      "bytes": 44029,
+      "sha256": "1b3675e9ea1546155a7663b52a6bf75170164d68b82d1f6e6f5d30a97db78b0e"
+    }
+  ],
+  "read_depth": {
+    "PE03": "All four files semantically reviewed including39entities,37producer calculations,30transaction future cases; not runtime",
+    "PE05": "Architecture sections1–5,7–10 and full reads/calculations/24command definitions; operational cessation section6 is PE07 independent scope",
+    "G51": "Accepted financial annex unchanged exact hash; product financial requirements/metrics and accepted authority read",
+    "historical": "Reused prior specialty research and producer source manifest; no new claim of full reread of all historical artifacts"
+  },
+  "checks": [
+    {
+      "id": "DREV-N01",
+      "expression": "R2(F*.02)",
+      "actual": "200000.00",
+      "expected": "200000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N02",
+      "expression": "F-I",
+      "actual": "9800000.00",
+      "expected": "9800000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N03",
+      "expression": "R2(D*.8)",
+      "actual": "7840000.00",
+      "expected": "7840000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N04",
+      "expression": "D-B+CV",
+      "actual": "1972000.00",
+      "expected": "1972000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N05",
+      "expression": "opening+B-D-CV",
+      "actual": "528000.00",
+      "expected": "528000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N06",
+      "expression": "R2(B*.12*30/360)",
+      "actual": "78400.00",
+      "expected": "78400.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N07",
+      "expression": "I-CF-EL-CV",
+      "actual": "69600.00",
+      "expected": "69600.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N08",
+      "expression": "cash-buffer",
+      "actual": "28000.00",
+      "expected": "28000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N09",
+      "expression": "q1.8% repricing MC1",
+      "actual": "49440.00",
+      "expected": "49440.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N10",
+      "expression": "Q-B discount + upfront fee",
+      "actual": "230000.00",
+      "expected": "230000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N11",
+      "expression": "Q-C 1.2% per30 for60",
+      "actual": "240000.00",
+      "expected": "240000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N12",
+      "expression": "Q-D cost after conditional hold refund",
+      "actual": "150000",
+      "expected": "150000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N13",
+      "expression": "cash after P1",
+      "actual": "3528000.00",
+      "expected": "3528000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N14",
+      "expression": "settled cash",
+      "actual": "2609600.00",
+      "expected": "2609600.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N15",
+      "expression": "cash surplus minus expected MC1",
+      "actual": "40000.00",
+      "expected": "40000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N16",
+      "expression": "D30 no recovery projected cash",
+      "actual": "-7390400.00",
+      "expected": "-7390400.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N17",
+      "expression": "buffer gap",
+      "actual": "7890400.00",
+      "expected": "7890400.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N18",
+      "expression": "R2(CF40 exact)",
+      "actual": "104533.33",
+      "expected": "104533.33",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N19",
+      "expression": "incremental contractual interest",
+      "actual": "26133.33",
+      "expected": "26133.33",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N20",
+      "expression": "extended expected MC1",
+      "actual": "43466.67",
+      "expected": "43466.67",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N21",
+      "expression": "D40 settled cash",
+      "actual": "2583466.67",
+      "expected": "2583466.67",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N22",
+      "expression": "B2 liquid",
+      "actual": "2955000.00",
+      "expected": "2955000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N23",
+      "expression": "B2 debt",
+      "actual": "2364000.00",
+      "expected": "2364000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N24",
+      "expression": "B2 MC1",
+      "actual": "7360.00",
+      "expected": "7360.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N25",
+      "expression": "B2 D31 cash",
+      "actual": "2010600.00",
+      "expected": "2010600.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N26",
+      "expression": "B2 D61 cash",
+      "actual": "2622960.00",
+      "expected": "2622960.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N27",
+      "expression": "half-cent discount boundary R2(10000000.25*.02)",
+      "actual": "200000.01",
+      "expected": "200000.01",
+      "unit": "CLP",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N28",
+      "expression": "rounded discount then contractual fee",
+      "actual": "200000.02",
+      "expected": "200000.02",
+      "unit": "CLP",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N29",
+      "expression": "funding after rounded discount and fee",
+      "actual": "7840000.18",
+      "expected": "7840000.18",
+      "unit": "CLP",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N30",
+      "expression": "CF sum exact1+1+28day tranches then R2",
+      "actual": "78400.00",
+      "expected": "78400.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N31",
+      "expression": "forbidden rounding-per-tranche error demonstration",
+      "actual": "78399.99",
+      "expected": "78399.99",
+      "unit": "CLP",
+      "context": "NEGATIVE_METHOD_NOT_ALLOWED",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N32",
+      "expression": "half-up negative tie",
+      "actual": "-0.01",
+      "expected": "-.01",
+      "unit": "CLP",
+      "context": "NUMERIC_BOUNDARY_NOT_NEGATIVE_RECEIPT",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N33",
+      "expression": "ALLOC .03 leaves .02+.01",
+      "actual": "0.03",
+      "expected": ".03",
+      "unit": "CLP",
+      "context": "ALLOC52_BOUNDARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N34",
+      "expression": "partial reversal .01 then final .01+.01",
+      "actual": "0.03",
+      "expected": ".03",
+      "unit": "CLP",
+      "context": "ALLOC52_BOUNDARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N35",
+      "expression": "WF06 protected availability before application",
+      "actual": "28000.00",
+      "expected": "28000.00",
+      "unit": "CLP",
+      "context": "CASH52_CANDIDATE",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N36",
+      "expression": "WF07 partial reversal U1M",
+      "actual": "2028000.00",
+      "expected": "2028000.00",
+      "unit": "CLP",
+      "context": "CASH52_CANDIDATE",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N37",
+      "expression": "WF07 full reversal U3M",
+      "actual": "28000.00",
+      "expected": "28000.00",
+      "unit": "CLP",
+      "context": "CASH52_CANDIDATE",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N38",
+      "expression": "excess11M received,10M applied; protect1M",
+      "actual": "10028000.00",
+      "expected": "10028000.00",
+      "unit": "CLP",
+      "context": "CASH52_CANDIDATE",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N39",
+      "expression": "excess after full debt service: usable excludes1M",
+      "actual": "2109600.00",
+      "expected": "2109600.00",
+      "unit": "CLP",
+      "context": "CASH52_CANDIDATE",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N40",
+      "expression": "reverse current P1 application3M after WF08",
+      "actual": "-890400.00",
+      "expected": "-890400.00",
+      "unit": "CLP",
+      "context": "CASH52_CORRECTION_BRANCH",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N41",
+      "expression": "A current ratio",
+      "actual": "1.5",
+      "expected": "1.5",
+      "unit": "ratio",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N42",
+      "expression": "A working capital",
+      "actual": "6000000",
+      "expected": "6000000.00",
+      "unit": "CLP",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    },
+    {
+      "id": "DREV-N43",
+      "expression": "A debt/assets",
+      "actual": "0.6",
+      "expected": ".6",
+      "unit": "ratio",
+      "context": "D6_DOCUMENTARY",
+      "result": "PASS_DOCUMENTARY",
+      "application_test": "NOT_RUN"
+    }
+  ],
+  "documentary_check_count": 43,
+  "all_documentary_checks_pass": true,
+  "financial_invariants_reviewed": [
+    "FW-INV01",
+    "FW-INV02",
+    "FW-INV03",
+    "FW-INV04",
+    "FW-INV05",
+    "FW-INV06",
+    "FW-INV07",
+    "FW-INV08",
+    "FW-INV09",
+    "FW-INV10",
+    "FW-INV11",
+    "FW-INV12",
+    "FW-INV13",
+    "FW-INV14",
+    "FW-INV15",
+    "FW-INV16",
+    "FW-INV17",
+    "FW-INV18"
+  ],
+  "accepted_episodes_reviewed": [
+    "WF01",
+    "WF02",
+    "WF03",
+    "WF04",
+    "WF05",
+    "WF06",
+    "WF07",
+    "WF08",
+    "WF09",
+    "WF10",
+    "WF11",
+    "WF12"
+  ],
+  "findings": [
+    {
+      "id": "DOM52-01",
+      "severity": "P1",
+      "status": "CLOSED_DOCUMENTARY",
+      "topic": "CASH52-UNAPPLIED",
+      "evidence": [
+        "B1-R11",
+        "B-KPI07",
+        "FW-INV09",
+        "FW-INV14",
+        "DATA-MONEY-CONTRACT §6.1",
+        "MODEL-CATALOG cashProtectionProposal",
+        "TX52-16",
+        "TX52-29"
+      ],
+      "finding": "Unapplied receipts increase measured cash but must not silently become usable own liquidity. Candidate guard is incomplete until operations, reversal shortfall and output semantics align.",
+      "required": "Derived protected U equal net unapplied confirmed receipts. Distinguish actual cash, reserved cash, buffer, U, dated other commitments without double subtraction, and signed assignable amount. Application lowers U; reversal increases U without cash movement. Legitimate excess remains protected; no manual classification/release/refund capability. Reversal after spent cash remains a correction, shows deficit and blocks new outflows, not correction/reapplication. Revalidate on reserve, confirm and loan service.",
+      "owner_disposition": "Conservative engineering refinement supported by accepted B1-R11 and applicable holds B-KPI07; explicitly included for G52 acceptance. No separate G51 reopening or institutional ownership claim; not currently owner-accepted.",
+      "owners": [
+        "PE-03",
+        "PE-05",
+        "PE-06",
+        "PE-00"
+      ],
+      "producer_readback_PE05": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB01",
+      "producer_readback_PE03": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB02",
+      "runtime_validation": "NOT_RUN",
+      "residual_owner_decision": "CASH52 candidate remains explicitly pending within G52 acceptance; documentary finding closed, no owner approval manufactured"
+    },
+    {
+      "id": "DOM52-02",
+      "severity": "P1",
+      "status": "CLOSED_DOCUMENTARY",
+      "topic": "Funding service and single supported extension",
+      "evidence": [
+        "FW-INV13",
+        "FW-INV15",
+        "WF08",
+        "WF09",
+        "WF11",
+        "API C17",
+        "API C18"
+      ],
+      "finding": "Full due service and ten-day extension are stated but authoritative negative guards for repeated extension, repeated service under new intent, and mismatched value date are not concrete enough.",
+      "required": "Single supported original D30→D40 extension; settled loan cannot extend; service only whole outstanding principal plus contractual interest of current terms and supported maturity D30/D40/D61. No partial or inferred prepayment. Existing same-id receipt replay preserved; distinct intent cannot pay served loan again. Insufficient protected cash creates denial/gap, no automatic funding. Add zero-effect future oracles.",
+      "owner_disposition": "Clarifies accepted bounded financing cashflows; no additional product capability or owner scope enlargement.",
+      "owners": [
+        "PE-03",
+        "PE-05"
+      ],
+      "producer_readback_PE05": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB01",
+      "producer_readback_PE03": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB02",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "DOM52-03",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "topic": "Explicit versus proportional allocation command",
+      "evidence": [
+        "ALLOC52-1",
+        "MODEL payment_application",
+        "API C15",
+        "TX52-30"
+      ],
+      "finding": "Model supports EXPLICIT and ALLOC52-1 but C15 initially only has explicit leaves.",
+      "required": "Unambiguous EXPLICIT versus PRO_RATA; fields mutually exclusive. EXPLICIT validates and preserves exact entered leaves. PRO_RATA accepts unique eligible rights and positive total, derives weights from live balances and exact largest-remainder under same transaction; caller cannot provide both derived leaves and inputs. Keep zero allocation proof leaves, reject zero-total monetary command and exhausted new reversal.",
+      "owner_disposition": "Engineering interface mapping of accepted exact allocation, not a new product.",
+      "owners": [
+        "PE-03",
+        "PE-05"
+      ],
+      "producer_readback_PE05": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB01",
+      "producer_readback_PE03": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB02",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "DOM52-04",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "topic": "Zero resource residual is not a deficit",
+      "evidence": [
+        "FW-INV03",
+        "FW-INV09",
+        "API C09 negative"
+      ],
+      "finding": "C09 says zero surplus rejects although keeping exactly the required buffer with residual0 satisfies nonnegative-capacity condition.",
+      "required": "Reject negative or unknown capacity; accept exactly0 residual when all other guards hold. Numeric0 must not be treated as missing, positive surplus requirement or hidden extra reserve.",
+      "owner_disposition": "Restores accepted zero versus unavailable semantics.",
+      "owners": [
+        "PE-05"
+      ],
+      "producer_readback_PE05": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB01",
+      "producer_readback_PE03": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB02",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "DOM52-05",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "topic": "B2 signature/election version binding",
+      "evidence": [
+        "WF10",
+        "WF11",
+        "FW-INV05",
+        "FW-INV06",
+        "API C06",
+        "API C22",
+        "MODEL signature_record",
+        "MODEL supplier_election"
+      ],
+      "finding": "Initial C06 enum only describes two B1 profiles while B2 requires program-specific representations; C22 does not identify unequivocally the selected quote version.",
+      "required": "C06 uses versioned B1/B2 policy profiles with stage gate, no arbitrary signer role. Election links exact eligible quote/program/obligation/version and is invalid for materially different version; explicit reference or deterministic validated derivation must be documented.",
+      "owner_disposition": "Preserves B2 accepted distinction; no live consent or extra external principal.",
+      "owners": [
+        "PE-03",
+        "PE-05"
+      ],
+      "producer_readback_PE05": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB01",
+      "producer_readback_PE03": "RESOLVED_DOCUMENTARY_BY_BYTES_DREV52-RB02_AND_RB03",
+      "runtime_validation": "NOT_RUN",
+      "metadata_residual_resolution": "Exact B2-only non-null program reference and required graph read at DREV52-RB03"
+    }
+  ],
+  "severity_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "producer_fix_readbacks": [
+    {
+      "id": "DREV52-RB01",
+      "producer": "PE-05",
+      "date": "2026-12-07",
+      "read_depth": "Corrected architecture sections3/7 and exact C06/C08/C09/C13..18/C22,R06/R07,CAN52,CASH52 and related schemas/oracles",
+      "inputs": [
+        {
+          "path": "g52-work/PE-05/ARCHITECTURE-AUTHORITY.md",
+          "bytes": 41934,
+          "sha256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12"
+        },
+        {
+          "path": "g52-work/PE-05/API-COMMAND-CATALOG.json",
+          "bytes": 81098,
+          "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a"
+        }
+      ],
+      "result": "PE05 portions of DOM52-01..05 resolved; DOM52-04 closed; PE03 readback pending",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "DREV52-RB02",
+      "producer": "PE-03",
+      "date": "2026-12-07",
+      "read_depth": "Focused DATA sections3/6.1/6.2; all changed financial entities and CASH52; TX52-29..45, NUM38..60; SOURCES corrections. Compared acceptedWF/invariant exact content; no repeat of43 independent arithmetic checks.",
+      "inputs": [
+        {
+          "path": "g52-work/PE-03/DATA-MONEY-CONTRACT.md",
+          "bytes": 43741,
+          "sha256": "c3d343f1ce7d90fc88ba77602c1f38626ac48c85e017093e6b88657b87f866f7"
+        },
+        {
+          "path": "g52-work/PE-03/MODEL-CATALOG.json",
+          "bytes": 77767,
+          "sha256": "ca9b618aebccc8604000933d9a823625ac942ba807f9970f042606bf125960e3"
+        },
+        {
+          "path": "g52-work/PE-03/TRANSACTION-ORACLES.json",
+          "bytes": 54219,
+          "sha256": "a033057be49dc822d8caa37f93b4697c272bd29eefaa96d3599dd86f773bbd10"
+        },
+        {
+          "path": "g52-work/PE-03/SOURCES.json",
+          "bytes": 10616,
+          "sha256": "46666bf9798884ac1f9f6eb98a96e3bcaf91540070be6f197c87ba62f0df5fe3"
+        }
+      ],
+      "result": "DOM52-01..05 CLOSED_DOCUMENTARY; CASH52 and G52 owner decisions pending; UI/security integrated review PE07",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "DREV52-RB03",
+      "producer": "PE-03",
+      "date": "2026-12-07",
+      "read_depth": "Exact supplier_election.program_id descriptor, B2-only required-reference rule and program contextual FK; verified other three PE03 hashes unchanged",
+      "inputs": [
+        {
+          "path": "g52-work/PE-03/MODEL-CATALOG.json",
+          "bytes": 77973,
+          "sha256": "e707b4647091882f76983e8b7c25d275d82af3c2fb2a838658ba6e03e8bda57b"
+        }
+      ],
+      "intermediate_residual": "DOM52-05 P2 metadata nullability description reopened after RB02; API enforced B2 but field prose admitted B1-null reading",
+      "result": "DOM52-05 CLOSED_DOCUMENTARY after exact corrected bytes; no formula or accepted-scenario change",
+      "runtime": "NOT_RUN"
+    }
+  ],
+  "application_tests": "NOT_RUN",
+  "database_tests": "NOT_RUN",
+  "security_cessation_verified": false,
+  "institutional_validation": "NOT_PERFORMED",
+  "new_product_approved": false,
+  "github_mutations": false,
+  "next_gate": "PE07 integrated review then explicit owner G52 decision/programming authority; no further financial producer correction requested at reviewed hashes",
+  "review_sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+  "first_review_findings": [
+    {
+      "id": "DOM52-01",
+      "severity": "P1",
+      "status": "OPEN_PRODUCER_CORRECTION_AND_G52_DECISION",
+      "topic": "CASH52-UNAPPLIED",
+      "evidence": [
+        "B1-R11",
+        "B-KPI07",
+        "FW-INV09",
+        "FW-INV14",
+        "DATA-MONEY-CONTRACT §6.1",
+        "MODEL-CATALOG cashProtectionProposal",
+        "TX52-16",
+        "TX52-29"
+      ],
+      "finding": "Unapplied receipts increase measured cash but must not silently become usable own liquidity. Candidate guard is incomplete until operations, reversal shortfall and output semantics align.",
+      "required": "Derived protected U equal net unapplied confirmed receipts. Distinguish actual cash, reserved cash, buffer, U, dated other commitments without double subtraction, and signed assignable amount. Application lowers U; reversal increases U without cash movement. Legitimate excess remains protected; no manual classification/release/refund capability. Reversal after spent cash remains a correction, shows deficit and blocks new outflows, not correction/reapplication. Revalidate on reserve, confirm and loan service.",
+      "owner_disposition": "Conservative engineering refinement supported by accepted B1-R11 and applicable holds B-KPI07; explicitly included for G52 acceptance. No separate G51 reopening or institutional ownership claim; not currently owner-accepted.",
+      "owners": [
+        "PE-03",
+        "PE-05",
+        "PE-06",
+        "PE-00"
+      ]
+    },
+    {
+      "id": "DOM52-02",
+      "severity": "P1",
+      "status": "OPEN_PRODUCER_CORRECTION",
+      "topic": "Funding service and single supported extension",
+      "evidence": [
+        "FW-INV13",
+        "FW-INV15",
+        "WF08",
+        "WF09",
+        "WF11",
+        "API C17",
+        "API C18"
+      ],
+      "finding": "Full due service and ten-day extension are stated but authoritative negative guards for repeated extension, repeated service under new intent, and mismatched value date are not concrete enough.",
+      "required": "Single supported original D30→D40 extension; settled loan cannot extend; service only whole outstanding principal plus contractual interest of current terms and supported maturity D30/D40/D61. No partial or inferred prepayment. Existing same-id receipt replay preserved; distinct intent cannot pay served loan again. Insufficient protected cash creates denial/gap, no automatic funding. Add zero-effect future oracles.",
+      "owner_disposition": "Clarifies accepted bounded financing cashflows; no additional product capability or owner scope enlargement.",
+      "owners": [
+        "PE-03",
+        "PE-05"
+      ]
+    },
+    {
+      "id": "DOM52-03",
+      "severity": "P2",
+      "status": "OPEN_PRODUCER_CORRECTION",
+      "topic": "Explicit versus proportional allocation command",
+      "evidence": [
+        "ALLOC52-1",
+        "MODEL payment_application",
+        "API C15",
+        "TX52-30"
+      ],
+      "finding": "Model supports EXPLICIT and ALLOC52-1 but C15 initially only has explicit leaves.",
+      "required": "Unambiguous EXPLICIT versus PRO_RATA; fields mutually exclusive. EXPLICIT validates and preserves exact entered leaves. PRO_RATA accepts unique eligible rights and positive total, derives weights from live balances and exact largest-remainder under same transaction; caller cannot provide both derived leaves and inputs. Keep zero allocation proof leaves, reject zero-total monetary command and exhausted new reversal.",
+      "owner_disposition": "Engineering interface mapping of accepted exact allocation, not a new product.",
+      "owners": [
+        "PE-03",
+        "PE-05"
+      ]
+    },
+    {
+      "id": "DOM52-04",
+      "severity": "P2",
+      "status": "OPEN_PRODUCER_CORRECTION",
+      "topic": "Zero resource residual is not a deficit",
+      "evidence": [
+        "FW-INV03",
+        "FW-INV09",
+        "API C09 negative"
+      ],
+      "finding": "C09 says zero surplus rejects although keeping exactly the required buffer with residual0 satisfies nonnegative-capacity condition.",
+      "required": "Reject negative or unknown capacity; accept exactly0 residual when all other guards hold. Numeric0 must not be treated as missing, positive surplus requirement or hidden extra reserve.",
+      "owner_disposition": "Restores accepted zero versus unavailable semantics.",
+      "owners": [
+        "PE-05"
+      ]
+    },
+    {
+      "id": "DOM52-05",
+      "severity": "P2",
+      "status": "OPEN_PRODUCER_CORRECTION",
+      "topic": "B2 signature/election version binding",
+      "evidence": [
+        "WF10",
+        "WF11",
+        "FW-INV05",
+        "FW-INV06",
+        "API C06",
+        "API C22",
+        "MODEL signature_record",
+        "MODEL supplier_election"
+      ],
+      "finding": "Initial C06 enum only describes two B1 profiles while B2 requires program-specific representations; C22 does not identify unequivocally the selected quote version.",
+      "required": "C06 uses versioned B1/B2 policy profiles with stage gate, no arbitrary signer role. Election links exact eligible quote/program/obligation/version and is invalid for materially different version; explicit reference or deterministic validated derivation must be documented.",
+      "owner_disposition": "Preserves B2 accepted distinction; no live consent or extra external principal.",
+      "owners": [
+        "PE-03",
+        "PE-05"
+      ]
+    }
+  ],
+  "first_review_severity_counts": {
+    "P0": 0,
+    "P1": 2,
+    "P2": 3,
+    "P3": 0
+  },
+  "open_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "closed_count": 5,
+  "closure_summary": {
+    "initial_findings": 5,
+    "closed_documentary": 5,
+    "open": 0,
+    "new_findings": 0,
+    "accepted_G51_figures_unchanged": true,
+    "accepted_wf_exact_equal": true,
+    "accepted_invariants_exact_equal": true,
+    "independent_documentary_checks_preserved_not_repeated": 43,
+    "producer_documentary_checks_read": 60,
+    "producer_future_transaction_cases_read": 45,
+    "all_45_future_cases_NOT_RUN": true,
+    "counts_must_not_be_added_as_independent_tests": true,
+    "pending_owner_decisions": [
+      "G52 technical contract acceptance",
+      "CASH52 conservative clarification explicitly in G52",
+      "Explicit local programming authorization"
+    ],
+    "remaining_integrated_review": "PE07 exact final UI/API/data/security/build package; no open domain finding at reviewed hashes",
+    "latest_model_sha256": "e707b4647091882f76983e8b7c25d275d82af3c2fb2a838658ba6e03e8bda57b"
+  }
+}

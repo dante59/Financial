@@ -1,0 +1,730 @@
+{
+  "id": "FOI-G52-INDEPENDENT-QA-001",
+  "version": "1.0-FINAL-DOCUMENTARY",
+  "task_id": "SR001-G52-PE07-REVIEW",
+  "agent_id": "PE-07",
+  "parent_agent_id": "PE-00",
+  "date": "2026-12-07",
+  "timezone": "America/Santiago",
+  "status": "REVIEWED_DOCUMENTARY",
+  "verdict": "SUFICIENTE_DOCUMENTAL_PARA_DECISION_G52",
+  "repository": "dante59/Financial",
+  "branch": "draft/strategic-refoundation-001-pe-00",
+  "authority": {
+    "url": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+    "read_directly": true,
+    "meaning": "G51 accepted at productSHA; G52 documentary work authorized; programming/setup/Codex still not authorized",
+    "main_read_directly": "187fcc4ea6dc274d2a9870cc0c02aff51816befd",
+    "main_tree": "373bfd839e33487e86dc2498db1d8f3f0358515a",
+    "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+    "gate_G52": "OWNER_DECISION_PENDING_INCLUDES_LOCAL_PROGRAMMING_AUTHORITY"
+  },
+  "independence": {
+    "producer_of_reviewed_contracts": false,
+    "producer_files_edited": false,
+    "github_writes": false,
+    "kind": "Functional independent reviewer within the same multiagent team; not institutional/external certification"
+  },
+  "input_manifest": {
+    "path": "evidence/REVIEW-INPUT-MANIFEST.json",
+    "sha256": "e78ebfadaf7f9a55816f823d6efd6ef056f845e78f9672d7b9c36751c9a66f76",
+    "file_count": 27,
+    "total_bytes": 817265,
+    "all_verified": true,
+    "verification": "Length + SHA256 + Git blob SHA1 from local bytes; no publication claimed",
+    "entries": [
+      {
+        "path": "00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+        "producer": "PE-00",
+        "bytes": 19438,
+        "sha256": "a337f4158cbc34d69e9a95e016a4176033307f3bca02d84bc271e0994939a0bd",
+        "git_blob_sha": "03ca468d5eb9063f759334b006ae5aaec404d64f",
+        "observedBytes": 19438,
+        "observedSHA256": "a337f4158cbc34d69e9a95e016a4176033307f3bca02d84bc271e0994939a0bd",
+        "observedGitBlobSHA": "03ca468d5eb9063f759334b006ae5aaec404d64f",
+        "match": true
+      },
+      {
+        "path": "ARCHITECTURE-AUTHORITY.md",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/ARCHITECTURE-AUTHORITY.md",
+        "producer": "PE-05",
+        "bytes": 41934,
+        "sha256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12",
+        "git_blob_sha": "18c0bc19c857b857503c53c85c31d396f8281c9c",
+        "observedBytes": 41934,
+        "observedSHA256": "a33cbfe438a6fc141640f97aa86632bc6fc8401e633479b295739559e4a93c12",
+        "observedGitBlobSHA": "18c0bc19c857b857503c53c85c31d396f8281c9c",
+        "match": true
+      },
+      {
+        "path": "BUILD-AND-CODEX-CONTRACT.md",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/BUILD-AND-CODEX-CONTRACT.md",
+        "producer": "PE-08",
+        "bytes": 26923,
+        "sha256": "9cf7de4e982f8f5c37a87ae978ebfe1bc90cbe91e84788aad39052b211cd91b7",
+        "git_blob_sha": "453450341762f7169aa448c4522150630250cf1e",
+        "observedBytes": 26923,
+        "observedSHA256": "9cf7de4e982f8f5c37a87ae978ebfe1bc90cbe91e84788aad39052b211cd91b7",
+        "observedGitBlobSHA": "453450341762f7169aa448c4522150630250cf1e",
+        "match": true
+      },
+      {
+        "path": "DATA-MONEY-CONTRACT.md",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DATA-MONEY-CONTRACT.md",
+        "producer": "PE-03",
+        "bytes": 45693,
+        "sha256": "9e0675eda2018f396bfc2cd1369e5c367f72f922c6cfed72a8440ceac5b58f9c",
+        "git_blob_sha": "aea392a8a65b973d5e60a6b5b7d5c48df37f7530",
+        "observedBytes": 45693,
+        "observedSHA256": "9e0675eda2018f396bfc2cd1369e5c367f72f922c6cfed72a8440ceac5b58f9c",
+        "observedGitBlobSHA": "aea392a8a65b973d5e60a6b5b7d5c48df37f7530",
+        "match": true
+      },
+      {
+        "path": "DOMAIN-REVIEW.md",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/DOMAIN-REVIEW.md",
+        "producer": "PE-02",
+        "bytes": 22033,
+        "sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+        "git_blob_sha": "97ac4d40cb5bf3c4feaf16335935bf3c1b5eadf7",
+        "observedBytes": 22033,
+        "observedSHA256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+        "observedGitBlobSHA": "97ac4d40cb5bf3c4feaf16335935bf3c1b5eadf7",
+        "match": true
+      },
+      {
+        "path": "STATE.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/STATE.json",
+        "producer": "PE-00",
+        "bytes": 5587,
+        "sha256": "6174499c83fcab4b654bcaf37413d6f7ceec18f1cfde8c6582219cc78bb2d732",
+        "git_blob_sha": "d926900e845fd5569bf3ec112560ebe578043cd1",
+        "observedBytes": 5587,
+        "observedSHA256": "6174499c83fcab4b654bcaf37413d6f7ceec18f1cfde8c6582219cc78bb2d732",
+        "observedGitBlobSHA": "d926900e845fd5569bf3ec112560ebe578043cd1",
+        "match": true
+      },
+      {
+        "path": "UI-INTEGRATION-CONTRACT.md",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/UI-INTEGRATION-CONTRACT.md",
+        "producer": "PE-06",
+        "bytes": 33488,
+        "sha256": "93f4eed7bb6957797f2415f04b30caca8e10941ab052db6b8f50cecd3476b521",
+        "git_blob_sha": "7bee7ad81d15cc8df12f21199953f60982e2b89f",
+        "observedBytes": 33488,
+        "observedSHA256": "93f4eed7bb6957797f2415f04b30caca8e10941ab052db6b8f50cecd3476b521",
+        "observedGitBlobSHA": "7bee7ad81d15cc8df12f21199953f60982e2b89f",
+        "match": true
+      },
+      {
+        "path": "evidence/API-COMMAND-CATALOG.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/API-COMMAND-CATALOG.json",
+        "producer": "PE-05",
+        "bytes": 81098,
+        "sha256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+        "git_blob_sha": "f0434387a93b272cbd849e5647e4ff4515eb574b",
+        "observedBytes": 81098,
+        "observedSHA256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+        "observedGitBlobSHA": "f0434387a93b272cbd849e5647e4ff4515eb574b",
+        "match": true
+      },
+      {
+        "path": "evidence/CLAIM-AND-DISPATCHES.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/CLAIM-AND-DISPATCHES.json",
+        "producer": "PE-00",
+        "bytes": 38612,
+        "sha256": "e7b4c4138493c16e711a85578f92a399839751e5f5a5566c416c5ee43da973f3",
+        "git_blob_sha": "7b49697e3c75af6dc8c90eab5f49dff7ac3be59e",
+        "observedBytes": 38612,
+        "observedSHA256": "e7b4c4138493c16e711a85578f92a399839751e5f5a5566c416c5ee43da973f3",
+        "observedGitBlobSHA": "7b49697e3c75af6dc8c90eab5f49dff7ac3be59e",
+        "match": true
+      },
+      {
+        "path": "evidence/DEPENDENCY-METADATA-OBSERVATION.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/DEPENDENCY-METADATA-OBSERVATION.json",
+        "producer": "PE-00",
+        "bytes": 1458,
+        "sha256": "b7e1f4d4cc8a228bb34bcadbb778b9411beee92d1fb4db4669958be20c805fa9",
+        "git_blob_sha": "cdc6cad531aea952991d6894fbad7b8e12af677c",
+        "observedBytes": 1458,
+        "observedSHA256": "b7e1f4d4cc8a228bb34bcadbb778b9411beee92d1fb4db4669958be20c805fa9",
+        "observedGitBlobSHA": "cdc6cad531aea952991d6894fbad7b8e12af677c",
+        "match": true
+      },
+      {
+        "path": "evidence/DISPATCH-CANDIDATES.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/DISPATCH-CANDIDATES.json",
+        "producer": "PE-08",
+        "bytes": 129753,
+        "sha256": "a046f8c5cb174d33100412fe0cc6a081f924db089f1cf3a1d54540fac2d0399e",
+        "git_blob_sha": "26a78c3306432b39c883289145526f357095962f",
+        "observedBytes": 129753,
+        "observedSHA256": "a046f8c5cb174d33100412fe0cc6a081f924db089f1cf3a1d54540fac2d0399e",
+        "observedGitBlobSHA": "26a78c3306432b39c883289145526f357095962f",
+        "match": true
+      },
+      {
+        "path": "evidence/DOMAIN-FINDINGS.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/DOMAIN-FINDINGS.json",
+        "producer": "PE-02",
+        "bytes": 31445,
+        "sha256": "4c587cfbf8bab4838ea2e0beb939c395b26d55e8b82c5fd7e551bd4b7c8f9e92",
+        "git_blob_sha": "bd4ff0247b7349fac8677ff9f932251070660d54",
+        "observedBytes": 31445,
+        "observedSHA256": "4c587cfbf8bab4838ea2e0beb939c395b26d55e8b82c5fd7e551bd4b7c8f9e92",
+        "observedGitBlobSHA": "bd4ff0247b7349fac8677ff9f932251070660d54",
+        "match": true
+      },
+      {
+        "path": "evidence/ENV-PRIVILEGE-OBSERVATION.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENV-PRIVILEGE-OBSERVATION.json",
+        "producer": "PE-00",
+        "bytes": 399,
+        "sha256": "944b3e7ac22e8d38b74d469a0ae9a2672ac9211a519bb14a55413a207baa84a7",
+        "git_blob_sha": "60f4d716aed89a3c6343395042feaee17067ed3b",
+        "observedBytes": 399,
+        "observedSHA256": "944b3e7ac22e8d38b74d469a0ae9a2672ac9211a519bb14a55413a207baa84a7",
+        "observedGitBlobSHA": "60f4d716aed89a3c6343395042feaee17067ed3b",
+        "match": true
+      },
+      {
+        "path": "evidence/ENV-READONLY-OBSERVATION.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENV-READONLY-OBSERVATION.json",
+        "producer": "PE-00",
+        "bytes": 2108,
+        "sha256": "5f1e84d06ef937ca16173d5cef59c0d1962c52bece1b913bda08cb42a7e455b6",
+        "git_blob_sha": "f3691f28c0a1cc6b31aa010714ae8c287dd92c1a",
+        "observedBytes": 2108,
+        "observedSHA256": "5f1e84d06ef937ca16173d5cef59c0d1962c52bece1b913bda08cb42a7e455b6",
+        "observedGitBlobSHA": "f3691f28c0a1cc6b31aa010714ae8c287dd92c1a",
+        "match": true
+      },
+      {
+        "path": "evidence/ENVIRONMENT-CONTRACT.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/ENVIRONMENT-CONTRACT.json",
+        "producer": "PE-08",
+        "bytes": 16585,
+        "sha256": "7d049decd19737e827d0ab71424e64c8bcdc3d23a0c79c3db116379333a36c0f",
+        "git_blob_sha": "1f191d99be0b03382d5f79ee4fd88422de5d6651",
+        "observedBytes": 16585,
+        "observedSHA256": "7d049decd19737e827d0ab71424e64c8bcdc3d23a0c79c3db116379333a36c0f",
+        "observedGitBlobSHA": "1f191d99be0b03382d5f79ee4fd88422de5d6651",
+        "match": true
+      },
+      {
+        "path": "evidence/EXECUTION-REGISTER.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/EXECUTION-REGISTER.json",
+        "producer": "PE-00",
+        "bytes": 2847,
+        "sha256": "2a169b52c9b33f3e3f7944c21da28a5ad7d233e2b4b8ef42e8b77bb972317822",
+        "git_blob_sha": "61d98086922d0356bc4686af9f228334ce5b1905",
+        "observedBytes": 2847,
+        "observedSHA256": "2a169b52c9b33f3e3f7944c21da28a5ad7d233e2b4b8ef42e8b77bb972317822",
+        "observedGitBlobSHA": "61d98086922d0356bc4686af9f228334ce5b1905",
+        "match": true
+      },
+      {
+        "path": "evidence/INTEGRATION-OBSERVATIONS.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/INTEGRATION-OBSERVATIONS.json",
+        "producer": "PE-00",
+        "bytes": 6884,
+        "sha256": "7e2613484bdf764f6c81fd2d9d8f1d3522f20d7730e5c0a9f09cca03442e881f",
+        "git_blob_sha": "5d5ffb50ef47f13d85c5a7173c3f96555f5e2d5e",
+        "observedBytes": 6884,
+        "observedSHA256": "7e2613484bdf764f6c81fd2d9d8f1d3522f20d7730e5c0a9f09cca03442e881f",
+        "observedGitBlobSHA": "5d5ffb50ef47f13d85c5a7173c3f96555f5e2d5e",
+        "match": true
+      },
+      {
+        "path": "evidence/MODEL-CATALOG.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+        "producer": "PE-03",
+        "bytes": 81685,
+        "sha256": "22ad3eadae80a7984e4f959b53c39573a0946ec759255f532728e09b3fdebc27",
+        "git_blob_sha": "6c12c24ae89ac4baf0905fedd97139d693397434",
+        "observedBytes": 81685,
+        "observedSHA256": "22ad3eadae80a7984e4f959b53c39573a0946ec759255f532728e09b3fdebc27",
+        "observedGitBlobSHA": "6c12c24ae89ac4baf0905fedd97139d693397434",
+        "match": true
+      },
+      {
+        "path": "evidence/OWNER-ACCEPTANCE.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/OWNER-ACCEPTANCE.json",
+        "producer": "PE-00",
+        "bytes": 4856,
+        "sha256": "7e60f941fe8f506972dfaf011bd0fa52068880ef0b9c61fd63b31ceb70456df7",
+        "git_blob_sha": "c0d4eea47fca6a01c20f8a8435aef41d24d5f8af",
+        "observedBytes": 4856,
+        "observedSHA256": "7e60f941fe8f506972dfaf011bd0fa52068880ef0b9c61fd63b31ceb70456df7",
+        "observedGitBlobSHA": "c0d4eea47fca6a01c20f8a8435aef41d24d5f8af",
+        "match": true
+      },
+      {
+        "path": "evidence/PE03-SOURCES.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE03-SOURCES.json",
+        "producer": "PE-03",
+        "bytes": 11807,
+        "sha256": "20481a01186d41be723df2bfd2e8844c2f72564d43be0d1ce843a12426a48113",
+        "git_blob_sha": "9fe4ef639b180174e05ce06fdee121ed4a525535",
+        "observedBytes": 11807,
+        "observedSHA256": "20481a01186d41be723df2bfd2e8844c2f72564d43be0d1ce843a12426a48113",
+        "observedGitBlobSHA": "9fe4ef639b180174e05ce06fdee121ed4a525535",
+        "match": true
+      },
+      {
+        "path": "evidence/PE05-SOURCES.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE05-SOURCES.json",
+        "producer": "PE-05",
+        "bytes": 12865,
+        "sha256": "63c52c263a4e2590ac3065fd7f092e38b36eb2e34bc2378a7b0830b645552829",
+        "git_blob_sha": "e584dc0e1dabf704cd713fa752d69b137cb5d456",
+        "observedBytes": 12865,
+        "observedSHA256": "63c52c263a4e2590ac3065fd7f092e38b36eb2e34bc2378a7b0830b645552829",
+        "observedGitBlobSHA": "e584dc0e1dabf704cd713fa752d69b137cb5d456",
+        "match": true
+      },
+      {
+        "path": "evidence/PE06-SOURCES.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE06-SOURCES.json",
+        "producer": "PE-06",
+        "bytes": 20839,
+        "sha256": "15f68ae4c94689caa5b4a8cf9bc0f5d2a352944e48c1867ac1d35bdec3ecf92d",
+        "git_blob_sha": "fbf70e0a037e736208cdb36797e15fcb6bc89210",
+        "observedBytes": 20839,
+        "observedSHA256": "15f68ae4c94689caa5b4a8cf9bc0f5d2a352944e48c1867ac1d35bdec3ecf92d",
+        "observedGitBlobSHA": "fbf70e0a037e736208cdb36797e15fcb6bc89210",
+        "match": true
+      },
+      {
+        "path": "evidence/PE08-SOURCES.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PE08-SOURCES.json",
+        "producer": "PE-08",
+        "bytes": 30099,
+        "sha256": "e46545086c2e186de58f6da3e86164c4c39c5b83165013062d19f9a00ad9fabd",
+        "git_blob_sha": "a188f3a26e058f2d9c38a3ea21c371c15de525b9",
+        "observedBytes": 30099,
+        "observedSHA256": "e46545086c2e186de58f6da3e86164c4c39c5b83165013062d19f9a00ad9fabd",
+        "observedGitBlobSHA": "a188f3a26e058f2d9c38a3ea21c371c15de525b9",
+        "match": true
+      },
+      {
+        "path": "evidence/PREFLIGHT.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/PREFLIGHT.json",
+        "producer": "PE-00",
+        "bytes": 12084,
+        "sha256": "48100110ab39e0b94c786c4b2fb0ff17a7304a175275d7021a9727e8f6b8fe01",
+        "git_blob_sha": "2be9792707f38a65f807decc6914ed2e2182578c",
+        "observedBytes": 12084,
+        "observedSHA256": "48100110ab39e0b94c786c4b2fb0ff17a7304a175275d7021a9727e8f6b8fe01",
+        "observedGitBlobSHA": "2be9792707f38a65f807decc6914ed2e2182578c",
+        "match": true
+      },
+      {
+        "path": "evidence/REQUIREMENT-TEST-MAP.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REQUIREMENT-TEST-MAP.json",
+        "producer": "PE-06",
+        "bytes": 68608,
+        "sha256": "d86949ee6a0d7455525755b2f5b28ff6f7c8e2a2c185bd7afdf98a9e011798cd",
+        "git_blob_sha": "5ef2d3138a640195abde988abcb2b374d0f1e0a4",
+        "observedBytes": 68608,
+        "observedSHA256": "d86949ee6a0d7455525755b2f5b28ff6f7c8e2a2c185bd7afdf98a9e011798cd",
+        "observedGitBlobSHA": "5ef2d3138a640195abde988abcb2b374d0f1e0a4",
+        "match": true
+      },
+      {
+        "path": "evidence/REVIEW-INPUT-MANIFEST-R1.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/REVIEW-INPUT-MANIFEST-R1.json",
+        "producer": "PE-00",
+        "bytes": 10718,
+        "sha256": "3143e62d5fdae8ef49d177791db6d6e65b84689af0a7344482bc6a686658fa85",
+        "git_blob_sha": "32c46b907382b12d30f6f995ff9b2152d1f49f13",
+        "observedBytes": 10718,
+        "observedSHA256": "3143e62d5fdae8ef49d177791db6d6e65b84689af0a7344482bc6a686658fa85",
+        "observedGitBlobSHA": "32c46b907382b12d30f6f995ff9b2152d1f49f13",
+        "match": true
+      },
+      {
+        "path": "evidence/TRANSACTION-ORACLES.json",
+        "repository_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/TRANSACTION-ORACLES.json",
+        "producer": "PE-03",
+        "bytes": 57419,
+        "sha256": "db630ece0fd6e77503a4e9a9ab79cda995674647fe3933a113f249234045108b",
+        "git_blob_sha": "a29427ae0558c973cf600d79bfda00607ec49020",
+        "observedBytes": 57419,
+        "observedSHA256": "db630ece0fd6e77503a4e9a9ab79cda995674647fe3933a113f249234045108b",
+        "observedGitBlobSHA": "a29427ae0558c973cf600d79bfda00607ec49020",
+        "match": true
+      }
+    ]
+  },
+  "initial_manifest": {
+    "path": "evidence/REVIEW-INPUT-MANIFEST-R1.json",
+    "sha256": "3143e62d5fdae8ef49d177791db6d6e65b84689af0a7344482bc6a686658fa85",
+    "file_count": 26,
+    "total_bytes": 795213,
+    "all_verified_before_correction": true,
+    "local_full_snapshot": "g52-work/control/review-snapshots/r1",
+    "meaning": "Initial review object, not final contract"
+  },
+  "read_scope": {
+    "full_substantive_markdown": [
+      "00-ACCEPTANCE-AND-ENGINEERING-DECISIONS.md",
+      "ARCHITECTURE-AUTHORITY.md",
+      "DATA-MONEY-CONTRACT.md",
+      "DOMAIN-REVIEW.md",
+      "UI-INTEGRATION-CONTRACT.md",
+      "BUILD-AND-CODEX-CONTRACT.md"
+    ],
+    "structured_material_review": {
+      "API-COMMAND-CATALOG": "all12reads/3calculations/24commands/4auth/export, identity/recovery/authority/canonicalization/limits and cross references",
+      "MODEL-CATALOG": "all39logical entities and material field/FK/rules; numeric and transaction contract crosschecked against full prose",
+      "TRANSACTION-ORACLES": "18accepted invariants and12WF exact structured compare;45expected outcomes and focused interleavings;46thcase read in full; selected arithmetic only",
+      "REQUIREMENT-TEST-MAP": "all28requirements and56literal criteria checked; future procedures/discriminants and12crosscutting tests read",
+      "DISPATCH-CANDIDATES": "all8units structural28fields; substantive scope/authorization/dependencies/paths/acceptance/validation; firstlot detailed",
+      "ENVIRONMENT-CONTRACT": "candidate environment,versions,network,identity,operation,gates checked against build prose",
+      "DOMAIN-FINDINGS": "domain first findings and final DREV52-4 disposition reused with focal contract crosscheck;43arithmetic checks not independently repeated",
+      "source_registers": "provenance/versions/readback snapshots, not a fresh substantive audit of every historical source",
+      "control_registers": "authority,own28fielddispatch,state/execution snapshots,integration changes and manifest lineage"
+    },
+    "delta_readback": "All changed sections of DATA/MODEL/ORACLES/PE03-SOURCES/STATE/EXECUTION/INTEGRATION read; final manifest and prior manifest verified",
+    "not_claimed": [
+      "Fresh audit of all28historical investigations or all32earlier engineering deliveries",
+      "Every external source independently reopened",
+      "Every prior arithmetic calculation repeated",
+      "Software or database behavior executed",
+      "GitHub publication/readback/preservation of63historical files already completed"
+    ]
+  },
+  "documentary_checks": [
+    {
+      "id": "PE07-D01",
+      "purpose": "Exact final input byte/hash/Git blob verification",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "27/27;817265 bytes"
+    },
+    {
+      "id": "PE07-D02",
+      "purpose": "Exact accepted requirement inventory",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "24 B1 +4 B2"
+    },
+    {
+      "id": "PE07-D03",
+      "purpose": "Accepted GWT verbatim and identity",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "56 literal criteria in accepted G51"
+    },
+    {
+      "id": "PE07-D04",
+      "purpose": "No GWT test execution implied",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "56 NOT_RUN"
+    },
+    {
+      "id": "PE07-D05",
+      "purpose": "Requirement API targets exist",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "read/command/calc/auth/export references resolve"
+    },
+    {
+      "id": "PE07-D06",
+      "purpose": "Logical entity inventory",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "39 unique logical entities, not SQL deployed"
+    },
+    {
+      "id": "PE07-D07",
+      "purpose": "Accepted financial invariant preservation",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "18 exact structured invariants"
+    },
+    {
+      "id": "PE07-D08",
+      "purpose": "Accepted episode preservation",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "12 exact structured episodes"
+    },
+    {
+      "id": "PE07-D09",
+      "purpose": "Future transaction scenarios",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "45 initial +TX52-46; none run"
+    },
+    {
+      "id": "PE07-D10",
+      "purpose": "Complete dispatch schema",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "8 units x28 fields"
+    },
+    {
+      "id": "PE07-D11",
+      "purpose": "Forward dependency order",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "02/03/06 after01; integration after prerequisites; B2 after07"
+    },
+    {
+      "id": "PE07-D12",
+      "purpose": "No dispatch activated",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "8 disabled; exact SHA/authority unresolved"
+    },
+    {
+      "id": "PE07-D13",
+      "purpose": "Future units cover accepted requirements",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "Coverage is documentary, not completion"
+    },
+    {
+      "id": "PE07-D14",
+      "purpose": "Accepted product source integrity",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "Accepted product unchanged in consumed local source"
+    },
+    {
+      "id": "PE07-D15",
+      "purpose": "Focused correction preserves arithmetic and earlier scenarios",
+      "result": "PASS_DOCUMENTARY",
+      "evidence": "60 documentary values and45 original cases unchanged"
+    }
+  ],
+  "numeric_checks": {
+    "method": "Independent documentary Decimal precision60 and ROUND_HALF_UP; no application imports/SQL/tests/labs",
+    "count": 10,
+    "all_match": true,
+    "checks": [
+      {
+        "id": "PE07-N01",
+        "expression": "R2(10000000.25*.02)+.01",
+        "unit": "CLP",
+        "observed": "200000.02",
+        "expected": "200000.02",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N02",
+        "expression": "R2((10000000.25-200000.02)*.8)",
+        "unit": "CLP",
+        "observed": "7840000.18",
+        "expected": "7840000.18",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N03",
+        "expression": "R2(7840000*.12*(1+1+28)/360)",
+        "unit": "CLP",
+        "observed": "78400.00",
+        "expected": "78400.00",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N04",
+        "expression": "Rejected per-tranche method=sum(R2(7840000*.12*days/360)),days1,1,28",
+        "unit": "CLP",
+        "observed": "78399.99",
+        "expected": "78399.99",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N05",
+        "expression": "3528000-3000000-500000",
+        "unit": "CLP",
+        "observed": "28000",
+        "expected": "28000",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N06",
+        "expression": "2609600-3000000-500000",
+        "unit": "CLP",
+        "observed": "-890400",
+        "expected": "-890400",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N07",
+        "expression": "45000-23640-6000-8000",
+        "unit": "CLP",
+        "observed": "7360",
+        "expected": "7360",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N08",
+        "expression": "2609600+2364000-2955000-8000+3000000-2364000-23640",
+        "unit": "CLP",
+        "observed": "2622960",
+        "expected": "2622960",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N09",
+        "expression": "2472000-1972000-500000",
+        "unit": "CLP",
+        "observed": "0",
+        "expected": "0",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      },
+      {
+        "id": "PE07-N10",
+        "expression": "2471999.99-1972000-500000",
+        "unit": "CLP",
+        "observed": "-0.01",
+        "expected": "-0.01",
+        "result": "PASS_DOCUMENTARY",
+        "runtime": "NOT_RUN"
+      }
+    ],
+    "count_interpretation": "Do not add these10 to domain43/producer60 as independent software tests; examples overlap."
+  },
+  "findings": [
+    {
+      "id": "G52-INT-01",
+      "severity": "P2",
+      "status": "CLOSED_DOCUMENTARY",
+      "owner": "PE-03",
+      "reviewer": "PE-07",
+      "found_in_manifest": "3143e62d5fdae8ef49d177791db6d6e65b84689af0a7344482bc6a686658fa85",
+      "problem": "Four API/model representation gaps: C01 need enum differs; C05 and C21 NEEDS_INFORMATION absent; C08 rejected ceiling absence unspecified",
+      "consequence": "Implementer may invent conversion, lose unresolved requirement or fabricate approved amount",
+      "requested": "Explicit versioned mapping and canonical states/nullability; negative oracle; preserve accepted product/API/formula",
+      "resolution": "MAP52-INT01v1, DATA§6.0, four model entities, TX52-46; canonical states retained and reject API ceiling omitted/model null, never zero",
+      "readback_manifest": "e78ebfadaf7f9a55816f823d6efd6ef056f845e78f9672d7b9c36751c9a66f76",
+      "readback_files": {
+        "DATA-MONEY-CONTRACT.md": "9e0675eda2018f396bfc2cd1369e5c367f72f922c6cfed72a8440ceac5b58f9c",
+        "evidence/MODEL-CATALOG.json": "22ad3eadae80a7984e4f959b53c39573a0946ec759255f532728e09b3fdebc27",
+        "evidence/PE03-SOURCES.json": "20481a01186d41be723df2bfd2e8844c2f72564d43be0d1ce843a12426a48113",
+        "evidence/TRANSACTION-ORACLES.json": "db630ece0fd6e77503a4e9a9ab79cda995674647fe3933a113f249234045108b"
+      },
+      "API_unchanged_SHA256": "59a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+      "product_changed": false,
+      "financial_arithmetic_changed": false,
+      "runtime_validation": "NOT_RUN"
+    }
+  ],
+  "new_findings_first_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 1,
+    "P3": 0
+  },
+  "open_counts": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 0,
+    "P3": 0
+  },
+  "closed_new_count": 1,
+  "specialist_review_reused": {
+    "artifact": "DOMAIN-REVIEW.md",
+    "sha256": "229ce58ee819662a5a5e0fb08b3b3cfd07fdb217ddb808547da7a5f87229d666",
+    "final_revision": "DREV52-4",
+    "findings_closed": [
+      "DOM52-01",
+      "DOM52-02",
+      "DOM52-03",
+      "DOM52-04",
+      "DOM52-05"
+    ],
+    "open": 0,
+    "kind": "Specialized financial documentary review, crosschecked; not five new independent PE07 findings",
+    "delta_after_domain_review": "MAP52-INT01 changes state representation, not formulas; reviewed by PE07 on final manifest without claiming PE02 read later bytes"
+  },
+  "primary_rechecks": [
+    {
+      "url": "https://www.postgresql.org/docs/18/explicit-locking.html",
+      "read": "locks/duration/order/deadlock distinctions",
+      "limit": "Does not prove FOI protocol runtime"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/monitoring-stats.html",
+      "read": "current-query snapshot caching/transaction freshness",
+      "limit": "Actual permissions/observability not tested"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/functions-admin.html",
+      "read": "cancel/terminate signal return versus actual termination",
+      "limit": "No cancellation/termination executed"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/18/datatype-numeric.html",
+      "read": "numeric exact storage and scale coercion rounding",
+      "limit": "No PostgreSQL installed/tested"
+    },
+    {
+      "url": "https://nodejs.org/api/child_process.html",
+      "document_version_seen": "26.14.0",
+      "read": "exit/close/killed signal distinctions",
+      "limit": "Version24 endpoints unavailable in reviewer recheck; not proof of24.22.3 patch compatibility"
+    }
+  ],
+  "failed_source_rechecks": [
+    {
+      "url": "https://nodejs.org/docs/latest-v24.x/api/child_process.html",
+      "result": "INACCESSIBLE_TOOL"
+    },
+    {
+      "url": "https://nodejs.org/download/release/v24.23.0/docs/api/child_process.html",
+      "result": "INACCESSIBLE_TOOL"
+    }
+  ],
+  "future_counts": {
+    "requirements": 28,
+    "GWT": 56,
+    "logical_entities": 39,
+    "financial_invariants": 18,
+    "workflow_scenarios": 12,
+    "transaction_scenarios": 46,
+    "UI_crosscutting": 12,
+    "architecture_scenarios": 23,
+    "code_units": 8,
+    "prompt_fields_each": 28,
+    "all_runtime": "NOT_RUN"
+  },
+  "pending_decisions": [
+    "Owner G52 acceptance of exact published engineering commit including LOCAL-D6/CASH52",
+    "Explicit firstlotCDX-B1-01 local programming/setup permission, target environment and narrow localGit scope",
+    "Actual branch/claim/dependency/lock/runtime capability validation before activation",
+    "Other7units/codepublication/merge/cloud/institutionalprofile require separate authority"
+  ],
+  "open_runtime_conditions": [
+    "RealPG roles/RLS/context/constraints",
+    "Revocation/guard insert-delete/fresh output transaction",
+    "8+1admission and10PGconnections;process/backend cessation,restart,fencing,quarantine",
+    "Atomic money/UNKNOWN/reconciliation/reset",
+    "Implementation precision/fixture/negative scenarios",
+    "UI/accessibility/export/integration/reproduction",
+    "Lock acquisition/lifecycle/scripts/toolchain/browser compatibility",
+    "Futurecloud AUTH14/providerhook andB04 distributedequivalence"
+  ],
+  "historical_reservations": [
+    "OLA1originals",
+    "R07-Coriginal/hash",
+    "R11personaldefense",
+    "R12data/licensing",
+    "R13historicalacceptance/reserves",
+    "SEC20-B04runtime",
+    "AUTH14futurecloud",
+    "Institutional/legal/causalvalidationnotperformed"
+  ],
+  "prohibited_actions_performed": false,
+  "application_tests": "NOT_RUN",
+  "database_tests": "NOT_RUN",
+  "software_pass_claim": false,
+  "codex_dispatch": "NOT_SENT",
+  "owner_acceptance": false,
+  "publication_status": "PARENT_PE00_PENDING_REMOTE_COMMIT_AND_READBACK",
+  "next_gate": "Exact documentary publication/readback -> ownerG52decision and optionalfirstlotCDX-B1-01activation -> futureindependentreview,neverautomaticgateclosure",
+  "review_path": "REVIEW.md",
+  "review_sha256": "1a5d48dc4002bd7b5468b4b5efc422fe03c87d78330125463d42591e58d8fb1e"
+}

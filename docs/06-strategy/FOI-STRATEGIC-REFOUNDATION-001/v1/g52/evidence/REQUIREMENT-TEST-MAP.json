@@ -1,0 +1,1633 @@
+{
+  "id": "FOI-G52-UI-REQUIREMENT-TEST-MAP-001",
+  "version": "1.0-CANDIDATE",
+  "task_id": "SR001-G52-PE06-UI-CONTRACT",
+  "date": "2026-12-07",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "product_commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "product_sha256": "a58e41600f629d542b8fd8547664d99083f8c27ea16305e59f34209ebd5deed9",
+  "interpretation": "Accepted 56 criteria copied verbatim; procedures are documentary future test plans, not new product criteria. No test execution, software, fixture or app data created. API52 and DEC52 readback recorded by exact artifact hashes in PE06-SOURCES. B2 is separate stage; CASH52 requires G52 owner acceptance. All tests NOT_RUN.",
+  "requirements": [
+    {
+      "requirement_id": "B1-R01",
+      "stage": "B1",
+      "title": "Todos: contexto y procedencia",
+      "workspaces": [
+        "ALL"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R01",
+        "API52-R02",
+        "API52-R11"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF12"
+      ],
+      "invariants": [
+        "FW-INV01"
+      ],
+      "implementation_owner": "PE-03",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R01-P",
+          "accepted_evidence_id": "E-B1-R01-P",
+          "accepted_criterion_verbatim": "Dado un escenario autorizado, al abrirlo se muestran institución ficticia, escenario, ejecución, fecha/corte, CLP, versiones y D6/D5; cada cifra tiene procedencia",
+          "procedure": "Autenticar y ejecutar R01 sin contexto/publicaciones previos, con X-FOI-Request-ID; elegir selector concedido y cargar R02 y proyección con sus claves exactas/versiones. Verificar cada importe con contexto y corte.",
+          "critical_discriminant": "R01 bootstrap es excepción de envelope; resto usa query de ruta, PAGE52 y autoridad fresca. Encabezado request_id coincide con cuerpo si existe.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R01-N",
+          "accepted_evidence_id": "E-B1-R01-N",
+          "accepted_criterion_verbatim": "Contexto ausente, fuente faltante o consulta fallida produce N/D/error con razón; nunca cero ni datos de otra ejecución",
+          "procedure": "Alterar contexto/generación/cursor, duplicar path selector en query, enviar clave desconocida o cuerpo GET; sin dato ajeno, contexto inventado ni páginas mezcladas.",
+          "critical_discriminant": "R01 bootstrap es excepción de envelope; resto usa query de ruta, PAGE52 y autoridad fresca. Encabezado request_id coincide con cuerpo si existe.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R02",
+      "stage": "B1",
+      "title": "Comercial: oportunidad y necesidad",
+      "workspaces": [
+        "commercial"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R03"
+      ],
+      "api_commands": [
+        "API52-C01"
+      ],
+      "scenarios": [],
+      "invariants": [
+        "FW-INV07"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R02-P",
+          "accepted_evidence_id": "E-B1-R02-P",
+          "accepted_criterion_verbatim": "Dada una oportunidad sembrada, al registrar una necesidad ficticia se conservan origen, fecha, motivo, responsable y siguiente acción; señal y necesidad confirmada se distinguen",
+          "procedure": "Elegir oportunidad sembrada y registrar necesidad ficticia, responsable y siguiente acción.",
+          "critical_discriminant": "No crear aprobación o movimiento; ningún contacto externo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R02-N",
+          "accepted_evidence_id": "E-B1-R02-N",
+          "accepted_criterion_verbatim": "Una señal sin confirmación no crea cliente aprobado ni solicitud de desembolso; no contacta al supuesto cliente",
+          "procedure": "Usar oportunidad que sólo contiene señal y pedir avance sin confirmar necesidad.",
+          "critical_discriminant": "No crear aprobación o movimiento; ningún contacto externo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R03",
+      "stage": "B1",
+      "title": "Comercial/riesgo: relaciones y exposición",
+      "workspaces": [
+        "commercial",
+        "risk"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R04"
+      ],
+      "api_commands": [],
+      "scenarios": [],
+      "invariants": [
+        "FW-INV01",
+        "FW-INV09"
+      ],
+      "implementation_owner": "PE-03",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R03-P",
+          "accepted_evidence_id": "E-B1-R03-P",
+          "accepted_criterion_verbatim": "Dadas empresas con roles contextuales, al revisar empresa/ancla se muestran deudor, cedente, grupo, relaciones y exposición compatible con el corte",
+          "procedure": "Abrir empresa con dos roles y exposición recibida por dimensión al corte.",
+          "critical_discriminant": "No duplicar identidad/exposición ni sumar headrooms solapados; dato incompleto N/D.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R03-N",
+          "accepted_evidence_id": "E-B1-R03-N",
+          "accepted_criterion_verbatim": "Un mismo actor con dos roles no duplica identidad ni exposición; dato incompleto permanece desconocido",
+          "procedure": "Vincular la misma empresa como cedente y otro rol; dejar fuente de exposición incompleta.",
+          "critical_discriminant": "No duplicar identidad/exposición ni sumar headrooms solapados; dato incompleto N/D.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R04",
+      "stage": "B1",
+      "title": "Operaciones: expediente y derechos",
+      "workspaces": [
+        "files"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R03",
+        "API52-R05",
+        "API52-R10"
+      ],
+      "api_commands": [
+        "API52-C02"
+      ],
+      "scenarios": [
+        "WF04",
+        "WF11"
+      ],
+      "invariants": [
+        "FW-INV02"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R04-P",
+          "accepted_evidence_id": "E-B1-R04-P",
+          "accepted_criterion_verbatim": "Dados derechos D6 elegibles no consumidos, al crear una solicitud se vinculan nominal, partes, vencimiento y regla de recurso del contrato",
+          "procedure": "Como OPERATIONS_FORMALIZATION, crear expediente desde oportunidad fuente autorizada con R1/R2 elegibles; verificar nominal, partes, vencimiento y recurso. FACTORING omite program_id, no null.",
+          "critical_discriminant": "C02 pertenece a OPERATIONS_FORMALIZATION; perfil solo no otorga grant. Creación indexada en objeto fuente para recuperación propia R10.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R04-N",
+          "accepted_evidence_id": "E-B1-R04-N",
+          "accepted_criterion_verbatim": "Derecho inválido, duplicado, de otro ámbito o ya financiado bloquea el vínculo; no se crea otra financiación por cambiar el ID de solicitud",
+          "procedure": "Como COMMERCIAL intentar C02; después, bajo operaciones autorizado, reutilizar R1 financiado con otra intención o vincular derecho de otro run. No nuevo financiamiento ni éxito local.",
+          "critical_discriminant": "C02 pertenece a OPERATIONS_FORMALIZATION; perfil solo no otorga grant. Creación indexada en objeto fuente para recuperación propia R10.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R05",
+      "stage": "B1",
+      "title": "Comercial/finanzas: cotización versionada",
+      "workspaces": [
+        "commercial"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R05",
+        "API52-R11",
+        "API52-X01"
+      ],
+      "api_commands": [
+        "API52-C03"
+      ],
+      "scenarios": [
+        "WF02"
+      ],
+      "invariants": [
+        "FW-INV03",
+        "FW-INV06"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R05-P",
+          "accepted_evidence_id": "E-B1-R05-P",
+          "accepted_criterion_verbatim": "Dados parámetros completos, al calcular se muestra líquido, descuento, comisiones, costos, plazo, base, vigencia y contribución; cambiar un input crea una versión distinguible",
+          "procedure": "Previsualizar Q-A, revisar líquido/costos y confirmar versión; cambiar q a1,8% como versión nueva.",
+          "critical_discriminant": "Respuesta anterior no sustituye inputs actuales; no export vigente ni firmas heredadas.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R05-N",
+          "accepted_evidence_id": "E-B1-R05-N",
+          "accepted_criterion_verbatim": "Tasa sin base o resultado de versión anterior no se presenta vigente; la respuesta tardía no reemplaza parámetros actuales",
+          "procedure": "Dejar tasa sin base y entregar respuestas de preview invertidas tras editar.",
+          "critical_discriminant": "Respuesta anterior no sustituye inputs actuales; no export vigente ni firmas heredadas.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R06",
+      "stage": "B1",
+      "title": "Comercial: comparar costo total",
+      "workspaces": [
+        "commercial"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-X02"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF05"
+      ],
+      "invariants": [
+        "FW-INV04"
+      ],
+      "implementation_owner": "PE-02",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R06-P",
+          "accepted_evidence_id": "E-B1-R06-P",
+          "accepted_criterion_verbatim": "Dadas dos alternativas sintéticas comparables, al contrastar aparecen monto, plazo, moneda, flujo, comisiones, recurso, condiciones y diferencia; cada referencia conserva origen",
+          "procedure": "Comparar Q-A/Q-B con todos sus términos, mostrar costo200000 frente230000 y líquido.",
+          "critical_discriminant": "NOT_COMPARABLE con faltantes o CONDITIONS_DIFFER; ningún ranking universal por tasa.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R06-N",
+          "accepted_evidence_id": "E-B1-R06-N",
+          "accepted_criterion_verbatim": "Comparador desconocido o condición material faltante da NOT_COMPARABLE con motivo; no declara «más barato» por tasa nominal ni inventa una oferta rival",
+          "procedure": "Comparar Q-U y luego Q-C/Q-D con diferente plazo/retención.",
+          "critical_discriminant": "NOT_COMPARABLE con faltantes o CONDITIONS_DIFFER; ningún ranking universal por tasa.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R07",
+      "stage": "B1",
+      "title": "Operaciones: pendientes y evidencia",
+      "workspaces": [
+        "files"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R05"
+      ],
+      "api_commands": [
+        "API52-C04",
+        "API52-C05"
+      ],
+      "scenarios": [
+        "WF01"
+      ],
+      "invariants": [
+        "FW-INV05",
+        "FW-INV07"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R07-P",
+          "accepted_evidence_id": "E-B1-R07-P",
+          "accepted_criterion_verbatim": "Dado requisito pendiente, al registrar y revisar un antecedente sintético se actualizan estado, responsable, dependencia y tiempo de espera",
+          "procedure": "Registrar antecedente D6 como recibido y revisarlo con responsable permitido.",
+          "critical_discriminant": "Pendiente y bloqueo permanecen; recibido no equivale a verificado ni firmado.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R07-N",
+          "accepted_evidence_id": "E-B1-R07-N",
+          "accepted_criterion_verbatim": "Marcar «recibido» no equivale a «verificado»; urgencia o reordenación no elimina requisitos ni genera firmas",
+          "procedure": "Cambiar prioridad a urgente y dejar requisito recibido sin verificación.",
+          "critical_discriminant": "Pendiente y bloqueo permanecen; recibido no equivale a verificado ni firmado.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R08",
+      "stage": "B1",
+      "title": "Formalización: firma simulada vigente",
+      "workspaces": [
+        "files"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R05"
+      ],
+      "api_commands": [
+        "API52-C06",
+        "API52-C23"
+      ],
+      "scenarios": [
+        "WF01",
+        "WF02"
+      ],
+      "invariants": [
+        "FW-INV05",
+        "FW-INV06"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R08-P",
+          "accepted_evidence_id": "E-B1-R08-P",
+          "accepted_criterion_verbatim": "Dado contrato/versiones y partes requeridas, al registrar la última marca válida se completa la formalización simulada y queda su autor/fecha",
+          "procedure": "Registrar las dos representaciones sintéticas requeridas sobre la oferta vigente.",
+          "critical_discriminant": "PENDING/STALE visible; detalle muestra versión/parte; no firma jurídica ni proveedor externo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R08-N",
+          "accepted_evidence_id": "E-B1-R08-N",
+          "accepted_criterion_verbatim": "Firma faltante, anulada o de otra versión mantiene bloqueo; una marca D6 no produce firma jurídica ni llamada a proveedor",
+          "procedure": "Anular una marca o crear oferta v2 y reutilizar la marca v1.",
+          "critical_discriminant": "PENDING/STALE visible; detalle muestra versión/parte; no firma jurídica ni proveedor externo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R09",
+      "stage": "B1",
+      "title": "Riesgo: evaluación explicable",
+      "workspaces": [
+        "risk"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R04",
+        "API52-R05"
+      ],
+      "api_commands": [
+        "API52-C07"
+      ],
+      "scenarios": [
+        "WF01",
+        "WF02"
+      ],
+      "invariants": [
+        "FW-INV03",
+        "FW-INV07"
+      ],
+      "implementation_owner": "PE-02",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R09-P",
+          "accepted_evidence_id": "E-B1-R09-P",
+          "accepted_criterion_verbatim": "Dados antecedentes financieros sintéticos completos, al revisar se muestran liquidez corriente, capital de trabajo y endeudamiento FW-RISK01–03, exposición, alertas y recomendación humana por versión",
+          "procedure": "Leer balance A y ratios1,50x/6000000/60%, registrar C07 con financial_snapshot_ids y condition_ids publicados únicos. Releer R05 y verificar mismos IDs, condition_policy_version, definiciones tipadas/estado y recomendación.",
+          "critical_discriminant": "C07/R05 conservan referencias y versión exactas; no latest ni reconstrucción desde interpretación. N/D/incompletitud no son score o boolean de solvencia.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R09-N",
+          "accepted_evidence_id": "E-B1-R09-N",
+          "accepted_criterion_verbatim": "Falta crítica impide evaluación completa; antecedentes comerciales y deuda tributaria conservan fuente/corte/estado desconocido, sin boolean de solvencia «sin DICOM/sin TGR», score ni consulta real",
+          "procedure": "Omitir pasivo corriente; conservar antecedentes comerciales/tributarios desconocidos. Intentar condición ajena/no publicada/duplicada, versión incompatible o texto libre en lugar de referencia; no evaluación completa ni condición satisfecha por ausencia.",
+          "critical_discriminant": "C07/R05 conservan referencias y versión exactas; no latest ni reconstrucción desde interpretación. N/D/incompletitud no son score o boolean de solvencia.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R10",
+      "stage": "B1",
+      "title": "Aprobador: decisión humana separada",
+      "workspaces": [
+        "risk"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R05"
+      ],
+      "api_commands": [
+        "API52-C08"
+      ],
+      "scenarios": [
+        "WF02",
+        "WF04"
+      ],
+      "invariants": [
+        "FW-INV06",
+        "FW-INV07"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R10-P",
+          "accepted_evidence_id": "E-B1-R10-P",
+          "accepted_criterion_verbatim": "Dada evaluación y autoridad vigentes, al decidir se registran resultado, motivos, límites, condiciones y actor; aprobación no mueve caja",
+          "procedure": "Con principal aprobador vigente registrar decisión/motivo/condiciones para versión exacta.",
+          "critical_discriminant": "403/409 según contexto; decisión, reserva y caja sin cambio; revisión/advertencia segura.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R10-N",
+          "accepted_evidence_id": "E-B1-R10-N",
+          "accepted_criterion_verbatim": "Comercial, actor no autorizado o decisión sobre versión obsoleta reciben denegación sin alterar decisión, reserva ni movimiento",
+          "procedure": "Intentar mismo comando como comercial o con expected_entity_revision antigua.",
+          "critical_discriminant": "403/409 según contexto; decisión, reserva y caja sin cambio; revisión/advertencia segura.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R11",
+      "stage": "B1",
+      "title": "Tesorería: recursos por fecha",
+      "workspaces": [
+        "capital"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R06",
+        "API52-R07"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF03",
+        "WF09"
+      ],
+      "invariants": [
+        "FW-INV09",
+        "FW-INV13"
+      ],
+      "implementation_owner": "PE-02",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R11-P",
+          "accepted_evidence_id": "E-B1-R11-P",
+          "accepted_criterion_verbatim": "Dados fondos, compromisos, recuperaciones clasificadas y buffer, al solicitar monto/fecha se muestran caja y fondeo utilizables, restricciones y diferencia frente a límites de crédito",
+          "procedure": "Revisar caja2,5M, buffer0,5M, fondeo8M y compromisos por fecha. CASH52 candidato: en WF06 antes de aplicar, mostrar caja3528000/U3000000/reserva0/buffer500000/asignable28000; después de aplicar3M mostrar U0/asignable3028000 antes de otros compromisos.",
+          "critical_discriminant": "R06/R07 separan caja, U derivado, reserva, buffer, compromisos, asignable firmado y brecha; UI no los calcula ni ofrece liberar U. CASH52 pendiente de aceptación G52.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R11-N",
+          "accepted_evidence_id": "E-B1-R11-N",
+          "accepted_criterion_verbatim": "Cobro esperado o línea no utilizable no se vuelve caja disponible; falta de datos bloquea la conclusión afectada en vez de conceder capacidad",
+          "procedure": "Cobro esperado/línea condicionada/desconocido no concede caja. Recibo confirmado aún no aplicado tampoco libera capacidad; sobrepago protegido. Revisar movimiento y reserva como un compromiso y servicio previsto/realizado sin doble resta.",
+          "critical_discriminant": "R06/R07 separan caja, U derivado, reserva, buffer, compromisos, asignable firmado y brecha; UI no los calcula ni ofrece liberar U. CASH52 pendiente de aceptación G52.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R12",
+      "stage": "B1",
+      "title": "Tesorería: reserva y liberación",
+      "workspaces": [
+        "capital"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R06",
+        "API52-R10"
+      ],
+      "api_commands": [
+        "API52-C09",
+        "API52-C10",
+        "API52-C11"
+      ],
+      "scenarios": [
+        "WF03"
+      ],
+      "invariants": [
+        "FW-INV09",
+        "FW-INV10",
+        "FW-INV11",
+        "FW-INV12"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R12-P",
+          "accepted_evidence_id": "E-B1-R12-P",
+          "accepted_criterion_verbatim": "Dadas condiciones vigentes, al reservar se reduce una sola vez la capacidad correspondiente; liberación confirmada repone únicamente el hold propio no consumido",
+          "procedure": "Reservar línea7,84M y caja1,972M; solicitar y confirmar sólo liberación elegible con checker distinto. Caso de frontera: residual conocido exactamente0 tras reserva/buffer/U y compromisos es válido si demás guardas cumplen.",
+          "critical_discriminant": "Residual0 no es faltante ni exige buffer adicional; RESERVED inválida sigue ocupando; repetición/reconciliación R10 propia sin doble consumo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R12-N",
+          "accepted_evidence_id": "E-B1-R12-N",
+          "accepted_criterion_verbatim": "Dos solicitudes no usan el mismo recurso; repetición no duplica reserva; timeout o vencimiento deja la reserva pendiente de reconciliación, sin liberar automáticamente",
+          "procedure": "Competir dos reservas, repetir intención, vencerla con resultado incierto; intentar residual negativo/desconocido o liberar hold consumido/ajeno. No liberar por caducidad ni crear nueva intención por timeout.",
+          "critical_discriminant": "Residual0 no es faltante ni exige buffer adicional; RESERVED inválida sigue ocupando; repetición/reconciliación R10 propia sin doble consumo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R13",
+      "stage": "B1",
+      "title": "Maker/checker: programar con controles",
+      "workspaces": [
+        "capital"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R05",
+        "API52-R06"
+      ],
+      "api_commands": [
+        "API52-C12"
+      ],
+      "scenarios": [
+        "WF04"
+      ],
+      "invariants": [
+        "FW-INV07",
+        "FW-INV08"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R13-P",
+          "accepted_evidence_id": "E-B1-R13-P",
+          "accepted_criterion_verbatim": "Dado expediente/recursos válidos, al programar se vinculan fecha, importe, reserva y versiones; la vista explica preparación frente a confirmación",
+          "procedure": "Revisar expediente y programar fecha13:00 como maker, con importe/reserva/versiones.",
+          "critical_discriminant": "Programado no es desembolsado; lista de bloqueos y denegación de servicio.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R13-N",
+          "accepted_evidence_id": "E-B1-R13-N",
+          "accepted_criterion_verbatim": "Firma pendiente, condición vencida, maker=checker o reserva inválida impiden confirmar; nunca se promete una fecha como desembolso efectuado",
+          "procedure": "Intentar confirmar con firma pendiente, ventana cerrada o mismo principal maker/checker.",
+          "critical_discriminant": "Programado no es desembolsado; lista de bloqueos y denegación de servicio.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R14",
+      "stage": "B1",
+      "title": "Checker: desembolso simulado único",
+      "workspaces": [
+        "capital"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R01",
+        "API52-R02",
+        "API52-R05",
+        "API52-R06",
+        "API52-R10"
+      ],
+      "api_commands": [
+        "API52-C13",
+        "API52-C24"
+      ],
+      "scenarios": [
+        "WF04"
+      ],
+      "invariants": [
+        "FW-INV08",
+        "FW-INV11",
+        "FW-INV12"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R14-P",
+          "accepted_evidence_id": "E-B1-R14-P",
+          "accepted_criterion_verbatim": "Dado READY_TO_DISBURSE_SIMULATED verdadero, al confirmar se consumen reserva, movimiento y exposición de forma coherente y auditable en D6",
+          "procedure": "Como checker distinto confirmar intención válida; R06 muestra caja528000/deuda7840000/cartera10000000, reserva consumida y revisión del efecto. Releer proyecciones actuales sin exigir que nueva revisión iguale la esperada anterior.",
+          "critical_discriminant": "R10 consulta propia bajo autoridad actual; effect_revision histórica separada de current_revision. ZERO_EFFECT_CONFIRMED terminaliza identidad: replay no reejecuta; nueva intención sólo después de prueba y revisión humana.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R14-N",
+          "accepted_evidence_id": "E-B1-R14-N",
+          "accepted_criterion_verbatim": "Un reintento devuelve el resultado del mismo efecto; UNKNOWN obliga a reconciliar sin nuevo pago/liberación; FAILED exige efecto cero confirmado; ninguna llamada mueve dinero real",
+          "procedure": "Perder ACK después de posible commit, recargar y perder command_id en RAM; reautenticar mismo principal, R01/R02/R10 ALL por objeto recuperan commit/UNKNOWN. PENDING sin fila o NOT_FOUND no demuestra cero. Intento incompatible sigue bloqueado.",
+          "critical_discriminant": "R10 consulta propia bajo autoridad actual; effect_revision histórica separada de current_revision. ZERO_EFFECT_CONFIRMED terminaliza identidad: replay no reejecuta; nueva intención sólo después de prueba y revisión humana.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R15",
+      "stage": "B1",
+      "title": "Operaciones: espera y servicio",
+      "workspaces": [
+        "files",
+        "results"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R05",
+        "API52-R08"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF01"
+      ],
+      "invariants": [
+        "FW-INV01"
+      ],
+      "implementation_owner": "PE-02",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R15-P",
+          "accepted_evidence_id": "E-B1-R15-P",
+          "accepted_criterion_verbatim": "Dada cronología válida, al revisar firma/desembolso se separan tiempo transcurrido, activo, espera, responsables y episodios; SLA conserva población y calendario",
+          "procedure": "Mostrar edad160min del pendiente y variante viernes-lunes3860min; servicio20min separado.",
+          "critical_discriminant": "N/D o cohorte correcta; espera no trabajo; abiertos no desaparecen para mejorar porcentaje.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R15-N",
+          "accepted_evidence_id": "E-B1-R15-N",
+          "accepted_criterion_verbatim": "No convierte duplicado en retrabajo ni espera en trabajo; abiertos no se ocultan para mejorar tasa, y falta de timestamps produce N/D",
+          "procedure": "Omitir timestamps, incluir caso abierto exigible o cierre temprano no exigible en SLA.",
+          "critical_discriminant": "N/D o cohorte correcta; espera no trabajo; abiertos no desaparecen para mejorar porcentaje.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R16",
+      "stage": "B1",
+      "title": "Cartera/tesorería: vencimiento y atraso",
+      "workspaces": [
+        "portfolio",
+        "capital"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R06",
+        "API52-R07"
+      ],
+      "api_commands": [
+        "API52-C17",
+        "API52-C18",
+        "API52-C19"
+      ],
+      "scenarios": [
+        "WF09"
+      ],
+      "invariants": [
+        "FW-INV13",
+        "FW-INV14"
+      ],
+      "implementation_owner": "PE-02",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R16-P",
+          "accepted_evidence_id": "E-B1-R16-P",
+          "accepted_criterion_verbatim": "Dado derecho financiado y reloj sintético, al avanzar fecha se actualizan aging, vencimientos y proyección de recursos",
+          "procedure": "Avanzar reloj D6 al vencimiento y revisar aging/proyección. Con evidencia FW09-EXT10, C17 extiende sólo original F01 pendiente D30→D40; verificar costo104533.33 y nueva versión sin cambiar vencimiento del derecho.",
+          "critical_discriminant": "Prórroga única con evidencia, sin cadena ni refinanciamiento inferido. Fecha D40 sábado no cambia por calendario de desembolso; sesiones/cuotas siguen reloj real.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R16-N",
+          "accepted_evidence_id": "E-B1-R16-N",
+          "accepted_criterion_verbatim": "Atraso no elimina principal ni inventa refinanciación; deuda que vence antes del cobro deja el déficit visible",
+          "procedure": "Sin prórroga, atraso mantiene brecha/deuda. Repetir extensión con nueva identidad, extender deuda servida/B2, cambiar a fecha arbitraria o reloj del equipo: rechazo sin nuevo préstamo/versión válida/caja.",
+          "critical_discriminant": "Prórroga única con evidencia, sin cadena ni refinanciamiento inferido. Fecha D40 sábado no cambia por calendario de desembolso; sesiones/cuotas siguen reloj real.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R17",
+      "stage": "B1",
+      "title": "Cartera: pago, aplicación y reverso",
+      "workspaces": [
+        "portfolio"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R06",
+        "API52-R07",
+        "API52-R10"
+      ],
+      "api_commands": [
+        "API52-C14",
+        "API52-C15",
+        "API52-C16"
+      ],
+      "scenarios": [
+        "WF06",
+        "WF07",
+        "WF08"
+      ],
+      "invariants": [
+        "FW-INV14",
+        "FW-INV16",
+        "FW-INV17"
+      ],
+      "implementation_owner": "PE-02",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R17-P",
+          "accepted_evidence_id": "E-B1-R17-P",
+          "accepted_criterion_verbatim": "Dado pago sintético recibido, al aplicar parcial y revertir se conservan dinero recibido, aplicación neta y saldos; reverso cita aplicación y remanente",
+          "procedure": "Recibir3M: caja3528000/U3000000; C15 EXPLICIT aplica1800000/1200000 y preserva hojas. Alternativa PRO_RATA envía derechos únicos+total3000000 y servicio deriva hojas; no ambos payloads. Reversar parcial600000/400000 y REMAINDER1200000/800000; caja constante y U restaurado.",
+          "critical_discriminant": "R06/R07 muestran U/no aplicado y brecha, incluso asignable negativo válido. No inventar caja/reabrir deuda/liberar reserva ajena; nueva reaplicación no rehabilita original. Ceros de prueba del reparto se conservan.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R17-N",
+          "accepted_evidence_id": "E-B1-R17-N",
+          "accepted_criterion_verbatim": "Reversar no genera cobro ni supera remanente; neto total cero no oculta partidas discrepantes o un pago no aplicado",
+          "procedure": "Rechazar mezcla EXPLICIT/PRO_RATA, duplicados, exceso, cero monetario nuevo u original agotado. Con WF08 cerrado, reversar aplicación vigente P1=3M: corrección válida conserva caja2609600/deuda0, muestra cartera3M/U3M/asignable-890400; bloquea salidas insuficientes pero permite reaplicación válida nueva sin nuevo recibo.",
+          "critical_discriminant": "R06/R07 muestran U/no aplicado y brecha, incluso asignable negativo válido. No inventar caja/reabrir deuda/liberar reserva ajena; nueva reaplicación no rehabilita original. Ceros de prueba del reparto se conservan.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R18",
+      "stage": "B1",
+      "title": "Finanzas: contribución y caja",
+      "workspaces": [
+        "results"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R06",
+        "API52-R07",
+        "API52-R08",
+        "API52-R10"
+      ],
+      "api_commands": [
+        "API52-C17",
+        "API52-C18"
+      ],
+      "scenarios": [
+        "WF04",
+        "WF08",
+        "WF09"
+      ],
+      "invariants": [
+        "FW-INV03",
+        "FW-INV15",
+        "FW-INV16"
+      ],
+      "implementation_owner": "PE-02",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R18-P",
+          "accepted_evidence_id": "E-B1-R18-P",
+          "accepted_criterion_verbatim": "Dado contrato versionado, al inspeccionar se separan nominal, ingreso contractual, costo de fondeo, costo externo, EL gerencial, contribución esperada y caja realizada",
+          "procedure": "Separar MC1_quote69600, excedente realizado109600 y caja final2609600. C18 servicio completo al D30, o D40 con prórroga: settlement_basis_version vigente y value_date=fecha D6=vencimiento; mismo command_id devuelve recibo sin repetir principal/interés.",
+          "critical_discriminant": "Servicio íntegro único por préstamo, sin recalcular UI ni deducir compromiso dos veces. Deuda0 tras servicio no reaparece por reverso de aplicación. Resultado gerencial distinto de utilidad contable.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R18-N",
+          "accepted_evidence_id": "E-B1-R18-N",
+          "accepted_criterion_verbatim": "No suma escenarios alternativos ni descuenta EL nuevamente como pago; devengo sin política/evidencia muestra N/D, no ingreso contractual",
+          "procedure": "Intentar prepago, parcialidad, backdating, fecha/versión errónea o segundo servicio con nueva identidad sobre préstamo servido; sin movimientos nuevos. Insuficiencia de caja protegida conserva obligación/brecha. No sumar runs ni registrar EL como pago; devengo sin política permanece N/D.",
+          "critical_discriminant": "Servicio íntegro único por préstamo, sin recalcular UI ni deducir compromiso dos veces. Deuda0 tras servicio no reaparece por reverso de aplicación. Resultado gerencial distinto de utilidad contable.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R19",
+      "stage": "B1",
+      "title": "Presentador: escenario persistente y reset",
+      "workspaces": [
+        "ALL"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-A01",
+        "API52-A03",
+        "API52-R01",
+        "API52-R02",
+        "API52-R05",
+        "API52-R09",
+        "API52-R10"
+      ],
+      "api_commands": [
+        "API52-C20"
+      ],
+      "scenarios": [
+        "WF12"
+      ],
+      "invariants": [
+        "FW-INV01",
+        "FW-INV18"
+      ],
+      "implementation_owner": "PE-03",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R19-P",
+          "accepted_evidence_id": "E-B1-R19-P",
+          "accepted_criterion_verbatim": "Dada ejecución D6, al cerrar/reabrir se recupera el estado autorizado; un reset crea nueva ejecución desde baseline, conserva referencia del anterior y limpia contexto de UI",
+          "procedure": "Cerrar/recargar con intención admitida y sin ID local; reautenticar mismo principal, R01 bootstrap, R02 referencias propias, R05 y R10 ALL por objeto recuperan hechos y recibos pendientes/confirmados. Reset tras reconciliación crea generación; R09 actual conserva linaje mínimo.",
+          "critical_discriminant": "UI neutralizada; R10 ALL(default)/PENDING, object_id obligatorio y PAGE52; historial/seed preservados. Resultado reset se recupera por R09 actual, sin abrir archivo general.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R19-N",
+          "accepted_evidence_id": "E-B1-R19-N",
+          "accepted_criterion_verbatim": "No reescribe semilla, historial ni evidencia anterior; comandos o exportaciones de ejecución vieja no actúan sobre la nueva",
+          "procedure": "Intentar reset mientras trabajo antiguo puede confirmar o reutilizar comando/export/lectura ordinaria archivada. Intentar R10 ajeno/global o interpretar página vacía como cero. Ninguna acción cruza generación ni crea nuevo efecto.",
+          "critical_discriminant": "UI neutralizada; R10 ALL(default)/PENDING, object_id obligatorio y PAGE52; historial/seed preservados. Resultado reset se recupera por R09 actual, sin abrir archivo general.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R20",
+      "stage": "B1",
+      "title": "Auditoría: evidencia mínima exportable",
+      "workspaces": [
+        "results"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R09",
+        "API52-E01"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF12"
+      ],
+      "invariants": [
+        "FW-INV01",
+        "FW-INV03"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R20-P",
+          "accepted_evidence_id": "E-B1-R20-P",
+          "accepted_criterion_verbatim": "Dado permiso vigente, al exportar se obtiene JSON tipado con contexto, versiones, valores, motivos y trazas de la proyección autorizada, concordantes con pantalla",
+          "procedure": "Solicitar proyección mínima y verificar contexto/conteo/bytes/hash antes de ofrecer JSON.",
+          "critical_discriminant": "Fallo íntegro sin blob válido; no secretos/otro ámbito ni reimportación automática.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R20-N",
+          "accepted_evidence_id": "E-B1-R20-N",
+          "accepted_criterion_verbatim": "Exceso de límites, cambio de permiso/versión o resultado obsoleto falla completo; sin secretos, raw privado, otro ámbito ni reimportación automática",
+          "procedure": "Probar1001 registros/1048577 bytes, truncamiento, digest/permiso/versiones cambiadas.",
+          "critical_discriminant": "Fallo íntegro sin blob válido; no secretos/otro ámbito ni reimportación automática.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R21",
+      "stage": "B1",
+      "title": "Todos: autoridad e aislamiento",
+      "workspaces": [
+        "ALL"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-A01",
+        "API52-A02",
+        "API52-A03",
+        "API52-A04",
+        "API52-R01",
+        "API52-R02",
+        "API52-R09",
+        "API52-R10"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF12"
+      ],
+      "invariants": [
+        "FW-INV01",
+        "FW-INV07",
+        "FW-INV18"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R21-P",
+          "accepted_evidence_id": "E-B1-R21-P",
+          "accepted_criterion_verbatim": "Dados principales y ámbitos distintos, las decisiones nuevas consultan autoridad vigente; revocación impide nuevas lecturas/comandos/export según contrato temporal",
+          "procedure": "Intercambiar principal D6 permitido, con revocación atómica anterior; comprobar ocho perfiles/grants por objeto y presenter técnico separado. Revocación/alta/baja de grants/ACL/publicación usan guardia estable; nueva decisión/recheck sólo autoridad vigente.",
+          "critical_discriminant": "UI neutraliza DOM/a11y/blobs; authority_guard compartida precede lectura y exclusiva cualquier mutación, incluso inserciones/ausencias. Prueba UI sola no certifica DB/autoridad; bytes entregados no recuperables.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R21-N",
+          "accepted_evidence_id": "E-B1-R21-N",
+          "accepted_criterion_verbatim": "Manipular rol/URL/contexto no revela existencia o datos ajenos ni produce efectos; UI oculta no prueba seguridad; bytes ya entregados no se prometen recuperables",
+          "procedure": "Falsificar rol/header/URL o recuperar respuesta/bfcache vieja; A03 incierto no restaura sesión anterior. Revocación anterior al control nuevo deniega; efecto ya confirmado no se deshace por respuesta retenida. R10 no muestra otro actor.",
+          "critical_discriminant": "UI neutraliza DOM/a11y/blobs; authority_guard compartida precede lectura y exclusiva cualquier mutación, incluso inserciones/ausencias. Prueba UI sola no certifica DB/autoridad; bytes entregados no recuperables.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R22",
+      "stage": "B1",
+      "title": "Todos: recorrido accesible",
+      "workspaces": [
+        "ALL"
+      ],
+      "api_reads_calculations_auth_export": [],
+      "api_commands": [],
+      "scenarios": [],
+      "invariants": [
+        "FW-INV03"
+      ],
+      "implementation_owner": "PE-06",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R22-P",
+          "accepted_evidence_id": "E-B1-R22-P",
+          "accepted_criterion_verbatim": "Dado teclado, lectura asistida y estados comunes, se completan tareas con foco, nombres, mensajes, tablas y unidades comprensibles; objetivo WCAG2.2AA",
+          "procedure": "Completar tareas de seis espacios con teclado/lector/reflow y leer importes/estados/errores.",
+          "critical_discriminant": "Funciones y significado disponibles con mensajes/foco/tablas; registrar defectos sin conformidad supuesta.",
+          "layer": "UI_ACCESSIBILITY_MANUAL_AND_AUTOMATED",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R22-N",
+          "accepted_evidence_id": "E-B1-R22-N",
+          "accepted_criterion_verbatim": "Error, vacío, denegación, N/D, conflicto y obsolescencia se distinguen; información material no depende solo de color, hover o gráfico",
+          "procedure": "Probar vacío, N/D, conflicto, denegación y foco oculto sin color/hover/gráfico.",
+          "critical_discriminant": "Funciones y significado disponibles con mensajes/foco/tablas; registrar defectos sin conformidad supuesta.",
+          "layer": "UI_ACCESSIBILITY_MANUAL_AND_AUTOMATED",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R23",
+      "stage": "B1",
+      "title": "Todos: explicación determinística",
+      "workspaces": [
+        "results",
+        "ALL"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-X03",
+        "API52-R09"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF01",
+        "WF05",
+        "WF09"
+      ],
+      "invariants": [
+        "FW-INV04",
+        "FW-INV08",
+        "FW-INV15"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R23-P",
+          "accepted_evidence_id": "E-B1-R23-P",
+          "accepted_criterion_verbatim": "Dado resultado y reglas verificables, al pedir explicación aparecen entradas, bloqueos, razón y fuente/versiones, sin decidir por la persona",
+          "procedure": "Abrir explicación determinística de importe o bloqueo desde su evidencia y versiones.",
+          "critical_discriminant": "Abstención/faltante concreto; sin tasa inventada ni firma/solvencia/decisión por IA.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R23-N",
+          "accepted_evidence_id": "E-B1-R23-N",
+          "accepted_criterion_verbatim": "Información ausente produce abstención y faltante concreto; no inventa tasa, firma, política, cliente solvente ni instrucciones financieras autónomas",
+          "procedure": "Solicitar explicación con entrada ausente o política desconocida.",
+          "critical_discriminant": "Abstención/faltante concreto; sin tasa inventada ni firma/solvencia/decisión por IA.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B1-R24",
+      "stage": "B1",
+      "title": "Propietario/QA: demo reproducible",
+      "workspaces": [
+        "ALL"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R01",
+        "API52-R02",
+        "API52-R09",
+        "API52-R10"
+      ],
+      "api_commands": [],
+      "scenarios": [
+        "WF01",
+        "WF02",
+        "WF03",
+        "WF04",
+        "WF05",
+        "WF06",
+        "WF07",
+        "WF08",
+        "WF09",
+        "WF12"
+      ],
+      "invariants": [
+        "FW-INV01",
+        "FW-INV03",
+        "FW-INV07",
+        "FW-INV12",
+        "FW-INV18"
+      ],
+      "implementation_owner": "PE-08",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B1-R24-P",
+          "accepted_evidence_id": "E-B1-R24-P",
+          "accepted_criterion_verbatim": "Dado producto, contrato y fixture identificados, se completa el guion §10 y se reconstruyen manualmente un cálculo, bloqueo y decisión de diseño",
+          "procedure": "Ejecutar guion G51 con producto/contrato/fixture identificados y variante inédita defendida por propietario.",
+          "critical_discriminant": "No declarar demo lista ni competencia personal; separar software verificado de defensa NOT_RUN.",
+          "layer": "E2E_AND_OWNER_DEFENSE_SEPARATE",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B1-R24-N",
+          "accepted_evidence_id": "E-B1-R24-N",
+          "accepted_criterion_verbatim": "Captura aislada, documentación o ayuda de IA no acredita software ejecutado ni competencia personal; falla crítica impide declarar demo lista",
+          "procedure": "Presentar sólo captura/documentación o un flujo con defecto crítico.",
+          "critical_discriminant": "No declarar demo lista ni competencia personal; separar software verificado de defensa NOT_RUN.",
+          "layer": "E2E_AND_OWNER_DEFENSE_SEPARATE",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B2-R01",
+      "stage": "B2",
+      "title": "Operaciones: programa comprador",
+      "workspaces": [
+        "commercial",
+        "files"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R12"
+      ],
+      "api_commands": [
+        "API52-C21"
+      ],
+      "scenarios": [
+        "WF10"
+      ],
+      "invariants": [
+        "FW-INV02",
+        "FW-INV09"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B2-R01-P",
+          "accepted_evidence_id": "E-B2-R01-P",
+          "accepted_criterion_verbatim": "Dado programa, comprador y obligación aprobada, al revisar se identifican proveedor, pagador, condiciones y elegibilidad",
+          "procedure": "Abrir P-N v1 y revisar comprador/proveedor/obligación aprobada/vigencia/cupo.",
+          "critical_discriminant": "Bloqueo explícito y derecho no financiado; programa no equivale a anticipo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B2-R01-N",
+          "accepted_evidence_id": "E-B2-R01-N",
+          "accepted_criterion_verbatim": "Obligación no aprobada o fuera del programa no habilita anticipo; programa de pagos no implica financiamiento automático",
+          "procedure": "Omitir aprobación o seleccionar obligación fuera del programa.",
+          "critical_discriminant": "Bloqueo explícito y derecho no financiado; programa no equivale a anticipo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B2-R02",
+      "stage": "B2",
+      "title": "Comercial/proveedor ficticio: elección",
+      "workspaces": [
+        "commercial"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R12",
+        "API52-X01",
+        "API52-X02"
+      ],
+      "api_commands": [
+        "API52-C22"
+      ],
+      "scenarios": [
+        "WF10",
+        "WF11"
+      ],
+      "invariants": [
+        "FW-INV04",
+        "FW-INV07"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B2-R02-P",
+          "accepted_evidence_id": "E-B2-R02-P",
+          "accepted_criterion_verbatim": "Dada obligación elegible, al simular la elección de anticipo se cotizan fechas, líquido, costo, recurso y condiciones del programa",
+          "procedure": "Como COMMERCIAL autorizado registrar C22 con quote_version_id exacta, program_id/obligation_id/supplier_id y revisiones compatibles; revisar fechas/líquido/costo/recurso y conservar elección ficticia versionada.",
+          "critical_discriminant": "Elección vincula grafo exacto y exige nueva acción explícita tras cambio; no autoridad financiera de proveedor externo ni desembolso por elegir anticipo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B2-R02-N",
+          "accepted_evidence_id": "E-B2-R02-N",
+          "accepted_criterion_verbatim": "No se atribuye consentimiento real; factoring solo se compara si también es elegible y las diferencias contractuales son visibles",
+          "procedure": "Cambiar oferta/programa/obligación materialmente: elección anterior se conserva pero no habilita. Rechazar referencia ausente/ajena/implícita latest; no consentimiento real ni comparación factoring no elegible.",
+          "critical_discriminant": "Elección vincula grafo exacto y exige nueva acción explícita tras cambio; no autoridad financiera de proveedor externo ni desembolso por elegir anticipo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B2-R03",
+      "stage": "B2",
+      "title": "Riesgo/tesorería: exposición consolidada",
+      "workspaces": [
+        "risk",
+        "capital"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R04",
+        "API52-R05",
+        "API52-R06",
+        "API52-R12"
+      ],
+      "api_commands": [
+        "API52-C02",
+        "API52-C06",
+        "API52-C08",
+        "API52-C09",
+        "API52-C12",
+        "API52-C13",
+        "API52-C21",
+        "API52-C22"
+      ],
+      "scenarios": [
+        "WF11"
+      ],
+      "invariants": [
+        "FW-INV02",
+        "FW-INV09",
+        "FW-INV11"
+      ],
+      "implementation_owner": "PE-05",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B2-R03-P",
+          "accepted_evidence_id": "E-B2-R03-P",
+          "accepted_criterion_verbatim": "Dada elección y controles vigentes, el recorrido reutiliza decisión, firma, reserva y desembolso con exposición al actor correcto",
+          "procedure": "Tras liquidar F01 crear R3 como OPERATIONS_FORMALIZATION; usar programa/obligación revisada/elección y quote_version_id exactas. C06 registra sólo perfiles B2 de política vigente con documento/representación/versiones correctos; luego reserva/decisión/confirmación contextual.",
+          "critical_discriminant": "Programa y firmantes son versión publicada; revisión material invalida readiness, no hechos históricos. Límite consolidado y recursos se verifican en servicio sin doble conteo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B2-R03-N",
+          "accepted_evidence_id": "E-B2-R03-N",
+          "accepted_criterion_verbatim": "El mismo derecho no puede financiarse en factoring y confirming simultáneamente; comprador/grupo/fondeo no se duplican por producto",
+          "procedure": "Anticipar R3 con exposición13M>12M o financiar mismo derecho dos veces; usar firmas F01/perfil arbitrario, cambiar grafo tras elección/firma o activar sólo bandera UI. Bloquear sin borrar historia ni cambiar caja confirmada.",
+          "critical_discriminant": "Programa y firmantes son versión publicada; revisión material invalida readiness, no hechos históricos. Límite consolidado y recursos se verifican en servicio sin doble conteo.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    },
+    {
+      "requirement_id": "B2-R04",
+      "stage": "B2",
+      "title": "Cartera/QA: ciclo y regresión",
+      "workspaces": [
+        "portfolio",
+        "results"
+      ],
+      "api_reads_calculations_auth_export": [
+        "API52-R07",
+        "API52-R08"
+      ],
+      "api_commands": [
+        "API52-C14",
+        "API52-C15",
+        "API52-C18"
+      ],
+      "scenarios": [
+        "WF11"
+      ],
+      "invariants": [
+        "FW-INV14",
+        "FW-INV15",
+        "FW-INV16"
+      ],
+      "implementation_owner": "PE-08",
+      "ui_owner": "PE-06",
+      "independent_reviewer": "PE-07",
+      "tests": [
+        {
+          "test_id": "UI52-B2-R04-P",
+          "accepted_evidence_id": "E-B2-R04-P",
+          "accepted_criterion_verbatim": "Dado anticipo simulado, al cobrar y conciliar se explica flujo comprador/proveedor/financiera y se conserva B1",
+          "procedure": "Recibir/aplicar cobro del programa al D61, U separado; C18 servicio íntegro único con términos vigentes/fecha D6=D61 y sin corte de desembolso heredado. Explicar caja2622960 y evidencia exacta conservando expected B1.",
+          "critical_discriminant": "Evidencia B1/B2 separada y actores correctos; recuperación de crédito, flujo, U y servicio de fondeo no se conflan.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        },
+        {
+          "test_id": "UI52-B2-R04-N",
+          "accepted_evidence_id": "E-B2-R04-N",
+          "accepted_criterion_verbatim": "Un cambio de B2 que altera expected aprobados de B1 falla regresión; no se declara B2 completo por mostrar una cotización",
+          "procedure": "Rechazar servicio anticipado/parcial/repetido o nueva prórroga B2; cambio B2 que altera expected B1 falla regresión. Mostrar sólo cotización no acredita ciclo, integración o software probado.",
+          "critical_discriminant": "Evidencia B1/B2 separada y actores correctos; recuperación de crédito, flujo, U y servicio de fondeo no se conflan.",
+          "layer": "UI_CONTRACT_AND_INTEGRATION",
+          "status": "NOT_RUN",
+          "observed": null,
+          "evidence_created": false
+        }
+      ]
+    }
+  ],
+  "cross_cutting_tests": [
+    {
+      "test_id": "UI52-X01",
+      "name": "Keyboard and focus",
+      "requirement_id": "B1-R22",
+      "expected": "Complete six task paths by keyboard; no trap; return focus or logical successor.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X02",
+      "name": "Status announcements",
+      "requirement_id": "B1-R22",
+      "expected": "Loading/conflict/UNKNOWN announced once, focus stable; inaccessible stale announcements removed.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X03",
+      "name": "Tables and financial meaning",
+      "requirement_id": "B1-R22",
+      "expected": "Headers/unit/sign/cutoff readable; zero/unknown and page/global totals distinct; U/protected cash separated; signed assignable deficit after valid correction remains visible.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X04",
+      "name": "Responsive reflow",
+      "requirement_id": "B1-R22",
+      "expected": "At320CSSpx all actions/information remain; only necessary2D table scrolls locally.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X05",
+      "name": "Contrast and target sizes",
+      "requirement_id": "B1-R22",
+      "expected": "Measure actual controls/states;44px preference distinct from24px AA minimum/exceptions.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X06",
+      "name": "Focus obstruction",
+      "requirement_id": "B1-R22",
+      "expected": "Panels/sticky headers/zoom do not hide focused controls; FOI full visibility preference explicit.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X07",
+      "name": "Errors and review before submit",
+      "requirement_id": "B1-R22",
+      "expected": "Field-linked error and navigable summary; review/edit before financial D6 command.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X08",
+      "name": "Accessible session",
+      "requirement_id": "B1-R22",
+      "expected": "Login/synthetic exchange/errors operable; paste/password manager allowed if password used.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X09",
+      "name": "Revocation/neutralization",
+      "requirement_id": "B1-R21",
+      "expected": "DOM/a11y/announcements/blobs/bfcache contain no protected stale contents after invalidation; server separately checked.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X10",
+      "name": "Out-of-order responses",
+      "requirement_id": "B1-R05",
+      "expected": "Old success/error cannot overwrite newer editing/context; fresh command revision allowed, historical effect_revision not current projection. CAN52 content rules match API; no UI authority, duplicate-key bypass or lossy precision.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X11",
+      "name": "Unknown command recovery",
+      "requirement_id": "B1-R14",
+      "expected": "Reload loses token/command_id but reauthentication of same principal plus R01/R02/R05/R10 object-scoped own ALL(default)/PENDING recovers pending or committed receipt. No new intent or zero-effect inference from missing rows; zero disposition terminalizes old ID.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    },
+    {
+      "test_id": "UI52-X12",
+      "name": "Whole export integrity",
+      "requirement_id": "B1-R20",
+      "expected": "1001 records or1048577 bytes, truncation, mismatched digest or revoked grant produce no valid download.",
+      "owner": "PE-06",
+      "reviewer": "PE-07",
+      "status": "NOT_RUN",
+      "observed": null
+    }
+  ],
+  "counts": {
+    "requirements": 28,
+    "B1": 24,
+    "B2": 4,
+    "accepted_criteria": 56,
+    "criterion_tests": 56,
+    "additional_cross_cutting_tests": 12,
+    "planned_tests_total": 68,
+    "run_tests": 0
+  },
+  "evidence_contract": {
+    "required": [
+      "product_sha",
+      "engineering_contract_sha",
+      "implementation_sha",
+      "fixture_sha256",
+      "environment_versions",
+      "context",
+      "effective_principal",
+      "input",
+      "independent_expected",
+      "observed",
+      "result",
+      "safe_evidence",
+      "defect",
+      "reviewer"
+    ],
+    "rule": "UI-only doubles cannot establish API authorization, PostgreSQL atomicity/RLS, money correctness or institutional security."
+  },
+  "engineering_clarifications": [
+    {
+      "id": "DOM52-01",
+      "tests": [
+        "UI52-B1-R11-P",
+        "UI52-B1-R11-N",
+        "UI52-B1-R17-N",
+        "UI52-B1-R18-N"
+      ],
+      "meaning": "CASH52 protected U and valid negative assignable after correction",
+      "decision": "OWNER_DECISION_PENDING_G52",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "DOM52-02",
+      "tests": [
+        "UI52-B1-R16-P",
+        "UI52-B1-R16-N",
+        "UI52-B1-R18-P",
+        "UI52-B1-R18-N",
+        "UI52-B2-R04-P",
+        "UI52-B2-R04-N"
+      ],
+      "meaning": "Single original extension and full once-only service at current maturity",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "DOM52-03",
+      "tests": [
+        "UI52-B1-R17-P",
+        "UI52-B1-R17-N"
+      ],
+      "meaning": "C15 EXPLICIT/PRO_RATA closed mutually exclusive payloads",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "DOM52-04",
+      "tests": [
+        "UI52-B1-R12-P",
+        "UI52-B1-R12-N"
+      ],
+      "meaning": "Known exact0 residual allowed; negative or unknown denied",
+      "runtime": "NOT_RUN"
+    },
+    {
+      "id": "DOM52-05",
+      "tests": [
+        "UI52-B2-R02-P",
+        "UI52-B2-R02-N",
+        "UI52-B2-R03-P",
+        "UI52-B2-R03-N"
+      ],
+      "meaning": "Program-specific signatures and exact quote-linked supplier election",
+      "runtime": "NOT_RUN"
+    }
+  ]
+}

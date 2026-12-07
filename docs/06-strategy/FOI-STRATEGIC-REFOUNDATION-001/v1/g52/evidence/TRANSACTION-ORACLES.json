@@ -1,0 +1,1561 @@
+{
+  "id": "FOI-TRANSACTION-ORACLES-002",
+  "version": "DM52-3-CANDIDATE-CORRECTED_PENDING_INDEPENDENT_READBACK",
+  "task_id": "SR001-G52-PE03-DATA-MONEY",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "financial_annex_sha256": "fe3f6eba1d24e0b30aee111dd41cee1959031b185146abcadcf19b63c86ef71c",
+  "engineering_contract_sha256": "9e0675eda2018f396bfc2cd1369e5c367f72f922c6cfed72a8440ceac5b58f9c",
+  "runtime_status": "NOT_RUN",
+  "notices": [
+    "Documentary inputs/expected values and interleavings; not test code or executed seed",
+    "Reuse 12 accepted WF episodes by exact G51 source; no new institution/customer data",
+    "CASH52-UNAPPLIED recommended conservative engineering refinement by PE02; producer corrections await readback and explicit owner G52 acceptance"
+  ],
+  "accepted_invariants": [
+    {
+      "id": "FW-INV01",
+      "requirement": "Lecturas, comandos y evidencia conservan escenario/generación/run, moneda y versiones; no mezclan contextos."
+    },
+    {
+      "id": "FW-INV02",
+      "requirement": "Un derecho económico no puede financiarse dos veces, aunque cambien producto, cedente presentado, intención o identidad técnica."
+    },
+    {
+      "id": "FW-INV03",
+      "requirement": "Importes contractuales y repartos conservan total a escala definida; N/D, rechazo y cero son distintos."
+    },
+    {
+      "id": "FW-INV04",
+      "requirement": "Comparación incompleta devuelve NOT_COMPARABLE; diferencias materiales se explican sin recomendar un ganador universal."
+    },
+    {
+      "id": "FW-INV05",
+      "requirement": "Firma sintética exige registrador autorizado, perfil/representación, entidad y documento/oferta exactos."
+    },
+    {
+      "id": "FW-INV06",
+      "requirement": "Cambio material invalida controles dependientes y preserva sus versiones anteriores; no libera reservas por efecto lateral."
+    },
+    {
+      "id": "FW-INV07",
+      "requirement": "Evaluador, aprobador, formalización, tesorería y maker/checker actúan dentro de permisos; urgencia no crea privilegio."
+    },
+    {
+      "id": "FW-INV08",
+      "requirement": "Preparación es predicado derivado; la confirmación revalida condiciones, ventana y autoridad actuales."
+    },
+    {
+      "id": "FW-INV09",
+      "requirement": "Límite cliente/deudor/grupo, fondeo utilizable y caja/buffer por fecha se satisfacen por separado."
+    },
+    {
+      "id": "FW-INV10",
+      "requirement": "Reserva vencida/incierta ocupa recursos hasta liberación confirmada de esa identidad; caducidad no equivale a disponibilidad."
+    },
+    {
+      "id": "FW-INV11",
+      "requirement": "Consumir reserva y crear flujos/exposición no duplica importes; reserva sustituida no recibe liberación de la anterior."
+    },
+    {
+      "id": "FW-INV12",
+      "requirement": "Reintento de misma intención no duplica efecto; UNKNOWN bloquea nuevo intento financiero hasta reconciliar."
+    },
+    {
+      "id": "FW-INV13",
+      "requirement": "Plazo de cobro y vencimiento de fondeo son independientes; prórroga exige evidencia nueva. Espera sin deuda no genera interés."
+    },
+    {
+      "id": "FW-INV14",
+      "requirement": "Recibo sintético, movimiento, aplicación y estado del expediente no se sustituyen entre sí."
+    },
+    {
+      "id": "FW-INV15",
+      "requirement": "Principal, ingreso, MC1 esperado, EL, caja y costo se separan; no se paga EL ni se deduce CV/CF dos veces."
+    },
+    {
+      "id": "FW-INV16",
+      "requirement": "Aplicaciones netas, saldo y no aplicado reconcilian con movimientos únicos; neto y bruto se muestran con cobertura."
+    },
+    {
+      "id": "FW-INV17",
+      "requirement": "Reversos acumulados no exceden el original por hoja; el final usa remanente, reaplicación es identidad nueva."
+    },
+    {
+      "id": "FW-INV18",
+      "requirement": "Reset produce generación nueva, conserva trazabilidad de anterior y rechaza comandos, firmas y reservas antiguos; alternativas no se suman."
+    }
+  ],
+  "accepted_wf": [
+    {
+      "id": "WF01",
+      "title": "firma pendiente",
+      "branch_start": "RUN-HAPPY inicial",
+      "positive_oracle": "Solicitud de firmas09:20; solo cliente registrado09:35; corte12:00: PENDING, falta firma financiera, espera160 minutos, caja2,5M, deuda0. Análisis A: liquidez1,5, capital de trabajo6M, endeudamiento60%, sin aprobación automática.",
+      "negative_oracle": "Intentar confirmar no crea movimiento ni exposición; urgencia o ratios favorables no eliminan el pendiente.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF02",
+      "title": "versión sustituida",
+      "branch_start": "bifurca WF01",
+      "positive_oracle": "Completar firma12:05 y crear oferta v2 q1,8%12:10: D9.820.000, B7.856.000, CF78.560, MC1 49.440. Firmas/decisión v1 quedan ineficaces para v2.",
+      "negative_oracle": "Reutilizar firmas/decisión/reserva v1 para v2 es rechazado. Variante con pasivo corriente faltante: FW-RISK01/02 N/D y evaluación incompleta; no se inventa solvencia.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF03",
+      "title": "reserva vence",
+      "branch_start": "bifurca preparación válida",
+      "positive_oracle": "Reservar F01: línea ocupada7,84M; caja reservada1,972M; libres28k. Caduca: reserva sigue ocupada. Release confirmado tras demostrar ausencia/cancelación sin efecto devuelve exactamente esos importes.",
+      "negative_oracle": "RELEASE_REQUESTED, timeout o caducidad solos no devuelven fondos. Si movimiento UNKNOWN, liberación/segunda reserva que lo evada quedan bloqueadas.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF04",
+      "title": "confirmar F01",
+      "branch_start": "continúa WF01 con firma financiera12:15",
+      "positive_oracle": "Reserva válida12:20 hasta13:30; maker programa13:00, checker distinto confirma13:00 antes de corte16:00 y expiraciones. Flujos +7,84M−9,8M−12k; caja528k; deuda7,84M; cartera10M; reserva CONSUMED.",
+      "negative_oracle": "Firma/decisión vencida, ventana cerrada, maker=checker o doble intención sobre R1/R2: sin efecto. Retry idéntico conserva los mismos totales.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF05",
+      "title": "precios",
+      "branch_start": "lectura sobre R1/R2",
+      "positive_oracle": "Comparar Q-A/Q-B:230k frente200k, líquido9,77M frente9,8M; Q-C/Q-D muestran plazo/retención y CONDITIONS_DIFFER.",
+      "negative_oracle": "Q-U devuelve NOT_COMPARABLE; no se asigna menor precio por ver «1,0%». No hay reserva/desembolso de Q-C/Q-D en B1.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF06",
+      "title": "pago parcial",
+      "branch_start": "RUN-HAPPY después WF04",
+      "positive_oracle": "D20: recibo P1=3M; caja3.528.000. Antes de aplicar: no aplicado3M, saldo10M. Aplicar1,8M a R1 y1,2M a R2: no aplicado0, saldo R1=4,2M/R2=2,8M,total7M.",
+      "negative_oracle": "Reintentar P1 no suma caja; recibir no implica aplicar. Deuda permanece7,84M y no se recalcula interés como si se hubiera amortizado.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF07",
+      "title": "reversos",
+      "branch_start": "continúa WF06",
+      "positive_oracle": "Reverso parcial de aplicación original0,6M/0,4M: no aplicado1M, saldos4,8M/3,2M. Final reversa solo1,2M/0,8M: no aplicado3M,saldo10M. Reaplicar3M con nueva identidad restaura saldos4,2M/2,8M. Caja continúa3.528.000.",
+      "negative_oracle": "Reverso final por1,8M/1,2M tras parcial excede remanente y se rechaza; reaplicar no permite volver a reversar original agotado.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF08",
+      "title": "cierre puntual",
+      "branch_start": "continúa WF07",
+      "positive_oracle": "D30: P2=7M aplicado4,2M/2,8M; cartera0, no aplicado0,caja10.528.000. Servicio deuda7,84M+78.400 deja2.609.600; línea utilizable8M. Excedente realizado109.600; MC1_quote69.600.",
+      "negative_oracle": "No restar EL40k como salida ni llamar ingreso a recuperación10M; saldo pagado sin aplicaciones queda inválido.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF09",
+      "title": "atraso",
+      "branch_start": "RUN-LATE bifurca WF04 sin P1/P2",
+      "positive_oracle": "Sin cobro al D30: caja proyectada−7.390.400, necesidad7.890.400 para buffer. Otra rama con prórroga explícita10d: CF104.533,33, MC1_quote revisado43.466,67, caja final D40=2.583.466,67.",
+      "negative_oracle": "No renovar deuda ni crear caja automáticamente; la proyección negativa se presenta como brecha. Antes de cobro/prórroga reconciliada, nueva colocación no consume recursos inexistentes.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF10",
+      "title": "B2 no elegible",
+      "branch_start": "RUN-B2 a partir WF08",
+      "positive_oracle": "R3 existe, pero programa/compromiso comprador o elección proveedor ausentes: lista exacta de bloqueos, derecho no financiado.",
+      "negative_oracle": "Tener un comprador conocido, factura o tasa atractiva no habilita confirming; no usar firma de F01 para R3.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF11",
+      "title": "B2 compacto",
+      "branch_start": "continúa WF10 con controles válidos",
+      "positive_oracle": "Programa P-N v1, cupo5M y R3 aprobado; proveedorB elige anticipo; q1,5%,D2.955.000,B2.364.000,CV8k,CF23.640,EL6k,MC1 7.360. Al D31 caja2.010.600, cartera3M; al D61 cobro/deuda/interés dejan2.622.960.",
+      "negative_oracle": "Antes de liquidar F01, F01+R3=13M excede límite deudor12M y recursos disponibles: bloquea. Después de financiar R3, intentar factoring del mismo derecho se rechaza aunque sea otro producto.",
+      "runtime_validation": "NOT_RUN"
+    },
+    {
+      "id": "WF12",
+      "title": "reset/aislamiento",
+      "branch_start": "bifurca cualquier run",
+      "positive_oracle": "Reset crea generación siguiente desde semilla y conserva referencia a anterior; caja nueva2,5M y exposición0 pertenecen solo al nuevo contexto.",
+      "negative_oracle": "Comando/firma/reserva/export con generación anterior no modifica ni revela la nueva; cifras de runs alternativos no se suman en una misma cartera.",
+      "runtime_validation": "NOT_RUN"
+    }
+  ],
+  "documentary_calculations": [
+    {
+      "id": "NUM01",
+      "expression": "R2(1/200)",
+      "computedDocumentary": "0.01",
+      "expectedDocumentary": "0.01",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM02",
+      "expression": "R2(-1/200)",
+      "computedDocumentary": "-0.01",
+      "expectedDocumentary": "-0.01",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM03",
+      "expression": "R2(49/10000)",
+      "computedDocumentary": "0.00",
+      "expectedDocumentary": "0.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM04",
+      "expression": "10M*2%",
+      "computedDocumentary": "200000.00",
+      "expectedDocumentary": "200000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM05",
+      "expression": "10M-200k",
+      "computedDocumentary": "9800000.00",
+      "expectedDocumentary": "9800000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM06",
+      "expression": "R2(9.8M*4/5)",
+      "computedDocumentary": "7840000.00",
+      "expectedDocumentary": "7840000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM07",
+      "expression": "9.8M-7.84M+12k",
+      "computedDocumentary": "1972000.00",
+      "expectedDocumentary": "1972000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM08",
+      "expression": "2.5M-0.5M-1.972M",
+      "computedDocumentary": "28000.00",
+      "expectedDocumentary": "28000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM09",
+      "expression": "2.5M+7.84M-9.8M-12k",
+      "computedDocumentary": "528000.00",
+      "expectedDocumentary": "528000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM10",
+      "expression": "R2(7.84M*(3/25)*30/360)",
+      "computedDocumentary": "78400.00",
+      "expectedDocumentary": "78400.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM11",
+      "expression": "R2(10M*.01*.4)",
+      "computedDocumentary": "40000.00",
+      "expectedDocumentary": "40000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM12",
+      "expression": "200k-78400-40000-12000",
+      "computedDocumentary": "69600.00",
+      "expectedDocumentary": "69600.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM13",
+      "expression": "150k+80k",
+      "computedDocumentary": "230000.00",
+      "expectedDocumentary": "230000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM14",
+      "expression": "10M-230k",
+      "computedDocumentary": "9770000.00",
+      "expectedDocumentary": "9770000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM15",
+      "expression": "R2(10M*(3/250)*60/30)",
+      "computedDocumentary": "240000.00",
+      "expectedDocumentary": "240000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM16",
+      "expression": "10M-150k-500k",
+      "computedDocumentary": "9350000.00",
+      "expectedDocumentary": "9350000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM17",
+      "expression": "528k+3M",
+      "computedDocumentary": "3528000.00",
+      "expectedDocumentary": "3528000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM18",
+      "expression": "6M-1.8M",
+      "computedDocumentary": "4200000.00",
+      "expectedDocumentary": "4200000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM19",
+      "expression": "4M-1.2M",
+      "computedDocumentary": "2800000.00",
+      "expectedDocumentary": "2800000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM20",
+      "expression": "3.528M+7M-7.84M-78400",
+      "computedDocumentary": "2609600.00",
+      "expectedDocumentary": "2609600.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM21",
+      "expression": "2.6096M-2.5M",
+      "computedDocumentary": "109600.00",
+      "expectedDocumentary": "109600.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM22",
+      "expression": "528k-7.84M-78400",
+      "computedDocumentary": "-7390400.00",
+      "expectedDocumentary": "-7390400.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM23",
+      "expression": "500k-(-7390400)",
+      "computedDocumentary": "7890400.00",
+      "expectedDocumentary": "7890400.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM24",
+      "expression": "R2(7.84M*(3/25)*40/360)",
+      "computedDocumentary": "104533.33",
+      "expectedDocumentary": "104533.33",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM25",
+      "expression": "CF40 contractual-CF30 contractual",
+      "computedDocumentary": "26133.33",
+      "expectedDocumentary": "26133.33",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM26",
+      "expression": "200k-CF40-40000-12000",
+      "computedDocumentary": "43466.67",
+      "expectedDocumentary": "43466.67",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM27",
+      "expression": "528k+10M-7.84M-CF40",
+      "computedDocumentary": "2583466.67",
+      "expectedDocumentary": "2583466.67",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM28",
+      "expression": "3M*1.5%",
+      "computedDocumentary": "45000.00",
+      "expectedDocumentary": "45000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM29",
+      "expression": "3M-45000",
+      "computedDocumentary": "2955000.00",
+      "expectedDocumentary": "2955000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM30",
+      "expression": "2.955M*4/5",
+      "computedDocumentary": "2364000.00",
+      "expectedDocumentary": "2364000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM31",
+      "expression": "2.364M*(3/25)*30/360",
+      "computedDocumentary": "23640.00",
+      "expectedDocumentary": "23640.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM32",
+      "expression": "3M*.005*.4",
+      "computedDocumentary": "6000.00",
+      "expectedDocumentary": "6000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM33",
+      "expression": "45k-23640-6000-8000",
+      "computedDocumentary": "7360.00",
+      "expectedDocumentary": "7360.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM34",
+      "expression": "2.6096M+2.364M-2.955M-8k",
+      "computedDocumentary": "2010600.00",
+      "expectedDocumentary": "2010600.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM35",
+      "expression": "2.0106M+3M-2.364M-23640",
+      "computedDocumentary": "2622960.00",
+      "expectedDocumentary": "2622960.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM36",
+      "expression": "WF06 candidate assignable before apply:3.528M-0.5M-3M",
+      "computedDocumentary": "28000.00",
+      "expectedDocumentary": "28000.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM37",
+      "expression": "Reprice1.8% MC1:180k-78560-40k-12k",
+      "computedDocumentary": "49440.00",
+      "expectedDocumentary": "49440.00",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM38",
+      "expression": "R2(10000000.25 × 2%)",
+      "computedDocumentary": "200000.01",
+      "expectedDocumentary": "200000.01",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM39",
+      "expression": "Rounded discount + contractual commission0.01",
+      "computedDocumentary": "200000.02",
+      "expectedDocumentary": "200000.02",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM40",
+      "expression": "Boundary liquid after rounded discount and fee",
+      "computedDocumentary": "9800000.23",
+      "expectedDocumentary": "9800000.23",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM41",
+      "expression": "R2(boundary liquid × 4/5)",
+      "computedDocumentary": "7840000.18",
+      "expectedDocumentary": "7840000.18",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM42",
+      "expression": "R2(exact CF tranches1+1+28 days)",
+      "computedDocumentary": "78400.00",
+      "expectedDocumentary": "78400.00",
+      "context": "NUMERIC_BOUNDARY_NOT_EXTRA_PORTFOLIO",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM43",
+      "expression": "Negative method: sum of individually rounded1+1+28day tranches",
+      "computedDocumentary": "78399.99",
+      "expectedDocumentary": "78399.99",
+      "context": "REJECTED_METHOD_COUNTEREXAMPLE",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM44",
+      "expression": "Error from forbidden per-tranche rounding",
+      "computedDocumentary": "-0.01",
+      "expectedDocumentary": "-0.01",
+      "context": "REJECTED_METHOD_COUNTEREXAMPLE",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM45",
+      "expression": "WF06 after application:3528000-500000-U0",
+      "computedDocumentary": "3028000.00",
+      "expectedDocumentary": "3028000.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM46",
+      "expression": "WF07 partial reversal:3528000-500000-U1000000",
+      "computedDocumentary": "2028000.00",
+      "expectedDocumentary": "2028000.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM47",
+      "expression": "WF07 remainder reversal:3528000-500000-U3000000",
+      "computedDocumentary": "28000.00",
+      "expectedDocumentary": "28000.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM48",
+      "expression": "Excess receipt11M minus applied10M = U",
+      "computedDocumentary": "1000000.00",
+      "expectedDocumentary": "1000000.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM49",
+      "expression": "Excess before service:11528000-500000-U1000000",
+      "computedDocumentary": "10028000.00",
+      "expectedDocumentary": "10028000.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM50",
+      "expression": "Excess branch cash after exact full service",
+      "computedDocumentary": "3609600.00",
+      "expectedDocumentary": "3609600.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM51",
+      "expression": "Excess branch post-service assignable",
+      "computedDocumentary": "2109600.00",
+      "expectedDocumentary": "2109600.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM52",
+      "expression": "PostWF08 reverse current P1 application3M:2609600-500000-U3000000",
+      "computedDocumentary": "-890400.00",
+      "expectedDocumentary": "-890400.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM53",
+      "expression": "PostWF08 correction resource deficit=max(0,-assignable)",
+      "computedDocumentary": "890400.00",
+      "expectedDocumentary": "890400.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM54",
+      "expression": "Valid reapplication after late reversal:2609600-500000-U0",
+      "computedDocumentary": "2109600.00",
+      "expectedDocumentary": "2109600.00",
+      "context": "CASH52_CANDIDATE_OWNER_DECISION_PENDING",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM55",
+      "expression": "Full F01 service D30:principal+CF30",
+      "computedDocumentary": "7918400.00",
+      "expectedDocumentary": "7918400.00",
+      "context": "SUPPORTED_MATURITY_D30",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM56",
+      "expression": "Full F01 service D40:principal+CF40",
+      "computedDocumentary": "7944533.33",
+      "expectedDocumentary": "7944533.33",
+      "context": "SUPPORTED_MATURITY_D40",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM57",
+      "expression": "Full B2 service D61:2364000+23640",
+      "computedDocumentary": "2387640.00",
+      "expectedDocumentary": "2387640.00",
+      "context": "SUPPORTED_MATURITY_D61",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM58",
+      "expression": "Resource boundary cash2472000-reserve1972000-buffer500000-U0",
+      "computedDocumentary": "0.00",
+      "expectedDocumentary": "0.00",
+      "context": "NUMERIC_RESOURCE_BOUNDARY_NOT_CHANGED_G51_FIXTURE",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM59",
+      "expression": "Resource boundary cash2471999.99-reserve1972000-buffer500000-U0",
+      "computedDocumentary": "-0.01",
+      "expectedDocumentary": "-0.01",
+      "context": "NUMERIC_RESOURCE_BOUNDARY_NOT_CHANGED_G51_FIXTURE",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    },
+    {
+      "id": "NUM60",
+      "expression": "Zero proof leaf plus one cent allocated preserves one cent",
+      "computedDocumentary": "0.01",
+      "expectedDocumentary": "0.01",
+      "context": "ALLOC52_PROOF_ZERO_LEAF_NOT_ZERO_COMMAND",
+      "result": "PASS_DOCUMENTARY",
+      "runtimeObserved": "NOT_RUN"
+    }
+  ],
+  "documentary_method": "Independent rational arithmetic with Python fractions; explicit half-up reference on document numbers, no implementation imported or application tested",
+  "documentary_calculation_count": 60,
+  "documentary_all_pass": true,
+  "transaction_cases": [
+    {
+      "id": "TX52-01",
+      "scope": "same run/right",
+      "initial": "F01 eligible;no reservation",
+      "interleavingOrAction": [
+        "A and B both read revision r",
+        "A acquires run lock and reserves",
+        "B acquires afterward with expected r"
+      ],
+      "expected": "One hold only; B conflicts; cash2.5M,held1.972M,lineheld7.84M",
+      "invariants": [
+        "FW-INV09",
+        "FW-INV11"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-02",
+      "scope": "same command id",
+      "initial": "F01 scheduled",
+      "interleavingOrAction": [
+        "Two requests same actor/context/command/payload",
+        "First commits confirmation",
+        "Second consults receipt before stale revision check"
+      ],
+      "expected": "One loan/draw/advance/CV/consumption; both identify same receipt, cash528k",
+      "invariants": [
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-03",
+      "scope": "different command ids same right",
+      "initial": "F01 scheduled",
+      "interleavingOrAction": [
+        "A confirms",
+        "B later attempts same rights with fresh/reused ids"
+      ],
+      "expected": "No second economic funding; funded-right/instruction guard rejects",
+      "invariants": [
+        "FW-INV02",
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-04",
+      "scope": "payload conflict",
+      "initial": "Known command identity",
+      "interleavingOrAction": [
+        "Reuse command id with different amount or versions"
+      ],
+      "expected": "IDEMPOTENCY_CONFLICT; original receipt unchanged; no effect",
+      "invariants": [
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-05",
+      "scope": "before commit",
+      "initial": "F01 ready",
+      "interleavingOrAction": [
+        "Insert prospective draw/advance/cost",
+        "Inject error before atomic commit"
+      ],
+      "expected": "Rollback all effects/receipt; no partial cash/loan/exposure; rejection audit permitted separately",
+      "invariants": [
+        "FW-INV11"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-06",
+      "scope": "lost ACK",
+      "initial": "F01 transaction committed",
+      "interleavingOrAction": [
+        "Drop response after commit",
+        "R10 reads fresh committed receipt under current auth"
+      ],
+      "expected": "Effect confirmed once; no new intent; technical ticket held until separate cessation proof",
+      "invariants": [
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-07",
+      "scope": "uncertain commit",
+      "initial": "No visible receipt yet;old backend may run",
+      "interleavingOrAction": [
+        "Lookup returns NOT_FOUND",
+        "Attempt release or new financial intent"
+      ],
+      "expected": "NOT_FOUND is not zero; UNKNOWN/hold remain; new effect forbidden",
+      "invariants": [
+        "FW-INV10",
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-08",
+      "scope": "zero proven",
+      "initial": "Old job has no receipt",
+      "interleavingOrAction": [
+        "Certify child/backend cessation and fresh primary absence",
+        "Control terminalizes original ZERO_EFFECT_CONFIRMED",
+        "Retry original identity"
+      ],
+      "expected": "Original remains terminal zero; new explicit intent only after fresh authority/revisions/guards; no implicit financial release",
+      "invariants": [
+        "FW-INV10",
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-09",
+      "scope": "revocation before authorization",
+      "initial": "Active session initially",
+      "interleavingOrAction": [
+        "Revocation commits",
+        "New command acquires authority shared lock"
+      ],
+      "expected": "Denied before financial retrieval/effect",
+      "invariants": [
+        "FW-INV07"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-10",
+      "scope": "revocation during authorized write",
+      "initial": "Command holds shared authority and run lock",
+      "interleavingOrAction": [
+        "Revocation waits for exclusive authority",
+        "Command commits",
+        "Revocation commits before final response check"
+      ],
+      "expected": "Committed effect retained; response denied by final check; receipt recoverable only under currently authorized later context; no false rollback",
+      "invariants": [
+        "FW-INV07",
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-11",
+      "scope": "release after expiry",
+      "initial": "Reservation1.972M cash/7.84M line expires",
+      "interleavingOrAction": [
+        "Clock passes expiry",
+        "RELEASE_REQUEST only"
+      ],
+      "expected": "Reservation invalid yet held; cashfree28k unchanged",
+      "invariants": [
+        "FW-INV10"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-12",
+      "scope": "old release identity",
+      "initial": "Old reservation released;new one created",
+      "interleavingOrAction": [
+        "Replay old RELEASE_CONFIRM"
+      ],
+      "expected": "No release of new hold; identity-specific old terminal receipt",
+      "invariants": [
+        "FW-INV11"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-13",
+      "scope": "concurrent applications",
+      "initial": "Receipt P1 has3M unapplied",
+      "interleavingOrAction": [
+        "A applies2M",
+        "B attempts2M from same prior revision"
+      ],
+      "expected": "At most3M applied; B conflict or insufficient unapplied; no cash mutation",
+      "invariants": [
+        "FW-INV16"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-14",
+      "scope": "partial/final reversals",
+      "initial": "Original leaves1.8M/1.2M",
+      "interleavingOrAction": [
+        "Partial reversal0.6M/0.4M",
+        "Final reversal only1.2M/0.8M",
+        "Attempt final1.8M/1.2M"
+      ],
+      "expected": "Correct finals return3M unapplied,total original exhausted; overreverse rejected",
+      "invariants": [
+        "FW-INV17"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-15",
+      "scope": "reapplication",
+      "initial": "Original fully reversed",
+      "interleavingOrAction": [
+        "New application identity reapplies3M",
+        "Try reverse exhausted original again"
+      ],
+      "expected": "Old remaining stays0; new application separate; no new cash",
+      "invariants": [
+        "FW-INV17"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-16",
+      "scope": "excess receipt",
+      "initial": "F01 cash528k,portfolio10M",
+      "interleavingOrAction": [
+        "Receive11M legitimate D6 distinct receipt",
+        "Apply10M"
+      ],
+      "expected": "Cash11.528M,portfolio0,unapplied1M; no forced application or profit claim; protected availability proposal separately pending",
+      "invariants": [
+        "FW-INV14",
+        "FW-INV16"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-17",
+      "scope": "double receipt source",
+      "initial": "P1 already received",
+      "interleavingOrAction": [
+        "New command id reuses P1 source receipt identity"
+      ],
+      "expected": "No additional3M cash; same source id uniqueness/conflict even if command differs",
+      "invariants": [
+        "FW-INV12",
+        "FW-INV14"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-18",
+      "scope": "loan versus receipt",
+      "initial": "Debt7.84M,CF30=78400",
+      "interleavingOrAction": [
+        "Receive/apply3M day20"
+      ],
+      "expected": "Debt still7.84M and contractual30day cost unchanged; no automatic amortization",
+      "invariants": [
+        "FW-INV13",
+        "FW-INV15"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-19",
+      "scope": "clock versus confirmation",
+      "initial": "Valid scheduled operation before cutoff",
+      "interleavingOrAction": [
+        "CLOCK_ADVANCE obtains run lock first past cutoff",
+        "Confirm follows"
+      ],
+      "expected": "Current-clock conditions deny; cached green irrelevant",
+      "invariants": [
+        "FW-INV08"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-20",
+      "scope": "reset versus mutation",
+      "initial": "Old generation command in flight",
+      "interleavingOrAction": [
+        "Reset requests exclusive scenario",
+        "Existing command ends under shared scenario",
+        "Reset requires unresolved work reconciled then archives"
+      ],
+      "expected": "No old command commits into new generation; no old reserve/ticket falsely freed",
+      "invariants": [
+        "FW-INV18"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-21",
+      "scope": "archived context",
+      "initial": "New generation active",
+      "interleavingOrAction": [
+        "Old command,read or export ordinary endpoint"
+      ],
+      "expected": "Denied; current minimal audit lineage only; no new-generation leakage",
+      "invariants": [
+        "FW-INV01",
+        "FW-INV18"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-22",
+      "scope": "isolation same ids",
+      "initial": "InstitutionA andB share local R1",
+      "interleavingOrAction": [
+        "A asks detail/FK/export withB context or bareR1"
+      ],
+      "expected": "No existence/amount leakage; contextual FK and auth deny; no fallback",
+      "invariants": [
+        "FW-INV01",
+        "FW-INV07"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-23",
+      "scope": "connection reuse",
+      "initial": "A connection held prior context",
+      "interleavingOrAction": [
+        "Abort/error/cancel A transaction",
+        "Reuse forB/anonym"
+      ],
+      "expected": "No residual context/role; runtime checks verify negative paths",
+      "invariants": [
+        "FW-INV01",
+        "FW-INV07"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-24",
+      "scope": "B2 cross-product",
+      "initial": "R3 financed in confirming",
+      "interleavingOrAction": [
+        "New factoring application/command forR3"
+      ],
+      "expected": "Same natural right consumption rejects; no double nominal/cash",
+      "invariants": [
+        "FW-INV02"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-25",
+      "scope": "B2 beforeF01 settlement",
+      "initial": "F01 nominal10M still pending",
+      "interleavingOrAction": [
+        "Try reserveR3 nominal3M"
+      ],
+      "expected": "Payor13M>12M; additionally needed line2.364M>160k and own599k>28k; no hold",
+      "invariants": [
+        "FW-INV09"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-26",
+      "scope": "branch aggregation",
+      "initial": "RUN-HAPPY andRUN-LATE different contexts",
+      "interleavingOrAction": [
+        "Attempt sum portfolio/cash across alternatives"
+      ],
+      "expected": "Context incompatible; no misleading combined financial total",
+      "invariants": [
+        "FW-INV01"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-27",
+      "scope": "reload recovery",
+      "initial": "Own command id lost in browser memory after UNKNOWN",
+      "interleavingOrAction": [
+        "Reauthenticate same principal",
+        "R02/R05/R10 bounded lookup by own authorized context/object"
+      ],
+      "expected": "Recover stable pending id/status with no new intent; cannot fetch another actor payload",
+      "invariants": [
+        "FW-INV07",
+        "FW-INV12"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-28",
+      "scope": "reconciliation netzero",
+      "initial": "Two complete same-context sources delta+100 and-100",
+      "interleavingOrAction": [
+        "Compare by canonicalmovement ids"
+      ],
+      "expected": "Net0,gross200,two exceptions; not globalMATCH",
+      "invariants": [
+        "FW-INV16"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-29",
+      "scope": "unapplied guard proposal",
+      "initial": "Cash3.528M,buffer0.5M,unapplied3M",
+      "interleavingOrAction": [
+        "Attempt reserve own cash beyond28000 before valid application; no free classification path exists"
+      ],
+      "expected": "CASH52 candidate blocks with CASH_UNAVAILABLE under VALIDATION_FAILED; actual cash and U preserved; explicit G52 owner acceptance pending",
+      "invariants": [
+        "FW-INV09",
+        "FW-INV14"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-30",
+      "scope": "allocation residue",
+      "initial": "Total0.03CLP,weights1/1,R1<R2",
+      "interleavingOrAction": [
+        "ALLOC52 floors1cent each",
+        "Distribute lastcent by stable tie"
+      ],
+      "expected": "R1=0.02,R2=0.01,total0.03; not independent rounding0.04",
+      "invariants": [
+        "FW-INV03",
+        "FW-INV17"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-31",
+      "scope": "DOM52-01 late valid reversal reveals deficit",
+      "initial": "WF08 closed:cash2609600,debt0,portfolio0,U0; current P1 application3M remains reversible",
+      "interleavingOrAction": [
+        "Reverse current P1 application3M with valid new intent",
+        "Attempt insufficient new reserve/outflow",
+        "Reapply3M under new intention and current authority/versions"
+      ],
+      "expected": "Correction commits with cash2609600/debt0/portfolio3M/U3M/assignable-890400 and deficit890400. New insufficient reserve/outflow rejects; valid reapplication restores U0/portfolio0/assignable2109600 without cash movement. Original exhausted reversal capacity never revives.",
+      "invariants": [
+        "FW-INV09",
+        "FW-INV14",
+        "FW-INV15",
+        "FW-INV17"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-32",
+      "scope": "DOM52-02 unique full service",
+      "initial": "F01 dueD30;cash10528000,U0,loan7840000,CF78400,currenttermsT1",
+      "interleavingOrAction": [
+        "C18 same intent attempted twice",
+        "Separate new intent attempts service after first commit"
+      ],
+      "expected": "First complete unit pays7918400, cash2609600/debt0 with exactly principal-out+interest-out and one service event. Same-id replay returns receipt; new-id rejects served debt. No revision or new monetary effect on rejected/replayed attempt.",
+      "invariants": [
+        "FW-INV11",
+        "FW-INV12",
+        "FW-INV13",
+        "FW-INV15"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-33",
+      "scope": "DOM52-02 maturity/terms exactness",
+      "initial": "F01 current maturityD40 after one explicit extension; termsT2",
+      "interleavingOrAction": [
+        "Submit oldT1,value_dateD30",
+        "Submit T2 value_dateD39 orD41",
+        "Submit correctD40 while simulated dateD39",
+        "Submit amount/partial-service extra fields"
+      ],
+      "expected": "Version/date/closed-schema rejection before monetary mutation; debt remains7840000 with dueCF104533.33. Only T2/valueD40/current simulated dateD40 can proceed if resources/authority pass. No inferred prepayment or late-interest rule.",
+      "invariants": [
+        "FW-INV03",
+        "FW-INV08",
+        "FW-INV13"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-34",
+      "scope": "DOM52-02 extension only once",
+      "initial": "Original unserved F01 D30 termsT1, WF09-EXT10 evidence",
+      "interleavingOrAction": [
+        "Record original D30→D40 extension",
+        "Replay same intent",
+        "Try new intent to extend D40→D50"
+      ],
+      "expected": "One immutable successorT2 with CF104533.33; replay same receipt, distinct extension denied with no new terms/cash/date change. Receivable still dueD30; no new borrowing.",
+      "invariants": [
+        "FW-INV06",
+        "FW-INV12",
+        "FW-INV13"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-35",
+      "scope": "DOM52-02 forbidden extension target",
+      "initial": "VariantA F01 fully served;variantB B2 loan dueD61",
+      "interleavingOrAction": [
+        "Attempt FW09-EXT10 on each loan"
+      ],
+      "expected": "Both reject with no new terms/money or debt reopening; policy only original outstanding F01 D30.",
+      "invariants": [
+        "FW-INV08",
+        "FW-INV13",
+        "FW-INV15"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-36",
+      "scope": "DOM52-02 supported service boundaries",
+      "initial": "Separate G51 branches:originalF01D30,extendedF01D40,B2D61; protected cash sufficient",
+      "interleavingOrAction": [
+        "Derive complete service from current immutable terms and simulated date"
+      ],
+      "expected": "D30 pays7918400;D40 pays7944533.33;D61 pays2387640. Each branch distinct, one service per loan; D40 Saturday does not invoke disbursement cutoff. No aggregate of alternate branches.",
+      "invariants": [
+        "FW-INV01",
+        "FW-INV03",
+        "FW-INV13",
+        "FW-INV18"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-37",
+      "scope": "DOM52-01 protected resources constrain service",
+      "initial": "Counterfactual boundary:cash8000000,U1000000,buffer500000,loan service7918400",
+      "interleavingOrAction": [
+        "C18 checks actual cash plus protected U/buffer/other due commitments once"
+      ],
+      "expected": "Gross cash alone could cover7918400 but protected capacity6500000 cannot; deny service with CASH_UNAVAILABLE, keep loan obligation and explicit gap, cash8000000/U1000000 unchanged; no automatic refinance. This is a boundary oracle, not new G51 portfolio.",
+      "invariants": [
+        "FW-INV09",
+        "FW-INV13",
+        "FW-INV15"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-38",
+      "scope": "DOM52-03 allocation schema exclusive",
+      "initial": "Receipt3M unapplied,R1balance6M,R2balance4M in separate alternatives",
+      "interleavingOrAction": [
+        "EXPLICIT allocations2M/1M only",
+        "PRO_RATA total3M,rightIDs R1/R2 only",
+        "Supply both modes inputs or null placeholders",
+        "Supply explicit R1 amount7M or zero total"
+      ],
+      "expected": "EXPLICIT preserves2M/1M; PRO_RATA derives1.8M/1.2M under same lock. Mixed/null/excess/zero requests reject without application or cash movement; no silent balancing.",
+      "invariants": [
+        "FW-INV03",
+        "FW-INV14",
+        "FW-INV17"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-39",
+      "scope": "DOM52-03 concurrent balance snapshot",
+      "initial": "Receipt/right balances valid at view; another application commits first",
+      "interleavingOrAction": [
+        "PRO_RATA request arrives with stale run revision",
+        "Retry with fresh explicit new intention only if ordinary conflict, not UNKNOWN"
+      ],
+      "expected": "Stale request rejects no partial allocation. Fresh weights come from current eligible balances under run lock, not old browser snapshot; no overspend or leaves above rights.",
+      "invariants": [
+        "FW-INV09",
+        "FW-INV12",
+        "FW-INV14"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-40",
+      "scope": "DOM52-04 exact zero valid",
+      "initial": "Resource-boundary fixtures separate from G51:cash2472000,reserve needed1972000,buffer500000,U0,line/credit/otherguards valid",
+      "interleavingOrAction": [
+        "Reserve with residual0",
+        "Alternative cash2471999.99 gives residual-0.01",
+        "Alternative missing protectedU fails completeness"
+      ],
+      "expected": "First admits reserve and reports VALUE0.00; second denies insufficient cash; third blocks unknown. No hidden positive-surplus policy and no confusion with zero-amount command.",
+      "invariants": [
+        "FW-INV03",
+        "FW-INV09"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-41",
+      "scope": "DOM52-05 immutable B2 election graph",
+      "initial": "B2 published programP1,obligationOrev3/reviewE3,supplierB,rightR3,quoteQ1 exact graph",
+      "interleavingOrAction": [
+        "Record C22 quoteQ1 with matchingIDs/revisions",
+        "Replace material quote byQ2 or obligation review byrev4",
+        "Attempt confirm using electionQ1",
+        "Record new explicit eligible electionQ2"
+      ],
+      "expected": "First election persists exact graph. Old choice becomes stale for changed version without deletion. Confirmation blocked until new explicit compatible election and all other conditions; no latest lookup or duplicate financed right.",
+      "invariants": [
+        "FW-INV02",
+        "FW-INV05",
+        "FW-INV06",
+        "FW-INV08"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-42",
+      "scope": "DOM52-05 signature policy boundaries",
+      "initial": "B2 enabled with exact published program signature-policy/document/representation graph",
+      "interleavingOrAction": [
+        "Use F01 B1 signature forR3",
+        "Use arbitrary profile or stale program/document",
+        "Use correct B2 required published profiles/representations"
+      ],
+      "expected": "First two reject and leave readiness incomplete; last satisfies only its formalization condition, with no automatic decision/election/reservation/financing. B1 profile switch cannot activate B2.",
+      "invariants": [
+        "FW-INV05",
+        "FW-INV06",
+        "FW-INV07",
+        "FW-INV08"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-43",
+      "scope": "Authority guard prevents grant-insert phantom",
+      "initial": "Stable authority_guard exists beforeREADY; an otherwise absent grant/ACL row may be inserted",
+      "interleavingOrAction": [
+        "Reader takes shared guard before reading absent grant",
+        "A03 or publisher attempts insert/update/delete requiring exclusive guard",
+        "Reverse ordering with writer committed before read"
+      ],
+      "expected": "Writer cannot bypass via absent row or new key: waits behind authorized snapshot; if writer first, reader sees current authority. New final-output transaction reacquires shared guard. No generic app DML or guard replacement.",
+      "invariants": [
+        "FW-INV01",
+        "FW-INV07",
+        "FW-INV08"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-44",
+      "scope": "Authority guard missing/epoch mismatched",
+      "initial": "Bootstrap or damaged context lacks stable expected environment guard, or owner epoch mismatches",
+      "interleavingOrAction": [
+        "Attempt domain read/write or authority A01/A03/A04 mutation"
+      ],
+      "expected": "Fail closed before business projection/effect, no fallback lock only on found grants; READY requires correct guard bootstrap. Recovery maintenance admissionCLOSED and private audited protocol; no runtime guard recreation shortcut.",
+      "invariants": [
+        "FW-INV01",
+        "FW-INV07",
+        "FW-INV18"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-45",
+      "scope": "C07 typed condition lineage to R05",
+      "initial": "Published policyP1 has typed conditionK1; assessment for exact quoteQ1",
+      "interleavingOrAction": [
+        "Record C07 condition_ids[K1] with policyP1",
+        "Read R05 under current authority",
+        "Change publication toP2 or submit undefined/duplicate/free-text condition"
+      ],
+      "expected": "Persist/retrieve exactK1/P1 and typed definitions/status; never resolve historical assessment silently underP2. Invalid/duplicate/free-text references reject. Missing evidence remains incomplete and cannot discharge required condition.",
+      "invariants": [
+        "FW-INV05",
+        "FW-INV06",
+        "FW-INV07",
+        "FW-INV08"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    },
+    {
+      "id": "TX52-46",
+      "scope": "G52-INT-01 four API→model boundaries, MAP52-INT01 v1",
+      "initial": "Four separate same-context objects with current authorized revisions: opportunity, received evidence, pending B2 obligation, reviewed application for decision; ordinary command guards valid",
+      "interleavingOrAction": [
+        "C01 record SIGNAL, then fresh valid CONFIRMED_NEED; invalid alternate input SIGNAL_ONLY or NEED_RECORDED",
+        "C05 review_result NEEDS_INFORMATION for exact received evidence; then attempt verification-dependent readiness",
+        "C21 review_result NEEDS_INFORMATION for exact obligation; then attempt buyer-approval-dependent B2 advance",
+        "C08 REJECTED without approved_ceiling; separately try REJECTED with null/0.00/positive ceiling, and APPROVED or CONDITIONAL without positive ceiling"
+      ],
+      "expected": "C01 stores exact canonical status, no credit/payment entitlement; unsupported aliases reject. C05 and C21 store NEEDS_INFORMATION with exact review event/version and keep dependent controls blocked, not silently VERIFIED/APPROVED or REJECTED. Valid C08 rejection stores max_nominal=null and no entitlement; all supplied rejected ceilings and missing/zero approved ceilings reject without new decision or money effect. No formula/accepted WF change.",
+      "boundaryExpectations": [
+        {
+          "command": "C01",
+          "modelField": "opportunity.need_status",
+          "acceptedValues": [
+            "SIGNAL",
+            "CONFIRMED_NEED"
+          ],
+          "negative": "SIGNAL_ONLY/NEED_RECORDED rejected as unsupported; neither valid status creates approval"
+        },
+        {
+          "command": "C05",
+          "input": "NEEDS_INFORMATION",
+          "modelField": "evidence_version.review_status",
+          "stored": "NEEDS_INFORMATION",
+          "negative": "Required verification remains unsatisfied; no implicit state conversion"
+        },
+        {
+          "command": "C21",
+          "input": "NEEDS_INFORMATION",
+          "modelField": "program_obligation.buyer_approval",
+          "stored": "NEEDS_INFORMATION",
+          "negative": "Required buyer approval remains unsatisfied; no advance eligibility"
+        },
+        {
+          "command": "C08",
+          "input": {
+            "decision": "REJECTED",
+            "approved_ceiling": "OMITTED"
+          },
+          "modelField": "human_decision.max_nominal",
+          "stored": null,
+          "negative": "Reject API approved_ceiling present even null; do not invent0 or ceiling. Approved/conditional absence/zero rejects"
+        }
+      ],
+      "invariants": [
+        "FW-INV03",
+        "FW-INV05",
+        "FW-INV06",
+        "FW-INV07",
+        "FW-INV08"
+      ],
+      "requirements": [
+        "B1-R02",
+        "B1-R07",
+        "B1-R09",
+        "B1-R10",
+        "B1-R13",
+        "B2-R01",
+        "B2-R03"
+      ],
+      "runtimeObserved": "NOT_RUN",
+      "status": "SPECIFIED"
+    }
+  ],
+  "future_runtime_case_count": 46,
+  "input_negative_cases": [
+    "money3decimals/exponent/locale/negativezero/nonfinite rejected beforePGcast",
+    "rate denominator0 or coefficients>10^12 rejected",
+    "96digit intermediate budget overflow NUMERIC_LIMIT",
+    "wrongcurrency rejected, missing operand NOT_AVAILABLE never0",
+    "0 denominator ratio NOT_AVAILABLE; negative workingcapital allowed",
+    "C15 EXPLICIT with total_amount/economic_right_ids, PRO_RATA with allocations, null placeholders or duplicateIDs reject",
+    "New zero-total monetary application/reversal or exhausted-original reversal rejects; valid receipt replay still returned",
+    "C18 old terms, nonmaturity value_date/current simulated date, partial/arbitrary amount, duplicate served loan reject",
+    "C17 repeated extension, settled F01 or B2 target reject",
+    "B2 missing/stale exact quote/program/obligation review/policy/representation references reject; no implicit latest"
+  ],
+  "ratio_oracles": [
+    {
+      "party": "A",
+      "current_ratio_exact": "3/2",
+      "working_capital": "6000000.00",
+      "leverage_exact": "3/5"
+    },
+    {
+      "party": "B",
+      "current_ratio_exact": "2/1",
+      "working_capital": "4000000.00",
+      "leverage_exact": "3/5"
+    },
+    {
+      "party": "N",
+      "current_ratio_exact": "3/2",
+      "working_capital": "15000000.00",
+      "leverage_exact": "11/20"
+    }
+  ],
+  "calendar_oracle": {
+    "related_scenario": "WF01",
+    "start": "2027-01-08T16:50:00-03:00",
+    "end": "2027-01-11T09:10:00-03:00",
+    "elapsed_minutes": 3860,
+    "service_minutes_auxiliary": 20,
+    "financial_effect": "NONE",
+    "calendar": "CAL-FW-001",
+    "runtime_validation": "NOT_RUN"
+  },
+  "domainCorrections": [
+    {
+      "id": "DOM52-01",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK"
+    },
+    {
+      "id": "DOM52-02",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK"
+    },
+    {
+      "id": "DOM52-03",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK"
+    },
+    {
+      "id": "DOM52-04",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK"
+    },
+    {
+      "id": "DOM52-05",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK"
+    }
+  ],
+  "integrationCorrection": {
+    "id": "G52-INT-01",
+    "mapping": "MAP52-INT01 v1",
+    "case": "TX52-46",
+    "status": "PRODUCER_CORRECTED_PENDING_PE07_READBACK",
+    "arithmeticChanged": false
+  }
+}

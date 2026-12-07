@@ -1,0 +1,2452 @@
+{
+  "id": "FOI-DATA-MODEL-002",
+  "version": "DM52-3-CANDIDATE-CORRECTED_PENDING_INDEPENDENT_READBACK",
+  "task_id": "SR001-G52-PE03-DATA-MONEY",
+  "date": "2026-12-07",
+  "authority": "https://github.com/dante59/Financial/issues/1#issuecomment-7487651875",
+  "accepted_product_sha": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+  "runtime_status": "NOT_RUN",
+  "implementation_authorized": false,
+  "physical_status": "RELATIONAL_CANDIDATE_ONLY_NO_DDL",
+  "publication_path": "docs/06-strategy/FOI-STRATEGIC-REFOUNDATION-001/v1/g52/evidence/MODEL-CATALOG.json",
+  "context": {
+    "canonical_name": "institution_id",
+    "historical_mapping": "tenant_id conceptual mapping only; no double aliases",
+    "run_scope": [
+      "institution_id",
+      "scenario_id",
+      "generation_id",
+      "run_id"
+    ],
+    "identifier": "ASCII letters/digits/_/-;1..96 characters; API request/command UUID separately constrained",
+    "foreignKeyDefault": "All business refs include exact run_scope; super-context refs explicitly marked",
+    "revisionTransport": "unsigned canonical integer string <=9223372036854775807",
+    "revisionStorage": "bigint"
+  },
+  "numeric": {
+    "version": "DEC52-1",
+    "moneyStorageCandidate": "numeric(22,2) with pre-cast lexical/finite/domain checks",
+    "moneyScale": 2,
+    "moneyUnit": "CLP",
+    "moneyMeasureFields": {
+      "value": "string|null",
+      "unit": "CLP",
+      "scale": 2,
+      "status": [
+        "VALUE",
+        "NOT_AVAILABLE",
+        "BLOCKED"
+      ],
+      "reason_code": "string|null"
+    },
+    "ratioMeasureFields": {
+      "value": "string|null",
+      "unit": "ratio",
+      "scale": 12,
+      "status": [
+        "VALUE",
+        "NOT_AVAILABLE",
+        "BLOCKED"
+      ],
+      "reason_code": "string|null",
+      "exact": {
+        "numerator": "integer string",
+        "denominator": "positive integer string"
+      }
+    },
+    "ratioUnavailableExact": null,
+    "rateFields": [
+      "numerator",
+      "denominator",
+      "basis",
+      "period_days when required"
+    ],
+    "rateBases": [
+      "TOTAL_TERM",
+      "SIMPLE_PERIOD",
+      "ANNUAL_SIMPLE_ACT360"
+    ],
+    "rateIntegerMax": "1000000000000",
+    "intermediateIntegerDigitsMax": 96,
+    "moneyActionMax": "10000000000.00",
+    "moneyAggregateAbsoluteMax": "1000000000000000000.00",
+    "rounding": "half-up; exact half magnitude away from zero; once at named component frontier",
+    "residual": "exact prequantization value minus contractual value",
+    "kernel": "integer minor units plus reduced exact arbitrary-integer rational",
+    "zero": "0.00;no negative zero",
+    "finiteLexicalInputOnly": true,
+    "unknownWriteForbidden": true,
+    "allocation": "ALLOC52-1 exact largest remainder; PRO_RATA positive command total/current positive eligible balances; generated zero leaves preserved as proof; EXPLICIT positive leaves preserved unchanged; ASCII contextual-key tie; REMAINDER reversal consumes exact current original leaves",
+    "resourceResidual": "Signed known capacity; exactly0 allowed if all other guards hold, negative/unknown blocks; distinct from rounding residual or zero-total monetary command"
+  },
+  "budget": {
+    "maxRightsPerOperation": 100,
+    "maxBusinessRowsPerRun": 1000,
+    "maxOperationsPerRun": 100,
+    "apiBudgetMayBeStricter": true,
+    "budgetsAreNotProductOrCreditEligibility": true
+  },
+  "time": {
+    "timestamp": "ISO8601 UTC milliseconds Z",
+    "date": "YYYY-MM-DD",
+    "parserDateRange": [
+      "2000-01-01",
+      "2100-12-31"
+    ],
+    "runClock": [
+      "D0",
+      "D0+3650 calendar days"
+    ],
+    "D0": "2027-01-04",
+    "calendar": "CAL-FW-001;fixed UTC-03:00",
+    "interestBasis": "ACT/360",
+    "validity": "[start,end)",
+    "authUsesRealClockNotD6": true
+  },
+  "canonicalization": {
+    "version": "CAN52-001",
+    "encoding": "UTF-8 without BOM",
+    "propertyOrder": "ASCII ascending field names",
+    "duplicateKeys": "REJECT",
+    "stringNormalization": "preserve valid Unicode scalar strings; reject NUL/unpaired surrogate; no NFC normalization",
+    "escaping": "JSON required escapes only",
+    "arrayOrdering": {
+      "sortAfterDuplicateValidation": {
+        "economic_right_ids": "ID ascending",
+        "condition_ids": "ID ascending",
+        "financial_snapshot_ids": "ID ascending",
+        "allocations": "right_id ascending",
+        "partial_allocations": "right_id ascending"
+      },
+      "allOthers": "preserve meaningful order; new schema rule needed for any other normalization"
+    },
+    "hashIncludes": [
+      "effective_principal_id derived server-side",
+      "command_type",
+      "full context",
+      "expected revisions",
+      "contract_version",
+      "policy_version",
+      "payload"
+    ],
+    "hashExcludes": [
+      "request_id",
+      "network timestamps",
+      "session_id",
+      "epoch",
+      "grants",
+      "tokens",
+      "secrets"
+    ],
+    "originActor": "effective principal included in digest; different principal cannot reuse command identity",
+    "schema": "closed known ASCII fields or known ASCII ID maps; duplicate keys rejected before parser"
+  },
+  "locking": {
+    "isolation": "READ COMMITTED; explicit run-root serialization, not isolation level alone",
+    "writeOrder": [
+      "technical admission and owner epoch fence valid",
+      "stable authority_guard(environment_id) shared before authority reads",
+      "scenario shared",
+      "run exclusive",
+      "children ordered by full contextual key"
+    ],
+    "readOrder": [
+      "technical admission and owner epoch fence valid",
+      "stable authority_guard(environment_id) shared",
+      "scenario shared",
+      "run shared",
+      "bounded projection materialized"
+    ],
+    "resetOrder": [
+      "technical admission and owner epoch fence valid",
+      "stable authority_guard(environment_id) shared",
+      "scenario exclusive",
+      "affected runs in full-key order"
+    ],
+    "businessWritePaths": "Only typed trusted API command port; every domain/clock mutation obeys root lock; domain version change never grants authority/publication edit",
+    "authorityWriters": "ALL principal/session/grant/ACL/publication insert/update/delete/suspend/revoke and expiry mutations require exclusive stable guard FIRST; includes absent rows and A01/A03/A04/publisher; no shared-to-exclusive upgrade after scenario/run",
+    "phantomSafety": "Guard row exists independently of any grant, cannot be replaced/deleted/recycled at runtime; missing/wrong environment or epoch fails closed",
+    "bootstrapMaintenance": "Only private audited routines, admission CLOSED, same guard protocol; create guard before READY; no direct DML for app roles",
+    "revocation": "Committed before shared acquisition denies; later waits for authorized transaction; later denial never undoes committed financial effect",
+    "finalOutput": "New separate transaction on same dedicated connection reacquires shared guard and checks current authority/publication; old snapshot not reused",
+    "retry": "At most1 internal whole-transaction retry after confirmed rollback and within original budget; same intent; uncertain commit never retried as new effect"
+  },
+  "unknown": {
+    "effectProof": "Committed command receipt in fresh authoritative read",
+    "zeroProof": "Old execution cannot commit, process/backend cessation certified, fresh receipt absence; NOT_FOUND alone insufficient",
+    "terminalZero": "ZERO_EFFECT_CONFIRMED in control; same command identity returns terminal zero, never reexecutes",
+    "newIntentAfterZero": "Explicit fresh command id, fresh expected revisions/authority and full financial guards; no auto replay",
+    "financialVsTechnical": "Known money effect does not release admission ticket before both worker/backend cessation proof",
+    "recoveryIndex": [
+      "institution_id",
+      "scenario_id",
+      "generation_id",
+      "run_id",
+      "principal_id",
+      "entity_id",
+      "outcome"
+    ],
+    "recoveryScope": "Own authorized pending intent/receipt references only; no cross-actor payload"
+  },
+  "controlReferences": {
+    "owner": "ARCHITECTURE-AUTHORITY.md and API-COMMAND-CATALOG.json",
+    "tables": [
+      "authority_guard",
+      "admission_owner",
+      "admission_ticket",
+      "principal/session/grant/ACL/publication control as defined by PE05"
+    ],
+    "states": "Defined only by PE05, not duplicated here",
+    "financialHoldSeparate": true,
+    "authorityGuard": {
+      "key": [
+        "environment_id"
+      ],
+      "cardinality": "One immutable-identity guard row per isolated LOCAL-D6 environment",
+      "owner": "PE05 API52 authorityLocking",
+      "businessRows": false,
+      "lifecycle": "Created in authorized CLOSED bootstrap, required before READY, never delete/replace/recycle at runtime"
+    }
+  },
+  "entities": [
+    {
+      "name": "institution",
+      "scope": "INSTITUTION",
+      "primaryKey": [
+        "institution_id"
+      ],
+      "idField": "institution_id",
+      "fields": {
+        "label": "bounded D6 text",
+        "classification": "D6 only",
+        "enabled": "administrative boolean; never client editable"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [],
+      "rules": [
+        "One displayed synthetic institution; separate negative fixture institutional scope does not enable live onboarding"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "fixture_manifest",
+      "scope": "GLOBAL_D6",
+      "primaryKey": [
+        "manifest_id"
+      ],
+      "idField": "manifest_id",
+      "fields": {
+        "schema_version": "immutable string",
+        "policy_version": "immutable string",
+        "formula_version": "immutable string",
+        "calendar_version": "CAL-FW-001",
+        "source_commit": "624f9ac8e4c53f1cf018d25900c1b41ec3e78c82",
+        "dataset_sha256": "actual materialized dataset SHA256, required before publishing; NOT_CREATED now",
+        "control_totals": "typed expected counts and totals independent of observed outputs",
+        "coverage": "typed D6 scope completeness",
+        "published_at": "UTC operational timestamp when authorized; not simulated time"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [],
+      "rules": [
+        "Immutable published manifest",
+        "No hash of this document substituted for absent future dataset",
+        "Only deterministic authorized D6 loader writes; no UI ingestion"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "scenario_state",
+      "scope": "SCENARIO",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id"
+      ],
+      "idField": "scenario_id",
+      "fields": {
+        "active_generation_id": "contextual generation reference",
+        "state_revision": "REV52",
+        "manifest_id": "fixture_manifest reference"
+      },
+      "foreignKeys": [
+        {
+          "target": "institution",
+          "fields": [
+            "institution_id"
+          ],
+          "sameContext": false
+        },
+        {
+          "target": "generation",
+          "fields": [
+            "institution_id",
+            "scenario_id",
+            "active_generation_id"
+          ],
+          "sameContext": false
+        },
+        {
+          "target": "fixture_manifest",
+          "fields": [
+            "manifest_id"
+          ],
+          "sameContext": false
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Exactly one active generation per scenario",
+        "Active-generation FK validated at transaction commit when generation bootstrap creates both rows",
+        "Reset uses exclusive scenario lock"
+      ],
+      "commands": [
+        "SCENARIO_RESET"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "generation",
+      "scope": "GENERATION",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id"
+      ],
+      "idField": "generation_id",
+      "fields": {
+        "generation_sequence": "REV52 strictly increasing for a scenario",
+        "status": "ACTIVE|ARCHIVED",
+        "manifest_id": "fixture_manifest reference",
+        "predecessor_generation_id": "nullable prior generation in same scenario",
+        "reset_command_id": "nullable bootstrap only; identified command for reset",
+        "created_at": "UTC operational timestamp"
+      },
+      "foreignKeys": [
+        {
+          "target": "scenario_state",
+          "fields": [
+            "institution_id",
+            "scenario_id"
+          ],
+          "sameContext": false
+        },
+        {
+          "target": "fixture_manifest",
+          "fields": [
+            "manifest_id"
+          ],
+          "sameContext": false
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "institution_id",
+          "scenario_id",
+          "generation_sequence"
+        ]
+      ],
+      "rules": [
+        "No destructive reset",
+        "Ordinary archived-context read/command/export denied",
+        "Minimal reset lineage remains in authorized current audit"
+      ],
+      "commands": [
+        "SCENARIO_RESET"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "simulation_run",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id"
+      ],
+      "idField": "run_id",
+      "fields": {
+        "run_revision": "REV52",
+        "branch_kind": "RUN-HAPPY|RUN-STALE|RUN-RELEASE|RUN-LATE|RUN-B2 or exact manifest-defined negative branch",
+        "clock_at": "UTC simulation timestamp; monotonic D0 through D0+3650days",
+        "manifest_id": "exact fixture reference",
+        "opening_cash": "MONEY52 nonnegative",
+        "cash_buffer": "MONEY52 nonnegative",
+        "status": "ACTIVE|ARCHIVED",
+        "origin_evidence": "typed source manifest/branch lineage only; not a monetary join"
+      },
+      "foreignKeys": [
+        {
+          "target": "generation",
+          "fields": [
+            "institution_id",
+            "scenario_id",
+            "generation_id"
+          ],
+          "sameContext": false
+        },
+        {
+          "target": "fixture_manifest",
+          "fields": [
+            "manifest_id"
+          ],
+          "sameContext": false
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Every business write and clock change acquires this root exclusive lock",
+        "Read-model snapshot uses shared lock",
+        "Alternative runs never aggregate",
+        "RUN-B2 executes happy prefix inside its own context from opening2.5M; checkpoint label must not add2.6096M as a second opening",
+        "Cash/protectedU/reservations/buffer/dated commitments remain separate projections; signed assignable may become negative after a valid correction; never clamp it to0"
+      ],
+      "commands": [
+        "CLOCK_ADVANCE",
+        "SCENARIO_RESET"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "party",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "party_id"
+      ],
+      "idField": "party_id",
+      "fields": {
+        "source_party_key": "canonical D6 party identity",
+        "display_name": "D6 fictitious name",
+        "entity_revision": "REV52",
+        "classification": "D6"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [
+        [
+          "source_party_key"
+        ]
+      ],
+      "rules": [
+        "A/B/N are three enterprises; role changes do not clone enterprise"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "party_relationship",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "relationship_id"
+      ],
+      "idField": "relationship_id",
+      "fields": {
+        "from_party_id": "party reference",
+        "to_party_id": "party reference",
+        "relationship_type": "SUPPLIER_OF|BUYER_OF|CONTRACTOR_OF permitted fixture enum",
+        "valid_from": "DATE52",
+        "valid_to": "nullable DATE52",
+        "source_id": "D6 evidence reference"
+      },
+      "foreignKeys": [
+        {
+          "target": "party",
+          "fields": [
+            "from_party_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "to_party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Typed direction and validity; relationship does not confer credit eligibility"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "exposure_group",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "group_id"
+      ],
+      "idField": "group_id",
+      "fields": {
+        "label": "D6 group label",
+        "group_version": "immutable version"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [],
+      "rules": [
+        "Risk aggregation dimension, not a duplicate enterprise"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "group_membership",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "membership_id"
+      ],
+      "idField": "membership_id",
+      "fields": {
+        "group_id": "exposure_group reference",
+        "party_id": "party reference",
+        "valid_from": "DATE52",
+        "valid_to": "nullable DATE52"
+      },
+      "foreignKeys": [
+        {
+          "target": "exposure_group",
+          "fields": [
+            "group_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "group_id",
+          "party_id",
+          "valid_from"
+        ]
+      ],
+      "rules": [
+        "Group membership fixed by versioned D6 seed; no commercial edit"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "exposure_limit",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "limit_id"
+      ],
+      "idField": "limit_id",
+      "fields": {
+        "dimension": "CLIENT|DEBTOR|GROUP|PROGRAM",
+        "party_id": "nullable typed party reference",
+        "group_id": "nullable typed group reference",
+        "program_id": "nullable typed confirming program reference",
+        "limit_amount": "MONEY52 >=0",
+        "valid_from": "DATE52",
+        "valid_to": "DATE52",
+        "policy_version": "immutable",
+        "entity_revision": "REV52"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [],
+      "rules": [
+        "Exactly one typed dimension reference and matching FK",
+        "Nominal pending+unique nominal reserved measured separately per dimension",
+        "Limits immutable to commercial/runtime commands in this profile"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "financial_statement",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "statement_id"
+      ],
+      "idField": "statement_id",
+      "fields": {
+        "party_id": "party reference",
+        "statement_revision": "REV52",
+        "as_of_date": "DATE52",
+        "perimeter": "D6 entity-only perimeter id",
+        "current_assets": "nullable MONEY52 nonnegative",
+        "current_liabilities": "nullable MONEY52 nonnegative",
+        "total_assets": "nullable MONEY52 nonnegative",
+        "total_liabilities": "nullable MONEY52 nonnegative",
+        "equity": "nullable signed MONEY52",
+        "source_id": "D6 source",
+        "quality_status": "COMPLETE|INCOMPLETE|CONFLICT"
+      },
+      "foreignKeys": [
+        {
+          "target": "party",
+          "fields": [
+            "party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Assets=liabilities+equity when complete",
+        "Currents do not exceed totals",
+        "No cross-perimeter ratios",
+        "Missing fields remain null with reason; no inferred solvency"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "background_fact",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "background_id"
+      ],
+      "idField": "background_id",
+      "fields": {
+        "party_id": "party reference",
+        "dimension": "COMMERCIAL|TAX",
+        "source_id": "authorized D6 evidence id",
+        "as_of_date": "DATE52",
+        "obligation_type": "bounded fixture-defined type",
+        "amount": "nullable MONEY52",
+        "fact_state": "KNOWN|UNKNOWN|DISPUTED|AGREEMENT per typed D6 source",
+        "quality_reason": "nullable bounded code"
+      },
+      "foreignKeys": [
+        {
+          "target": "party",
+          "fields": [
+            "party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "No universal clean-client boolean",
+        "No external bureau/TGR query",
+        "Unknown does not satisfy required verification"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "opportunity",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "opportunity_id"
+      ],
+      "idField": "opportunity_id",
+      "fields": {
+        "party_id": "party reference",
+        "source_id": "D6 opportunity source",
+        "signal_at": "UTC simulation timestamp",
+        "need_status": "SIGNAL|CONFIRMED_NEED; exact API52 C01 enum, no aliases",
+        "need_record": "bounded typed synthetic need/product/due date",
+        "priority": "fixture enum",
+        "responsible_principal_id": "server-authorized actor reference",
+        "next_action": "bounded typed D6 action",
+        "entity_revision": "REV52"
+      },
+      "foreignKeys": [
+        {
+          "target": "party",
+          "fields": [
+            "party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Signal does not create approval or a payment",
+        "Actor and state transitions derived by command",
+        "C01 need_status persists unchanged as SIGNAL or CONFIRMED_NEED; SIGNAL_ONLY/NEED_RECORDED are unsupported input aliases, not an implicit conversion",
+        "CONFIRMED_NEED records a synthetic reported need, never credit approval, funding eligibility or a payment"
+      ],
+      "commands": [
+        "NEED_RECORD"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "economic_right",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "right_id"
+      ],
+      "idField": "right_id",
+      "fields": {
+        "source_system": "D6_SCENARIO",
+        "source_obligation_id": "canonical source economic obligation",
+        "issuer_party_id": "party reference",
+        "debtor_party_id": "party reference",
+        "tranche_id": "canonical fixture tranche",
+        "nominal": "MONEY52 >0 <=10^10",
+        "currency": "CLP",
+        "maturity_date": "DATE52",
+        "recourse_profile": "versioned contractual profile",
+        "entity_revision": "REV52",
+        "ever_financed": "derived immutable consumption flag once confirmed"
+      },
+      "foreignKeys": [
+        {
+          "target": "party",
+          "fields": [
+            "issuer_party_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "debtor_party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "source_system",
+          "issuer_party_id",
+          "debtor_party_id",
+          "source_obligation_id",
+          "tranche_id"
+        ]
+      ],
+      "rules": [
+        "Unique natural obligation regardless product/application/technical IDs",
+        "Financed right cannot finance again even after settlement",
+        "No user edit of nominal/maturity to reprice an existing invoice"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "finance_application",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "application_id"
+      ],
+      "idField": "application_id",
+      "fields": {
+        "opportunity_id": "opportunity reference",
+        "client_party_id": "party reference",
+        "product": "FACTORING_B1|CONFIRMING_B2",
+        "entity_revision": "REV52",
+        "service_episode_id": "distinct episode identity",
+        "current_quote_id": "nullable quote reference",
+        "workflow_axes": "derived eight-axis projection; not arbitrary JSON setter"
+      },
+      "foreignKeys": [
+        {
+          "target": "opportunity",
+          "fields": [
+            "opportunity_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "client_party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Application/episode/operation distinct",
+        "No state called approved that replaces all controls"
+      ],
+      "commands": [
+        "APPLICATION_CREATE"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "application_right",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "application_right_id"
+      ],
+      "idField": "application_right_id",
+      "fields": {
+        "application_id": "application reference",
+        "right_id": "economic_right reference",
+        "linked_revision": "exact right revision"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "economic_right",
+          "fields": [
+            "right_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "right_id"
+        ],
+        [
+          "application_id",
+          "right_id"
+        ]
+      ],
+      "rules": [
+        "No duplicate link or another active application for the same right in this profile",
+        "Quotes compare within application; no second financial claim"
+      ],
+      "commands": [
+        "APPLICATION_CREATE"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "quote_version",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "quote_id"
+      ],
+      "idField": "quote_id",
+      "fields": {
+        "application_id": "application reference",
+        "quote_revision": "REV52",
+        "predecessor_quote_id": "nullable quote reference",
+        "term_days": "integer policy-selected days",
+        "discount_rate": "RATE52",
+        "commission": "MONEY52 >=0",
+        "retention": "MONEY52 >=0",
+        "funding_share": "RATE52 4/5 fixed by seed",
+        "funding_rate": "RATE52 3/25 annual simple",
+        "pd_quote": "RATE52 versioned seed",
+        "lgd_quote": "RATE52 2/5",
+        "external_cost": "MONEY52",
+        "valid_from": "UTC simulation timestamp",
+        "valid_until": "UTC simulation timestamp",
+        "calculation_proof": "exact components, residuals and source versions",
+        "comparison_only": "derived true for unsupported disbursable terms",
+        "program_id": "B2 exact immutable program version reference; absent/null only for B1 persisted row",
+        "program_revision": "B2 exact program revision bound to program_id",
+        "program_obligation_id": "B2 exact contextual obligation ID",
+        "obligation_revision": "B2 exact captured obligation entity revision",
+        "obligation_review_event_id": "B2 immutable approved buyer-review snapshot event ID",
+        "supplier_party_id": "B2 exact supplier party reference",
+        "right_id": "B2 exact canonical economic right from accepted program obligation"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "confirming_program_version",
+          "fields": [
+            "program_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "program_obligation",
+          "fields": [
+            "program_obligation_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "business_event",
+          "fields": [
+            "obligation_review_event_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "application_id",
+          "quote_revision"
+        ]
+      ],
+      "rules": [
+        "Nominal derives linked rights",
+        "Immutable version; change material invalidates dependent use without releasing financial hold",
+        "No overwrite of expected quote by realized cash",
+        "B2 quote graph immutable: exact program version/revision + obligation revision/immutable review event + supplier/right; current rows cannot reconstruct an old quote graph",
+        "All B2 snapshot fields required together for B2 and not client-selectable arbitrary fields; no implicit latest; approved obligation/eligible supplier and exact expected revisions checked"
+      ],
+      "commands": [
+        "QUOTE_VERSION_CREATE"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "document_requirement",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "requirement_id"
+      ],
+      "idField": "requirement_id",
+      "fields": {
+        "application_id": "application reference",
+        "quote_id": "quote reference",
+        "requirement_type": "versioned fixture enum",
+        "responsible_profile": "authorized role/profile",
+        "required": "boolean from policy",
+        "requested_at": "UTC simulation timestamp",
+        "due_at": "nullable UTC simulation timestamp"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "quote_version",
+          "fields": [
+            "quote_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Requirement not removable by priority change"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "evidence_version",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "evidence_id"
+      ],
+      "idField": "evidence_id",
+      "fields": {
+        "requirement_id": "requirement reference",
+        "evidence_revision": "REV52",
+        "type": "D6 declaration only",
+        "recorded_by": "server principal",
+        "recorded_at": "UTC operational timestamp",
+        "effective_at": "UTC simulation timestamp",
+        "review_status": "RECEIVED|VERIFIED|REJECTED|NEEDS_INFORMATION",
+        "reviewer_id": "nullable server principal",
+        "review_reason": "nullable bounded code/text",
+        "source_id": "D6 source reference"
+      },
+      "foreignKeys": [
+        {
+          "target": "document_requirement",
+          "fields": [
+            "requirement_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Received is not verified",
+        "Versioned immutable source, separate review event",
+        "No upload/private document",
+        "EVIDENCE_RECORD creates RECEIVED; C05 review_result persists unchanged as VERIFIED/REJECTED/NEEDS_INFORMATION in the exact reviewed version and review event",
+        "NEEDS_INFORMATION preserves an unresolved requirement; never coerced to VERIFIED, RECEIVED or REJECTED and never satisfies a verification-dependent control"
+      ],
+      "commands": [
+        "EVIDENCE_RECORD",
+        "EVIDENCE_REVIEW"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "signature_record",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "signature_id"
+      ],
+      "idField": "signature_id",
+      "fields": {
+        "application_id": "application reference",
+        "quote_id": "exact immutable quote_version; API quote_version_id maps 1:1",
+        "document_version_id": "exact immutable fixture document version",
+        "signer_profile": "SIG-CLIENT-REP|SIG-FINANCE-REP or versioned B2 program profile",
+        "represented_party_id": "party reference",
+        "registered_by": "server-authorized formalization principal",
+        "requested_at": "UTC simulation timestamp",
+        "registered_at": "UTC simulation timestamp",
+        "valid_until": "UTC simulation timestamp",
+        "declaration": "SIMULATION_DECLARATION",
+        "void_event_id": "nullable event reference",
+        "program_id": "B2 exact immutable program version reference; absent/null only for B1 persisted row",
+        "program_revision": "B2 exact program revision bound to program_id",
+        "program_obligation_id": "B2 exact contextual obligation ID",
+        "obligation_revision": "B2 exact captured obligation entity revision",
+        "obligation_review_event_id": "B2 immutable approved buyer-review snapshot event ID",
+        "signature_policy_version_id": "exact immutable published product/program signature policy",
+        "representation_id": "exact published synthetic representation binding profile to represented party"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "quote_version",
+          "fields": [
+            "quote_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "represented_party_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "confirming_program_version",
+          "fields": [
+            "program_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "business_event",
+          "fields": [
+            "obligation_review_event_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Required compatible profiles, not merely two rows",
+        "Material version mismatch derives STALE",
+        "Void keeps original and never reverses a prior financial effect",
+        "B1 profiles limited to SIG-CLIENT-REP/SIG-FINANCE-REP; B2 uses only declared versioned published program profiles when stage enabled",
+        "B2 signature graph must equal exact quote/program/obligation/review/document/policy/representation versions, with represented party compatible; no arbitrary profile or F01 reuse for R3",
+        "Changed material versions invalidate current usage; historical signature and already confirmed cash remain intact"
+      ],
+      "commands": [
+        "SIGNATURE_RECORD",
+        "SIGNATURE_VOID"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "risk_assessment",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "assessment_id"
+      ],
+      "idField": "assessment_id",
+      "fields": {
+        "application_id": "application reference",
+        "quote_id": "exact quote reference",
+        "statement_ids": "bounded validated references",
+        "background_ids": "bounded validated references",
+        "interpretation": "bounded synthetic analyst note",
+        "recommendation": "RECOMMEND|CONDITIONAL|DO_NOT_RECOMMEND|INCOMPLETE; exact API52 C07 enum",
+        "recorded_by": "authorized risk principal",
+        "assessment_revision": "REV52",
+        "coverage": "COMPLETE|INCOMPLETE|CONFLICT",
+        "condition_ids": "0..100 unique published typed condition IDs; exact validated C07 IDSET52 retained, CAN52 canonical ordering",
+        "condition_policy_version": "exact immutable policy_version from admitted C07 envelope; definitions tied permanently to this version",
+        "financial_snapshot_ids": "0..100 authorized immutable financial snapshot references from C07; missing required evidence forces INCOMPLETE"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "quote_version",
+          "fields": [
+            "quote_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Ratios do not set PD or grant approval",
+        "Statement/background members all same authorized context",
+        "condition_ids must resolve in condition_policy_version under current publication/authority; no free-text substitute or implicit latest definition",
+        "R05 authorized assessment projection returns exact condition_ids and condition_policy_version with resolved typed definitions/status; no reconstruction from interpretation",
+        "Missing financial/commercial/tax evidence cannot discharge a required condition or imply approval; decision consumes exact versioned assessment/conditions independently"
+      ],
+      "commands": [
+        "RISK_ASSESSMENT_RECORD"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "human_decision",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "decision_id"
+      ],
+      "idField": "decision_id",
+      "fields": {
+        "application_id": "application reference",
+        "quote_id": "quote reference",
+        "assessment_id": "assessment reference",
+        "decision": "APPROVED|CONDITIONAL|REJECTED",
+        "conditions": "typed versioned conditions",
+        "max_nominal": "Nullable MONEY52: positive and within reviewed amount for APPROVED/CONDITIONAL, mapped exactly from API C08 approved_ceiling; null iff decision=REJECTED, with no financial entitlement",
+        "tenor_days": "integer",
+        "valid_until": "UTC simulation timestamp",
+        "decided_by": "authorized approver principal",
+        "entity_revision": "REV52"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "quote_version",
+          "fields": [
+            "quote_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "risk_assessment",
+          "fields": [
+            "assessment_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Invalidated/expired derived from current version/time",
+        "Separate risk/approval roles; no cash effect",
+        "Conditions reference exact published definition/policy and assessed evidence versions; R05 returns typed condition IDs/definitions/current resolution, not an inferred text extraction",
+        "C08 APPROVED/CONDITIONAL require positive approved_ceiling within reviewed amount; persist unchanged as max_nominal, never infer from requested amount",
+        "C08 REJECTED forbids approved_ceiling including a null placeholder; persist max_nominal=null as typed non-applicability, never0, a previous ceiling, requested amount or seed credit limit",
+        "REJECTED validity/tenor/context metadata do not create credit authority or eligibility; if ceiling is rendered as DEC52-MONEY, value=null/status=NOT_AVAILABLE/reason_code=NOT_APPLICABLE, not zero or missing evidence",
+        "CONDITIONAL requires nonempty published condition_ids; unresolved conditions remain blocking; no financial effects from recording any decision"
+      ],
+      "commands": [
+        "DECISION_RECORD"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "funding_line",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "line_id"
+      ],
+      "idField": "line_id",
+      "fields": {
+        "provider_party_id": "typed fictitious funding source reference",
+        "usable_limit": "MONEY52 >=0",
+        "valid_from": "DATE52",
+        "valid_to": "DATE52",
+        "conditions_status": "KNOWN_SATISFIED|UNKNOWN|UNAVAILABLE",
+        "policy_version": "immutable",
+        "entity_revision": "REV52"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [],
+      "rules": [
+        "Usable line distinct from customer limit",
+        "Outstanding and held amounts derived from loans/reservations",
+        "No auto-renewal or new provider"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "financial_reservation",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "reservation_id"
+      ],
+      "idField": "reservation_id",
+      "fields": {
+        "application_id": "application reference",
+        "quote_id": "exact quote reference",
+        "decision_id": "exact decision reference",
+        "line_id": "funding line reference",
+        "reserved_cash": "MONEY52 own advance+external cost",
+        "reserved_line": "MONEY52 draw amount",
+        "reserved_right_nominal": "MONEY52 unique rights face",
+        "target_at": "UTC simulation timestamp",
+        "expires_at": "UTC simulation timestamp",
+        "state": "RESERVED|CONSUMED|RELEASED; NOT_RESERVED is absence projection",
+        "release_status": "NOT_REQUIRED|REQUIRED|REQUESTED|CONFIRMED",
+        "created_by": "authorized treasury maker",
+        "release_requested_by": "nullable maker",
+        "release_confirmed_by": "nullable distinct checker",
+        "entity_revision": "REV52"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "quote_version",
+          "fields": [
+            "quote_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "human_decision",
+          "fields": [
+            "decision_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "funding_line",
+          "fields": [
+            "line_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Expiry does not free amounts",
+        "Old release identity cannot affect successor hold",
+        "Reservation_valid derived; no manual setter",
+        "Single unconsumed reservation for same application/rights; replace after confirmed release",
+        "CASH52 candidate: new reserve atomically revalidates derived U and all dated commitments counted once",
+        "Exactly0 known remaining resources allowed; negative or unknown rejects without reserve/ledger changes"
+      ],
+      "commands": [
+        "RESERVE_RESOURCES",
+        "RELEASE_REQUEST",
+        "RELEASE_CONFIRM"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "movement_instruction",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "instruction_id"
+      ],
+      "idField": "instruction_id",
+      "fields": {
+        "application_id": "application reference",
+        "quote_id": "exact quote reference",
+        "reservation_id": "exact reservation reference",
+        "scheduled_at": "UTC simulation timestamp",
+        "window_end": "UTC simulation timestamp",
+        "scheduled_by": "authorized maker",
+        "confirmed_by": "nullable distinct checker",
+        "state": "SCHEDULED|CONFIRMED_SIMULATED|CANCELLED; NOT_SCHEDULED absence; FAILED/UNKNOWN may derive from control disposition",
+        "command_id": "related confirmation intention",
+        "entity_revision": "REV52"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "quote_version",
+          "fields": [
+            "quote_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "financial_reservation",
+          "fields": [
+            "reservation_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "No success from stale readiness",
+        "No arbitrary browser state setter",
+        "Cancel only when zero effect proven; reserve release separate",
+        "C13 rechecks protected U, current cash/line/commitments; replaces its own hold with actual flows exactly once"
+      ],
+      "commands": [
+        "DISBURSEMENT_SCHEDULE",
+        "DISBURSEMENT_CONFIRM",
+        "MOVEMENT_CANCEL"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "funding_loan",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "loan_id"
+      ],
+      "idField": "loan_id",
+      "fields": {
+        "application_id": "application reference",
+        "line_id": "line reference",
+        "principal_original": "MONEY52 positive",
+        "principal_outstanding": "derived MONEY52 >=0",
+        "draw_value_date": "DATE52",
+        "current_terms_id": "terms reference",
+        "entity_revision": "REV52",
+        "service_event_id": "nullable immutable business_event reference; set once by full service; no clear or overwrite",
+        "service_terms_id": "nullable exact loan_terms_version used by the unique completed service",
+        "service_value_date": "nullable DATE52; equals exact maturity of service_terms_id"
+      },
+      "foreignKeys": [
+        {
+          "target": "finance_application",
+          "fields": [
+            "application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "funding_line",
+          "fields": [
+            "line_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "business_event",
+          "fields": [
+            "service_event_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "loan_terms_version",
+          "fields": [
+            "current_terms_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "loan_terms_version",
+          "fields": [
+            "service_terms_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "service_event_id"
+        ]
+      ],
+      "rules": [
+        "Receipt/application/reversal never amortizes or reopens loan",
+        "Whole outstanding principal plus derived contractual interest once per loan lifetime/run; no partial service, prepayment or arbitrary amount",
+        "C18 exact settlement_basis_version maps to current_terms_id; value_date and current simulated calendar date both equal current contractual maturity: D30 original F01, D40 extended F01, D61 B2",
+        "D40 Saturday remains supported contractual service date; do not reuse disbursement service-window/cutoff guard",
+        "Same command_id+digest replays receipt before revision rejection; distinct intention against served loan denies with zero additional effect",
+        "Service event/reference, principal-out, interest-out, debt0 and receipt/audit commit atomically; event link write-once and per-loan per-type cash uniqueness prevent new-intent duplicate service",
+        "CASH52 protected funds/dated obligations revalidated once under run lock; insufficient/unknown cash preserves due debt/gap and no money effect or automatic refinancing"
+      ],
+      "commands": [
+        "DISBURSEMENT_CONFIRM",
+        "FUNDING_SERVICE_RECORD"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "loan_terms_version",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "loan_terms_id"
+      ],
+      "idField": "loan_terms_id",
+      "fields": {
+        "loan_id": "loan reference",
+        "terms_revision": "REV52",
+        "maturity_date": "DATE52",
+        "annual_rate": "RATE52 ANNUAL_SIMPLE_ACT360",
+        "basis": "ACT/360",
+        "extension_evidence": "nullable D6 explicit authorization/version",
+        "expected_interest": "derived MONEY52",
+        "previous_terms_id": "nullable terms reference",
+        "extension_policy_id": "nullable FW09-EXT10 only; one successor for original F01 D30 loan",
+        "extension_recorded_at": "nullable UTC simulation timestamp of explicit extension evidence"
+      },
+      "foreignKeys": [
+        {
+          "target": "funding_loan",
+          "fields": [
+            "loan_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "loan_id",
+          "terms_revision"
+        ]
+      ],
+      "rules": [
+        "Immutable exact version; current_terms_id belongs to same loan/context; no overlapping unexplained debt intervals",
+        "Only original outstanding unserved F01 D30 terms may transition to D40 with FW09-EXT10 evidence, once; no D40→D50 chain or B2 extension",
+        "Previous terms retained; no rewrite of quote expectation, receivable maturity, principal or funding rate",
+        "Missing evidence, incompatible current terms, settled loan or prior extension reject without new terms or cash effects",
+        "CF40 R2 of all exact40day tranches=104533.33; contractual delta26133.33; no per-tranche rounding"
+      ],
+      "commands": [
+        "DISBURSEMENT_CONFIRM",
+        "FUNDING_EXTENSION_RECORD"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN",
+      "conditionalUniqueKeys": [
+        {
+          "fields": [
+            "loan_id",
+            "extension_policy_id"
+          ],
+          "when": "extension_policy_id is present",
+          "meaning": "At most one supported original extension, independent of new command identity"
+        }
+      ]
+    },
+    {
+      "name": "cash_movement",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "movement_id"
+      ],
+      "idField": "movement_id",
+      "fields": {
+        "command_id": "confirmed command receipt reference",
+        "movement_type": "FUNDING_DRAW|ADVANCE_OUT|EXTERNAL_COST_OUT|PAYMENT_IN|DEBT_PRINCIPAL_OUT|INTEREST_OUT",
+        "amount": "nonnegative MONEY52",
+        "value_date": "DATE52",
+        "occurred_at": "UTC simulation timestamp",
+        "source_system": "D6_SCENARIO",
+        "source_movement_id": "canonical source id",
+        "application_id": "nullable application reference",
+        "loan_id": "nullable loan reference",
+        "service_event_id": "nullable exact full-service event reference for DEBT_PRINCIPAL_OUT/INTEREST_OUT"
+      },
+      "foreignKeys": [
+        {
+          "target": "command_receipt",
+          "fields": [
+            "command_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "funding_loan",
+          "fields": [
+            "loan_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "business_event",
+          "fields": [
+            "service_event_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "source_system",
+          "source_movement_id"
+        ]
+      ],
+      "rules": [
+        "Append-only committed facts; type determines sign",
+        "Source natural uniqueness; no amount/time deduplication",
+        "No EL or expected revenue as cash entry",
+        "No cash reversal capability in first profile",
+        "Debt-service rows require same loan/service_event_id/value_date and exact derived due amounts; both rows and loan service marker atomic",
+        "CASH52 does not edit cash movements: receipts remain actual synthetic cash while unapplied amount is a separate protection"
+      ],
+      "commands": [
+        "DISBURSEMENT_CONFIRM",
+        "PAYMENT_RECEIVE",
+        "FUNDING_SERVICE_RECORD"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN",
+      "conditionalUniqueKeys": [
+        {
+          "fields": [
+            "loan_id",
+            "movement_type"
+          ],
+          "when": "movement_type in DEBT_PRINCIPAL_OUT or INTEREST_OUT",
+          "meaning": "One full principal-out and one interest-out per context/loan across all command IDs and terms versions"
+        }
+      ]
+    },
+    {
+      "name": "payment_receipt",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "receipt_id"
+      ],
+      "idField": "receipt_id",
+      "fields": {
+        "movement_id": "unique PAYMENT_IN reference",
+        "payer_party_id": "party reference",
+        "source_receipt_id": "canonical D6 receipt identity",
+        "received_amount": "MONEY52 >0",
+        "unapplied_amount": "derived MONEY52 >=0",
+        "entity_revision": "REV52"
+      },
+      "foreignKeys": [
+        {
+          "target": "cash_movement",
+          "fields": [
+            "movement_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "payer_party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "movement_id"
+        ],
+        [
+          "source_receipt_id"
+        ]
+      ],
+      "rules": [
+        "Overpayment can remain unapplied",
+        "Same source receipt cannot add cash twice",
+        "Different true source receipts are not merged merely for equal amount",
+        "CASH52 U includes all remaining confirmed unapplied amounts, including legitimate excess; no free classification/release/refund",
+        "Receipt addition increases cash and U equally; protected assignable does not automatically rise"
+      ],
+      "commands": [
+        "PAYMENT_RECEIVE"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "payment_application",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "payment_application_id"
+      ],
+      "idField": "payment_application_id",
+      "fields": {
+        "receipt_id": "receipt reference",
+        "amount": "MONEY52 >0",
+        "allocation_policy": "EXPLICIT for EXPLICIT mode; ALLOC52-1 for PRO_RATA",
+        "created_by": "authorized portfolio principal",
+        "allocation_proof": "typed ordered leaves/weights/exact quotas/residuals",
+        "entity_revision": "REV52",
+        "allocation_mode": "EXPLICIT|PRO_RATA, persisted command discriminant",
+        "allocation_inputs": "EXPLICIT exact positive leaves OR PRO_RATA unique right IDs+positive total; mutually exclusive closed schemas"
+      },
+      "foreignKeys": [
+        {
+          "target": "payment_receipt",
+          "fields": [
+            "receipt_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Application total cannot exceed unapplied receipt",
+        "No new cash or automatic loan repayment",
+        "Reapplication is new identity",
+        "C15 EXPLICIT requires allocations and forbids economic_right_ids/total_amount; no null placeholders; server sums leaves unchanged",
+        "C15 PRO_RATA requires economic_right_ids+total_amount and forbids allocations; selected rights must have positive eligible current balances; derive weights and output leaves under same run lock",
+        "Reject duplicate/cross-context/ineligible/excess inputs or zero total; never silently rebalance explicit leaves",
+        "PRO_RATA generated zero leaves kept as proof, not additional monetary action",
+        "Under CASH52 valid application decreases U without cash change; valid corrective reapplication permitted even when pre-correction assignable is negative"
+      ],
+      "commands": [
+        "PAYMENT_APPLY"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "application_leaf",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "application_leaf_id"
+      ],
+      "idField": "application_leaf_id",
+      "fields": {
+        "payment_application_id": "payment_application reference",
+        "right_id": "economic_right reference",
+        "amount": "MONEY52 >=0",
+        "reversible_remaining": "derived MONEY52 >=0"
+      },
+      "foreignKeys": [
+        {
+          "target": "payment_application",
+          "fields": [
+            "payment_application_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "economic_right",
+          "fields": [
+            "right_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "payment_application_id",
+          "right_id"
+        ]
+      ],
+      "rules": [
+        "Leaf total equals application amount",
+        "Net application cannot exceed right nominal",
+        "Reversal history does not regain capacity after reapplication"
+      ],
+      "commands": [
+        "PAYMENT_APPLY"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "application_reversal",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "reversal_id"
+      ],
+      "idField": "reversal_id",
+      "fields": {
+        "original_payment_application_id": "payment_application reference",
+        "mode": "PARTIAL|REMAINDER; exact API52 enum, no alternate FINAL_REMAINDER input",
+        "leaf_reversals": "typed referenced leaf magnitudes at scale2",
+        "total_amount": "positive MONEY52",
+        "reason": "bounded mandatory synthetic reason",
+        "requested_by": "authorized portfolio principal",
+        "command_id": "command receipt reference"
+      },
+      "foreignKeys": [
+        {
+          "target": "payment_application",
+          "fields": [
+            "original_payment_application_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Magnitudes <= current remaining original per leaf under run lock",
+        "Final exactly remaining leaves; no rerank",
+        "No cash mutation",
+        "No original deletion",
+        "Reject new zero-total/exhausted-original reversal; same-id replay remains idempotent",
+        "Under CASH52 valid reversal increases U and portfolio, leaves cash and served debt unchanged; record even if signed assignable becomes negative, then block insufficient new financial actions"
+      ],
+      "commands": [
+        "APPLICATION_REVERSE"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "confirming_program_version",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "program_id"
+      ],
+      "idField": "program_id",
+      "fields": {
+        "buyer_party_id": "party reference",
+        "program_revision": "REV52",
+        "nominal_limit": "MONEY52",
+        "valid_from": "DATE52",
+        "valid_to": "DATE52",
+        "eligible_supplier_ids": "typed authorized D6 party references",
+        "commitment_profile": "versioned fictitious commitment/signature requirements",
+        "entity_revision": "REV52",
+        "program_key": "stable logical program identity; program_id primary key identifies exact immutable published version",
+        "signature_policy_version_id": "exact published version specifying B2 signer profiles/represented parties/documents"
+      },
+      "foreignKeys": [
+        {
+          "target": "party",
+          "fields": [
+            "buyer_party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "program_key",
+          "program_revision"
+        ]
+      ],
+      "rules": [
+        "Program immutable seeded version; review does not invent lender product",
+        "Program changes do not erase confirmed obligations",
+        "program_id is exact immutable VERSION52 reference, never implicit current logical program",
+        "B2 published profile activation required; no arbitrary actor/profile/program creation"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "program_obligation",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "program_obligation_id"
+      ],
+      "idField": "program_obligation_id",
+      "fields": {
+        "program_id": "program reference",
+        "right_id": "economic_right reference",
+        "supplier_party_id": "party reference",
+        "buyer_approval": "PENDING|APPROVED|REJECTED|NEEDS_INFORMATION",
+        "commitment_evidence_id": "nullable D6 evidence reference",
+        "entity_revision": "REV52",
+        "latest_review_event_id": "nullable immutable business_event with exact obligation/entity revision, approval state and evidence snapshot",
+        "review_snapshot_hash": "nullable SHA256 of canonical versioned obligation review snapshot, not authority proof"
+      },
+      "foreignKeys": [
+        {
+          "target": "confirming_program_version",
+          "fields": [
+            "program_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "economic_right",
+          "fields": [
+            "right_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "supplier_party_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "business_event",
+          "fields": [
+            "latest_review_event_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "program_id",
+          "right_id"
+        ]
+      ],
+      "rules": [
+        "Same right identity as factoring",
+        "Buyer/program alone does not produce funding",
+        "Each C21 review appends immutable event with before/after revision and exact program/right/supplier/approval/evidence; current row projection does not replace prior snapshots",
+        "Quote captures exact obligation revision and review event; incompatible later material revision invalidates dependent readiness without deleting earlier facts",
+        "Initial unreviewed obligation is PENDING; C21 review_result persists unchanged as APPROVED/REJECTED/NEEDS_INFORMATION with exact version/review event",
+        "NEEDS_INFORMATION is unresolved buyer approval, not APPROVED and not an implicit rejection; obligation remains ineligible for the approval-dependent B2 advance"
+      ],
+      "commands": [
+        "PROGRAM_OBLIGATION_REVIEW"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "supplier_election",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "election_id"
+      ],
+      "idField": "election_id",
+      "fields": {
+        "program_obligation_id": "B2 exact contextual obligation ID",
+        "quote_id": "exact immutable quote_version; API quote_version_id maps 1:1 to quote_id, no latest lookup",
+        "election": "ACCEPT_ADVANCE|DECLINE_ADVANCE; exact API52 enum",
+        "recorded_by": "authorized synthetic commercial role",
+        "elected_at": "UTC simulation timestamp",
+        "entity_revision": "REV52",
+        "program_id": "Required exact immutable B2 program version reference for every supplier_election; non-null; this B2-only entity has no B1 rows",
+        "program_revision": "B2 exact program revision bound to program_id",
+        "obligation_revision": "B2 exact captured obligation entity revision",
+        "obligation_review_event_id": "B2 immutable approved buyer-review snapshot event ID",
+        "supplier_party_id": "B2 exact supplier party reference",
+        "right_id": "B2 exact canonical economic right from accepted program obligation"
+      },
+      "foreignKeys": [
+        {
+          "target": "program_obligation",
+          "fields": [
+            "program_obligation_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "quote_version",
+          "fields": [
+            "quote_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "confirming_program_version",
+          "fields": [
+            "program_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "business_event",
+          "fields": [
+            "obligation_review_event_id"
+          ],
+          "sameContext": true
+        },
+        {
+          "target": "party",
+          "fields": [
+            "supplier_party_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [],
+      "rules": [
+        "Fictitious choice is distinct from buyer approval and signature",
+        "No real supplier consent inferred",
+        "C22 requires exact quote_version_id; program_id/obligation_id/supplier_id and expected revisions must match quote immutable graph; copies validated graph into election",
+        "Material quote/program/obligation change derives STALE for current confirmation; explicit new election required, original preserved",
+        "Election neither creates real consent nor substitutes program approval, signatures, decision or funding",
+        "B2 stage gate and published program-specific policy required",
+        "B2-only entity: all exact program/obligation/quote/supplier/right/version references required; no B1 supplier_election rows and no nullable program_id"
+      ],
+      "commands": [
+        "SUPPLIER_ELECTION_RECORD"
+      ],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "business_event",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "event_id"
+      ],
+      "idField": "event_id",
+      "fields": {
+        "event_sequence": "strictly ordered REV52 per run",
+        "event_type": "versioned business enum",
+        "command_id": "nullable administrative seed/reset only",
+        "actor_id": "server-derived principal or seed loader identity",
+        "occurred_at": "UTC simulation timestamp",
+        "recorded_at": "UTC operational timestamp",
+        "reason_code": "nullable typed code",
+        "minimal_payload": "versioned allowlisted evidence fields"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [
+        [
+          "event_sequence"
+        ]
+      ],
+      "rules": [
+        "Append-only; event does not itself create another cash amount",
+        "State change and event committed together",
+        "No secrets/foreign facts in payload",
+        "Full-service event uniquely bound once to loan; C21 review event retains typed immutable program/obligation/version/evidence snapshot"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "event_object_link",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "event_object_link_id"
+      ],
+      "idField": "event_object_link_id",
+      "fields": {
+        "event_id": "event reference",
+        "object_type": "allowlisted enum",
+        "object_id": "typed contextual object reference",
+        "object_revision": "REV52",
+        "qualifier": "typed relationship purpose"
+      },
+      "foreignKeys": [
+        {
+          "target": "business_event",
+          "fields": [
+            "event_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "event_id",
+          "object_type",
+          "object_id",
+          "object_revision",
+          "qualifier"
+        ]
+      ],
+      "rules": [
+        "Each object_type resolves exact contextual FK by designated relationship table or checked immutable mapping",
+        "No arbitrary polymorphic foreign key by naked id",
+        "Link multiplies neither money nor event count"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "command_receipt",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "command_id"
+      ],
+      "idField": "command_id",
+      "fields": {
+        "command_type": "API52 enum",
+        "origin_principal_id": "server-derived principal",
+        "canonicalization_version": "CAN52-001",
+        "payload_sha256": "actual canonical payload hash",
+        "input_run_revision": "REV52",
+        "result_run_revision": "REV52",
+        "outcome": "COMMITTED|REJECTED for persisted terminal business outcomes",
+        "effect_refs": "bounded typed exact-context references",
+        "minimal_result": "typed nonsecret result for permitted same-actor readback",
+        "recorded_at": "UTC operational timestamp"
+      },
+      "foreignKeys": [],
+      "uniqueKeys": [
+        [
+          "command_id"
+        ]
+      ],
+      "rules": [
+        "Atomic with successful business effects and audit",
+        "No new effect on same-id replay",
+        "Conflict fingerprint rejects; receipt never overwritten",
+        "Control terminal ZERO_EFFECT_CONFIRMED can exist without business receipt and still prevents same-id re-execution",
+        "Receipt readback still requires live current scope/actor permission"
+      ],
+      "commands": [],
+      "indexes": [
+        [
+          "institution_id",
+          "scenario_id",
+          "generation_id",
+          "run_id",
+          "origin_principal_id",
+          "command_type",
+          "recorded_at"
+        ]
+      ],
+      "runtimeValidation": "NOT_RUN"
+    },
+    {
+      "name": "reconciliation_observation",
+      "scope": "RUN",
+      "primaryKey": [
+        "institution_id",
+        "scenario_id",
+        "generation_id",
+        "run_id",
+        "observation_id"
+      ],
+      "idField": "observation_id",
+      "fields": {
+        "movement_id": "cash_movement reference",
+        "source_id": "versioned D6 source",
+        "observed_amount": "nullable signed MONEY52",
+        "observed_value_date": "nullable DATE52",
+        "coverage_status": "COMPLETE|INCOMPLETE",
+        "observation_revision": "REV52",
+        "source_evidence_id": "D6 evidence reference"
+      },
+      "foreignKeys": [
+        {
+          "target": "cash_movement",
+          "fields": [
+            "movement_id"
+          ],
+          "sameContext": true
+        }
+      ],
+      "uniqueKeys": [
+        [
+          "movement_id",
+          "source_id",
+          "observation_revision"
+        ]
+      ],
+      "rules": [
+        "Net and gross differences by unique matched identity",
+        "Absent source with unknown coverage is not zero",
+        "No actual bank integration; no reconciliation edits to underlying cash"
+      ],
+      "commands": [],
+      "indexes": [],
+      "runtimeValidation": "NOT_RUN"
+    }
+  ],
+  "invariants": [
+    {
+      "id": "FW-INV01",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV02",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV03",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV04",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV05",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV06",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV07",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV08",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV09",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV10",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV11",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV12",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV13",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV14",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV15",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV16",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV17",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "FW-INV18",
+      "status": "MAPPED_DOCUMENTARY_NOT_RUNTIME_VERIFIED"
+    }
+  ],
+  "migrations": [
+    {
+      "id": "M52-00",
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "M52-01",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "authorityGuard": "Create stable environment guard during authorized CLOSED bootstrap; verify no bypass writer before READY"
+    },
+    {
+      "id": "M52-02",
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "M52-03",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "financialBoundaries": "Unique per-loan full-service marker/paired flow kinds, single F01 extension, typed allocation modes, derived CASH52 protection; no executable migration here"
+    },
+    {
+      "id": "M52-04",
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "M52-05",
+      "status": "SPECIFIED_NOT_IMPLEMENTED"
+    },
+    {
+      "id": "M52-06",
+      "status": "SPECIFIED_NOT_IMPLEMENTED",
+      "versionBindings": "Exact B2 quote/program/obligation review/election/signature graph and regression cases before stage activation"
+    }
+  ],
+  "reservations": [
+    "OLA1 originals",
+    "R07-C package/hashes",
+    "R11 private defense",
+    "R12 representativeness/licenses",
+    "R13 historical acceptance",
+    "PostgreSQL/RLS/concurrency/restore runtime untested"
+  ],
+  "cashProtectionProposal": {
+    "id": "CASH52-UNAPPLIED",
+    "status": "DOCUMENTED_CANDIDATE_OWNER_DECISION_PENDING",
+    "producerCorrection": "DOM52-01 implemented documentary; independent PE02 readback pending",
+    "reviewSource": "DOMAIN-REVIEW.md §3, DREV52-1",
+    "U": "Sum of confirmed contextual receipt amounts minus valid net applications; nonnegative derived value, no manual setter",
+    "formulaCandidate": "confirmed_cash - occupied_cash_reservations - minimum_buffer - protected_unapplied_U, before other dated commitments deducted exactly once",
+    "readMeasures": [
+      "confirmed_cash",
+      "occupied_cash_reservations",
+      "minimum_buffer",
+      "protected_unapplied_U",
+      "other_dated_commitments",
+      "signed_immediate_assignable",
+      "resource_deficit"
+    ],
+    "readSurfaces": [
+      "R06",
+      "R07"
+    ],
+    "receive": "Cash and U increase equally; no automatic assignable capacity",
+    "apply": "U falls by valid net application; no cash movement or funding service",
+    "reverse": "U and receivable balance increase, actual cash and completed funding service unchanged",
+    "negativeAfterCorrection": "Legitimate reversal can reveal negative assignable; persist correction and deficit, block insufficient new reservations/outflows, permit valid corrective reapplication; no fabricated cash/debt reopening/third-party reserve release",
+    "guards": [
+      "C09 RESERVE_RESOURCES",
+      "C13 DISBURSEMENT_CONFIRM",
+      "C18 FUNDING_SERVICE_RECORD"
+    ],
+    "countOnce": "Replace own reservation by actual flow on confirmation; planned movement and its hold are one commitment; due service in projection and its executed payment are not duplicated",
+    "zeroResidual": "Exactly0 known post-effect resources permitted if all remaining guards pass; unknown or negative denies",
+    "preserveCashIdentities": true,
+    "preserveAcceptedG51Figures": true,
+    "noNewCapabilities": [
+      "RELEASE_UNAPPLIED",
+      "free classification",
+      "cash refund",
+      "cash receipt reversal"
+    ],
+    "separation": "U is not own capital, profit, credit exposure or quote retention H; no institutional legal-ownership assertion",
+    "ownerDecision": "Requires explicit G52 acceptance; conservative clarification anchored in accepted B1-R11 and B-KPI07, no silent previous acceptance or full G51 reopening"
+  },
+  "domainCorrections": [
+    {
+      "id": "DOM52-01",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK",
+      "ownerAcceptance": "G52 required for CASH52"
+    },
+    {
+      "id": "DOM52-02",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK",
+      "ownerAcceptance": "No expansion of accepted scope"
+    },
+    {
+      "id": "DOM52-03",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK",
+      "ownerAcceptance": "No expansion of accepted scope"
+    },
+    {
+      "id": "DOM52-04",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK",
+      "ownerAcceptance": "No expansion of accepted scope"
+    },
+    {
+      "id": "DOM52-05",
+      "status": "PRODUCER_CORRECTED_PENDING_PE02_READBACK",
+      "ownerAcceptance": "No expansion of accepted scope"
+    }
+  ],
+  "apiModelBoundaryContract": {
+    "id": "MAP52-INT01",
+    "version": "1",
+    "source": "API52 C01/C05/C21/C08 at source SHA25659a118f5aff3e3d4502f584c9cf9abe638d574926ad905bfa13b954bfacd362a",
+    "mapping": [
+      {
+        "command": "C01",
+        "apiField": "need_status",
+        "modelField": "opportunity.need_status",
+        "mode": "IDENTITY_ENUM",
+        "values": [
+          "SIGNAL",
+          "CONFIRMED_NEED"
+        ],
+        "noAliases": true
+      },
+      {
+        "command": "C05",
+        "apiField": "review_result",
+        "modelField": "evidence_version.review_status",
+        "mode": "NAME_ONLY_IDENTITY_VALUE",
+        "values": [
+          "VERIFIED",
+          "REJECTED",
+          "NEEDS_INFORMATION"
+        ],
+        "initialModelOnly": "RECEIVED"
+      },
+      {
+        "command": "C21",
+        "apiField": "review_result",
+        "modelField": "program_obligation.buyer_approval",
+        "mode": "NAME_ONLY_IDENTITY_VALUE",
+        "values": [
+          "APPROVED",
+          "REJECTED",
+          "NEEDS_INFORMATION"
+        ],
+        "initialModelOnly": "PENDING"
+      },
+      {
+        "command": "C08",
+        "apiField": "approved_ceiling",
+        "modelField": "human_decision.max_nominal",
+        "mode": "NAME_ONLY_EXACT_MONEY_OR_TYPED_ABSENCE",
+        "approvedOrConditional": "Required positive known MONEY52 within reviewed amount; exact amount retained",
+        "rejected": "API field absent, model null; null placeholder in API rejected; no entitlement or substituted amount"
+      }
+    ],
+    "meaning": "Engineering representation aligned with existing API/G51, no product/formula change",
+    "reviewStatus": "G52-INT-01 PRODUCER_CORRECTED_PENDING_PE07_READBACK",
+    "runtimeValidation": "NOT_RUN"
+  }
+}
